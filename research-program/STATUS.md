@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-11-28T13:29:56Z)
+# Research Program 2026-09 — STATUS (generated 2026-11-28T14:15:28Z)
 
 Units: 464 — done 456, failed 4, superseded 4
 Paused: False   Phase stops: []
@@ -477,8 +477,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-11-28T00:58:05Z — D4-verify-merged-2026-11-28T00 — claimed by driver (agent codex)
-- 2026-11-28T00:58:08Z — mirror — deferred — Ready#712 exact-head sync review; publication resumes by 2026-11-28T02:22:02+00:00; local work continues
 - 2026-11-28T01:12:15Z — D4-verify-merged-2026-11-28T00 — done — gemini produced 1808 words at artifacts/verification/D4-verify-merged-2026-11-28T00.md in 752s
 - 2026-11-28T05:22:29Z — mirror — deferred — Ready#713 exact-head sync review; publication resumes by 2026-11-28T07:17:39+00:00; local work continues
 - 2026-11-28T05:37:51Z — mirror — deferred — Ready#713 exact-head sync review; publication resumes by 2026-11-28T07:17:39+00:00; local work continues
@@ -489,6 +487,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-11-28T07:58:43Z — D3-unblock-sweep-2026-11-28T07 — route — router picked cursor from ['codex', 'cursor']
 - 2026-11-28T07:58:43Z — D3-unblock-sweep-2026-11-28T07 — claimed by driver (agent cursor)
 - 2026-11-28T08:01:42Z — D3-unblock-sweep-2026-11-28T07 — done — cursor produced 718 words at artifacts/sweeps/D3-unblock-sweep-2026-11-28T07.md in 141s
+- 2026-11-28T13:45:23Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
+- 2026-11-28T14:00:26Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
