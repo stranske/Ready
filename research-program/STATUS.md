@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-11-28T17:38:46Z)
+# Research Program 2026-09 — STATUS (generated 2026-11-28T18:43:44Z)
 
 Units: 465 — done 457, failed 4, superseded 4
 Paused: False   Phase stops: []
@@ -478,9 +478,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-11-28T07:58:43Z — D3-unblock-sweep-2026-11-28T07 — claimed by driver (agent cursor)
-- 2026-11-28T08:01:42Z — D3-unblock-sweep-2026-11-28T07 — done — cursor produced 718 words at artifacts/sweeps/D3-unblock-sweep-2026-11-28T07.md in 141s
-- 2026-11-28T13:45:23Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
 - 2026-11-28T14:00:26Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
 - 2026-11-28T15:17:27Z — mirror — deferred — Ready#716 exact-head sync review; publication resumes by 2026-11-28T17:12:47+00:00; local work continues
 - 2026-11-28T15:48:27Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
@@ -490,6 +487,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-11-28T16:03:58Z — mirror — deferred — Ready#717 exact-head sync review; publication resumes by 2026-11-28T18:02:59+00:00; local work continues
 - 2026-11-28T16:05:27Z — D3-unblock-sweep-2026-11-28T16 — done — cursor produced 697 words at artifacts/sweeps/D3-unblock-sweep-2026-11-28T16.md in 84s
 - 2026-11-28T16:05:27Z — mirror — deferred — Ready#717 exact-head sync review; publication resumes by 2026-11-28T18:02:59+00:00; local work continues
+- 2026-11-28T17:58:36Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
+- 2026-11-28T18:13:38Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
+- 2026-11-28T18:28:42Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
