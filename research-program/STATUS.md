@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-11-28T15:48:27Z)
+# Research Program 2026-09 — STATUS (generated 2026-11-28T16:20:30Z)
 
-Units: 464 — done 456, failed 4, superseded 4
+Units: 465 — done 457, failed 4, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -273,6 +273,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-11-27T15 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-11-27T23 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-11-28T07 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-11-28T16 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -477,18 +478,18 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-11-28T05:37:51Z — mirror — deferred — Ready#713 exact-head sync review; publication resumes by 2026-11-28T07:17:39+00:00; local work continues
-- 2026-11-28T06:42:18Z — mirror — deferred — Ready#714 exact-head sync review; publication resumes by 2026-11-28T08:34:33+00:00; local work continues
-- 2026-11-28T06:57:22Z — mirror — deferred — Ready#714 exact-head sync review; publication resumes by 2026-11-28T08:34:33+00:00; local work continues
-- 2026-11-28T07:12:34Z — mirror — deferred — Ready#714 exact-head sync review; publication resumes by 2026-11-28T08:34:33+00:00; local work continues
-- 2026-11-28T07:58:42Z — unblock — enqueued D3-unblock-sweep-2026-11-28T07
-- 2026-11-28T07:58:43Z — D3-unblock-sweep-2026-11-28T07 — route — router picked cursor from ['codex', 'cursor']
 - 2026-11-28T07:58:43Z — D3-unblock-sweep-2026-11-28T07 — claimed by driver (agent cursor)
 - 2026-11-28T08:01:42Z — D3-unblock-sweep-2026-11-28T07 — done — cursor produced 718 words at artifacts/sweeps/D3-unblock-sweep-2026-11-28T07.md in 141s
 - 2026-11-28T13:45:23Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
 - 2026-11-28T14:00:26Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
 - 2026-11-28T15:17:27Z — mirror — deferred — Ready#716 exact-head sync review; publication resumes by 2026-11-28T17:12:47+00:00; local work continues
 - 2026-11-28T15:48:27Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+- 2026-11-28T16:03:57Z — unblock — enqueued D3-unblock-sweep-2026-11-28T16
+- 2026-11-28T16:03:58Z — D3-unblock-sweep-2026-11-28T16 — route — router picked cursor from ['codex', 'cursor']
+- 2026-11-28T16:03:58Z — D3-unblock-sweep-2026-11-28T16 — claimed by driver (agent cursor)
+- 2026-11-28T16:03:58Z — mirror — deferred — Ready#717 exact-head sync review; publication resumes by 2026-11-28T18:02:59+00:00; local work continues
+- 2026-11-28T16:05:27Z — D3-unblock-sweep-2026-11-28T16 — done — cursor produced 697 words at artifacts/sweeps/D3-unblock-sweep-2026-11-28T16.md in 84s
+- 2026-11-28T16:05:27Z — mirror — deferred — Ready#717 exact-head sync review; publication resumes by 2026-11-28T18:02:59+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
