@@ -5455,3 +5455,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-11-28T13:45:23Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
 ## 2026-11-28T14:00:26Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
 ## 2026-11-28T15:17:27Z — mirror — deferred — Ready#716 exact-head sync review; publication resumes by 2026-11-28T17:12:47+00:00; local work continues
+## 2026-11-28T15:48:27Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
