@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-11-29T05:12:20Z)
+# Research Program 2026-09 — STATUS (generated 2026-11-29T05:42:56Z)
 
 Units: 467 — done 459, failed 4, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=shed claude=shed cursor=ok gemini=ok vibe=shed muse=ok
+Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Claude conservation: off (weekly window available)
@@ -480,7 +480,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-11-28T16:05:27Z — mirror — deferred — Ready#717 exact-head sync review; publication resumes by 2026-11-28T18:02:59+00:00; local work continues
 - 2026-11-28T17:58:36Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
 - 2026-11-28T18:13:38Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
 - 2026-11-28T18:28:42Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
@@ -492,6 +491,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-11-29T00:58:39Z — D4-verify-merged-2026-11-29T00 — route — router picked cursor from ['codex', 'cursor']
 - 2026-11-29T00:58:39Z — D4-verify-merged-2026-11-29T00 — claimed by driver (agent cursor)
 - 2026-11-29T01:04:55Z — D4-verify-merged-2026-11-29T00 — done — cursor produced 1079 words at artifacts/verification/D4-verify-merged-2026-11-29T00.md in 348s
+- 2026-11-29T05:27:55Z — mirror — deferred — Ready#719 exact-head sync review; publication resumes by 2026-11-29T07:17:49+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
