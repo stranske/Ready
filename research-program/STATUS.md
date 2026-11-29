@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-11-28T23:53:26Z)
+# Research Program 2026-09 — STATUS (generated 2026-11-29T00:09:53Z)
 
-Units: 465 — done 457, failed 4, superseded 4
+Units: 466 — claimed 1, done 457, failed 4, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=shed cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -274,6 +274,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-11-27T23 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-11-28T07 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-11-28T16 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-11-29T00 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -478,9 +479,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-11-28T14:00:26Z — mirror — deferred — Ready#715 exact-head sync review; publication resumes by 2026-11-28T15:33:18+00:00; local work continues
-- 2026-11-28T15:17:27Z — mirror — deferred — Ready#716 exact-head sync review; publication resumes by 2026-11-28T17:12:47+00:00; local work continues
-- 2026-11-28T15:48:27Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-11-28T16:03:57Z — unblock — enqueued D3-unblock-sweep-2026-11-28T16
 - 2026-11-28T16:03:58Z — D3-unblock-sweep-2026-11-28T16 — route — router picked cursor from ['codex', 'cursor']
 - 2026-11-28T16:03:58Z — D3-unblock-sweep-2026-11-28T16 — claimed by driver (agent cursor)
@@ -490,6 +488,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-11-28T17:58:36Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
 - 2026-11-28T18:13:38Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
 - 2026-11-28T18:28:42Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
+- 2026-11-29T00:09:52Z — unblock — enqueued D3-unblock-sweep-2026-11-29T00
+- 2026-11-29T00:09:53Z — D3-unblock-sweep-2026-11-29T00 — route — router picked cursor from ['codex', 'cursor']
+- 2026-11-29T00:09:53Z — D3-unblock-sweep-2026-11-29T00 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

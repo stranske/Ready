@@ -5465,3 +5465,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-11-28T17:58:36Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
 ## 2026-11-28T18:13:38Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
 ## 2026-11-28T18:28:42Z — mirror — deferred — Ready#718 exact-head sync review; publication resumes by 2026-11-28T19:53:42+00:00; local work continues
+## 2026-11-29T00:09:52Z — unblock — enqueued D3-unblock-sweep-2026-11-29T00
+## 2026-11-29T00:09:53Z — D3-unblock-sweep-2026-11-29T00 — route — router picked cursor from ['codex', 'cursor']
+## 2026-11-29T00:09:53Z — D3-unblock-sweep-2026-11-29T00 — claimed by driver (agent cursor)
