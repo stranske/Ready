@@ -75,17 +75,33 @@ def test_binary_findings_still_block_after_preparation(tmp_path):
     assert guard.scan(tmp_path) == 1
 
 
-@pytest.mark.parametrize("suffix", [".xlsx", ".pptx", ".zip"])
+@pytest.mark.parametrize("suffix", [".docx", ".xlsx", ".pptx", ".zip"])
 @pytest.mark.parametrize("packaged", [False, True])
 def test_package_bytes_preserved_then_guarded(tmp_path, capsys, suffix, packaged):
     path = tmp_path / ("report" + suffix)
     if packaged:
         with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-            archive.writestr("xl/sharedStrings.xml", "<root>scratchpad/SYNTHETIC</root>")
+            if suffix == ".docx":
+                encoded = "".join(f"&#{ord(char)};" for char in "scratchpad/SYNTHETIC")
+                metadata = (
+                    '<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" '
+                    'xmlns:dc="http://purl.org/dc/elements/1.1/">'
+                    f"<dc:description>{encoded}</dc:description>"
+                    "</cp:coreProperties>"
+                )
+                assert not any(
+                    pattern.search(metadata.encode("utf-8")) for pattern in guard.RULES.values()
+                )
+                archive.writestr("word/document.xml", "<document/>")
+                archive.writestr("docProps/core.xml", metadata)
+            else:
+                archive.writestr("xl/sharedStrings.xml", "<root>scratchpad/SYNTHETIC</root>")
     else:
         # Even malformed packages whose bytes decode as UTF-8 must not be rewritten.
         path.write_bytes(b"scratchpad/SYNTHETIC")
     original = path.read_bytes()
+    if packaged and suffix == ".docx":
+        assert not any(pattern.search(original) for pattern in guard.RULES.values())
 
     assert prepare.prepare_copy(tmp_path)["files_redacted"] == 0
     assert path.read_bytes() == original
@@ -97,6 +113,7 @@ def test_package_bytes_preserved_then_guarded(tmp_path, capsys, suffix, packaged
     else:
         assert f"ERROR: {path.name}: invalid or oversized package" in output.out
     assert "SYNTHETIC" not in output.out + output.err
+    assert "docProps/core.xml" not in output.out + output.err
     assert not output.err
 
 

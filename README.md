@@ -79,10 +79,11 @@ and must pass the guard. DOCX, XLSX, PPTX and ZIP packages retain their bytes du
 preparation. The guard scans their top-level decompressed members and decoded XML
 text, including spreadsheet shared strings and worksheets, slides and notes.
 DOCX inspection joins visible Word paragraph runs, including headers, footers and
-footnotes. Malformed XML, invalid packages, encryption, duplicate members, nested
-archives and package resource-limit violations fail closed without printing member
-names or package text. Unsafe packages must be regenerated upstream; preparation
-never edits their bytes. Other binary formats are byte-scanned only.
+footnotes, and decodes and scans package metadata and custom XML parts. Malformed
+XML, invalid packages, encryption, duplicate members, nested archives and package
+resource-limit violations fail closed without printing member names or package
+text. Unsafe packages must be regenerated upstream; preparation never edits their
+bytes. Other binary formats are byte-scanned only.
 This export step is not a confidentiality review
 and never substitutes for the guard. Correct the source or export policy when
 a finding remains; subsequent publication must not restore it.
