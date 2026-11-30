@@ -206,13 +206,10 @@ def package_text_lines(
             if raw_lines is not None:
                 raw_lines.extend(xml.splitlines())
             is_xml = member.filename.lower().endswith((".xml", ".rels"))
-            if not docx and not is_xml:
-                # Binary members retain byte coverage; UTF-8 text has the same bytes.
-                lines.extend(xml.decode("utf-8", errors="replace").encode("utf-8").splitlines())
-                continue
-            if docx and not (
-                member.filename.startswith("word/") and member.filename.endswith(".xml")
-            ):
+            if not is_xml:
+                if not docx:
+                    # Binary members retain byte coverage; UTF-8 text has the same bytes.
+                    lines.extend(xml.decode("utf-8", errors="replace").encode("utf-8").splitlines())
                 continue
             if (
                 len(xml) > DOCX_MAX_MEMBER_BYTES
@@ -221,7 +218,9 @@ def package_text_lines(
             ):
                 raise ValueError("DOCX XML limit or declaration")
             document = ET.fromstring(xml, parser=ET.XMLParser(target=_PackageTreeBuilder()))
-            if not docx:
+            if not (
+                docx and member.filename.startswith("word/") and member.filename.endswith(".xml")
+            ):
                 for text in package_xml_text(document):
                     lines.extend(text.encode("utf-8").splitlines())
                 continue
