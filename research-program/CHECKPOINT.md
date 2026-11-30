@@ -5490,3 +5490,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-11-30T01:05:20Z — D4-verify-merged-2026-11-30T01 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-11-30T01:05:20Z — D4-verify-merged-2026-11-30T01 — claimed by driver (agent cursor)
 ## 2026-11-30T01:09:42Z — D4-verify-merged-2026-11-30T01 — done — cursor produced 574 words at artifacts/verification/D4-verify-merged-2026-11-30T01.md in 232s
+## 2026-11-30T05:21:23Z — mirror — deferred — Ready#720 exact-head sync review; publication resumes by 2026-11-30T07:20:55+00:00; local work continues
