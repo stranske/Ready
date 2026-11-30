@@ -153,14 +153,10 @@ def package_xml_text(document: ET.Element):
             text_tag = node.tag.rsplit("}", 1)[0] + "}t"
             yield "".join(run.text or "" for run in node.iter(text_tag))
             for descendant in node.iter():
-                for value in descendant.attrib.values():
-                    if value:
-                        yield value
+                yield from descendant.attrib.values()
             buffer.append(node.tail or "")
         else:
-            for value in node.attrib.values():
-                if value:
-                    yield value
+            yield from node.attrib.values()
             buffer.append(node.text or "")
             pending.append((node, True))
             pending.extend((child, False) for child in reversed(node))

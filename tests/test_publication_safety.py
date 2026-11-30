@@ -1536,7 +1536,7 @@ def test_docx_custom_xml_attributes_are_scanned_independently(tmp_path):
         archive.writestr(
             "customXml/item1.xml",
             '<custom xmlns="urn:example:custom">'
-            '<item first="&#103;&#104;" second="&#112;_SYNTHETIC"/>'
+            '<item empty="" first="&#103;&#104;" second="&#112;_SYNTHETIC"/>'
             '<note prefix="&#103;&#104;">&#112;_SYNTHETIC</note>'
             "</custom>",
         )
@@ -1547,6 +1547,50 @@ def test_docx_custom_xml_attributes_are_scanned_independently(tmp_path):
     assert result.returncode == 0
     assert "credential=0" in result.stdout and "errors=0" in result.stdout
     assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert not result.stderr
+    assert path.read_bytes() == original
+
+
+@pytest.mark.parametrize(
+    ("value", "rule"),
+    [
+        ("ghp_SYNTHETIC", "credential"),
+        ("Public tooltip", None),
+    ],
+)
+def test_package_text_unit_descendant_attributes_are_decoded(tmp_path, value, rule):
+    import zipfile
+
+    scanner = load_scanner()
+    path = tmp_path / "deck.pptx"
+    encoded = "".join(f"&#{ord(char)};" for char in value)
+    xml = (
+        '<p:sld xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" '
+        'xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">'
+        "<a:p><a:r>"
+        f'<a:rPr empty=""><a:hlinkClick tooltip="{encoded}"/></a:rPr>'
+        "<a:t>Public slide</a:t>"
+        "</a:r></a:p>"
+        "</p:sld>"
+    ).encode()
+    assert not any(pattern.search(xml) for pattern in scanner.RULES.values())
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("ppt/slides/slide1.xml", xml)
+    original = path.read_bytes()
+    assert not any(pattern.search(original) for pattern in scanner.RULES.values())
+
+    result = run_guard(tmp_path)
+
+    unsafe = rule is not None
+    assert result.returncode == int(unsafe)
+    assert "errors=0" in result.stdout
+    if unsafe:
+        assert f"deck.pptx:1: {rule} (1 hit(s))" in result.stdout
+        assert f"{rule}=1" in result.stdout
+    else:
+        assert "credential=0" in result.stdout
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert "ppt/slides/slide1.xml" not in result.stdout + result.stderr
     assert not result.stderr
     assert path.read_bytes() == original
 
