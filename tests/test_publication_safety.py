@@ -1473,6 +1473,84 @@ def test_docx_metadata_and_custom_xml_references_are_decoded(
     assert path.read_bytes() == original
 
 
+@pytest.mark.parametrize("hexadecimal", [False, True])
+@pytest.mark.parametrize(
+    ("value", "rule"),
+    [
+        ("/Users/SYNTHETIC/report", "home-path"),
+        ("ghp_SYNTHETIC", "credential"),
+        ("https://example.com/public-report", None),
+    ],
+)
+@pytest.mark.parametrize(
+    "member",
+    ["_rels/.rels", "word/_rels/document.xml.rels", "customXml/item1.xml"],
+)
+def test_docx_metadata_and_rels_attributes_are_decoded(tmp_path, member, value, rule, hexadecimal):
+    import zipfile
+
+    scanner = load_scanner()
+    path = tmp_path / "report.docx"
+    encoded = "".join(f"&#x{ord(char):x};" if hexadecimal else f"&#{ord(char)};" for char in value)
+    if member.endswith(".rels"):
+        xml_text = (
+            '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+            '<Relationship Id="rId1" '
+            'Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" '
+            f'Target="{encoded}" TargetMode="External"/>'
+            "</Relationships>"
+        )
+    else:
+        xml_text = f'<custom xmlns="urn:example:custom"><note target="{encoded}"/></custom>'
+    xml = xml_text.encode("utf-8")
+    assert not any(pattern.search(xml) for pattern in scanner.RULES.values())
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("word/document.xml", "<document/>")
+        archive.writestr(member, xml)
+    original = path.read_bytes()
+    assert not any(pattern.search(original) for pattern in scanner.RULES.values())
+
+    result = run_guard(tmp_path)
+
+    unsafe = rule is not None
+    assert result.returncode == int(unsafe)
+    assert "errors=0" in result.stdout
+    if unsafe:
+        assert f"report.docx:1: {rule} (1 hit(s))" in result.stdout
+        assert f"{rule}=1" in result.stdout
+    else:
+        assert "credential=0" in result.stdout
+        assert "home-path=0" in result.stdout
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert member not in result.stdout + result.stderr
+    assert not result.stderr
+    assert path.read_bytes() == original
+
+
+def test_docx_custom_xml_attributes_are_scanned_independently(tmp_path):
+    import zipfile
+
+    path = tmp_path / "report.docx"
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("word/document.xml", "<document/>")
+        archive.writestr(
+            "customXml/item1.xml",
+            '<custom xmlns="urn:example:custom">'
+            '<item first="&#103;&#104;" second="&#112;_SYNTHETIC"/>'
+            '<note prefix="&#103;&#104;">&#112;_SYNTHETIC</note>'
+            "</custom>",
+        )
+    original = path.read_bytes()
+
+    result = run_guard(tmp_path)
+
+    assert result.returncode == 0
+    assert "credential=0" in result.stdout and "errors=0" in result.stdout
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert not result.stderr
+    assert path.read_bytes() == original
+
+
 @pytest.mark.parametrize(
     "member",
     ["docProps/core.xml", "docProps/custom.xml", "customXml/item1.xml"],
