@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-02T12:31:17Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-02T13:33:18Z)
 
 Units: 480 — done 472, failed 4, superseded 4
 Paused: False   Phase stops: []
@@ -493,9 +493,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-02T01:16:41Z — D3-unblock-sweep-2026-12-02T01 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-02T01:16:41Z — D3-unblock-sweep-2026-12-02T01 — claimed by driver (agent cursor)
-- 2026-12-02T01:18:50Z — D3-unblock-sweep-2026-12-02T01 — done — cursor produced 690 words at artifacts/sweeps/D3-unblock-sweep-2026-12-02T01.md in 100s
 - 2026-12-02T01:34:18Z — verify — enqueued D4-verify-merged-2026-12-02T01
 - 2026-12-02T01:34:19Z — D4-verify-merged-2026-12-02T01 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-02T01:34:19Z — D4-verify-merged-2026-12-02T01 — claimed by driver (agent cursor)
@@ -505,6 +502,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-02T09:22:46Z — D3-unblock-sweep-2026-12-02T09 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-02T09:22:46Z — D3-unblock-sweep-2026-12-02T09 — claimed by driver (agent cursor)
 - 2026-12-02T09:24:40Z — D3-unblock-sweep-2026-12-02T09 — done — cursor produced 507 words at artifacts/sweeps/D3-unblock-sweep-2026-12-02T09.md in 84s
+- 2026-12-02T12:46:58Z — mirror — deferred — Ready#737 exact-head sync review; publication resumes by 2026-12-02T14:32:47+00:00; local work continues
+- 2026-12-02T13:03:12Z — mirror — deferred — Ready#737 exact-head sync review; publication resumes by 2026-12-02T14:32:47+00:00; local work continues
+- 2026-12-02T13:18:16Z — mirror — deferred — Ready#737 exact-head sync review; publication resumes by 2026-12-02T14:32:47+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
