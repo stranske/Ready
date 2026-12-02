@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-02T05:14:43Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-02T05:45:16Z)
 
 Units: 479 — done 471, failed 4, superseded 4
 Paused: False   Phase stops: []
@@ -492,7 +492,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-01T17:11:54Z — unblock — enqueued D3-unblock-sweep-2026-12-01T17
 - 2026-12-01T17:11:54Z — D3-unblock-sweep-2026-12-01T17 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-01T17:11:54Z — D3-unblock-sweep-2026-12-01T17 — claimed by driver (agent cursor)
 - 2026-12-01T17:14:33Z — D3-unblock-sweep-2026-12-01T17 — done — cursor produced 662 words at artifacts/sweeps/D3-unblock-sweep-2026-12-01T17.md in 128s
@@ -504,6 +503,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-02T01:34:19Z — D4-verify-merged-2026-12-02T01 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-02T01:34:19Z — D4-verify-merged-2026-12-02T01 — claimed by driver (agent cursor)
 - 2026-12-02T01:37:26Z — D4-verify-merged-2026-12-02T01 — done — cursor produced 763 words at artifacts/verification/D4-verify-merged-2026-12-02T01.md in 159s
+- 2026-12-02T05:30:15Z — mirror — deferred — Ready#736 exact-head sync review; publication resumes by 2026-12-02T07:21:32+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
