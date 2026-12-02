@@ -5526,3 +5526,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-02T01:34:19Z — D4-verify-merged-2026-12-02T01 — claimed by driver (agent cursor)
 ## 2026-12-02T01:37:26Z — D4-verify-merged-2026-12-02T01 — done — cursor produced 763 words at artifacts/verification/D4-verify-merged-2026-12-02T01.md in 159s
 ## 2026-12-02T05:30:15Z — mirror — deferred — Ready#736 exact-head sync review; publication resumes by 2026-12-02T07:21:32+00:00; local work continues
+## 2026-12-02T09:22:45Z — unblock — enqueued D3-unblock-sweep-2026-12-02T09
+## 2026-12-02T09:22:46Z — D3-unblock-sweep-2026-12-02T09 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-02T09:22:46Z — D3-unblock-sweep-2026-12-02T09 — claimed by driver (agent cursor)
