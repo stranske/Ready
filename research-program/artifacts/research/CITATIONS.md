@@ -6,7 +6,7 @@
 | B3-interop-architecture.md | 1 | 0 | 1 |
 | B7-PROGRAM-PLAN-v3.md | 2 | 2 | 0 |
 | C-skill-curriculum.md | 0 | 0 | 0 |
-| R1-legal-decomposition.md | 17 | 17 | 0 |
+| R1-legal-decomposition.md | 17 | 15 | 2 |
 | R2-consultant-report-diffing.md | 16 | 16 | 0 |
 | R3-manager-mosaic-synthesis.md | 12 | 12 | 0 |
 | R4-document-access-substrate.md | 15 | 10 | 5 |
@@ -17,6 +17,11 @@
 ## Unreachable in B3-interop-architecture.md
 
 - https://…
+
+## Unreachable in R1-legal-decomposition.md
+
+- https://kirasystems.com/files/ebooks/KiraSystems-Ebook-AiDrivenContractAnalysis.pdf
+- https://www.litera.com/blog/kira-grid-chat-cross-document-due-diligence
 
 ## Unreachable in R4-document-access-substrate.md
 
