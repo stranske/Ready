@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-02T20:24:07Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-02T21:26:22Z)
 
 Units: 481 — done 473, failed 4, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Claude conservation: off (weekly window available)
@@ -494,9 +494,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-02T05:30:15Z — mirror — deferred — Ready#736 exact-head sync review; publication resumes by 2026-12-02T07:21:32+00:00; local work continues
-- 2026-12-02T09:22:45Z — unblock — enqueued D3-unblock-sweep-2026-12-02T09
-- 2026-12-02T09:22:46Z — D3-unblock-sweep-2026-12-02T09 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-02T09:22:46Z — D3-unblock-sweep-2026-12-02T09 — claimed by driver (agent cursor)
 - 2026-12-02T09:24:40Z — D3-unblock-sweep-2026-12-02T09 — done — cursor produced 507 words at artifacts/sweeps/D3-unblock-sweep-2026-12-02T09.md in 84s
 - 2026-12-02T12:46:58Z — mirror — deferred — Ready#737 exact-head sync review; publication resumes by 2026-12-02T14:32:47+00:00; local work continues
@@ -506,6 +503,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-02T17:30:35Z — D3-unblock-sweep-2026-12-02T17 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-02T17:30:35Z — D3-unblock-sweep-2026-12-02T17 — claimed by driver (agent cursor)
 - 2026-12-02T17:33:05Z — D3-unblock-sweep-2026-12-02T17 — done — cursor produced 688 words at artifacts/sweeps/D3-unblock-sweep-2026-12-02T17.md in 118s
+- 2026-12-02T20:39:37Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
+- 2026-12-02T20:54:41Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
+- 2026-12-02T21:09:44Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
