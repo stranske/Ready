@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-03T10:06:16Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-03T10:24:43Z)
 
 Units: 486 — claimed 1, done 477, failed 4, superseded 4
 Paused: False   Phase stops: []
@@ -499,9 +499,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-03T06:33:22Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-03T06:33:22Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — claimed by driver (agent cursor)
-- 2026-12-03T06:38:46Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — done — cursor produced 220 words at artifacts/audits/Inv-Man-Intake-2026-12-03.md in 287s
 - 2026-12-03T06:54:26Z — D-audit-trip-planner--2026-12-03T06-33-20Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-03T06:54:26Z — D-audit-trip-planner--2026-12-03T06-33-20Z — claimed by driver (agent codex)
 - 2026-12-03T07:20:23Z — D-audit-trip-planner--2026-12-03T06-33-20Z — done — gemini produced 454 words at artifacts/audits/trip-planner-2026-12-03.md in 1518s
@@ -511,6 +508,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-03T09:51:09Z — D3-unblock-sweep-2026-12-03T09 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-03T10:06:15Z — D3-unblock-sweep-2026-12-03T09 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-03T10:06:16Z — D3-unblock-sweep-2026-12-03T09 — claimed by driver (agent codex)
+- 2026-12-03T10:07:20Z — D3-unblock-sweep-2026-12-03T09 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-03T10:24:43Z — D3-unblock-sweep-2026-12-03T09 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-03T10:24:43Z — D3-unblock-sweep-2026-12-03T09 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
