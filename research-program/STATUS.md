@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-03T06:33:22Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-03T06:38:46Z)
 
-Units: 485 — claimed 1, done 475, failed 4, queued 1, superseded 4
+Units: 485 — done 476, failed 4, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -337,7 +337,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Inv-Man-Intake--2026-09-24T01-13-11Z | D | D | done | cursor | driver | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-23 ha | 5W/2P/0B/0F of 7 |
 | D-audit-Inv-Man-Intake--2026-10-02T10-11-05Z | D | D | done | codex | codex | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-24: c | 5W/2P/0B/0F of 7 |
 | D-audit-Inv-Man-Intake--2026-11-02T10-02-44Z | D | D | done | cursor | driver | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-10-02 is | 5W/2P/0B/0F of 7 |
-| D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z | D | D | claimed | cursor | driver | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-11-02 is |  |
+| D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z | D | D | done | cursor | driver | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-11-02 is | 5W/2P/0B/0F of 7 |
 | D-audit-Manager-Database--2026-09-10T17-45-13Z | D | D | done | codex | driver | Audit stranske/Manager-Database and file issues (supply 0 <= 2) |  |
 | D-audit-Manager-Database--2026-09-14T06-49-50Z | D | D | done | codex | codex | Audit stranske/Manager-Database and file issues (supply 2 <= 2) |  |
 | D-audit-Manager-Database--2026-09-14T19-00-22Z | D | D | done | codex | codex | Audit stranske/Manager-Database and file issues (supply 2 <= 2) |  |
@@ -498,7 +498,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-03T02:07:46Z — D4-verify-merged-2026-12-03T01 — done — cursor produced 507 words at artifacts/verification/D4-verify-merged-2026-12-03T01.md in 465s
 - 2026-12-03T02:40:36Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T03:01:04Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T03:50:22Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
@@ -510,6 +509,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-03T06:33:20Z — refill — trip-planner: scorecard 2026-11-02 is 31d old (> 30) → audit queued
 - 2026-12-03T06:33:22Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-03T06:33:22Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — claimed by driver (agent cursor)
+- 2026-12-03T06:38:46Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — done — cursor produced 220 words at artifacts/audits/Inv-Man-Intake-2026-12-03.md in 287s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
