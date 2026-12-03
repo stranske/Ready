@@ -5573,3 +5573,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-03T10:24:43Z — D3-unblock-sweep-2026-12-03T09 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-03T10:24:43Z — D3-unblock-sweep-2026-12-03T09 — claimed by driver (agent codex)
 ## 2026-12-03T10:25:48Z — D3-unblock-sweep-2026-12-03T09 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+## 2026-12-03T17:53:14Z — unblock — enqueued D3-unblock-sweep-2026-12-03T17
+## 2026-12-03T17:53:15Z — D3-unblock-sweep-2026-12-03T17 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-03T17:53:15Z — D3-unblock-sweep-2026-12-03T17 — claimed by driver (agent cursor)
