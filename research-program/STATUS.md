@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-03T03:34:19Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-03T03:50:22Z)
 
 Units: 483 — done 475, failed 4, superseded 4
 Paused: False   Phase stops: []
@@ -496,7 +496,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-02T20:54:41Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
 - 2026-12-02T21:09:44Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
 - 2026-12-03T01:39:13Z — unblock — enqueued D3-unblock-sweep-2026-12-03T01
 - 2026-12-03T01:39:13Z — verify — enqueued D4-verify-merged-2026-12-03T01
@@ -508,6 +507,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-03T02:07:46Z — D4-verify-merged-2026-12-03T01 — done — cursor produced 507 words at artifacts/verification/D4-verify-merged-2026-12-03T01.md in 465s
 - 2026-12-03T02:40:36Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T03:01:04Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+- 2026-12-03T03:50:22Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
