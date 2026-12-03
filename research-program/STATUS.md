@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-03T06:54:26Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-03T07:20:29Z)
 
-Units: 485 — claimed 1, done 476, failed 4, superseded 4
+Units: 485 — done 477, failed 4, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -415,7 +415,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-trip-planner--2026-10-02T10-11-06Z | D | D | done | codex | codex | Audit stranske/trip-planner and file issues (scorecard 2026-10-01: 1 p | 7W/1P/0B/0F of 8 |
 | D-audit-trip-planner--2026-11-02T10-02-45Z | D | D | done | cursor | driver | Audit stranske/trip-planner and file issues (scorecard 2026-10-02 is 3 | 6W/1P/0B/0F of 8 |
 | D-audit-trip-planner--2026-11-02T22-17-38Z | D | D | done | cursor | driver | Audit stranske/trip-planner and file issues (scorecard 2026-11-02: cov | 5W/3P/0B/0F of 8 |
-| D-audit-trip-planner--2026-12-03T06-33-20Z | D | D | claimed | codex | driver | Audit stranske/trip-planner and file issues (scorecard 2026-11-02 is 3 |  |
+| D-audit-trip-planner--2026-12-03T06-33-20Z | D | D | done | codex | driver | Audit stranske/trip-planner and file issues (scorecard 2026-11-02 is 3 | 7W/1P/0B/0F of 8 |
 | D4-verify-merged-2026-09-05T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-09-06T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-09-07T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
@@ -498,7 +498,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-03T03:50:22Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T04:05:53Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T05:08:55Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T05:43:32Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
@@ -510,6 +509,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-03T06:38:46Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — done — cursor produced 220 words at artifacts/audits/Inv-Man-Intake-2026-12-03.md in 287s
 - 2026-12-03T06:54:26Z — D-audit-trip-planner--2026-12-03T06-33-20Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-03T06:54:26Z — D-audit-trip-planner--2026-12-03T06-33-20Z — claimed by driver (agent codex)
+- 2026-12-03T07:20:23Z — D-audit-trip-planner--2026-12-03T06-33-20Z — done — gemini produced 454 words at artifacts/audits/trip-planner-2026-12-03.md in 1518s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
