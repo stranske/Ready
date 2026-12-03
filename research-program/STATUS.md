@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-03T01:22:46Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-03T01:39:47Z)
 
-Units: 481 — done 473, failed 4, superseded 4
+Units: 483 — claimed 1, done 473, failed 4, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -286,6 +286,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-02T01 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-02T09 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-02T17 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-03T01 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -491,13 +492,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-11-30T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-01T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-02T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-03T01 | D | D | queued | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-02T09:22:46Z — D3-unblock-sweep-2026-12-02T09 — claimed by driver (agent cursor)
-- 2026-12-02T09:24:40Z — D3-unblock-sweep-2026-12-02T09 — done — cursor produced 507 words at artifacts/sweeps/D3-unblock-sweep-2026-12-02T09.md in 84s
-- 2026-12-02T12:46:58Z — mirror — deferred — Ready#737 exact-head sync review; publication resumes by 2026-12-02T14:32:47+00:00; local work continues
-- 2026-12-02T13:03:12Z — mirror — deferred — Ready#737 exact-head sync review; publication resumes by 2026-12-02T14:32:47+00:00; local work continues
 - 2026-12-02T13:18:16Z — mirror — deferred — Ready#737 exact-head sync review; publication resumes by 2026-12-02T14:32:47+00:00; local work continues
 - 2026-12-02T17:30:34Z — unblock — enqueued D3-unblock-sweep-2026-12-02T17
 - 2026-12-02T17:30:35Z — D3-unblock-sweep-2026-12-02T17 — route — router picked cursor from ['codex', 'cursor']
@@ -506,6 +504,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-02T20:39:37Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
 - 2026-12-02T20:54:41Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
 - 2026-12-02T21:09:44Z — mirror — deferred — Ready#738 exact-head sync review; publication resumes by 2026-12-02T22:25:18+00:00; local work continues
+- 2026-12-03T01:39:13Z — unblock — enqueued D3-unblock-sweep-2026-12-03T01
+- 2026-12-03T01:39:13Z — verify — enqueued D4-verify-merged-2026-12-03T01
+- 2026-12-03T01:39:47Z — D3-unblock-sweep-2026-12-03T01 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-03T01:39:47Z — D3-unblock-sweep-2026-12-03T01 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
