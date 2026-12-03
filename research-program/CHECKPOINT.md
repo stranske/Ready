@@ -5555,3 +5555,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-03T05:08:55Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 ## 2026-12-03T05:43:32Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 ## 2026-12-03T06:02:07Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+## 2026-12-03T06:33:19Z — refill — Inv-Man-Intake: scorecard 2026-11-02 is 31d old (> 30) → audit queued
+## 2026-12-03T06:33:20Z — refill — trip-planner: scorecard 2026-11-02 is 31d old (> 30) → audit queued
+## 2026-12-03T06:33:22Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-03T06:33:22Z — D-audit-Inv-Man-Intake--2026-12-03T06-33-19Z — claimed by driver (agent cursor)
