@@ -28,7 +28,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path, PurePosixPath
-from typing import Any
+from typing import Any, cast
 
 from jsonschema import Draft202012Validator, FormatChecker
 from referencing import Registry, Resource
@@ -114,7 +114,7 @@ def _load_json(path: Path) -> Any:
 
 
 def _load_schema(schema_dir: Path, name: str) -> dict[str, Any]:
-    return _load_json(schema_dir / name)
+    return cast("dict[str, Any]", _load_json(schema_dir / name))
 
 
 def _required_format_checker(*formats: str) -> FormatChecker:
@@ -260,7 +260,12 @@ def validate_mirror_manifests(*, paths: list[Path], schema_dir: Path) -> Report:
 
 
 def _find_entry(registry: dict[str, Any], repo: str) -> dict[str, Any] | None:
-    for entry in registry.get("participants", []):
+    participants = registry.get("participants")
+    if not isinstance(participants, list):
+        return None
+    for entry in participants:
+        if not isinstance(entry, dict):
+            continue
         if entry.get("repo") == repo:
             return entry
     return None
