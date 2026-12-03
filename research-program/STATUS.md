@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-03T04:53:24Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-03T05:08:55Z)
 
 Units: 483 — done 475, failed 4, superseded 4
 Paused: False   Phase stops: []
@@ -496,7 +496,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-03T01:39:13Z — unblock — enqueued D3-unblock-sweep-2026-12-03T01
 - 2026-12-03T01:39:13Z — verify — enqueued D4-verify-merged-2026-12-03T01
 - 2026-12-03T01:39:47Z — D3-unblock-sweep-2026-12-03T01 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-03T01:39:47Z — D3-unblock-sweep-2026-12-03T01 — claimed by driver (agent cursor)
@@ -508,6 +507,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-03T03:01:04Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T03:50:22Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-03T04:05:53Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+- 2026-12-03T05:08:55Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
