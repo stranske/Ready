@@ -5548,3 +5548,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-03T01:59:23Z — D4-verify-merged-2026-12-03T01 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-03T01:59:23Z — D4-verify-merged-2026-12-03T01 — claimed by driver (agent cursor)
 ## 2026-12-03T02:07:46Z — D4-verify-merged-2026-12-03T01 — done — cursor produced 507 words at artifacts/verification/D4-verify-merged-2026-12-03T01.md in 465s
+## 2026-12-03T02:40:36Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+## 2026-12-03T03:01:04Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
