@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-04T18:44:05Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-04T18:59:59Z)
 
 Units: 492 — done 483, failed 5, superseded 4
 Paused: False   Phase stops: []
@@ -505,7 +505,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — claimed by driver (agent cursor)
 - 2026-12-04T07:04:38Z — D-audit-Workflows--2026-12-04T06-48-01Z — done — cursor produced 348 words at artifacts/audits/Workflows-2026-12-04.md in 671s
 - 2026-12-04T07:04:40Z — D-audit-Workflows--2026-12-04T06-48-01Z — refutation posted — stranske/Workflows#4411
@@ -517,6 +516,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-04T18:25:09Z — D3-unblock-sweep-2026-12-04T18 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-04T18:25:09Z — D3-unblock-sweep-2026-12-04T18 — claimed by driver (agent cursor)
 - 2026-12-04T18:28:31Z — D3-unblock-sweep-2026-12-04T18 — done — cursor produced 804 words at artifacts/sweeps/D3-unblock-sweep-2026-12-04T18.md in 165s
+- 2026-12-04T18:59:59Z — refill — error — InterruptedError(4, 'Interrupted system call') at [LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits/Deliverable-Render
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

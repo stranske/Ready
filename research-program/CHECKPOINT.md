@@ -5601,3 +5601,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-04T18:25:09Z — D3-unblock-sweep-2026-12-04T18 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-04T18:25:09Z — D3-unblock-sweep-2026-12-04T18 — claimed by driver (agent cursor)
 ## 2026-12-04T18:28:31Z — D3-unblock-sweep-2026-12-04T18 — done — cursor produced 804 words at artifacts/sweeps/D3-unblock-sweep-2026-12-04T18.md in 165s
+## 2026-12-04T18:59:59Z — refill — error — InterruptedError(4, 'Interrupted system call') at [LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits/Deliverable-Render
