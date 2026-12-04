@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-04T06:32:07Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-04T06:48:26Z)
 
-Units: 489 — done 480, failed 5, superseded 4
+Units: 490 — claimed 1, done 480, failed 5, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=shed
+Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=warn vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Claude conservation: off (weekly window available)
@@ -402,6 +402,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-11-02T10-02-41Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-10-02 is 31d  | 5W/0P/0B/0F of 7 |
 | D-audit-Workflows--2026-11-02T22-17-34Z | D | D | done | codex | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-02: covera | 5W/0P/0B/0F of 7 |
 | D-audit-Workflows--2026-11-03T10-30-09Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-02: covera | 7W/0P/0B/0F of 7 |
+| D-audit-Workflows--2026-12-04T06-48-01Z | D | D | claimed | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-03 is 31d  |  |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -502,9 +503,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-03T17:55:08Z — D3-unblock-sweep-2026-12-03T17 — done — cursor produced 482 words at artifacts/sweeps/D3-unblock-sweep-2026-12-03T17.md in 79s
-- 2026-12-04T01:49:42Z — verify — enqueued D4-verify-merged-2026-12-04T01
-- 2026-12-04T01:49:42Z — D4-verify-merged-2026-12-04T01 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-04T01:49:42Z — D4-verify-merged-2026-12-04T01 — claimed by driver (agent codex)
 - 2026-12-04T01:52:24Z — D4-verify-merged-2026-12-04T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-04T02:07:27Z — unblock — enqueued D3-unblock-sweep-2026-12-04T02
@@ -514,6 +512,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-04T02:25:33Z — D4-verify-merged-2026-12-04T01 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-04T02:25:33Z — D4-verify-merged-2026-12-04T01 — claimed by driver (agent cursor)
 - 2026-12-04T02:30:21Z — D4-verify-merged-2026-12-04T01 — done — cursor produced 1092 words at artifacts/verification/D4-verify-merged-2026-12-04T01.md in 246s
+- 2026-12-04T06:48:01Z — refill — Workflows: scorecard 2026-11-03 is 31d old (> 30) → audit queued
+- 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

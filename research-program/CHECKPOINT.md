@@ -5588,3 +5588,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-04T02:25:33Z — D4-verify-merged-2026-12-04T01 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-04T02:25:33Z — D4-verify-merged-2026-12-04T01 — claimed by driver (agent cursor)
 ## 2026-12-04T02:30:21Z — D4-verify-merged-2026-12-04T01 — done — cursor produced 1092 words at artifacts/verification/D4-verify-merged-2026-12-04T01.md in 246s
+## 2026-12-04T06:48:01Z — refill — Workflows: scorecard 2026-11-03 is 31d old (> 30) → audit queued
+## 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — claimed by driver (agent cursor)
