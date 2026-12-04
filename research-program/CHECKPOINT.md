@@ -5591,3 +5591,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-04T06:48:01Z — refill — Workflows: scorecard 2026-11-03 is 31d old (> 30) → audit queued
 ## 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — claimed by driver (agent cursor)
+## 2026-12-04T07:04:38Z — D-audit-Workflows--2026-12-04T06-48-01Z — done — cursor produced 348 words at artifacts/audits/Workflows-2026-12-04.md in 671s
+## 2026-12-04T07:04:40Z — D-audit-Workflows--2026-12-04T06-48-01Z — refutation posted — stranske/Workflows#4411

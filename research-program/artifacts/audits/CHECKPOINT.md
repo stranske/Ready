@@ -1,5 +1,12 @@
 # Audits CHECKPOINT (append-only)
 
+## 2026-12-04 — Workflows Track D (D-audit-Workflows--2026-12-04T06-48-01Z)
+- Phase 1.5 scorecard: 7 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 7; journey passes; surfaces unscored 0; C=0
+- Tip: `fc930681`
+- Filed: #5722 (Gate CI gate_detect_output_diff wiring)
+- REFUTED: #4411 blocking claim
+- OUT: `artifacts/audits/Workflows-2026-12-04.md`
+
 ## 2026-11-26 — Counter_Risk Track D (D-audit-Counter_Risk--2026-11-26T04-50-05Z)
 - Phase 1.5 scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; journey passes; surfaces unscored 0; C=0
 - Tip: `83a8987` (`main`)
