@@ -11,7 +11,7 @@
 | R3-manager-mosaic-synthesis.md | 12 | 12 | 0 |
 | R4-document-access-substrate.md | 15 | 10 | 5 |
 | R5-output-substrate.md | 10 | 9 | 1 |
-| R6-public-corpora-and-synthetic-data.md | 26 | 15 | 11 |
+| R6-public-corpora-and-synthetic-data.md | 26 | 19 | 7 |
 | R7-trip-planning-core.md | 28 | 23 | 5 |
 
 ## Unreachable in B3-interop-architecture.md
@@ -37,10 +37,6 @@
 
 ## Unreachable in R6-public-corpora-and-synthetic-data.md
 
-- https://web.archive.org/web/20241231213510/https://www.sec.gov/search-filings
-- https://web.archive.org/web/20250101000000/https://www.sec.gov/about/webmaster-frequently-asked-questions#developers
-- https://web.archive.org/web/20250101000000/https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers
-- https://web.archive.org/web/20250103203028/https://www.sec.gov/foia-services/frequently-requested-documents/form-adv-data
 - https://www.sec.gov/Archives/edgar/data/1314152/000131415226000084/exhibit101-sixtharlpaofjll.htm
 - https://www.sec.gov/Archives/edgar/data/1711929/000119312526346339/ck0001711929-ex10_2.htm
 - https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers
