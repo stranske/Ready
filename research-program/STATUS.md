@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-05T02:52:58Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-05T03:10:15Z)
 
-Units: 494 — claimed 1, done 484, failed 5, superseded 4
+Units: 494 — done 484, failed 6, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -503,11 +503,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-02T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-03T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-04T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-05T01 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-05T01 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
 - 2026-12-05T02:01:13Z — D4-verify-merged-2026-12-05T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-05T02:16:31Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
@@ -519,6 +518,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-05T02:37:26Z — D3-unblock-sweep-2026-12-05T02 — done — cursor produced 784 words at artifacts/sweeps/D3-unblock-sweep-2026-12-05T02.md in 111s
 - 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
+- 2026-12-05T02:55:06Z — D4-verify-merged-2026-12-05T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

@@ -5615,3 +5615,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-05T02:37:26Z — D3-unblock-sweep-2026-12-05T02 — done — cursor produced 784 words at artifacts/sweeps/D3-unblock-sweep-2026-12-05T02.md in 111s
 ## 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
+## 2026-12-05T02:55:06Z — D4-verify-merged-2026-12-05T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
