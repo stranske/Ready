@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-05T07:45:10Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-05T08:01:37Z)
 
 Units: 495 — claimed 1, done 484, failed 6, superseded 4
 Paused: False   Phase stops: []
@@ -508,9 +508,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-05T02:34:19Z — D3-unblock-sweep-2026-12-05T02 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-05T02:34:19Z — D3-unblock-sweep-2026-12-05T02 — claimed by driver (agent cursor)
-- 2026-12-05T02:37:26Z — D3-unblock-sweep-2026-12-05T02 — done — cursor produced 784 words at artifacts/sweeps/D3-unblock-sweep-2026-12-05T02.md in 111s
 - 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
 - 2026-12-05T02:55:06Z — D4-verify-merged-2026-12-05T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -520,6 +517,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-05T07:30:07Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-05T07:45:10Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T07:45:10Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — claimed by driver (agent codex)
+- 2026-12-05T07:46:29Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-05T08:01:37Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — route — router picked codex from ['codex', 'cursor']
+- 2026-12-05T08:01:37Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
