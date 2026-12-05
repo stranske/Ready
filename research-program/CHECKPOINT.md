@@ -5616,3 +5616,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
 ## 2026-12-05T02:55:06Z — D4-verify-merged-2026-12-05T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+## 2026-12-05T07:28:59Z — refill — Travel-Plan-Permission: scorecard 2026-11-04 is 31d old (> 30) → audit queued
+## 2026-12-05T07:29:04Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-05T07:29:04Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — claimed by driver (agent codex)
