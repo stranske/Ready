@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-05T01:41:21Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-05T01:58:54Z)
 
-Units: 492 — done 483, failed 5, superseded 4
+Units: 493 — claimed 1, done 483, failed 5, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -502,12 +502,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-02T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-03T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-04T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-05T01 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-04T06:48:26Z — D-audit-Workflows--2026-12-04T06-48-01Z — claimed by driver (agent cursor)
-- 2026-12-04T07:04:38Z — D-audit-Workflows--2026-12-04T06-48-01Z — done — cursor produced 348 words at artifacts/audits/Workflows-2026-12-04.md in 671s
-- 2026-12-04T07:04:40Z — D-audit-Workflows--2026-12-04T06-48-01Z — refutation posted — stranske/Workflows#4411
 - 2026-12-04T10:21:35Z — unblock — enqueued D3-unblock-sweep-2026-12-04T10
 - 2026-12-04T10:21:36Z — D3-unblock-sweep-2026-12-04T10 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-04T10:21:36Z — D3-unblock-sweep-2026-12-04T10 — claimed by driver (agent cursor)
@@ -517,6 +515,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-04T18:25:09Z — D3-unblock-sweep-2026-12-04T18 — claimed by driver (agent cursor)
 - 2026-12-04T18:28:31Z — D3-unblock-sweep-2026-12-04T18 — done — cursor produced 804 words at artifacts/sweeps/D3-unblock-sweep-2026-12-04T18.md in 165s
 - 2026-12-04T18:59:59Z — refill — error — InterruptedError(4, 'Interrupted system call') at [LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits/Deliverable-Render
+- 2026-12-05T01:58:54Z — verify — enqueued D4-verify-merged-2026-12-05T01
+- 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
