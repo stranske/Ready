@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-05T01:58:54Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-05T02:16:31Z)
 
 Units: 493 — claimed 1, done 483, failed 5, superseded 4
 Paused: False   Phase stops: []
@@ -506,9 +506,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-04T10:21:35Z — unblock — enqueued D3-unblock-sweep-2026-12-04T10
-- 2026-12-04T10:21:36Z — D3-unblock-sweep-2026-12-04T10 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-04T10:21:36Z — D3-unblock-sweep-2026-12-04T10 — claimed by driver (agent cursor)
 - 2026-12-04T10:23:51Z — D3-unblock-sweep-2026-12-04T10 — done — cursor produced 764 words at artifacts/sweeps/D3-unblock-sweep-2026-12-04T10.md in 102s
 - 2026-12-04T18:25:08Z — unblock — enqueued D3-unblock-sweep-2026-12-04T18
 - 2026-12-04T18:25:09Z — D3-unblock-sweep-2026-12-04T18 — route — router picked cursor from ['codex', 'cursor']
@@ -518,6 +515,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-05T01:58:54Z — verify — enqueued D4-verify-merged-2026-12-05T01
 - 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
+- 2026-12-05T02:01:13Z — D4-verify-merged-2026-12-05T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-05T02:16:31Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-05T02:16:31Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
