@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-05T02:37:26Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-05T02:52:58Z)
 
-Units: 494 — done 484, failed 5, queued 1, superseded 4
+Units: 494 — claimed 1, done 484, failed 5, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -503,12 +503,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-02T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-03T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-04T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-05T01 | D | D | queued | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-05T01 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-04T18:59:59Z — refill — error — InterruptedError(4, 'Interrupted system call') at [LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits/Deliverable-Render
-- 2026-12-05T01:58:54Z — verify — enqueued D4-verify-merged-2026-12-05T01
 - 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T01:58:54Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
 - 2026-12-05T02:01:13Z — D4-verify-merged-2026-12-05T01 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -519,6 +517,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-05T02:34:19Z — D3-unblock-sweep-2026-12-05T02 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-05T02:34:19Z — D3-unblock-sweep-2026-12-05T02 — claimed by driver (agent cursor)
 - 2026-12-05T02:37:26Z — D3-unblock-sweep-2026-12-05T02 — done — cursor produced 784 words at artifacts/sweeps/D3-unblock-sweep-2026-12-05T02.md in 111s
+- 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-05T02:52:58Z — D4-verify-merged-2026-12-05T01 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
