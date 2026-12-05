@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-05T19:19:03Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-05T19:35:01Z)
 
-Units: 497 — done 486, failed 7, superseded 4
+Units: 498 — claimed 1, done 486, failed 7, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -391,6 +391,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Travel-Plan-Permission--2026-11-03T22-44-46Z | D | D | done | codex | driver | Audit stranske/Travel-Plan-Permission and file issues (scorecard 2026- | 8W/1P/0B/0F of 9 |
 | D-audit-Travel-Plan-Permission--2026-11-04T10-55-57Z | D | D | done | cursor | driver | Audit stranske/Travel-Plan-Permission and file issues (scorecard 2026- | 8W/1P/0B/0F of 9 |
 | D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z | D | D | failed | codex |  | Audit stranske/Travel-Plan-Permission and file issues (scorecard 2026- |  |
+| D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z | D | D | claimed | codex | driver | Audit stranske/Travel-Plan-Permission and file issues (scorecard 2026- |  |
 | D-audit-Trend_Model_Project--2026-09-19T08-08-54Z | D | D | done | codex | codex | Audit stranske/Trend_Model_Project and file issues (supply 2 <= 3) |  |
 | D-audit-Trend_Model_Project--2026-09-19T20-12-05Z | D | D | superseded | codex |  | Audit stranske/Trend_Model_Project and file issues (supply 0 <= 2) |  |
 | D-audit-Trend_Model_Project--2026-09-23T09-11-16Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-09- | 1W/2P/1B/0F of 4 |
@@ -510,9 +511,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-05T07:46:29Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
-- 2026-12-05T08:01:37Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — route — router picked codex from ['codex', 'cursor']
-- 2026-12-05T08:01:37Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — claimed by driver (agent codex)
 - 2026-12-05T08:03:36Z — D-audit-Travel-Plan-Permission--2026-12-05T07-28-59Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-05T10:42:13Z — unblock — enqueued D3-unblock-sweep-2026-12-05T10
 - 2026-12-05T10:42:15Z — D3-unblock-sweep-2026-12-05T10 — route — router picked cursor from ['codex', 'cursor']
@@ -522,6 +520,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-05T18:43:42Z — D3-unblock-sweep-2026-12-05T18 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-05T18:43:42Z — D3-unblock-sweep-2026-12-05T18 — claimed by driver (agent cursor)
 - 2026-12-05T18:46:07Z — D3-unblock-sweep-2026-12-05T18 — done — cursor produced 716 words at artifacts/sweeps/D3-unblock-sweep-2026-12-05T18.md in 100s
+- 2026-12-05T19:34:56Z — refill — Travel-Plan-Permission: scorecard 2026-11-04 is 31d old (> 30) → audit queued
+- 2026-12-05T19:35:01Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — route — router picked codex from ['codex', 'cursor']
+- 2026-12-05T19:35:01Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
