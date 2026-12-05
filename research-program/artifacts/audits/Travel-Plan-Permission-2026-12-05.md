@@ -1,0 +1,5 @@
+Scorecard: 0 work / 0 partial / 0 broken / 0 fabricated / 9 not exercised of 9; journey: stops before first product exercise; surfaces unscored unknown; closed-still-broken unknown.
+
+**Incomplete — not an audit.** The nine functions are taken from the current product contract, but no current surface inventory or live exercises were completed; the unknown counts cannot be asserted as zero. No issues were filed. Repository tip: `75f28df57b0a73bde17afd4a9df43e4d2cbab9f7`.
+
+The repository's selected `.venv` uses Python 3.12.2, below the project's `>=3.13` requirement, and its freshness check reports missing and mismatched locked dependencies. Python 3.15 is installed separately; a supported isolated environment has not been prepared or verified. The mandatory canonical `Code/Audits` scorecard and ledger are outside the unit's writable roots. The 2026-11-04 scorecard is historical and does not establish current behavior. No issue deduplication, closed-issue reproduction, UX panel, or format-guard verification was completed.
