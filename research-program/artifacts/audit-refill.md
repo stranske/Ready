@@ -1,11 +1,11 @@
-# Audit refill check 2026-12-05T19:34:53Z
+# Audit refill check 2026-12-06T07:38:23Z
 
 | repo | open agent-ready | last set | threshold | scorecard | broken/fab | unscored | ux | action |
 |---|---|---|---|---|---|---|---|---|
 | stranske/Deliverable-Render | 0 | 1 | 2 | 2026-11-25 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Manager-Mosaic | 2 | 0 (round filed nothing) | 2 | 2026-11-24 | 0/0 | 0+0 (prev 0) | — | idle |
-| stranske/Workflows | 3 | 1 | 2 | 2026-12-04 | 0/0 | 0+0 (prev 0) | — | idle |
-| stranske/Travel-Plan-Permission | 1 | 2 | 2 | 2026-11-04 | 0/0 | 0+0 (prev 12) | — | AUDIT QUEUED — scorecard 2026-11-04 is 31d old (> 30) |
+| stranske/Workflows | 0 | 1 | 2 | 2026-12-04 | 0/0 | 0+0 (prev 0) | — | idle |
+| stranske/Travel-Plan-Permission | 0 | 2 | 2 | 2026-12-05 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Trend_Model_Project | 0 | 0 (round filed nothing) | 2 | 2026-11-25 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Portable-Alpha-Extension-Model | 0 | 1 | 2 | 2026-11-24 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Counter_Risk | 0 | 1 | 2 | 2026-11-26 | 0/0 | 1+0 (prev 2) | — | idle |
