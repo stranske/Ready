@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-06T01:45:06Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-06T02:00:44Z)
 
-Units: 498 — done 487, failed 7, superseded 4
+Units: 499 — claimed 1, done 487, failed 7, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -508,12 +508,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-03T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-04T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-05T01 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-06T02 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-05T18:43:42Z — D3-unblock-sweep-2026-12-05T18 — claimed by driver (agent cursor)
-- 2026-12-05T18:46:07Z — D3-unblock-sweep-2026-12-05T18 — done — cursor produced 716 words at artifacts/sweeps/D3-unblock-sweep-2026-12-05T18.md in 100s
-- 2026-12-05T19:34:56Z — refill — Travel-Plan-Permission: scorecard 2026-11-04 is 31d old (> 30) → audit queued
 - 2026-12-05T19:35:01Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T19:35:01Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — claimed by driver (agent codex)
 - 2026-12-05T19:37:24Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -523,6 +521,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-05T20:08:44Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-05T20:08:44Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — claimed by driver (agent cursor)
 - 2026-12-05T20:20:45Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — done — cursor produced 298 words at artifacts/audits/Travel-Plan-Permission-2026-12-05.md in 651s
+- 2026-12-06T02:00:44Z — verify — enqueued D4-verify-merged-2026-12-06T02
+- 2026-12-06T02:00:44Z — D4-verify-merged-2026-12-06T02 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-06T02:00:44Z — D4-verify-merged-2026-12-06T02 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
