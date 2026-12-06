@@ -5655,3 +5655,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-06T03:15:31Z — D3-unblock-sweep-2026-12-06T02 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-06T03:15:31Z — D3-unblock-sweep-2026-12-06T02 — claimed by driver (agent cursor)
 ## 2026-12-06T03:19:39Z — D3-unblock-sweep-2026-12-06T02 — done — cursor produced 785 words at artifacts/sweeps/D3-unblock-sweep-2026-12-06T02.md in 146s
+## 2026-12-06T11:06:43Z — unblock — enqueued D3-unblock-sweep-2026-12-06T11
+## 2026-12-06T11:06:45Z — D3-unblock-sweep-2026-12-06T11 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-06T11:06:45Z — D3-unblock-sweep-2026-12-06T11 — claimed by driver (agent cursor)
