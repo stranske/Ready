@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-06T02:58:27Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-06T03:15:31Z)
 
 Units: 500 — claimed 1, done 488, failed 7, superseded 4
 Paused: False   Phase stops: []
@@ -295,7 +295,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-05T02 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-05T10 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-05T18 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
-| D3-unblock-sweep-2026-12-06T02 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-06T02 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -513,9 +513,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-05T19:52:28Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — claimed by driver (agent codex)
-- 2026-12-05T19:53:41Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
-- 2026-12-05T20:08:44Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-05T20:08:44Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — claimed by driver (agent cursor)
 - 2026-12-05T20:20:45Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — done — cursor produced 298 words at artifacts/audits/Travel-Plan-Permission-2026-12-05.md in 651s
 - 2026-12-06T02:00:44Z — verify — enqueued D4-verify-merged-2026-12-06T02
@@ -525,6 +522,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-06T02:58:26Z — unblock — enqueued D3-unblock-sweep-2026-12-06T02
 - 2026-12-06T02:58:27Z — D3-unblock-sweep-2026-12-06T02 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-06T02:58:27Z — D3-unblock-sweep-2026-12-06T02 — claimed by driver (agent codex)
+- 2026-12-06T02:59:49Z — D3-unblock-sweep-2026-12-06T02 — fail — offload to vibe exited 1; agent exited 1
+- 2026-12-06T03:15:31Z — D3-unblock-sweep-2026-12-06T02 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-06T03:15:31Z — D3-unblock-sweep-2026-12-06T02 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
