@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-06T02:00:44Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-06T02:09:21Z)
 
-Units: 499 — claimed 1, done 487, failed 7, superseded 4
+Units: 499 — done 488, failed 7, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -508,11 +508,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-03T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-04T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-05T01 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-06T02 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-06T02 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-05T19:35:01Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-05T19:35:01Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — claimed by driver (agent codex)
 - 2026-12-05T19:37:24Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-05T19:52:28Z — D-audit-Travel-Plan-Permission--2026-12-05T19-34-56Z — route — router picked codex from ['codex', 'cursor']
@@ -524,6 +523,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-06T02:00:44Z — verify — enqueued D4-verify-merged-2026-12-06T02
 - 2026-12-06T02:00:44Z — D4-verify-merged-2026-12-06T02 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-06T02:00:44Z — D4-verify-merged-2026-12-06T02 — claimed by driver (agent codex)
+- 2026-12-06T02:09:19Z — D4-verify-merged-2026-12-06T02 — done — gemini produced 1260 words at artifacts/verification/D4-verify-merged-2026-12-06T02.md in 390s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

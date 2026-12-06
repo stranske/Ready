@@ -175,3 +175,10 @@
 - Follow-ups filed: 0 (withheld per OFFLOAD WORKSPACE RULES prohibiting GitHub writes; `#5332` identity bug already repaired in `#5338`, deferred to next run).
 - Report: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-11-28T00.md
 - Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-11-28T00.CHECKPOINT.md
+
+## Unit D4-verify-merged-2026-12-06T02 Completed
+- Window: >= 2026-12-04T14:03:00Z (36h), 57 merged PRs scanned across 15 repos (excluding Orchestrator); 2 chores excluded (`Workflows#5730` release, `Manager-Database#1980` renovate deps); 20 oldest eligible PRs verified (35 eligible PRs deferred under 20-PR pacing limit).
+- Verdicts: 14 VERIFIED, 6 PARTIAL (`Workflows#5735` repaired by `#5737`, `Fine-Art-Archive#937` repaired by `#939`, `Portable-Alpha-Extension-Model#2571` repaired by `#2572`, `Pension-Data#1095` repaired by `#1100`, `trip-planner#2113` tracked in open `#2120`, `Manager-Database#2001` repaired by `#2007`), 0 NOT IMPLEMENTED, 0 belt-ledger-only defects (`Workflows#3391` not triggered).
+- Follow-ups filed: 0 (all 6 PARTIAL PRs already have merged repair PRs or open follow-up issue `#2120`, and offload workspace rules prohibit GitHub writes).
+- OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-06T02.md
+- Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-06T02.CHECKPOINT.md
