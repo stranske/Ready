@@ -1,10 +1,10 @@
-# Audit refill check 2026-12-07T07:57:49Z
+# Audit refill check 2026-12-07T20:00:27Z
 
 | repo | open agent-ready | last set | threshold | scorecard | broken/fab | unscored | ux | action |
 |---|---|---|---|---|---|---|---|---|
 | stranske/Deliverable-Render | 0 | 1 | 2 | 2026-11-25 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Manager-Mosaic | 1 | 0 (round filed nothing) | 2 | 2026-11-24 | 0/0 | 0+0 (prev 0) | — | idle |
-| stranske/Workflows | 3 | 1 | 2 | 2026-12-04 | 0/0 | 0+0 (prev 0) | — | idle |
+| stranske/Workflows | 0 | 1 | 2 | 2026-12-04 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Travel-Plan-Permission | 0 | 2 | 2 | 2026-12-05 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Trend_Model_Project | 0 | 0 (round filed nothing) | 2 | 2026-11-25 | 0/0 | 0+0 (prev 0) | — | idle |
 | stranske/Portable-Alpha-Extension-Model | 0 | 1 | 2 | 2026-11-24 | 0/0 | 0+0 (prev 0) | — | idle |
