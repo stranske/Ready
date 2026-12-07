@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-07T11:56:39Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-07T12:34:18Z)
 
 Units: 505 — done 494, failed 7, superseded 4
 Paused: False   Phase stops: []
@@ -518,7 +518,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-07T03:22:31Z — D3-unblock-sweep-2026-12-07T03 — claimed by driver (agent codex)
 - 2026-12-07T03:26:23Z — D3-unblock-sweep-2026-12-07T03 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-07T03:44:21Z — D3-unblock-sweep-2026-12-07T03 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-07T03:44:21Z — D3-unblock-sweep-2026-12-07T03 — claimed by driver (agent cursor)
@@ -530,6 +529,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-07T11:37:19Z — D3-unblock-sweep-2026-12-07T11 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-07T11:37:19Z — D3-unblock-sweep-2026-12-07T11 — claimed by driver (agent codex)
 - 2026-12-07T11:40:52Z — D3-unblock-sweep-2026-12-07T11 — done — cursor produced 447 words at artifacts/sweeps/D3-unblock-sweep-2026-12-07T11.md in 153s
+- 2026-12-07T12:34:17Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
