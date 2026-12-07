@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-07T21:40:30Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-07T21:57:41Z)
 
 Units: 506 — claimed 1, done 494, failed 7, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=shed muse=ok
+Capacity (Orchestrator): codex=warn claude=ok cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Claude conservation: off (weekly window available)
@@ -519,9 +519,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-07T03:48:04Z — D3-unblock-sweep-2026-12-07T03 — fail — offload to cursor exited 70; offload profile completion persistence is pending
-- 2026-12-07T04:03:37Z — D3-unblock-sweep-2026-12-07T03 — route — router picked codex from ['codex', 'cursor']
-- 2026-12-07T04:03:37Z — D3-unblock-sweep-2026-12-07T03 — claimed by driver (agent codex)
 - 2026-12-07T04:06:40Z — D3-unblock-sweep-2026-12-07T03 — done — cursor produced 612 words at artifacts/sweeps/D3-unblock-sweep-2026-12-07T03.md in 118s
 - 2026-12-07T11:37:18Z — unblock — enqueued D3-unblock-sweep-2026-12-07T11
 - 2026-12-07T11:37:19Z — D3-unblock-sweep-2026-12-07T11 — route — router picked codex from ['codex', 'cursor']
@@ -531,6 +528,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-07T19:40:20Z — unblock — enqueued D3-unblock-sweep-2026-12-07T19
 - 2026-12-07T19:44:06Z — D3-unblock-sweep-2026-12-07T19 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-07T19:44:06Z — D3-unblock-sweep-2026-12-07T19 — claimed by driver (agent cursor)
+- 2026-12-07T21:57:39Z — D3-unblock-sweep-2026-12-07T19 — claim released (stale)
+- 2026-12-07T21:57:41Z — D3-unblock-sweep-2026-12-07T19 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-07T21:57:41Z — D3-unblock-sweep-2026-12-07T19 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
