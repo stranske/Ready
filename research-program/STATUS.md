@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-07T02:09:26Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-07T02:15:11Z)
 
-Units: 503 — claimed 1, done 491, failed 7, superseded 4
+Units: 503 — done 492, failed 7, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -512,11 +512,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-04T01 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-05T01 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-06T02 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-07T02 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-07T02 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-06T03:19:39Z — D3-unblock-sweep-2026-12-06T02 — done — cursor produced 785 words at artifacts/sweeps/D3-unblock-sweep-2026-12-06T02.md in 146s
 - 2026-12-06T11:06:43Z — unblock — enqueued D3-unblock-sweep-2026-12-06T11
 - 2026-12-06T11:06:45Z — D3-unblock-sweep-2026-12-06T11 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-06T11:06:45Z — D3-unblock-sweep-2026-12-06T11 — claimed by driver (agent cursor)
@@ -528,6 +527,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-07T02:09:24Z — verify — enqueued D4-verify-merged-2026-12-07T02
 - 2026-12-07T02:09:26Z — D4-verify-merged-2026-12-07T02 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-07T02:09:26Z — D4-verify-merged-2026-12-07T02 — claimed by driver (agent codex)
+- 2026-12-07T02:15:01Z — D4-verify-merged-2026-12-07T02 — done — cursor produced 832 words at artifacts/verification/D4-verify-merged-2026-12-07T02.md in 273s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
