@@ -5693,3 +5693,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-08T02:10:19Z — D4-verify-merged-2026-12-08T02 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-08T02:10:19Z — D4-verify-merged-2026-12-08T02 — claimed by driver (agent codex)
 ## 2026-12-08T02:23:31Z — D4-verify-merged-2026-12-08T02 — done — gemini produced 1339 words at artifacts/verification/D4-verify-merged-2026-12-08T02.md in 698s
+## 2026-12-08T03:44:18Z — unblock — enqueued D3-unblock-sweep-2026-12-08T03
+## 2026-12-08T03:44:20Z — D3-unblock-sweep-2026-12-08T03 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-08T03:44:20Z — D3-unblock-sweep-2026-12-08T03 — claimed by driver (agent cursor)
