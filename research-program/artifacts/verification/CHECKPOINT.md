@@ -182,3 +182,10 @@
 - Follow-ups filed: 0 (all 6 PARTIAL PRs already have merged repair PRs or open follow-up issue `#2120`, and offload workspace rules prohibit GitHub writes).
 - OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-06T02.md
 - Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-06T02.CHECKPOINT.md
+
+## Unit D4-verify-merged-2026-12-08T02 Completed
+- Window: >= 2026-12-06T14:12:15Z (36h), 32 merged PRs scanned across 15 repos (excluding Orchestrator); 17 chores/non-issue PRs excluded (12 dependency bumps, 3 release-please, 2 non-issue maintenance `Workflows#5778`/`#5785`); 15 eligible issue-linked PRs verified oldest-first (0 deferred).
+- Verdicts: 13 VERIFIED, 2 PARTIAL (`Workflows#5771` lacks committed Jest/`node --test` regression for `isGoalDriftIssue`; `Workflows#5764` -> `#5356` lacks hosted `reusable-codex-run.yml` failover run, installed alias readback, and 16-repo Maint 68 delivery, already tracked in open `Workflows#5793`), 0 NOT IMPLEMENTED, 0 belt-ledger-only defects (`Workflows#3391` not triggered).
+- Follow-ups filed: 0 (offload workspace rules prohibit GitHub writes; `#5764` already tracked in open `Workflows#5793`).
+- OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-08T02.md
+- Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-08T02.CHECKPOINT.md

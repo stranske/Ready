@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-08T02:10:19Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-08T02:23:31Z)
 
-Units: 507 — claimed 1, done 495, failed 7, superseded 4
+Units: 507 — done 496, failed 7, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=ok cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -516,11 +516,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-05T01 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-06T02 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-07T02 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-08T02 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-08T02 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-07T11:40:52Z — D3-unblock-sweep-2026-12-07T11 — done — cursor produced 447 words at artifacts/sweeps/D3-unblock-sweep-2026-12-07T11.md in 153s
 - 2026-12-07T12:34:17Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 - 2026-12-07T19:40:20Z — unblock — enqueued D3-unblock-sweep-2026-12-07T19
 - 2026-12-07T19:44:06Z — D3-unblock-sweep-2026-12-07T19 — route — router picked cursor from ['codex', 'cursor']
@@ -532,6 +531,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-08T02:10:15Z — verify — enqueued D4-verify-merged-2026-12-08T02
 - 2026-12-08T02:10:19Z — D4-verify-merged-2026-12-08T02 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-08T02:10:19Z — D4-verify-merged-2026-12-08T02 — claimed by driver (agent codex)
+- 2026-12-08T02:23:31Z — D4-verify-merged-2026-12-08T02 — done — gemini produced 1339 words at artifacts/verification/D4-verify-merged-2026-12-08T02.md in 698s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
