@@ -1,5 +1,62 @@
 # Issue #751 acceptance evidence
 
+## Round 5 — 2026-12-09T12:02Z
+
+PR #746 remains **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`). No open `sync/workflows-delivery` PR on `stranske/Ready`. `main` still contains PR #749 merge `de5ce289`.
+
+### T1 — Refresh PR #746 head
+
+| Step | Status |
+|------|--------|
+| `main` includes PR #749 merge `de5ce289` | verified (`git merge-base --is-ancestor de5ce289 origin/main`) |
+| Closed PR #746 head `886aa3ef` has `publication-guard.yml` pin `3.14` | verified |
+| `gh workflow run "Maint 68 Sync Consumer Repos" … -f phase=promote -f repos=stranske/Ready` | **refused** exit **77** (orchestrator gh guard; same as rounds 3–4) |
+| Post-close sync-core target | `disposition: superseded`, `terminal: superseded`, head `886aa3ef` (`last_round` `20261209T103107Z`) |
+
+**T1 not complete:** acceptance names a refreshed/regenerated Maint-68 delivery for #746; this lane cannot dispatch Maint 68. Operator or sync-core must run **canary → promote** to open a **new** sealed sync PR.
+
+### T2 / A1 — `gh pr checks 746`
+
+```
+state=CLOSED head=886aa3ef
+Gate / gate                           fail  Path classification failed
+classify changed paths                fail  (run 48268593215)
+generated delivery seal               fail
+Python CI / python 3.13               skipping
+```
+
+Green Gate / python 3.13 log inspection **not applicable** (no SUCCESS on #746).
+
+### A2 — `publication-guard.yml` on PR head
+
+Head OID `886aa3ef7564ab9eacf9c1ffca46427eb069bca4`:
+
+```text
+python-version: '3.14'
+```
+
+### T3 / A3 — sync-core classification (#746 / #747)
+
+- Still **no** `<!-- sync-core/v1` classification **comment** on GitHub #746 or #747 (issue comment API, this round).
+- Controller target for #746: **superseded** (no `pin-conflict` / AssertionError in disposition metadata).
+- Comments on #751 are closer-core triage only, not sync-core classification on #746/#747.
+
+**A3 not complete:** acceptance requires the named **comment on #746 or #747**, not controller-local disposition alone.
+
+### Keepalive PR
+
+[#756](https://github.com/stranske/Ready/pull/756) — Gate **pass** on head (docs-only; Python CI skipped). **Does not satisfy** issue #751’s named checks on #746.
+
+### Acceptance target and operator unblock
+
+Issue #751 **still names closed sync PR #746** for T2/A1 (`gh pr checks 746` → `Python CI / python 3.13` SUCCESS) and **GitHub #746 or #747** for T3/A3 (sync-core classification **comment** on those threads). Green Gate on #756 does **not** substitute unless #751 is amended.
+
+1. Dispatch `stranske/Workflows` Maint 68 **promote** for `stranske/Ready` (or wait for scheduled promote) to open a **new** sealed delivery PR (#746 will not re-run checks while closed).
+2. On the **sync delivery PR** that carries the regenerated seal: run `gh pr checks <pr> --repo stranske/Ready` until `Python CI / python 3.13` is SUCCESS; then inspect the green python 3.13 job log (T2). Not met by success on #756 alone.
+3. Confirm sync-core posts a classification **comment on stranske/Ready#746 or #747** containing neither `pin-conflict` nor the 3.15 vs 3.14 AssertionError (A3).
+
+---
+
 ## Round 4 — 2026-12-09T11:47Z
 
 PR #746 remains **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`). No open `sync/workflows-delivery` PR on `stranske/Ready`. `main` is `dbddc359` and **contains** PR #749 merge `de5ce289`.
@@ -47,11 +104,11 @@ python-version: '3.14'
 
 [#756](https://github.com/stranske/Ready/pull/756) — Gate **pass** on head `a0301e01` (run `48289648119`, docs-only; Python CI skipped).
 
-### Operator unblock (unchanged)
+### Operator unblock (historical — see Round 5 for explicit acceptance target)
 
 1. Dispatch `stranske/Workflows` Maint 68 **promote** for `stranske/Ready` with valid Maint 71 canary evidence (or wait for scheduled promote).
-2. Let Maint 71 seal the new delivery PR, then re-run `gh pr checks <new-sync-pr>` until `Python CI / python 3.13` is SUCCESS.
-3. Confirm sync-core posts a classification comment without pin-conflict / 3.15 vs 3.14 AssertionError.
+2. Let Maint 71 seal the new delivery PR, then re-run `gh pr checks <new-sync-pr>` until `Python CI / python 3.13` is SUCCESS (issue #751 names **#746** specifically for A1; amend issue or treat successor PR only if scope changes).
+3. Confirm sync-core posts a classification **comment on #746 or #747** without pin-conflict / 3.15 vs 3.14 AssertionError.
 
 ---
 
