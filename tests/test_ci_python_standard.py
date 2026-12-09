@@ -12,6 +12,7 @@ import pytest
 import yaml
 
 WORKFLOWS = Path(__file__).resolve().parents[1] / ".github" / "workflows"
+CI_PYTHON_VERSIONS_ENV = WORKFLOWS / "ci-python-versions.env"
 RUNTIME_KEYS = {
     "python-version",
     "python-versions",
@@ -33,6 +34,17 @@ def _runtime_pins(node: Any, location: str) -> Iterator[tuple[str, Any]]:
     elif isinstance(node, list):
         for index, value in enumerate(node):
             yield from _runtime_pins(value, f"{location}[{index}]")
+
+
+def _parse_dotenv(path: Path) -> dict[str, str]:
+    values: dict[str, str] = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        key, _, value = stripped.partition("=")
+        values[key.strip()] = value.strip()
+    return values
 
 
 def _contains_old_runtime(value: Any) -> bool:
@@ -79,6 +91,23 @@ def test_workflow_python_pins_follow_standard() -> None:
         if "python-version" in step.get("with", {})
     ]
     assert runtimes == ["3.14"]
+
+
+def test_ci_python_versions_env_matches_workflow_callers() -> None:
+    """Managed env pins must match thin CI/Gate callers (sync-core pin-conflict guard)."""
+    env = _parse_dotenv(CI_PYTHON_VERSIONS_ENV)
+    versions = [part.strip() for part in env["CI_PYTHON_VERSIONS"].split(",")]
+    assert versions == ["3.13", "3.14"]
+    assert env["CI_PYTHON_VERSION"] == "3.14"
+
+    workflows = {
+        filename: yaml.safe_load((WORKFLOWS / filename).read_text(encoding="utf-8"))
+        for filename in ("ci.yml", "pr-00-gate.yml")
+    }
+    for filename, job in (("ci.yml", "python"), ("pr-00-gate.yml", "python-ci")):
+        config = workflows[filename]["jobs"][job]
+        assert json.loads(config["with"]["python-versions"]) == versions
+        assert config["with"]["primary-python-version"] == env["CI_PYTHON_VERSION"]
 
 
 @pytest.fixture
