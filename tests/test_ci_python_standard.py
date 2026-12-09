@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
@@ -161,6 +162,28 @@ def test_ci_python_versions_env_detects_publication_guard_primary_break_and_reve
     with pytest.raises(AssertionError, match=r"3\.15.*3\.14"):
         _workflow_callers_match_ci_python_versions_env(env_copy)
     env_copy.write_text(CI_PYTHON_VERSIONS_ENV.read_text(encoding="utf-8"), encoding="utf-8")
+    _workflow_callers_match_ci_python_versions_env(env_copy)
+
+
+def test_ci_python_versions_env_detects_publication_guard_only_315_break_and_revert(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Reproduce sync delivery pin-conflict: env primary 3.14 vs publication-guard 3.15."""
+    for filename in ("ci.yml", "pr-00-gate.yml", "publication-guard.yml"):
+        shutil.copy(WORKFLOWS / filename, tmp_path / filename)
+    env_copy = tmp_path / "ci-python-versions.env"
+    env_copy.write_text(CI_PYTHON_VERSIONS_ENV.read_text(encoding="utf-8"), encoding="utf-8")
+    monkeypatch.setattr(f"{__name__}.WORKFLOWS", tmp_path)
+    _workflow_callers_match_ci_python_versions_env(env_copy)
+    guard = tmp_path / "publication-guard.yml"
+    original = guard.read_text(encoding="utf-8")
+    broken = original.replace("python-version: '3.14'", "python-version: '3.15'", 1)
+    assert broken != original
+    guard.write_text(broken, encoding="utf-8")
+    with pytest.raises(AssertionError, match=r"\['3\.15'\] == \['3\.14'\]"):
+        _workflow_callers_match_ci_python_versions_env(env_copy)
+    guard.write_text(original, encoding="utf-8")
     _workflow_callers_match_ci_python_versions_env(env_copy)
 
 
