@@ -1,5 +1,60 @@
 # Issue #751 acceptance evidence
 
+## Round 4 — 2026-12-09T11:47Z
+
+PR #746 remains **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`). No open `sync/workflows-delivery` PR on `stranske/Ready`. `main` is `dbddc359` and **contains** PR #749 merge `de5ce289`.
+
+### T1 — Refresh PR #746 head
+
+| Step | Status |
+|------|--------|
+| `main` includes PR #749 merge `de5ce289` | verified (`merge-base --is-ancestor de5ce289 origin/main`) |
+| Closed PR #746 head `886aa3ef` has `publication-guard.yml` pin `3.14` | verified |
+| `gh workflow run "Maint 68 Sync Consumer Repos" … -f phase=promote -f repos=stranske/Ready` | **refused** exit **77** (orchestrator gh guard; same message as round 3) |
+| Post-close sync-core target | `disposition: superseded`, `terminal: superseded`, head `886aa3ef` (controller `sync-core/targets/stranske_ready_746.json`, `last_round` `20261209T103107Z`) |
+
+**T1 not complete:** sealed delivery cannot be refreshed from this lane. Operator or sync-core must run **Maint 68 canary → promote** for `stranske/Ready` (or wait for the daily cycle) to open a **new** sealed delivery PR; closed #746 will not re-run Gate/Python CI.
+
+### T2 / A1 — `gh pr checks 746`
+
+```
+state=CLOSED head=886aa3ef
+Gate / gate                           fail  Path classification failed
+classify changed paths                fail  (run 48268593215)
+generated delivery seal               fail
+Python CI / python 3.13               skipping
+```
+
+Green Gate / python 3.13 log inspection **not applicable**.
+
+### A2 — `publication-guard.yml` on PR head
+
+Head OID `886aa3ef7564ab9eacf9c1ffca46427eb069bca4`:
+
+```text
+python-version: '3.14'
+```
+
+### T3 / A3 — sync-core classification (#746 / #747)
+
+- Still **no** `<!-- sync-core/v1` (or pin-conflict / AssertionError) **comment** on GitHub #746, #747, or #751 threads (API search this round).
+- Controller target for #746 is **superseded** with empty reason list (no `pin-conflict`, no `3.15` vs `3.14` AssertionError in disposition metadata).
+- Earlier classifier artifacts at sealed head `bfaee0e` included `pin-conflict` / python 3.13 AssertionError; they do not apply to the closed orphan head.
+
+**A3 not complete on strict reading:** acceptance names a **GitHub comment**, not controller-local disposition.
+
+### Keepalive PR
+
+[#756](https://github.com/stranske/Ready/pull/756) — Gate **pass** on head `a0301e01` (run `48289648119`, docs-only; Python CI skipped).
+
+### Operator unblock (unchanged)
+
+1. Dispatch `stranske/Workflows` Maint 68 **promote** for `stranske/Ready` with valid Maint 71 canary evidence (or wait for scheduled promote).
+2. Let Maint 71 seal the new delivery PR, then re-run `gh pr checks <new-sync-pr>` until `Python CI / python 3.13` is SUCCESS.
+3. Confirm sync-core posts a classification comment without pin-conflict / 3.15 vs 3.14 AssertionError.
+
+---
+
 ## Round 3 — 2026-12-09T11:15Z
 
 PR #746 is **CLOSED** (not merged) since `2026-12-09T10:19:08Z`. Branch `sync/workflows-delivery` still points at `886aa3ef`; no open replacement sync PR exists.
