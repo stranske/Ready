@@ -11,8 +11,10 @@ from typing import Any
 import pytest
 import yaml
 
-WORKFLOWS = Path(__file__).resolve().parents[1] / ".github" / "workflows"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+WORKFLOWS = REPO_ROOT / ".github" / "workflows"
 CI_PYTHON_VERSIONS_ENV = WORKFLOWS / "ci-python-versions.env"
+RENOVATE_CONFIG = REPO_ROOT / ".github" / "renovate.json"
 RUNTIME_KEYS = {
     "python-version",
     "python-versions",
@@ -22,6 +24,7 @@ RUNTIME_KEYS = {
     "COVERAGE_REFERENCE_RUNTIME",
 }
 _OLD_RUNTIME = re.compile(r"(?<![\d.])3\.12(?!\d)")
+_FUTURE_RUNTIME = re.compile(r"(?<![\d.])3\.(?:1[5-9]|[2-9]\d)(?!\d)")
 
 
 def _runtime_pins(node: Any, location: str) -> Iterator[tuple[str, Any]]:
@@ -47,9 +50,9 @@ def _parse_dotenv(path: Path) -> dict[str, str]:
     return values
 
 
-def _contains_old_runtime(value: Any) -> bool:
+def _contains_runtime_pattern(value: Any, pattern: re.Pattern[str]) -> bool:
     if isinstance(value, list):
-        return any(_contains_old_runtime(item) for item in value)
+        return any(_contains_runtime_pattern(item, pattern) for item in value)
     if isinstance(value, str):
         value = value.strip()
         try:
@@ -57,11 +60,19 @@ def _contains_old_runtime(value: Any) -> bool:
         except (TypeError, ValueError):
             entries = value.splitlines()
             if len(entries) > 1:
-                return any(_contains_old_runtime(entry.strip()) for entry in entries)
+                return any(_contains_runtime_pattern(entry.strip(), pattern) for entry in entries)
         else:
             if isinstance(decoded, (list, str)) and decoded != value:
-                return _contains_old_runtime(decoded)
-    return _OLD_RUNTIME.search(str(value)) is not None
+                return _contains_runtime_pattern(decoded, pattern)
+    return pattern.search(str(value)) is not None
+
+
+def _contains_old_runtime(value: Any) -> bool:
+    return _contains_runtime_pattern(value, _OLD_RUNTIME)
+
+
+def _contains_future_runtime(value: Any) -> bool:
+    return _contains_runtime_pattern(value, _FUTURE_RUNTIME)
 
 
 def test_workflow_python_pins_follow_standard() -> None:
@@ -92,6 +103,14 @@ def test_workflow_python_pins_follow_standard() -> None:
     ]
     assert runtimes == ["3.14"]
 
+    future_offenders = [
+        location
+        for filename, workflow in workflows.items()
+        for location, value in _runtime_pins(workflow, filename)
+        if _contains_future_runtime(value)
+    ]
+    assert not future_offenders, f"Unapproved Python 3.15+ runtime pins remain: {future_offenders}"
+
 
 def test_ci_python_versions_env_matches_workflow_callers() -> None:
     """Managed env pins must match thin CI/Gate callers (sync-core pin-conflict guard)."""
@@ -113,7 +132,12 @@ def test_ci_python_versions_env_matches_workflow_callers() -> None:
 @pytest.fixture
 def workflow_directory(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     """Exercise runtime validation without modifying protected workflow files."""
-    for filename in ("ci.yml", "pr-00-gate.yml", "publication-guard.yml"):
+    for filename in (
+        "ci.yml",
+        "maint-dependabot-auto-lock.yml",
+        "pr-00-gate.yml",
+        "publication-guard.yml",
+    ):
         source = WORKFLOWS / filename
         (tmp_path / filename).write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
     monkeypatch.setattr(f"{__name__}.WORKFLOWS", tmp_path)
@@ -308,4 +332,193 @@ def test_duplicate_key_validation_rejects_repeated_merge_key() -> None:
 def test_duplicate_key_validation_allows_single_merge_key_sequence() -> None:
     document = "job: {<<: [{python-version: '3.14'}, {python-version: '3.13'}]}"
     loaded = yaml.load(document, Loader=_UniqueKeyLoader)
-    assert loaded["job"]["python-version"] == "3.14"
+    assert loaded == yaml.safe_load(document)
+    assert "python-version" in loaded["job"]
+
+
+def test_runtime_standard_detects_publication_guard_315_break_and_revert(
+    workflow_directory: Path,
+) -> None:
+    path = workflow_directory / "publication-guard.yml"
+    original = path.read_text(encoding="utf-8")
+    test_workflow_python_pins_follow_standard()
+    broken = original.replace("python-version: '3.14'", "python-version: '3.15'", 1)
+    assert broken != original, "The probe must change the publication-guard Python pin"
+    try:
+        path.write_text(broken, encoding="utf-8")
+        with pytest.raises(AssertionError, match=r"\['3\.15'\] == \['3\.14'\]"):
+            test_workflow_python_pins_follow_standard()
+    finally:
+        path.write_text(original, encoding="utf-8")
+    test_workflow_python_pins_follow_standard()
+
+
+def test_runtime_standard_detects_dependabot_auto_lock_315_break_and_revert(
+    workflow_directory: Path,
+) -> None:
+    path = workflow_directory / "maint-dependabot-auto-lock.yml"
+    original = path.read_text(encoding="utf-8")
+    test_workflow_python_pins_follow_standard()
+    broken = original.replace("python-version: '3.14'", "python-version: '3.15'", 1)
+    assert broken != original, "The probe must change the maint-dependabot-auto-lock Python pin"
+    try:
+        path.write_text(broken, encoding="utf-8")
+        with pytest.raises(
+            AssertionError,
+            match=r"Unapproved Python 3\.15\+ runtime pins remain: .*maint-dependabot-auto-lock\.yml",
+        ):
+            test_workflow_python_pins_follow_standard()
+    finally:
+        path.write_text(original, encoding="utf-8")
+    test_workflow_python_pins_follow_standard()
+
+
+@pytest.mark.parametrize("key", sorted(RUNTIME_KEYS))
+@pytest.mark.parametrize(
+    "value",
+    [
+        "3.15",
+        3.15,
+        ["3.14", "3.15"],
+        '["3.14", "3.15"]',
+        "3.14\n3.15\n",
+        "3.15.2",
+        "3.16",
+        "pypy-3.15",
+        "~3.15",
+    ],
+)
+def test_runtime_standard_rejects_unapproved_315_pins(
+    workflow_directory: Path, key: str, value: Any
+) -> None:
+    document = {"jobs": {"probe": {"steps": [{"with": {key: value}}]}}}
+    (workflow_directory / "probe.yml").write_text(yaml.safe_dump(document), encoding="utf-8")
+
+    with pytest.raises(
+        AssertionError,
+        match=rf"Unapproved Python 3\.15\+ runtime pins remain: .*probe\.yml\.jobs\.probe\.steps\[0\]\.with\.{key}",
+    ):
+        test_workflow_python_pins_follow_standard()
+
+
+def test_future_runtime_scan_rejects_python_matrix_reference() -> None:
+    document = """jobs:
+  test:
+    strategy:
+      matrix:
+        python: ['3.14', '3.15']
+    steps:
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+"""
+    pins = list(_runtime_pins(yaml.safe_load(document), "matrix.yml"))
+    assert any(_contains_future_runtime(value) for _, value in pins)
+    assert ("matrix.yml.jobs.test.strategy.matrix.python", ["3.14", "3.15"]) in pins
+
+
+@pytest.mark.parametrize(
+    "value",
+    ["3.150", '"3.150"', "13.15", "3.13", "3.14", "1.3.15", "3.160", "13.16", "1.3.16"],
+)
+def test_future_runtime_scan_preserves_other_version_tokens(value: str) -> None:
+    assert not _contains_future_runtime(value)
+
+
+def _has_workflow_python_cap(config: dict[str, Any]) -> bool:
+    narrowing_keys = (
+        "matchFileNames",
+        "matchPaths",
+        "matchUpdateTypes",
+        "excludePackageNames",
+        "excludePackagePatterns",
+    )
+    rules = config.get("packageRules", [])
+    return any(
+        isinstance(rule, dict)
+        and rule.get("enabled", True) is True
+        and "github-actions" in rule.get("matchManagers", [])
+        and {"actions/python-versions", "python"}.issubset(set(rule.get("matchPackageNames", [])))
+        and rule.get("allowedVersions") == "<3.15"
+        and not any(rule.get(key) for key in narrowing_keys)
+        for rule in rules
+    )
+
+
+def test_renovate_config_caps_workflow_python_below_315() -> None:
+    config = json.loads(RENOVATE_CONFIG.read_text(encoding="utf-8"))
+    assert _has_workflow_python_cap(config), (
+        ".github/renovate.json must cap github-actions actions/python-versions below 3.15 "
+        "without narrowing filters so Renovate does not bump workflow pins past Python 3.14"
+    )
+
+
+@pytest.mark.parametrize(
+    "config",
+    [
+        {},
+        {
+            "packageRules": [
+                {
+                    "enabled": False,
+                    "matchManagers": ["github-actions"],
+                    "matchPackageNames": ["actions/python-versions", "python"],
+                    "allowedVersions": "<3.15",
+                }
+            ]
+        },
+        {
+            "packageRules": [
+                {
+                    "matchManagers": ["github-actions"],
+                    "matchPackageNames": ["actions/python-versions", "python"],
+                    "allowedVersions": "<3.16",
+                }
+            ]
+        },
+        {
+            "packageRules": [
+                {
+                    "matchManagers": ["github-actions"],
+                    "matchPackageNames": ["python"],
+                    "allowedVersions": "<3.15",
+                }
+            ]
+        },
+        {
+            "packageRules": [
+                {
+                    "matchManagers": ["github-actions"],
+                    "matchPackageNames": ["actions/python-versions", "python"],
+                    "matchFileNames": [".github/workflows/ci.yml"],
+                    "allowedVersions": "<3.15",
+                }
+            ]
+        },
+        {
+            "packageRules": [
+                {
+                    "matchManagers": ["github-actions"],
+                    "matchPackageNames": ["actions/python-versions", "python"],
+                    "matchUpdateTypes": ["major"],
+                    "allowedVersions": "<3.15",
+                }
+            ]
+        },
+    ],
+)
+def test_renovate_config_cap_rejects_missing_or_narrowed_rule(config: dict[str, Any]) -> None:
+    assert not _has_workflow_python_cap(config)
+
+
+def test_ci_python_versions_env_matches_standard() -> None:
+    env_path = WORKFLOWS / "ci-python-versions.env"
+    values = {}
+    for line in env_path.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#") or "=" not in stripped:
+            continue
+        key, value = stripped.split("=", 1)
+        values[key.strip()] = value.strip()
+    assert values.get("CI_PYTHON_VERSIONS") == "3.13,3.14"
+    assert values.get("CI_PYTHON_VERSION") == "3.14"
