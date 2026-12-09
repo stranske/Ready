@@ -189,3 +189,11 @@
 - Follow-ups filed: 0 (offload workspace rules prohibit GitHub writes; `#5764` already tracked in open `Workflows#5793`).
 - OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-08T02.md
 - Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-08T02.CHECKPOINT.md
+
+
+## Unit D4-verify-merged-2026-12-09T02 Completed
+- Window: >= 2026-12-07T17:01:51Z (36h), 16 merged PRs scanned across 15 repos (excluding Orchestrator); 9 chores skipped (6 Renovate dependency bumps, 2 release-please, 1 template-sync `Manager-Database#2015`); 3 `local_request` PRs without GitHub issues (`Trend_Model_Project#6299`, `Workflows#5799`, `Workflows#5805`) excluded under strict issue-linked scope (all 3 diff-checked independently with no defects); 4 issue/tracker-linked PRs verified oldest-first (0 deferred).
+- Verdicts: 4 VERIFIED (`Workflows#5797` -> `#5796`, `Workflows#5803` -> `Workflows#1836`/`PAEM#2569`, `Workflows#5801` -> `#5569`, `Workflows#5804` -> `Workflows#1836`/`PAEM#2569`), 0 PARTIAL, 0 NOT IMPLEMENTED, 0 belt-ledger-only defects (`Workflows#3391` not triggered).
+- Follow-ups filed: 0 (0 unmet criteria; offload workspace rules prohibit GitHub writes).
+- OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-09T02.md
+- Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-09T02.CHECKPOINT.md

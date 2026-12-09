@@ -5714,3 +5714,32 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-09T02:25:10Z — verify — enqueued D4-verify-merged-2026-12-09T02
 ## 2026-12-09T02:25:23Z — D4-verify-merged-2026-12-09T02 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-09T02:25:23Z — D4-verify-merged-2026-12-09T02 — claimed by driver (agent cursor)
+## 2026-12-09T03:18:46Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T03:33:49Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T03:48:56Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T04:04:49Z — unblock — enqueued D3-unblock-sweep-2026-12-09T04
+## 2026-12-09T04:05:11Z — D3-unblock-sweep-2026-12-09T04 — route — router picked codex from ['codex', 'cursor']
+## 2026-12-09T04:05:11Z — D3-unblock-sweep-2026-12-09T04 — claimed by driver (agent codex)
+## 2026-12-09T04:05:16Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T04:06:37Z — D3-unblock-sweep-2026-12-09T04 — fail — offload to cursor exited 125; offload raised OperationalError: database is locked
+## 2026-12-09T04:07:39Z — D3-unblock-sweep-2026-12-09T04 — evidence — outcome net failed: OperationalError: database is locked
+## 2026-12-09T04:23:26Z — D3-unblock-sweep-2026-12-09T04 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-09T04:23:26Z — D3-unblock-sweep-2026-12-09T04 — claimed by driver (agent cursor)
+## 2026-12-09T04:23:27Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T04:26:18Z — D3-unblock-sweep-2026-12-09T04 — done — cursor produced 704 words at artifacts/sweeps/D3-unblock-sweep-2026-12-09T04.md in 167s
+## 2026-12-09T04:26:19Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T04:42:24Z — D4-verify-merged-2026-12-09T02 — claim released (stale)
+## 2026-12-09T04:42:27Z — D4-verify-merged-2026-12-09T02 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-09T04:42:27Z — D4-verify-merged-2026-12-09T02 — claimed by driver (agent cursor)
+## 2026-12-09T04:42:28Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T04:45:53Z — D4-verify-merged-2026-12-09T02 — fail — offload to cursor exited 70; offload profile completion persistence is pending
+## 2026-12-09T05:01:45Z — D4-verify-merged-2026-12-09T02 — route — router picked codex from ['codex', 'cursor']
+## 2026-12-09T05:01:45Z — D4-verify-merged-2026-12-09T02 — claimed by driver (agent codex)
+## 2026-12-09T05:01:46Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T05:06:17Z — D4-verify-merged-2026-12-09T02 — done — gemini produced 1210 words at artifacts/verification/D4-verify-merged-2026-12-09T02.md in 262s
+## 2026-12-09T05:06:26Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T05:07:08+00:00; local work continues
+## 2026-12-09T06:02:49Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T07:22:35+00:00; local work continues
+## 2026-12-09T06:19:02Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T07:22:35+00:00; local work continues
+## 2026-12-09T06:34:56Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T07:22:35+00:00; local work continues
+## 2026-12-09T06:50:03Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T07:22:35+00:00; local work continues
+## 2026-12-09T07:05:15Z — mirror — deferred — Ready#746 exact-head sync review; publication resumes by 2026-12-09T07:22:35+00:00; local work continues
