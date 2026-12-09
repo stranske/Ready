@@ -303,7 +303,8 @@ def test_duplicate_key_validation_rejects_repeated_merge_key() -> None:
 def test_duplicate_key_validation_allows_single_merge_key_sequence() -> None:
     document = "job: {<<: [{python-version: '3.14'}, {python-version: '3.13'}]}"
     loaded = yaml.load(document, Loader=_UniqueKeyLoader)
-    assert loaded["job"]["python-version"] == "3.14"
+    assert loaded == yaml.safe_load(document)
+    assert "python-version" in loaded["job"]
 
 
 def test_runtime_standard_detects_publication_guard_315_break_and_revert(
@@ -316,21 +317,47 @@ def test_runtime_standard_detects_publication_guard_315_break_and_revert(
     assert broken != original, "The probe must change the publication-guard Python pin"
     try:
         path.write_text(broken, encoding="utf-8")
-        with pytest.raises(AssertionError):
+        with pytest.raises(AssertionError, match=r"\['3\.15'\] == \['3\.14'\]"):
             test_workflow_python_pins_follow_standard()
     finally:
         path.write_text(original, encoding="utf-8")
     test_workflow_python_pins_follow_standard()
 
 
-@pytest.mark.parametrize("value", ["3.15", 3.15, ["3.14", "3.15"], '["3.14", "3.15"]', "3.15.2"])
-def test_runtime_standard_rejects_unapproved_315_pins(workflow_directory: Path, value: Any) -> None:
-    document = {"jobs": {"probe": {"steps": [{"with": {"python-version": value}}]}}}
+def test_runtime_standard_detects_dependabot_auto_lock_315_break_and_revert(
+    workflow_directory: Path,
+) -> None:
+    path = workflow_directory / "maint-dependabot-auto-lock.yml"
+    original = path.read_text(encoding="utf-8")
+    test_workflow_python_pins_follow_standard()
+    broken = original.replace("python-version: '3.14'", "python-version: '3.15'", 1)
+    assert broken != original, "The probe must change the maint-dependabot-auto-lock Python pin"
+    try:
+        path.write_text(broken, encoding="utf-8")
+        with pytest.raises(
+            AssertionError,
+            match=r"Unapproved Python 3\.15 runtime pins remain: .*maint-dependabot-auto-lock\.yml",
+        ):
+            test_workflow_python_pins_follow_standard()
+    finally:
+        path.write_text(original, encoding="utf-8")
+    test_workflow_python_pins_follow_standard()
+
+
+@pytest.mark.parametrize("key", ["python-version", "python-versions", "PYTHON_VERSION"])
+@pytest.mark.parametrize(
+    "value",
+    ["3.15", 3.15, ["3.14", "3.15"], '["3.14", "3.15"]', "3.14\n3.15\n", "3.15.2"],
+)
+def test_runtime_standard_rejects_unapproved_315_pins(
+    workflow_directory: Path, key: str, value: Any
+) -> None:
+    document = {"jobs": {"probe": {"steps": [{"with": {key: value}}]}}}
     (workflow_directory / "probe.yml").write_text(yaml.safe_dump(document), encoding="utf-8")
 
     with pytest.raises(
         AssertionError,
-        match=r"Unapproved Python 3\.15 runtime pins remain: .*probe\.yml\.jobs\.probe\.steps\[0\]\.with\.python-version",
+        match=rf"Unapproved Python 3\.15 runtime pins remain: .*probe\.yml\.jobs\.probe\.steps\[0\]\.with\.{key}",
     ):
         test_workflow_python_pins_follow_standard()
 
@@ -346,8 +373,10 @@ def test_renovate_config_caps_workflow_python_below_315() -> None:
     matching = [
         rule
         for rule in rules
-        if "github-actions" in rule.get("matchManagers", [])
+        if rule.get("enabled", True)
+        and "github-actions" in rule.get("matchManagers", [])
         and "actions/python-versions" in rule.get("matchPackageNames", [])
+        and "python" in rule.get("matchPackageNames", [])
         and rule.get("allowedVersions") == "<3.15"
     ]
     assert matching, (
