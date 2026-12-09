@@ -3,8 +3,20 @@
 import shutil
 
 import pytest
+import yaml
 
 from tests import test_ci_python_standard as standard
+
+
+def test_publication_guard_setup_python_pin() -> None:
+    workflow = yaml.safe_load((standard.WORKFLOWS / "publication-guard.yml").read_text(encoding="utf-8"))
+    steps = workflow["jobs"]["publication-safety"]["steps"]
+    versions = [
+        step["with"]["python-version"]
+        for step in steps
+        if "python-version" in step.get("with", {})
+    ]
+    assert versions == ["3.14"]
 
 
 def test_publication_guard_runtime_break_and_revert(tmp_path, monkeypatch):
