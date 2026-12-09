@@ -1,5 +1,20 @@
 # Issue #751 acceptance evidence
 
+## Round 14 (closer continuation) — 2026-12-09T19:55Z
+
+Verified remaining `main`-branch state and open sync-PR state:
+
+- `gh pr list --repo stranske/Ready --head sync/workflows-delivery --state open`: `no pull requests match your search in stranske/Ready` (only PR #756 is open on `stranske/Ready`).
+- `gh api 'repos/stranske/Ready/contents/.github/workflows/publication-guard.yml?ref=main' --jq .content | base64 -d`: confirmed `python-version: '3.14'` is present on `main`.
+- `gh api 'repos/stranske/Ready/contents/.github/workflows/ci-python-versions.env?ref=main' --jq .content | base64 -d`: confirmed `CI_PYTHON_VERSIONS=3.13,3.14` and `CI_PYTHON_VERSION=3.14` are present on `main`.
+
+### Remaining operator-only tasks (left undone by coding agent)
+
+- Dispatching `stranske/Workflows` `.github/workflows/maint-68-sync-consumer-repos.yml` (`phase=promote`, `repos=stranske/Ready`) outside the agent `gh` guard and recording a successor PR's `gh pr checks <pr> --repo stranske/Ready` and `<!-- sync-core/v1` comment cannot be performed by a coding agent (blocked by the orchestrator `gh` guard; only applicable if the owner chooses to dispatch a new consumer-sync PR now that PR #746 is closed/`superseded`).
+- Verifying `Python CI / python 3.13` `SUCCESS` without `pin-conflict` on a newly promoted `sync/workflows-delivery` PR cannot be performed because no open `sync/workflows-delivery` PR exists.
+
+---
+
 ## Round 13 — 2026-12-09T17:32Z
 
 PR #746 **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`, not merged). No open `sync/workflows-delivery` PR. No `<!-- sync-core/v1` classification comment on #746 or #747 (issue comments API; #747 only has duplicate-detection bot text referencing 3.14 vs 3.15 on #746).
