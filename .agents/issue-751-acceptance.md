@@ -1,5 +1,60 @@
 # Issue #751 acceptance evidence
 
+## Round 6 — 2026-12-09T12:16Z
+
+PR #746 remains **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`, not merged). No open `sync/workflows-delivery` PR on `stranske/Ready` (only keepalive [#756](https://github.com/stranske/Ready/pull/756)). `main` still contains PR #749 merge `de5ce289`.
+
+### T1 — Refresh PR #746 head
+
+| Step | Status |
+|------|--------|
+| `main` includes PR #749 merge `de5ce289` | verified (`merge-base --is-ancestor de5ce289 origin/main`) |
+| Closed PR #746 head `886aa3ef` has `publication-guard.yml` pin `3.14` | verified (`gh api` on head OID) |
+| `gh workflow run "Maint 68 Sync Consumer Repos" … -f phase=promote -f repos=stranske/Ready` | **refused** exit **77** (orchestrator gh guard; round 6) |
+| Post-close sync-core target | `disposition: superseded`, `terminal: superseded`, head `886aa3ef` (`last_round` `20261209T103107Z`) |
+
+**T1 not complete:** acceptance requires a Maint-68-regenerated sealed delivery; this lane cannot start Maint 68. Operator or sync-core must run **canary → promote** to open a **new** delivery PR (#746 will not re-run Gate/Python CI while closed).
+
+### T2 / A1 — `gh pr checks 746`
+
+```
+state=CLOSED head=886aa3ef
+Gate / gate                           fail  Path classification failed
+classify changed paths                fail  (run 48268593215)
+generated delivery seal               fail
+Python CI / python 3.13               skipping
+```
+
+Green Gate / `python 3.13` log inspection **not applicable** (no SUCCESS on #746).
+
+### A2 — `publication-guard.yml` on PR head
+
+Head OID `886aa3ef7564ab9eacf9c1ffca46427eb069bca4`:
+
+```text
+python-version: '3.14'
+```
+
+### T3 / A3 — sync-core classification (#746 / #747)
+
+- **No** `<!-- sync-core/v1` classification **comment** on GitHub #746 or #747 (GraphQL + REST comment search, round 6).
+- Controller target for #746: **superseded** (no `pin-conflict` / 3.15 vs 3.14 AssertionError in disposition metadata).
+- Issue #747 has unrelated duplicate-detection bot text referencing pin mismatch; it is **not** a sync-core classification comment.
+
+**A3 not complete:** acceptance requires the named **comment on #746 or #747**, not controller-local disposition alone.
+
+### Keepalive PR #756
+
+`gh pr checks 756` — Gate **pass** (docs-only; Python CI skipped). Does **not** satisfy issue #751 named checks on closed #746.
+
+### Operator unblock (unchanged)
+
+1. Dispatch `stranske/Workflows` Maint 68 **promote** for `stranske/Ready` (or wait for scheduled promote).
+2. On the **new** sealed sync delivery PR: `gh pr checks <pr>` until `Python CI / python 3.13` is SUCCESS; then Gate python 3.13 job log (T2).
+3. Confirm sync-core posts classification **comment on #746 or #747** without `pin-conflict` or 3.15 vs 3.14 AssertionError (A3). Amend issue #751 if the acceptance target should move off closed #746.
+
+---
+
 ## Round 5 — 2026-12-09T12:02Z
 
 PR #746 remains **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`). No open `sync/workflows-delivery` PR on `stranske/Ready`. `main` still contains PR #749 merge `de5ce289`.
