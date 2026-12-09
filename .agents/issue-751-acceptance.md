@@ -1,5 +1,40 @@
 # Issue #751 acceptance evidence
 
+## Round 13 — 2026-12-09T17:32Z
+
+PR #746 **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`, not merged). No open `sync/workflows-delivery` PR. No `<!-- sync-core/v1` classification comment on #746 or #747 (issue comments API; #747 only has duplicate-detection bot text referencing 3.14 vs 3.15 on #746).
+
+### Task reconciliation (commits `abce0b0e`, this round)
+
+- Added regression coverage tying `ci-python-versions.env` primary pin to `publication-guard.yml` and CI/Gate callers (`tests/test_ci_python_standard.py`, `tests/test_publication_guard_runtime.py`). **Does not** complete T1–T3 or A1/A3 on closed #746.
+- Corrected PR #756 test plan: `gh pr checks 746` remains **fail** (Gate path classification); do not check that box until A1 is met on a live sync delivery PR.
+
+### T3 / A3 — sync-core classification (#746 / #747)
+
+**Verified not complete:** no sync-core classification comment; controller target for #746 remains **superseded** (no new round expected for closed #746).
+
+### Local pytest (pin-conflict guards)
+
+```text
+pytest tests/test_publication_guard_runtime.py \
+  tests/test_ci_python_standard.py::test_ci_python_versions_env_matches_workflow_callers \
+  tests/test_ci_python_standard.py::test_ci_python_versions_env_detects_publication_guard_primary_break_and_revert \
+  -m "not slow" -q --no-cov
+# 5 passed (2026-12-09 round 13)
+```
+
+Deliberate-break probes in those tests fail on `CI_PYTHON_VERSION=3.15` / `publication-guard` `3.15` with AssertionError matching `3.15` vs `3.14`.
+
+### PR #756 CI (does not substitute for A1 on #746)
+
+`gh pr checks 756` — `Python CI / python 3.13` **pass** (run `48359789920` on head including regression tests).
+
+### Operator unblock (unchanged)
+
+Maint 68 **promote** for `stranske/Ready` must open a **new** sealed sync delivery PR; then A1/T2 on that PR and sync-core comment on #746 or #747 per acceptance text.
+
+---
+
 ## Round 12 — 2026-12-09T16:33Z
 
 PR #746 remains **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`, not merged). Remote ref `sync/workflows-delivery` is **gone** (404). No open sync-labelled PR on `stranske/Ready` (only keepalive [#756](https://github.com/stranske/Ready/pull/756)). `origin/main` is `c8ce3560`; `de5ce289` (PR #749) is an ancestor of `origin/main`.
