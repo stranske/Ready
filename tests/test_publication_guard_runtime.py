@@ -19,6 +19,11 @@ def test_publication_guard_setup_python_pin() -> None:
     assert versions == ["3.14"]
 
 
+def test_publication_guard_primary_matches_ci_python_versions_env() -> None:
+    """Guard the sync-core pin-conflict surface: env primary must match publication-guard."""
+    standard._workflow_callers_match_ci_python_versions_env()
+
+
 def test_publication_guard_runtime_break_and_revert(tmp_path, monkeypatch):
     for name in ("ci.yml", "pr-00-gate.yml", "publication-guard.yml"):
         shutil.copy(standard.WORKFLOWS / name, tmp_path / name)

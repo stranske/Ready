@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
@@ -13,6 +14,7 @@ import yaml
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = REPO_ROOT / ".github" / "workflows"
+CI_PYTHON_VERSIONS_ENV = WORKFLOWS / "ci-python-versions.env"
 RENOVATE_CONFIG = REPO_ROOT / ".github" / "renovate.json"
 RUNTIME_KEYS = {
     "python-version",
@@ -36,6 +38,17 @@ def _runtime_pins(node: Any, location: str) -> Iterator[tuple[str, Any]]:
     elif isinstance(node, list):
         for index, value in enumerate(node):
             yield from _runtime_pins(value, f"{location}[{index}]")
+
+
+def _parse_dotenv(path: Path) -> dict[str, str]:
+    values: dict[str, str] = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        key, _, value = stripped.partition("=")
+        values[key.strip()] = value.strip()
+    return values
 
 
 def _contains_runtime_pattern(value: Any, pattern: re.Pattern[str]) -> bool:
@@ -98,6 +111,80 @@ def test_workflow_python_pins_follow_standard() -> None:
         if _contains_future_runtime(value)
     ]
     assert not future_offenders, f"Unapproved Python 3.15+ runtime pins remain: {future_offenders}"
+
+
+def _workflow_callers_match_ci_python_versions_env(
+    env_path: Path = CI_PYTHON_VERSIONS_ENV,
+) -> None:
+    """Managed env pins must match CI/Gate/integration callers (sync-core pin-conflict guard)."""
+    env = _parse_dotenv(env_path)
+    versions = [part.strip() for part in env["CI_PYTHON_VERSIONS"].split(",")]
+    assert versions == ["3.13", "3.14"]
+    primary = env["CI_PYTHON_VERSION"]
+    assert primary == "3.14"
+
+    workflows = {
+        filename: yaml.safe_load((WORKFLOWS / filename).read_text(encoding="utf-8"))
+        for filename in ("ci.yml", "pr-00-gate.yml", "publication-guard.yml")
+    }
+    for filename, job in (("ci.yml", "python"), ("pr-00-gate.yml", "python-ci")):
+        config = workflows[filename]["jobs"][job]
+        assert json.loads(config["with"]["python-versions"]) == versions
+        assert config["with"]["primary-python-version"] == primary
+
+    integration_steps = workflows["publication-guard.yml"]["jobs"]["publication-safety"]["steps"]
+    runtimes = [
+        step["with"]["python-version"]
+        for step in integration_steps
+        if "python-version" in step.get("with", {})
+    ]
+    assert runtimes == [primary]
+
+
+def test_ci_python_versions_env_matches_workflow_callers() -> None:
+    _workflow_callers_match_ci_python_versions_env()
+
+
+def test_ci_python_versions_env_detects_publication_guard_primary_break_and_revert(
+    tmp_path: Path,
+) -> None:
+    env_copy = tmp_path / "ci-python-versions.env"
+    env_copy.write_text(CI_PYTHON_VERSIONS_ENV.read_text(encoding="utf-8"), encoding="utf-8")
+    _workflow_callers_match_ci_python_versions_env(env_copy)
+    original = env_copy.read_text(encoding="utf-8")
+    broken = original.replace(
+        "CI_PYTHON_VERSION=3.14",
+        "CI_PYTHON_VERSION=3.15",
+        1,
+    )
+    assert broken != original
+    env_copy.write_text(broken, encoding="utf-8")
+    with pytest.raises(AssertionError, match=r"3\.15.*3\.14"):
+        _workflow_callers_match_ci_python_versions_env(env_copy)
+    env_copy.write_text(CI_PYTHON_VERSIONS_ENV.read_text(encoding="utf-8"), encoding="utf-8")
+    _workflow_callers_match_ci_python_versions_env(env_copy)
+
+
+def test_ci_python_versions_env_detects_publication_guard_only_315_break_and_revert(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Reproduce sync delivery pin-conflict: env primary 3.14 vs publication-guard 3.15."""
+    for filename in ("ci.yml", "pr-00-gate.yml", "publication-guard.yml"):
+        shutil.copy(WORKFLOWS / filename, tmp_path / filename)
+    env_copy = tmp_path / "ci-python-versions.env"
+    env_copy.write_text(CI_PYTHON_VERSIONS_ENV.read_text(encoding="utf-8"), encoding="utf-8")
+    monkeypatch.setattr(f"{__name__}.WORKFLOWS", tmp_path)
+    _workflow_callers_match_ci_python_versions_env(env_copy)
+    guard = tmp_path / "publication-guard.yml"
+    original = guard.read_text(encoding="utf-8")
+    broken = original.replace("python-version: '3.14'", "python-version: '3.15'", 1)
+    assert broken != original
+    guard.write_text(broken, encoding="utf-8")
+    with pytest.raises(AssertionError, match=r"\['3\.15'\] == \['3\.14'\]"):
+        _workflow_callers_match_ci_python_versions_env(env_copy)
+    guard.write_text(original, encoding="utf-8")
+    _workflow_callers_match_ci_python_versions_env(env_copy)
 
 
 @pytest.fixture
