@@ -5772,3 +5772,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-10T07:56:06Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": net/http: TLS ha
 ## 2026-12-10T08:16:28Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": net/http: TLS ha
 ## 2026-12-10T09:38:03Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-10T12:45:38Z — unblock — enqueued D3-unblock-sweep-2026-12-10T12
+## 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)
