@@ -5775,3 +5775,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-10T12:45:38Z — unblock — enqueued D3-unblock-sweep-2026-12-10T12
 ## 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)
+## 2026-12-10T12:46:25Z — D3-unblock-sweep-2026-12-10T12 — fail — offload to cursor exited 1; agent exited 1
+## 2026-12-10T13:01:41Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": net/http: TLS ha
+## 2026-12-10T13:01:42Z — D3-unblock-sweep-2026-12-10T12 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-10T13:01:42Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)

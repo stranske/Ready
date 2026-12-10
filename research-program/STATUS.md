@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-10T12:45:38Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-10T13:01:42Z)
 
 Units: 517 — claimed 1, done 504, failed 8, superseded 4
 Paused: False   Phase stops: []
@@ -530,10 +530,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-10T05:13:41Z — D3-unblock-sweep-2026-12-10T04 — claimed by driver (agent cursor)
-- 2026-12-10T05:15:23Z — D3-unblock-sweep-2026-12-10T04 — fail — offload to cursor exited 1; agent exited 1
-- 2026-12-10T05:31:17Z — mirror — deferred — Ready#761 exact-head sync review; publication resumes by 2026-12-10T07:23:41+00:00; local work continues
-- 2026-12-10T06:07:16Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
 - 2026-12-10T06:40:13Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 - 2026-12-10T06:55:44Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": dial tcp 140.82.
 - 2026-12-10T07:56:06Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": net/http: TLS ha
@@ -542,6 +538,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-10T12:45:38Z — unblock — enqueued D3-unblock-sweep-2026-12-10T12
 - 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)
+- 2026-12-10T12:46:25Z — D3-unblock-sweep-2026-12-10T12 — fail — offload to cursor exited 1; agent exited 1
+- 2026-12-10T13:01:41Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": net/http: TLS ha
+- 2026-12-10T13:01:42Z — D3-unblock-sweep-2026-12-10T12 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-10T13:01:42Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
