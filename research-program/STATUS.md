@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-10T04:33:13Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-10T04:56:58Z)
 
 Units: 516 — claimed 1, done 504, failed 7, superseded 4
 Paused: False   Phase stops: []
@@ -529,9 +529,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-09T12:16:12Z — D3-unblock-sweep-2026-12-09T12 — done — cursor produced 693 words at artifacts/sweeps/D3-unblock-sweep-2026-12-09T12.md in 148s
-- 2026-12-09T20:20:16Z — unblock — enqueued D3-unblock-sweep-2026-12-09T20
-- 2026-12-09T20:20:20Z — D3-unblock-sweep-2026-12-09T20 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-09T20:20:20Z — D3-unblock-sweep-2026-12-09T20 — claimed by driver (agent cursor)
 - 2026-12-09T20:25:18Z — D3-unblock-sweep-2026-12-09T20 — done — cursor produced 715 words at artifacts/sweeps/D3-unblock-sweep-2026-12-09T20.md in 269s
 - 2026-12-10T02:36:48Z — verify — enqueued D4-verify-merged-2026-12-10T02
@@ -541,6 +538,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-10T04:33:12Z — unblock — enqueued D3-unblock-sweep-2026-12-10T04
 - 2026-12-10T04:33:13Z — D3-unblock-sweep-2026-12-10T04 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-10T04:33:13Z — D3-unblock-sweep-2026-12-10T04 — claimed by driver (agent cursor)
+- 2026-12-10T04:41:52Z — D3-unblock-sweep-2026-12-10T04 — fail — offload to cursor exited 1; agent exited 1
+- 2026-12-10T04:56:58Z — D3-unblock-sweep-2026-12-10T04 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-10T04:56:58Z — D3-unblock-sweep-2026-12-10T04 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
