@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-10T19:40:22Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-10T19:57:32Z)
 
 Units: 517 — done 504, failed 9, superseded 4
 Paused: False   Phase stops: []
@@ -530,7 +530,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-10T12:45:38Z — unblock — enqueued D3-unblock-sweep-2026-12-10T12
 - 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-10T12:45:38Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)
 - 2026-12-10T12:46:25Z — D3-unblock-sweep-2026-12-10T12 — fail — offload to cursor exited 1; agent exited 1
@@ -542,6 +541,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-10T13:43:04Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)
 - 2026-12-10T13:43:22Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 - 2026-12-10T13:43:38Z — D3-unblock-sweep-2026-12-10T12 — fail — offload to cursor exited 1; agent exited 1
+- 2026-12-10T19:57:32Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

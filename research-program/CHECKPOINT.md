@@ -5784,3 +5784,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-10T13:43:04Z — D3-unblock-sweep-2026-12-10T12 — claimed by driver (agent cursor)
 ## 2026-12-10T13:43:22Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 ## 2026-12-10T13:43:38Z — D3-unblock-sweep-2026-12-10T12 — fail — offload to cursor exited 1; agent exited 1
+## 2026-12-10T19:57:32Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
