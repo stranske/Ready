@@ -5766,3 +5766,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-10T05:13:41Z — D3-unblock-sweep-2026-12-10T04 — claimed by driver (agent cursor)
 ## 2026-12-10T05:15:23Z — D3-unblock-sweep-2026-12-10T04 — fail — offload to cursor exited 1; agent exited 1
 ## 2026-12-10T05:31:17Z — mirror — deferred — Ready#761 exact-head sync review; publication resumes by 2026-12-10T07:23:41+00:00; local work continues
+## 2026-12-10T06:07:16Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
