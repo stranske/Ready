@@ -5767,3 +5767,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-10T05:15:23Z — D3-unblock-sweep-2026-12-10T04 — fail — offload to cursor exited 1; agent exited 1
 ## 2026-12-10T05:31:17Z — mirror — deferred — Ready#761 exact-head sync review; publication resumes by 2026-12-10T07:23:41+00:00; local work continues
 ## 2026-12-10T06:07:16Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
+## 2026-12-10T06:40:13Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-10T06:55:44Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": dial tcp 140.82.
+## 2026-12-10T07:56:06Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": net/http: TLS ha
+## 2026-12-10T08:16:28Z — inbox — read FAILED — Get "https://api.github.com/repos/stranske/Ready/issues/553/comments?per_page=100": net/http: TLS ha

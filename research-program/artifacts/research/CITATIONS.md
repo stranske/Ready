@@ -11,8 +11,8 @@
 | R3-manager-mosaic-synthesis.md | 12 | 12 | 0 |
 | R4-document-access-substrate.md | 15 | 10 | 5 |
 | R5-output-substrate.md | 10 | 9 | 1 |
-| R6-public-corpora-and-synthetic-data.md | 26 | 18 | 8 |
-| R7-trip-planning-core.md | 28 | 23 | 5 |
+| R6-public-corpora-and-synthetic-data.md | 26 | 19 | 7 |
+| R7-trip-planning-core.md | 28 | 6 | 22 |
 
 ## Unreachable in B3-interop-architecture.md
 
@@ -37,7 +37,6 @@
 
 ## Unreachable in R6-public-corpora-and-synthetic-data.md
 
-- https://www.bridgewater.com/research
 - https://www.sec.gov/Archives/edgar/data/1314152/000131415226000084/exhibit101-sixtharlpaofjll.htm
 - https://www.sec.gov/Archives/edgar/data/1711929/000119312526346339/ck0001711929-ex10_2.htm
 - https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers
@@ -48,7 +47,24 @@
 
 ## Unreachable in R7-trip-planning-core.md
 
+- https://apis.io/plans/rome2rio/rome2rio-plans-pricing/
+- https://content.amtrak.com/content/gtfs/GTFS.zip
+- https://dev.to/nikita_iakovlev_415524c19/google-flights-data-without-an-api-what-you-can-actually-get-in-2026-52c3
+- https://doi.org/10.1016/j.cor.2009.03.008
+- https://doi.org/10.48550/arxiv.2603.04750
 - https://doi.org/10.5281/zenodo.18316076
+- https://duffel.com/docs/api/overview/test-mode
+- https://duffel.com/pricing
+- https://gtfs.org/documentation/schedule/reference/
+- https://phptravels.com/blog/comprehensive-guide-to-flights-api-integration
+- https://scrapegraphai.com/blog/google-flights-api
+- https://skyscannerpartnersupport.zendesk.com/hc/en-us/articles/10881149122717-What-is-the-acceptance-criteria-for-the-Travel-API
+- https://stayapi.com/blog/booking-com-api
+- https://stayapi.com/blog/expedia-rapid-api
+- https://tps.thetrainline.com/our-products/global-api/
+- https://traveltrade.today/gds-systems/amadeus-sa/amadeus-closes-self-service-apis-portal-for-developers/
+- https://www.courtlistener.com/opinion/6347571/hiq-labs-inc-v-linkedin-corp/
+- https://www.emergentmind.com/topics/tool-use-hallucinations
 - https://www.sciencedirect.com/science/article/abs/pii/S030505480900080X
 - https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.177219979.94060974
 - https://www.whitecase.com/insight-our-thinking/web-scraping-website-terms-and-cfaa-hiqs-preliminary-injunction-affirmed-again
