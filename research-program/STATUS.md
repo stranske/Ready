@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-12T14:28:46Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-12T16:57:57Z)
 
 Units: 522 — done 508, failed 10, superseded 4
 Paused: False   Phase stops: []
@@ -535,18 +535,18 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-12T04:19:36Z — D3-unblock-sweep-2026-12-11T21 — done — cursor produced 565 words at artifacts/sweeps/D3-unblock-sweep-2026-12-11T21.md in 115s
-- 2026-12-12T05:11:29Z — mirror — deferred — Ready#762 exact-head sync review; publication resumes by 2026-12-12T07:05:06+00:00; local work continues
-- 2026-12-12T05:28:47Z — mirror — deferred — Ready#762 exact-head sync review; publication resumes by 2026-12-12T07:05:06+00:00; local work continues
-- 2026-12-12T05:44:14Z — unblock — enqueued D3-unblock-sweep-2026-12-12T05
-- 2026-12-12T05:44:39Z — D3-unblock-sweep-2026-12-12T05 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-12T05:44:40Z — D3-unblock-sweep-2026-12-12T05 — claimed by driver (agent cursor)
 - 2026-12-12T05:44:41Z — mirror — deferred — Ready#762 exact-head sync review; publication resumes by 2026-12-12T07:05:06+00:00; local work continues
 - 2026-12-12T05:52:53Z — D3-unblock-sweep-2026-12-12T05 — done — cursor produced 748 words at artifacts/sweeps/D3-unblock-sweep-2026-12-12T05.md in 427s
 - 2026-12-12T13:54:53Z — unblock — enqueued D3-unblock-sweep-2026-12-12T13
 - 2026-12-12T13:54:53Z — D3-unblock-sweep-2026-12-12T13 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-12T13:54:54Z — D3-unblock-sweep-2026-12-12T13 — claimed by driver (agent cursor)
 - 2026-12-12T13:57:38Z — D3-unblock-sweep-2026-12-12T13 — done — cursor produced 727 words at artifacts/sweeps/D3-unblock-sweep-2026-12-12T13.md in 120s
+- 2026-12-12T15:05:27Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
+- 2026-12-12T15:20:40Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
+- 2026-12-12T15:35:45Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
+- 2026-12-12T15:52:01Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+- 2026-12-12T16:07:04Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+- 2026-12-12T16:22:34Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

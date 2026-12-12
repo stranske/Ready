@@ -5823,3 +5823,9 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-12T13:54:53Z — D3-unblock-sweep-2026-12-12T13 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-12T13:54:54Z — D3-unblock-sweep-2026-12-12T13 — claimed by driver (agent cursor)
 ## 2026-12-12T13:57:38Z — D3-unblock-sweep-2026-12-12T13 — done — cursor produced 727 words at artifacts/sweeps/D3-unblock-sweep-2026-12-12T13.md in 120s
+## 2026-12-12T15:05:27Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
+## 2026-12-12T15:20:40Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
+## 2026-12-12T15:35:45Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
+## 2026-12-12T15:52:01Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-12T16:07:04Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-12T16:22:34Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
