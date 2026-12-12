@@ -1,0 +1,40 @@
+# Merged PR acceptance verification
+
+Window: merged since **2026-12-11T09:48:06Z** through run time **2026-12-12T21:48Z** (36h). Fleet: `SUPPORTED_REPOS` from `handoff.sh`, excluding Orchestrator. Chores skipped in discovery (template-sync, `chore(main): release`, Renovate non-major bulk). **Cap: 20 PRs**, oldest merged first among issue-linked work.
+
+**Offload note:** This invocation is read-only on GitHub (no issue comments, reopen, or follow-up filing). Rows marked *follow-up deferred* describe what the full unit would file.
+
+| Repository | PR | Issue | Verdict | Unmet criteria / evidence | Follow-up filed |
+|---|---|---|---|---|---|
+| Workflows | [#5875](https://github.com/stranske/Workflows/pull/5875) | [#5837](https://github.com/stranske/Workflows/issues/5837) | PARTIAL | Squash diff adds `scripts/consumer_sync/issue_5837_dl240_sync_core_clearance.py`, fixtures, and `docs/evidence/issue-5837/acceptance-evidence.json` recording **`live_acceptance_met: false`**. Issue AC still require `gh pr checks 240` **lint-ruff pass on Doc-Lineage#240** and clean `rg` on #240 head; evidence JSON marks both **NOT_SATISFIED** (stale pre-fix head on closed unmerged #240; green log from #251). Named gate tests are present per PR body; live Doc-Lineage criteria not met. | Deferred: reopen/park clarification on #5837 or child of #5814 |
+| Workflows | [#5895](https://github.com/stranske/Workflows/pull/5895) | [#5892](https://github.com/stranske/Workflows/issues/5892) | VERIFIED | Diff: `require_exact_pin` for black/docformatter/isort/ruff/mypy in `reusable-10-ci-python.yml` + `test_ci_install_refuses_unpinned_format_tools` / counts in `test_workflow_requires_exact_test_tool_pins.py`. Matches AC to pin format/lint/mypy installs and extend pin tests. PR checks show lint-format/summary pass on integration matrix (sampled). | None |
+| Workflows | [#5897](https://github.com/stranske/Workflows/pull/5897) | [#5888](https://github.com/stranske/Workflows/issues/5888) | VERIFIED | Diff adds `maint-95-interop-recipes.yml`, catalog/naming tests (`test_maint_95_interop_recipes.py`), `health-78` `actions: read`. Named AC tests present; PR checks include **recipe fee-path** success. Deliberate-break not re-run here. | None |
+| Workflows | [#5889](https://github.com/stranske/Workflows/pull/5889) | — | SKIPPED | No closing issue; body cites merged renovate PRs (#2092/#2142), not an open acceptance issue. Fleet renovate preset change only—out of verify scope. | None |
+| trip-planner | [#2142](https://github.com/stranske/trip-planner/pull/2142) | — | SKIPPED | No `closingIssuesReferences`; #2092 in body is a merged Renovate PR, not a tracked feature issue with AC. | None |
+| Trend_Model_Project | [#6295](https://github.com/stranske/Trend_Model_Project/pull/6295) | — | SKIPPED | `workflow-source:local_request`; no issue link in body or closing refs. | None |
+| Workflows | [#5902](https://github.com/stranske/Workflows/pull/5902) | — | SKIPPED | Model-table/registry update; no linked issue. | None |
+| Workflows | [#5898](https://github.com/stranske/Workflows/pull/5898) | [#5893](https://github.com/stranske/Workflows/issues/5893) | VERIFIED (limits) | Diff ships `identity-map-v1.schema.json` through sync manifest + `test_sync_manifest_ships_identity_map_schema_for_default_cli` (deliberate `FileNotFoundError` without schema, pass with schema). **Live** AC (next Maint-71 round clears PAEM#2580 review thread) not re-checked this run. | None |
+| Manager-Database | [#2025](https://github.com/stranske/Manager-Database/pull/2025) | [#2024](https://github.com/stranske/Manager-Database/issues/2024) | VERIFIED | Diff adds `interop/producer.json` + `test_producer_declaration_runs_the_reference_run_script`. Main status: `interop-self-check/v1 level=1 next=profiles` (level 1 met; `next` text differs slightly from issue example but self-check context is success). | None |
+| Workflows | [#5903](https://github.com/stranske/Workflows/pull/5903) | [#1709](https://github.com/stranske/Workflows/issues/1709) | NOT IMPLEMENTED | **Issue mismatch:** Workflows#1709 is *consumer repo drift* (Maint 68 parity). Squash diff only changes `agents_pr_meta_update_body.js` + tests for **Orchestrator#1709** self-sourced PR body growth (`stripGeneratedBlocks`). No drift remediation in diff. | Deferred: file Workflows issue—wrong close of #1709; link Orchestrator#1709 |
+| Workflows | [#5904](https://github.com/stranske/Workflows/pull/5904) | [#5901](https://github.com/stranske/Workflows/issues/5901) | VERIFIED | Diff adds `install_python` outputs + `test_runner_setup_failure_summary.py` (`test_install_step_records_pip_error`, `test_setup_failure_reaches_final_message_summary`) across five runners. Addresses install/setup summary AC (first tranche of #5901). | None |
+| Pension-Data | [#1111](https://github.com/stranske/Pension-Data/pull/1111) | [#1110](https://github.com/stranske/Pension-Data/issues/1110) | VERIFIED | Diff fixes determinism (`reference_run_time` / `recorded_at`), evidence artifact names `evidence-*.json`, relative manifest paths, `interop/producer.json`, and `tests/interop/test_producer_declaration.py` (byte-identical rerun, evidence closure, path resolution). Main: `interop-self-check/v1 level=1 next=profiles`. Deliberate-break not re-run locally. | None |
+| Workflows | [#5909](https://github.com/stranske/Workflows/pull/5909) | [#5901](https://github.com/stranske/Workflows/issues/5901) (refs) | VERIFIED | Regression follow-up to #5904: cursor runner no longer blocked by earlier failure when CLI ready; extends `reusable-cursor-run.yml` + setup-failure summary tests. No separate issue; satisfies extended runner visibility goal of parent #5901. | None |
+| Workflows | [#5891](https://github.com/stranske/Workflows/pull/5891) | [#5887](https://github.com/stranske/Workflows/issues/5887) | VERIFIED | Diff implements per-event unattended run selection, paginated jobs, config-error and transport tests named in AC (`test_unattended_run_behind_newer_manual_runs_is_found`, `test_recipe_job_on_a_later_jobs_page_is_counted`, `test_readers_config_missing_or_malformed_file_is_invalid`, `test_recipe_transport_failure_is_unreadable`, manual-run exclusion). | None |
+| Workflows | [#5912](https://github.com/stranske/Workflows/pull/5912) | — | SKIPPED | No closing issue (body cites Trend PR #6309). Identity-map validator enforcement; no issue AC to score. | None |
+| Workflows | [#5914](https://github.com/stranske/Workflows/pull/5914) | [#5901](https://github.com/stranske/Workflows/issues/5901) | VERIFIED | Second #5901 PR: `Surface merge conflicts` uses PR base on dispatched rounds + `test_surface_merge_conflicts_base_branch.py`. Complements #5904 for Claude/setup failure class in #5901 evidence. | None |
+| Workflows | [#5915](https://github.com/stranske/Workflows/pull/5915) | — | SKIPPED | No linked issue (body refs #1747 PR). Model-table gemini hosted IDs. | None |
+| Workflows | [#5917](https://github.com/stranske/Workflows/pull/5917) | — | SKIPPED | Backplane registry deferral cleanup; no issue link. | None |
+| Workflows | [#5918](https://github.com/stranske/Workflows/pull/5918) | — | SKIPPED | Model-pins API pathways; no issue link. | None |
+| Workflows | [#5920](https://github.com/stranske/Workflows/pull/5920) | — | SKIPPED | Maint 71 App token routing; no issue link. | None |
+
+## Belt ledger
+
+No merged PR in this batch was **only** `.agents/issue-*-ledger.yml`.
+
+## Resume pointer
+
+Next eligible merged PRs in window not verified this run (issue-linked, non-chore): Workflows [#5923](https://github.com/stranske/Workflows/pull/5923), [#5927](https://github.com/stranske/Workflows/pull/5927), Workflows [#5922](https://github.com/stranske/Workflows/pull/5922), [#5921](https://github.com/stranske/Workflows/pull/5921), plus skipped rows above if later runs choose to score local_request / no-issue merges.
+
+## Method
+
+Squash diffs via `gh pr diff`; acceptance text from `gh issue view`. Reproduction blocks absent on verified issues. GitHub write actions deferred per offload boundary.
