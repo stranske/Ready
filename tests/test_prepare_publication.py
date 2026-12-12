@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import importlib
 import json
 import os
@@ -857,3 +858,32 @@ def test_binary_pem_is_preserved_and_scan_rejected(tmp_path, capsys, label, foot
     assert "SYNTHETIC_MATERIAL" not in output.out + output.err
     assert not output.err
     assert {path.name: path.read_bytes() for path in source.iterdir()} == originals
+
+
+def test_weekly_review_preserve_binary_evidence_byte_for_byte_during_publication_preparation(
+    tmp_path, capsys
+):
+    source = tmp_path / "source"
+    source.mkdir()
+    # UTF-8-decodable bytes that would be rewritten if treated as editable text.
+    original = b"clones/SYNTHETIC_ONLY/public-evidence\n"
+    original.decode("utf-8")
+    path = source / "artifact.bin"
+    path.write_bytes(original)
+    stage = tmp_path / "stage"
+    shutil.copytree(source, stage)
+    staged_path = stage / path.name
+    assert guard.scan(stage) == 1
+
+    counts = prepare.prepare_copy(stage)
+
+    staged = staged_path.read_bytes()
+    assert len(staged) == len(original)
+    assert hashlib.sha256(staged).hexdigest() == hashlib.sha256(original).hexdigest()
+    assert counts["files_scanned"] == 1
+    assert counts["files_redacted"] == 0
+    assert path.read_bytes() == original
+    assert guard.scan(stage) == 1
+    output = capsys.readouterr()
+    assert "artifact.bin:1: scratch-path (1 hit(s))" in output.out
+    assert "SYNTHETIC_ONLY" not in output.out + output.err

@@ -1,6 +1,9 @@
 """Existing publication vocabulary with distinct scanner and full-value redaction spans."""
 
+from __future__ import annotations
+
 import re
+from pathlib import Path
 
 # Include unqualified PKCS#8 and any algorithm/encryption-qualified PEM label.
 PRIVATE_KEY_LABEL = r"(?:[A-Z0-9]+[ -])*PRIVATE KEY"
@@ -65,3 +68,14 @@ PREPARATION_DISPOSITIONS = {
     "scratch-path": "redact-text; preserve-binary-and-scan",
     "internal-host": "redact-text; preserve-binary-and-scan",
 }
+BINARY_EVIDENCE_SUFFIXES = frozenset({".bin"})
+BINARY_PRESERVATION_TOKEN = "preserve-binary-and-scan"
+
+
+def preparation_preserves_binary_evidence(path: Path) -> bool:
+    """Route supported binary evidence through preserve-binary-and-scan.
+
+    PREPARATION_DISPOSITIONS attaches BINARY_PRESERVATION_TOKEN to every rule;
+    the byte scanner remains authoritative for those findings in binary artifacts.
+    """
+    return path.suffix.lower() in BINARY_EVIDENCE_SUFFIXES
