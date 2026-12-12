@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-12T01:39:21Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-12T02:19:01Z)
 
 Units: 520 — claimed 1, done 505, failed 10, superseded 4
 Paused: False   Phase stops: []
@@ -310,7 +310,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-10T04 | D | D | failed | cursor |  | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-10T12 | D | D | failed | cursor |  | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-10T20 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
-| D3-unblock-sweep-2026-12-11T21 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-11T21 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -533,9 +533,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-11T21:57:14Z — D4-verify-merged-2026-12-11T21 — route — router picked codex from ['codex', 'cursor']
-- 2026-12-11T21:57:15Z — D4-verify-merged-2026-12-11T21 — claimed by driver (agent codex)
-- 2026-12-11T22:00:39Z — D4-verify-merged-2026-12-11T21 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-11T22:15:47Z — D4-verify-merged-2026-12-11T21 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-11T22:15:47Z — D4-verify-merged-2026-12-11T21 — claimed by driver (agent codex)
 - 2026-12-11T22:18:59Z — D4-verify-merged-2026-12-11T21 — fail — offload to codex exited 2; codex is held by rate_limit until 2026-12-12T10:03:21Z (the marker clears itself then); route this work to another family
@@ -545,6 +542,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-11T23:56:18Z — D3-unblock-sweep-2026-12-11T21 — claim released (stale)
 - 2026-12-11T23:56:21Z — D3-unblock-sweep-2026-12-11T21 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-11T23:56:21Z — D3-unblock-sweep-2026-12-11T21 — claimed by driver (agent codex)
+- 2026-12-12T01:58:54Z — D3-unblock-sweep-2026-12-11T21 — claim released (stale)
+- 2026-12-12T01:59:09Z — D3-unblock-sweep-2026-12-11T21 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-12T01:59:09Z — D3-unblock-sweep-2026-12-11T21 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
