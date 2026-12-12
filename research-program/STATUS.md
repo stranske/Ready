@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-12T22:14:54Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-12T22:21:53Z)
 
-Units: 524 — claimed 1, done 509, failed 10, superseded 4
+Units: 524 — done 510, failed 10, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=warn gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -313,7 +313,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-11T21 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-12T05 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-12T13 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
-| D3-unblock-sweep-2026-12-12T22 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-12T22 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -537,7 +537,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-12T15:20:40Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
 - 2026-12-12T15:35:45Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
 - 2026-12-12T15:52:01Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 - 2026-12-12T16:07:04Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
@@ -549,6 +548,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-12T22:14:46Z — unblock — enqueued D3-unblock-sweep-2026-12-12T22
 - 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — claimed by driver (agent cursor)
+- 2026-12-12T22:21:53Z — D3-unblock-sweep-2026-12-12T22 — done — cursor produced 746 words at artifacts/sweeps/D3-unblock-sweep-2026-12-12T22.md in 237s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
