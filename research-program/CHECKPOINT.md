@@ -5801,3 +5801,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-11T22:18:59Z — D4-verify-merged-2026-12-11T21 — fail — offload to codex exited 2; codex is held by rate_limit until 2026-12-12T10:03:21Z (the marker clears itself then); route this work to another family
 ## 2026-12-11T22:34:04Z — D4-verify-merged-2026-12-11T21 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-11T22:34:04Z — D4-verify-merged-2026-12-11T21 — claimed by driver (agent codex)
+## 2026-12-11T22:36:19Z — D4-verify-merged-2026-12-11T21 — fail — offload to codex exited 2; codex is held by rate_limit until 2026-12-12T10:03:21Z (the marker clears itself then); route this work to another family
+## 2026-12-11T23:56:18Z — D3-unblock-sweep-2026-12-11T21 — claim released (stale)
+## 2026-12-11T23:56:21Z — D3-unblock-sweep-2026-12-11T21 — route — router picked codex from ['codex', 'cursor']
+## 2026-12-11T23:56:21Z — D3-unblock-sweep-2026-12-11T21 — claimed by driver (agent codex)
