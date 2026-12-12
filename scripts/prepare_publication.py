@@ -15,10 +15,18 @@ from pathlib import Path
 
 if __package__:
     from .check_publication_safety import load_allowlist
-    from .publication_patterns import PRIVATE_KEY_HEADER, TEXT_REPLACEMENTS
+    from .publication_patterns import (
+        PRIVATE_KEY_HEADER,
+        TEXT_REPLACEMENTS,
+        preparation_preserves_binary_evidence,
+    )
 else:
     from check_publication_safety import load_allowlist
-    from publication_patterns import PRIVATE_KEY_HEADER, TEXT_REPLACEMENTS
+    from publication_patterns import (
+        PRIVATE_KEY_HEADER,
+        TEXT_REPLACEMENTS,
+        preparation_preserves_binary_evidence,
+    )
 
 REPLACEMENTS = TEXT_REPLACEMENTS
 
@@ -142,6 +150,9 @@ def prepare_copy(root: Path, allowlist: Path | None = None) -> Counter[str]:
             if path.suffix.lower() in {".docx", ".xlsx", ".pptx", ".zip"}:
                 # Never rewrite a package, even if its bytes happen to decode as UTF-8.
                 # The follow-on guard inspects its bounded XML and fails closed.
+                continue
+            if preparation_preserves_binary_evidence(path):
+                # Classify supported binary evidence before text normalization.
                 continue
             try:
                 text = original.decode("utf-8")
