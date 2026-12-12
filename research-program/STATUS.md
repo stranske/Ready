@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-12T03:58:05Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-12T04:15:59Z)
 
 Units: 520 — claimed 1, done 505, failed 10, superseded 4
 Paused: False   Phase stops: []
@@ -533,9 +533,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-11T22:15:47Z — D4-verify-merged-2026-12-11T21 — route — router picked codex from ['codex', 'cursor']
-- 2026-12-11T22:15:47Z — D4-verify-merged-2026-12-11T21 — claimed by driver (agent codex)
-- 2026-12-11T22:18:59Z — D4-verify-merged-2026-12-11T21 — fail — offload to codex exited 2; codex is held by rate_limit until 2026-12-12T10:03:21Z (the marker clears itself then); route this work to another family
 - 2026-12-11T22:34:04Z — D4-verify-merged-2026-12-11T21 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-11T22:34:04Z — D4-verify-merged-2026-12-11T21 — claimed by driver (agent codex)
 - 2026-12-11T22:36:19Z — D4-verify-merged-2026-12-11T21 — fail — offload to codex exited 2; codex is held by rate_limit until 2026-12-12T10:03:21Z (the marker clears itself then); route this work to another family
@@ -545,6 +542,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-12T01:58:54Z — D3-unblock-sweep-2026-12-11T21 — claim released (stale)
 - 2026-12-12T01:59:09Z — D3-unblock-sweep-2026-12-11T21 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-12T01:59:09Z — D3-unblock-sweep-2026-12-11T21 — claimed by driver (agent cursor)
+- 2026-12-12T04:15:35Z — D3-unblock-sweep-2026-12-11T21 — claim released (stale)
+- 2026-12-12T04:15:59Z — D3-unblock-sweep-2026-12-11T21 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-12T04:15:59Z — D3-unblock-sweep-2026-12-11T21 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
