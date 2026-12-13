@@ -5845,3 +5845,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-13T01:36:37Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
 ## 2026-12-13T01:51:46Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
 ## 2026-12-13T02:07:11Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T03:54:09Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
