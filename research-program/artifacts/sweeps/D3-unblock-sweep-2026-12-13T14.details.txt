@@ -1,0 +1,31 @@
+
+Workflows
+Stalled PR https://github.com/stranske/Workflows/pull/5878: add agent:auto was not performed (read-only offload); updated 2026-12-10T12:16:41Z.
+Stalled PR https://github.com/stranske/Workflows/pull/5606: add agent:auto was not performed (read-only offload); updated 2026-12-01T10:47:17Z.
+Priority gap: 2 of 12 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Travel-Plan-Permission
+Priority gap: 0 of 4 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Trend_Model_Project
+Priority gap: 0 of 2 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Portable-Alpha-Extension-Model
+stale claim https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2584: last comment: Opened PR #2589 to engage Cursor.  Keepalive mode: **OFF**  Next steps for the PR author: - Comment `@cursor start` (auto-posted when possible).   Ask Cursor to draft the plan. - After Cursor replies with the checklist, post the execution command below.   This begins delivery and enables keepalive.  Execution command (copy into a standalone PR comment): ```markdown @cursor ## Keepalive Next Task  Your objective is to satisfy the **Acceptance Criteria** by completing each **Task** within the defined **Scope**.  **This round you MUST:** 1. Implement actual code or test changes that advance at le; open linked PRs: none found in closing references
+Priority gap: 1 of 3 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Counter_Risk
+stale claim https://github.com/stranske/Counter_Risk/issues/1315: last comment: Opened PR #1317 to engage Gemini.  Keepalive mode: **OFF**  Next steps for the PR author: - Comment `@gemini start` (auto-posted when possible).   Ask Gemini to draft the plan. - After Gemini replies with the checklist, post the execution command below.   This begins delivery and enables keepalive.  Execution command (copy into a standalone PR comment): ```markdown @gemini ## Keepalive Next Task  Your objective is to satisfy the **Acceptance Criteria** by completing each **Task** within the defined **Scope**.  **This round you MUST:** 1. Implement actual code or test changes that advance at le; open linked PRs: none found in closing references
+Failed run https://github.com/stranske/Counter_Risk/actions/runs/49121545611 log: palive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3151115Z Set output 'error-category' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3151670Z Set output 'error-type' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3152673Z Set output 'error-recovery' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3153529Z Set output 'error-summary' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3154098Z Set output 'watchdog-saved' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3154704Z Set output 'llm-analysis-run' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3155299Z Set output 'session-event-count' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3155879Z Set output 'session-todo-count' Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.3157169Z Cleaning up orphan processes Keepalive next task (Codex) / Codex (keepalive)	UNKNOWN STEP	2026-12-13T14:30:09.5758686Z Terminate orphan process: pid (3523) (sleep)
+Priority gap: 1 of 3 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Manager-Database
+Priority gap: 0 of 2 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Inv-Man-Intake
+Priority gap: 0 of 2 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Pension-Data
+Priority gap: 0 of 2 open issues carry priority labels; includes trackers/non-implementation issues.
+
+Correction: direct PR readback confirmed Portable-Alpha-Extension-Model #2589 and Counter_Risk #1317 are OPEN and were explicitly named in the corresponding issue comments. Do not release either claim. Counter_Risk Agents Gate Followups is not the CI/Gate workflow; its failure does not establish a red default branch.
