@@ -88,3 +88,17 @@
 2026-12-13T14:52:12.452336+00:00 | D3-unblock-sweep-2026-12-13T14 | Doc-Lineage | read-only triage recorded; frozen 1 / 0; bot dashboard #1; PR 0; branch No Gate/CI in last 5; ready priority/open 1; 0/2
 2026-12-13T14:52:12.455539+00:00 | D3-unblock-sweep-2026-12-13T14 | Deliverable-Render | read-only triage recorded; frozen 1 / 0; bot dashboard #1; PR 0; branch No Gate/CI in last 5; ready priority/open 1; 0/2
 2026-12-13T14:52:12.456875+00:00 | D3-unblock-sweep-2026-12-13T14 | Manager-Mosaic | read-only triage recorded; frozen 0 / 0; none; PR 0; branch No Gate/CI in last 5; ready priority/open 1; 1/3
+
+2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | Ready | | Ready | 0 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 1 | 1/3 |
+
+2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | trip-planner | | trip-planner | 0 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 0 | 0/2 |
+
+2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | learning-management-system | | learning-management-system | 0 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 0 | 0/3 |
+
+2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | Fine-Art-Archive | | Fine-Art-Archive | 0 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 0 | 0/4 |
+
+2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | Doc-Lineage | | Doc-Lineage | 1 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 1 | 0/2 |
+
+2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | Deliverable-Render | | Deliverable-Render | 1 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 1 | 0/2 |
+
+2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | Manager-Mosaic | | Manager-Mosaic | 0 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 1 | 1/3 |
