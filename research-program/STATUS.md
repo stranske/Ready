@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-13T21:28:18Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-13T21:46:00Z)
 
-Units: 526 — done 511, failed 11, superseded 4
+Units: 527 — claimed 1, done 511, failed 11, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -536,12 +536,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-10T02 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-11T21 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-12T21 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-13T21 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-13T06:21:30Z — D3-unblock-sweep-2026-12-13T06 — claimed by driver (agent cursor)
-- 2026-12-13T06:24:47Z — D3-unblock-sweep-2026-12-13T06 — done — cursor produced 629 words at artifacts/sweeps/D3-unblock-sweep-2026-12-13T06.md in 141s
-- 2026-12-13T14:31:36Z — unblock — enqueued D3-unblock-sweep-2026-12-13T14
 - 2026-12-13T14:31:49Z — D3-unblock-sweep-2026-12-13T14 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-13T14:31:49Z — D3-unblock-sweep-2026-12-13T14 — claimed by driver (agent codex)
 - 2026-12-13T14:34:18Z — D3-unblock-sweep-2026-12-13T14 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -551,6 +549,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-13T15:08:08Z — D3-unblock-sweep-2026-12-13T14 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-13T15:08:08Z — D3-unblock-sweep-2026-12-13T14 — claimed by driver (agent codex)
 - 2026-12-13T15:09:49Z — D3-unblock-sweep-2026-12-13T14 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-13T21:45:52Z — verify — enqueued D4-verify-merged-2026-12-13T21
+- 2026-12-13T21:46:00Z — D4-verify-merged-2026-12-13T21 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-13T21:46:00Z — D4-verify-merged-2026-12-13T21 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
