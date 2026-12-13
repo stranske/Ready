@@ -13,3 +13,15 @@ Discovery used PR bodies and titles as a preliminary filter; issue references an
 ## Resume update, 2026-12-13 22:06 UTC
 
 The next apparent candidate, Workflows #5914, references PR #5904, not an issue; its generated status section also embeds a stale `Closes #5901`. GitHub shows #5901 was already closed by #5904 before the window. The #5914 diff addresses a separate base-branch problem, so attributing #5901's acceptance criteria to it would create a false finding. No verdict is assigned to #5914. Continue oldest-first from Workflows #5917 (merged 2026-12-12 16:02:43 UTC), after confirming its issue references. Discovery and remaining verification are incomplete; the existing #5891 verdict is carried over from the prior attempt, not independently rechecked.
+
+## Resume update, 2026-12-13 22:23 UTC
+
+| Repo | PR | Issue | Verdict | Unmet criteria | Follow-up filed |
+|---|---|---|---|---|---|
+| Workflows | [5917](https://github.com/stranske/Workflows/pull/5917) | [5339](https://github.com/stranske/Workflows/issues/5339) | PARTIAL | Fresh validated Pension-Data reference-run evidence remains outstanding. | [5938](https://github.com/stranske/Workflows/issues/5938) |
+
+The PR's diff addresses the five expired administrative deferrals in the broader open tracker: four are renewed and Manager-Database is marked emitting. The sixth tracker action is not in the diff. This PARTIAL verdict is against the aggregate tracker; the PR explicitly scoped its work to the five deferrals. The tracker names no test gate or reproduction. The reported local validation and test results were not rerun; merge-commit check results include a failed `review_reassessment`, which was not investigated as an acceptance test. The review remains incomplete; further candidates have not been assessed in this attempt.
+
+### Correction: follow-up filed in error
+
+The finding for #5917 described the tracker at that PR's merge, but I failed to check subsequent work before filing #5938. The next PR, [#5921](https://github.com/stranske/Workflows/pull/5921), updates the Pension-Data reference evidence and report. I corrected #5938's body to identify it as a duplicate and say not to route it. It remains open because the offload prohibits closing issues. The #5917 PARTIAL verdict must not be read as a current unresolved Pension-Data finding; independent verification of #5921 is not yet complete. Resume with #5921, then the remaining candidates in oldest-first order.
