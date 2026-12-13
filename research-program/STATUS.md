@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-13T00:00:54Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-13T02:22:54Z)
 
 Units: 524 — done 510, failed 10, superseded 4
 Paused: False   Phase stops: []
@@ -537,18 +537,18 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-12T15:35:45Z — mirror — deferred — Ready#763 exact-head sync review; publication resumes by 2026-12-12T17:00:18+00:00; local work continues
-- 2026-12-12T15:52:01Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
-- 2026-12-12T16:07:04Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
-- 2026-12-12T16:22:34Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
-- 2026-12-12T21:44:07Z — verify — enqueued D4-verify-merged-2026-12-12T21
-- 2026-12-12T21:44:07Z — D4-verify-merged-2026-12-12T21 — route — router picked codex from ['codex', 'cursor']
-- 2026-12-12T21:44:07Z — D4-verify-merged-2026-12-12T21 — claimed by driver (agent codex)
-- 2026-12-12T21:54:37Z — D4-verify-merged-2026-12-12T21 — done — cursor produced 835 words at artifacts/verification/D4-verify-merged-2026-12-12T21.md in 434s
 - 2026-12-12T22:14:46Z — unblock — enqueued D3-unblock-sweep-2026-12-12T22
 - 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — claimed by driver (agent cursor)
 - 2026-12-12T22:21:53Z — D3-unblock-sweep-2026-12-12T22 — done — cursor produced 746 words at artifacts/sweeps/D3-unblock-sweep-2026-12-12T22.md in 237s
+- 2026-12-13T00:19:54Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+- 2026-12-13T00:35:01Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+- 2026-12-13T00:50:09Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+- 2026-12-13T01:05:33Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+- 2026-12-13T01:21:11Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+- 2026-12-13T01:36:37Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+- 2026-12-13T01:51:46Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+- 2026-12-13T02:07:11Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

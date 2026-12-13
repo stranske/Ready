@@ -5837,3 +5837,11 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — claimed by driver (agent cursor)
 ## 2026-12-12T22:21:53Z — D3-unblock-sweep-2026-12-12T22 — done — cursor produced 746 words at artifacts/sweeps/D3-unblock-sweep-2026-12-12T22.md in 237s
+## 2026-12-13T00:19:54Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T00:35:01Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T00:50:09Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T01:05:33Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T01:21:11Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T01:36:37Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T01:51:46Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
+## 2026-12-13T02:07:11Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
