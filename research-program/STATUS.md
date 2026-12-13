@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-13T05:18:13Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-13T05:49:16Z)
 
 Units: 524 — done 510, failed 10, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=shed cursor=warn gemini=ok vibe=shed muse=shed
+Capacity (Orchestrator): codex=ok claude=ok cursor=warn gemini=ok vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Claude conservation: off (weekly window available)
@@ -537,7 +537,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-12T22:14:54Z — D3-unblock-sweep-2026-12-12T22 — claimed by driver (agent cursor)
 - 2026-12-12T22:21:53Z — D3-unblock-sweep-2026-12-12T22 — done — cursor produced 746 words at artifacts/sweeps/D3-unblock-sweep-2026-12-12T22.md in 237s
 - 2026-12-13T00:19:54Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
@@ -549,6 +548,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-13T01:51:46Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
 - 2026-12-13T02:07:11Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T02:09:59+00:00; local work continues
 - 2026-12-13T03:54:09Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
+- 2026-12-13T05:34:13Z — mirror — deferred — Ready#768 exact-head sync review; publication resumes by 2026-12-13T07:23:30+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
