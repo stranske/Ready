@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-14T21:35:59Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-14T21:51:47Z)
 
-Units: 530 — done 513, failed 13, superseded 4
+Units: 531 — claimed 1, done 513, failed 13, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -540,12 +540,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-11T21 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-12T21 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-13T21 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-14T21 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-14T05:39:36Z — mirror — deferred — Ready#769 exact-head sync review; publication resumes by 2026-12-14T07:13:07+00:00; local work continues
-- 2026-12-14T06:41:45Z — unblock — enqueued D3-unblock-sweep-2026-12-14T06
-- 2026-12-14T06:41:47Z — D3-unblock-sweep-2026-12-14T06 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-14T06:41:47Z — D3-unblock-sweep-2026-12-14T06 — claimed by driver (agent cursor)
 - 2026-12-14T06:45:31Z — D3-unblock-sweep-2026-12-14T06 — done — cursor produced 657 words at artifacts/sweeps/D3-unblock-sweep-2026-12-14T06.md in 160s
 - 2026-12-14T14:45:19Z — unblock — enqueued D3-unblock-sweep-2026-12-14T14
@@ -555,6 +553,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-14T15:03:37Z — D3-unblock-sweep-2026-12-14T14 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-14T15:03:37Z — D3-unblock-sweep-2026-12-14T14 — claimed by driver (agent codex)
 - 2026-12-14T15:05:45Z — D3-unblock-sweep-2026-12-14T14 — done — codex produced 502 words at artifacts/sweeps/D3-unblock-sweep-2026-12-14T14.md in 60s
+- 2026-12-14T21:51:45Z — verify — enqueued D4-verify-merged-2026-12-14T21
+- 2026-12-14T21:51:47Z — D4-verify-merged-2026-12-14T21 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-14T21:51:47Z — D4-verify-merged-2026-12-14T21 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
