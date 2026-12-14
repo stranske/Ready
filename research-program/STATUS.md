@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-14T05:08:36Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-14T05:54:41Z)
 
 Units: 528 — done 511, failed 13, superseded 4
 Paused: False   Phase stops: []
@@ -541,8 +541,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-13T22:22:05Z — D4-verify-merged-2026-12-13T21 — claimed by driver (agent codex)
-- 2026-12-13T22:24:36Z — D4-verify-merged-2026-12-13T21 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-13T22:39:43Z — unblock — enqueued D3-unblock-sweep-2026-12-13T22
 - 2026-12-13T22:39:52Z — D3-unblock-sweep-2026-12-13T22 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-13T22:39:52Z — D3-unblock-sweep-2026-12-13T22 — claimed by driver (agent codex)
@@ -553,6 +551,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-13T23:16:16Z — D3-unblock-sweep-2026-12-13T22 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-13T23:16:16Z — D3-unblock-sweep-2026-12-13T22 — claimed by driver (agent codex)
 - 2026-12-13T23:18:06Z — D3-unblock-sweep-2026-12-13T22 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-14T05:24:24Z — mirror — deferred — Ready#769 exact-head sync review; publication resumes by 2026-12-14T07:13:07+00:00; local work continues
+- 2026-12-14T05:39:36Z — mirror — deferred — Ready#769 exact-head sync review; publication resumes by 2026-12-14T07:13:07+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

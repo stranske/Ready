@@ -5881,3 +5881,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-13T23:16:16Z — D3-unblock-sweep-2026-12-13T22 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-13T23:16:16Z — D3-unblock-sweep-2026-12-13T22 — claimed by driver (agent codex)
 ## 2026-12-13T23:18:06Z — D3-unblock-sweep-2026-12-13T22 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+## 2026-12-14T05:24:24Z — mirror — deferred — Ready#769 exact-head sync review; publication resumes by 2026-12-14T07:13:07+00:00; local work continues
+## 2026-12-14T05:39:36Z — mirror — deferred — Ready#769 exact-head sync review; publication resumes by 2026-12-14T07:13:07+00:00; local work continues
