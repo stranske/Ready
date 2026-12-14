@@ -197,3 +197,5 @@
 - Follow-ups filed: 0 (0 unmet criteria; offload workspace rules prohibit GitHub writes).
 - OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-09T02.md
 - Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-09T02.CHECKPOINT.md
+## 2026-12-14 22:30 UTC — D4-verify-merged-2026-12-14T21 — learning-management-system #923
+PARTIAL against #921; exact focused command exits 1 on coverage threshold and named format CI was skipped. Follow-up https://github.com/stranske/learning-management-system/issues/927. Unit-specific checkpoint has resume details.
