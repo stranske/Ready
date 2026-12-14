@@ -102,3 +102,19 @@
 2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | Deliverable-Render | | Deliverable-Render | 1 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 1 | 0/2 |
 
 2026-12-13T22:59:36.970990+00:00 | D3-unblock-sweep-2026-12-13T22 | Manager-Mosaic | | Manager-Mosaic | 0 / 0; see notes | 0 pending / 0 | UNKNOWN (no Gate/CI in latest 5) | 1 | 1/3 |
+2026-12-14T22:50:17.605196+00:00 | D3-unblock-sweep-2026-12-14T22 | Workflows | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:50:18.437908+00:00 | D3-unblock-sweep-2026-12-14T22 | Travel-Plan-Permission | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:50:19.528392+00:00 | D3-unblock-sweep-2026-12-14T22 | Trend_Model_Project | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:50:20.331927+00:00 | D3-unblock-sweep-2026-12-14T22 | Portable-Alpha-Extension-Model | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:50:21.143021+00:00 | D3-unblock-sweep-2026-12-14T22 | Counter_Risk | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:50:21.895297+00:00 | D3-unblock-sweep-2026-12-14T22 | Manager-Database | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:50:22.732770+00:00 | D3-unblock-sweep-2026-12-14T22 | Inv-Man-Intake | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:50:23.562514+00:00 | D3-unblock-sweep-2026-12-14T22 | Pension-Data | read-only evidence collected; see unit checkpoint and report
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Workflows: frozen 0; 2 stalled PR candidates, no edits; Gate unknown; ready 2; priority/open 2/12
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Travel-Plan-Permission: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/4
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Trend_Model_Project: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Portable-Alpha-Extension-Model: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Counter_Risk: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Manager-Database: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Inv-Man-Intake: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
+2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Pension-Data: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
