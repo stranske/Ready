@@ -1,0 +1,476 @@
+{
+  "repo": "Doc-Lineage",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOUOakrc8AAAACzyADSA",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOUOakrc8AAAACzyAELw",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 19,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-14T06:15:53Z",
+      "url": "https://github.com/stranske/Doc-Lineage/issues/19"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOUOakrc8AAAACz0b_nw",
+          "name": "agents:auto-pilot-pause",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 1,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2026-12-15T05:34:00Z",
+      "url": "https://github.com/stranske/Doc-Lineage/issues/1"
+    }
+  ],
+  "prs": [
+    {
+      "body": "This PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| [actions/setup-node](https://redirect.github.com/actions/setup-node) ([changelog](https://redirect.github.com/actions/setup-node/compare/820762786026740c76f36085b0efc47a31fe5020..8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)) | action | digest | `8207627` \u2192 `8fccf15` |\n| [python](https://redirect.github.com/actions/python-versions) | uses-with | minor | `3.13` \u2192 `3.14` |\n\n---\n\n### Release Notes\n\n<details>\n<summary>actions/python-versions (python)</summary>\n\n### [`v3.14.11`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.11-48195171397): 3.14.11\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.10-40336797752...3.14.11-48195171397)\n\nPython 3.14.11\n\n### [`v3.14.10`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.10-40336797752): 3.14.10\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.9-39619022138...3.14.10-40336797752)\n\nPython 3.14.10\n\n### [`v3.14.9`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.9-39619022138): 3.14.9\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.8-36806082737...3.14.9-39619022138)\n\nPython 3.14.9\n\n### [`v3.14.8`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.8-36806082737): 3.14.8\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.7-31064857500...3.14.8-36806082737)\n\nPython 3.14.8\n\n### [`v3.14.7`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.7-31064857500): 3.14.7\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.6-27283001424...3.14.7-31064857500)\n\nPython 3.14.7\n\n### [`v3.14.6`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.6-27283001424): 3.14.6\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.5-25647354415...3.14.6-27283001424)\n\nPython 3.14.6\n\n### [`v3.14.5`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.5-25647354415): 3.14.5\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.4-25113653268...3.14.5-25647354415)\n\nPython 3.14.5\n\n### [`v3.14.4`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.4-25113653268): 3.14.4\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.3-21673711214...3.14.4-25113653268)\n\nPython 3.14.4\n\n### [`v3.14.3`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.3-21673711214): 3.14.3\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.2-20014991423...3.14.3-21673711214)\n\nPython 3.14.3\n\n### [`v3.14.2`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.2-20014991423): 3.14.2\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.1-19879739908...3.14.2-20014991423)\n\nPython 3.14.2\n\n### [`v3.14.1`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.1-19879739908): 3.14.1\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.14.0-18313368925...3.14.1-19879739908)\n\nPython 3.14.1\n\n### [`v3.14.0`](https://redirect.github.com/actions/python-versions/releases/tag/3.14.0-18313368925): 3.14.0\n\n[Compare Source](https://redirect.github.com/actions/python-versions/compare/3.13.18-40336726450...3.14.0-18313368925)\n\nPython 3.14.0\n\n</details>\n\n---\n\n### Configuration\n\n\ud83d\udcc5 **Schedule**: (in timezone America/Chicago)\n\n- Branch creation\n  - \"on monday\"\n- Automerge\n  - At any time (no schedule defined)\n\n\ud83d\udea6 **Automerge**: Enabled.\n\n\u267b **Rebasing**: Whenever PR is behind base branch, or you tick the rebase/retry checkbox.\n\n\ud83d\udc7b **Immortal**: This PR will be recreated if closed unmerged. Get [config help](https://redirect.github.com/renovatebot/renovate/discussions) if that's undesired.\n\n---\n\n - [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check this box\n\n---\n\nThis PR was generated by [Mend Renovate](https://mend.io/renovate/). View the [repository job log](https://developer.mend.io/github/stranske/Doc-Lineage).\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NS4zNS4wIiwibGFiZWxzIjpbImRlcGVuZGVuY2llcyJdLCJ0YXJnZXRCcmFuY2giOiJtYWluIiwidXBkYXRlZEluVmVyIjoiNDUuMzUuMCJ9-->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOUOakrc8AAAACzyAEMg",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 261,
+      "title": "chore(deps): update github-actions",
+      "updatedAt": "2026-12-15T05:33:56Z",
+      "url": "https://github.com/stranske/Doc-Lineage/pull/261"
+    },
+    {
+      "body": "This PR contains the following updates:\n\n| Update | Change |\n|---|---|\n| lockFileMaintenance | All locks refreshed |\n\n\ud83d\udd27 This Pull Request updates lock files to use the latest dependency versions.\n\n---\n\n### Configuration\n\n\ud83d\udcc5 **Schedule**: (in timezone America/Chicago)\n\n- Branch creation\n  - \"on monday\"\n- Automerge\n  - At any time (no schedule defined)\n\n\ud83d\udea6 **Automerge**: Disabled by config. Please merge this manually once you are satisfied.\n\n\u267b **Rebasing**: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n\n\ud83d\udc7b **Immortal**: This PR will be recreated if closed unmerged. Get [config help](https://redirect.github.com/renovatebot/renovate/discussions) if that's undesired.\n\n---\n\n - [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check this box\n\n---\n\nThis PR was generated by [Mend Renovate](https://mend.io/renovate/). View the [repository job log](https://developer.mend.io/github/stranske/Doc-Lineage).\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NS4xMi4wIiwidXBkYXRlZEluVmVyIjoiNDUuMTIuMCIsInRhcmdldEJyYW5jaCI6Im1haW4iLCJsYWJlbHMiOlsiZGVwZW5kZW5jaWVzIl19-->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOUOakrc8AAAACzyAEMg",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 239,
+      "title": "chore(deps): refresh pip-compile outputs",
+      "updatedAt": "2026-12-10T08:49:19Z",
+      "url": "https://github.com/stranske/Doc-Lineage/pull/239"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T07:15:37Z",
+      "databaseId": 49486375369,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49486375369"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:59:00Z",
+      "databaseId": 49483882416,
+      "name": "Maint Coverage Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49483882416"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:42:28Z",
+      "databaseId": 49481525103,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49481525103"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:23:35Z",
+      "databaseId": 49478850320,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49478850320"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:34:03Z",
+      "databaseId": 49472021938,
+      "name": "Agents Issue Format Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49472021938"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:34:03Z",
+      "databaseId": 49472021843,
+      "name": "Auto-Label Issues",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49472021843"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:31:18Z",
+      "databaseId": 49471653453,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49471653453"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:14:55Z",
+      "databaseId": 49469440017,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49469440017"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:33:07Z",
+      "databaseId": 49463936269,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49463936269"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:15:48Z",
+      "databaseId": 49461623601,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49461623601"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:33:28Z",
+      "databaseId": 49455944331,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49455944331"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:16:35Z",
+      "databaseId": 49453659578,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49453659578"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T02:33:45Z",
+      "databaseId": 49447771464,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49447771464"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T02:19:00Z",
+      "databaseId": 49445704166,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49445704166"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T01:30:01Z",
+      "databaseId": 49438744269,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49438744269"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T01:17:00Z",
+      "databaseId": 49436827036,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49436827036"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T00:49:36Z",
+      "databaseId": 49432654015,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49432654015"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T00:34:26Z",
+      "databaseId": 49430290909,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49430290909"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T23:27:39Z",
+      "databaseId": 49419536685,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49419536685"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T23:11:37Z",
+      "databaseId": 49416751649,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49416751649"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-14T22:35:56Z",
+      "databaseId": 49410354862,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410354862"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:35:06Z",
+      "databaseId": 49410197827,
+      "name": "Autofix",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410197827"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:35:06Z",
+      "databaseId": 49410196571,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410196571"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:35:06Z",
+      "databaseId": 49410197361,
+      "name": "keepalive-gate/v1 run=49409888352 attempt=1 pr=261",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410197361"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:35:06Z",
+      "databaseId": 49410197445,
+      "name": "Agents PR Event Hub",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410197445"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:35:01Z",
+      "databaseId": 49410178877,
+      "name": "Agents PR Event Hub",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410178877"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-14T22:34:44Z",
+      "databaseId": 49410123360,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410123360"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:34:25Z",
+      "databaseId": 49410065850,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410065850"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-14T22:34:18Z",
+      "databaseId": 49410041450,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410041450"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:34:16Z",
+      "databaseId": 49410034173,
+      "name": "Agents PR Event Hub",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410034173"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:34:05Z",
+      "databaseId": 49410001727,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49410001727"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:34:03Z",
+      "databaseId": 49409994181,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409994181"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:33:58Z",
+      "databaseId": 49409978439,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409978439"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:33:52Z",
+      "databaseId": 49409957269,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409957269"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:33:40Z",
+      "databaseId": 49409922013,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409922013"
+    },
+    {
+      "conclusion": "cancelled",
+      "createdAt": "2026-12-14T22:33:36Z",
+      "databaseId": 49409909539,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409909539"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:33:32Z",
+      "databaseId": 49409897122,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409897122"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:33:32Z",
+      "databaseId": 49409897356,
+      "name": "Agents Issue Format Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409897356"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:33:32Z",
+      "databaseId": 49409897390,
+      "name": "Auto-Label Issues",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409897390"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:33:31Z",
+      "databaseId": 49409895462,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49409895462"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:28:25Z",
+      "databaseId": 49408935738,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49408935738"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T22:12:07Z",
+      "databaseId": 49405814270,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49405814270"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T21:27:16Z",
+      "databaseId": 49397037283,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49397037283"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T21:12:09Z",
+      "databaseId": 49393966523,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49393966523"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T20:27:56Z",
+      "databaseId": 49385081377,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49385081377"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T20:12:46Z",
+      "databaseId": 49381976600,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49381976600"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T19:26:06Z",
+      "databaseId": 49372478191,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49372478191"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T19:10:36Z",
+      "databaseId": 49369258152,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49369258152"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T18:32:23Z",
+      "databaseId": 49361403346,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49361403346"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-14T18:21:43Z",
+      "databaseId": 49359208642,
+      "name": "Agents PR Event Hub",
+      "status": "completed",
+      "url": "https://github.com/stranske/Doc-Lineage/actions/runs/49359208642"
+    }
+  ],
+  "details": {}
+}

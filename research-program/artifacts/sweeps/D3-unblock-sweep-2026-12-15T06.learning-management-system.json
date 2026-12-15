@@ -1,0 +1,510 @@
+{
+  "repo": "learning-management-system",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOSm8tI88AAAACklI0nw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOSm8tI88AAAACndHQDQ",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 927,
+      "title": "Follow-up #921: make named focused test and format CI gate pass",
+      "updatedAt": "2026-12-14T22:32:08Z",
+      "url": "https://github.com/stranske/learning-management-system/issues/927"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOSm8tI88AAAACrduDtQ",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 334,
+      "title": "LangSmith fleet coverage \u2014 agent-automation",
+      "updatedAt": "2026-08-19T03:33:53Z",
+      "url": "https://github.com/stranske/learning-management-system/issues/334"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOSm8tI88AAAACrduDtQ",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 292,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2026-12-15T03:47:52Z",
+      "url": "https://github.com/stranske/learning-management-system/issues/292"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOSm8tI88AAAACrduDtQ",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 41,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-14T06:18:38Z",
+      "url": "https://github.com/stranske/learning-management-system/issues/41"
+    }
+  ],
+  "prs": [
+    {
+      "body": "This PR contains the following updates:\n\n| Package | Change | [Age](https://docs.renovatebot.com/merge-confidence/) | [Confidence](https://docs.renovatebot.com/merge-confidence/) |\n|---|---|---|---|\n| [fastapi](https://redirect.github.com/fastapi/fastapi) ([changelog](https://fastapi.tiangolo.com/release-notes/)) | `>=0.165,<0.166` \u2192 `>=0.168,<0.169` | ![age](https://developer.mend.io/api/mc/badges/age/pypi/fastapi/0.168.0?slim=true) | ![confidence](https://developer.mend.io/api/mc/badges/confidence/pypi/fastapi/0.165.1/0.168.0?slim=true) |\n\n---\n\n### Release Notes\n\n<details>\n<summary>fastapi/fastapi (fastapi)</summary>\n\n### [`v0.168.0`](https://redirect.github.com/fastapi/fastapi/releases/tag/0.168.0)\n\n[Compare Source](https://redirect.github.com/fastapi/fastapi/compare/0.167.0...0.168.0)\n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n##### Features\n\n- \u2728 Support `@contextmanager` and `@asynccontextmanager` dependencies. PR [#&#8203;16904](https://redirect.github.com/fastapi/fastapi/pull/16904) by [@&#8203;tiangolo](https://redirect.github.com/tiangolo).\n\n### [`v0.167.0`](https://redirect.github.com/fastapi/fastapi/releases/tag/0.167.0)\n\n[Compare Source](https://redirect.github.com/fastapi/fastapi/compare/0.166.0...0.167.0)\n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n##### Features\n\n- \u2728 Support `Annotated` dependencies in `dependencies=` lists. PR [#&#8203;16900](https://redirect.github.com/fastapi/fastapi/pull/16900) by [@&#8203;tiangolo](https://redirect.github.com/tiangolo).\n\n##### Docs\n\n- \ud83d\udcdd Show how to share an HTTP client with lifespan dependencies. PR [#&#8203;16894](https://redirect.github.com/fastapi/fastapi/pull/16894) by [@&#8203;tiangolo](https://redirect.github.com/tiangolo).\n\n### [`v0.166.0`](https://redirect.github.com/fastapi/fastapi/releases/tag/0.166.0)\n\n[Compare Source](https://redirect.github.com/fastapi/fastapi/compare/0.165.2...0.166.0)\n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n##### Features\n\n- \u2728 Add lifespan dependencies. PR [#&#8203;16891](https://redirect.github.com/fastapi/fastapi/pull/16891) by [@&#8203;tiangolo](https://redirect.github.com/tiangolo).\n\n### [`v0.165.2`](https://redirect.github.com/fastapi/fastapi/releases/tag/0.165.2)\n\n[Compare Source](https://redirect.github.com/fastapi/fastapi/compare/0.165.1...0.165.2)\n\n> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).\n\n##### Fixes\n\n- \ud83d\udc1b Fix OpenTelemetry 1.46 logging compatibility. PR [#&#8203;16881](https://redirect.github.com/fastapi/fastapi/pull/16881) by [@&#8203;tiangolo](https://redirect.github.com/tiangolo).\n\n##### Docs\n\n- \ud83d\udcdd Document CSRF risks when using Pydantic's `Json` type. PR [#&#8203;16866](https://redirect.github.com/fastapi/fastapi/pull/16866) by [@&#8203;tiangolo](https://redirect.github.com/tiangolo).\n\n##### Internal\n\n- \ud83d\udd27 Publish coverage reports with Artifact Viewer. PR [#&#8203;16880](https://redirect.github.com/fastapi/fastapi/pull/16880) by [@&#8203;tiangolo](https://redirect.github.com/tiangolo).\n\n</details>\n\n---\n\n### Configuration\n\n\ud83d\udcc5 **Schedule**: (in timezone America/Chicago)\n\n- Branch creation\n  - \"on monday\"\n- Automerge\n  - At any time (no schedule defined)\n\n\ud83d\udea6 **Automerge**: Enabled.\n\n\u267b **Rebasing**: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n\n\ud83d\udd15 **Ignore**: Close this PR and you won't be reminded about these updates again.\n\n---\n\n - [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check this box\n\n---\n\nThis PR was generated by [Mend Renovate](https://mend.io/renovate/). View the [repository job log](https://developer.mend.io/github/stranske/learning-management-system).\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NS4zNS4wIiwibGFiZWxzIjpbImRlcGVuZGVuY2llcyJdLCJ0YXJnZXRCcmFuY2giOiJtYWluIiwidXBkYXRlZEluVmVyIjoiNDUuMzUuMCJ9-->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOSm8tI88AAAACkuR4ZA",
+          "name": "autofix:escalated",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOSm8tI88AAAACndHQDQ",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 926,
+      "title": "fix(deps): update dependency fastapi to >=0.168,<0.169",
+      "updatedAt": "2026-12-15T03:54:49Z",
+      "url": "https://github.com/stranske/learning-management-system/pull/926"
+    },
+    {
+      "body": "This PR contains the following updates:\n\n| Update | Change |\n|---|---|\n| lockFileMaintenance | All locks refreshed |\n\n\ud83d\udd27 This Pull Request updates lock files to use the latest dependency versions.\n\n---\n\n### Configuration\n\n\ud83d\udcc5 **Schedule**: (in timezone America/Chicago)\n\n- Branch creation\n  - \"on monday\"\n- Automerge\n  - At any time (no schedule defined)\n\n\ud83d\udea6 **Automerge**: Disabled by config. Please merge this manually once you are satisfied.\n\n\u267b **Rebasing**: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n\n\ud83d\udc7b **Immortal**: This PR will be recreated if closed unmerged. Get [config help](https://redirect.github.com/renovatebot/renovate/discussions) if that's undesired.\n\n---\n\n - [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check this box\n\n---\n\nThis PR was generated by [Mend Renovate](https://mend.io/renovate/). View the [repository job log](https://developer.mend.io/github/stranske/learning-management-system).\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NS4xMi4wIiwidXBkYXRlZEluVmVyIjoiNDUuMTIuMCIsInRhcmdldEJyYW5jaCI6Im1haW4iLCJsYWJlbHMiOlsiZGVwZW5kZW5jaWVzIl19-->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOSm8tI88AAAACndHQDQ",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 901,
+      "title": "chore(deps): refresh pip-compile outputs",
+      "updatedAt": "2026-12-10T17:52:08Z",
+      "url": "https://github.com/stranske/learning-management-system/pull/901"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T07:09:20Z",
+      "databaseId": 49485438061,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49485438061"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:58:47Z",
+      "databaseId": 49483851769,
+      "name": "Maint Coverage Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49483851769"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:42:49Z",
+      "databaseId": 49481572486,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49481572486"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:38:51Z",
+      "databaseId": 49481016884,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49481016884"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:13:30Z",
+      "databaseId": 49477429336,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49477429336"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:31:44Z",
+      "databaseId": 49471711109,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49471711109"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:27:51Z",
+      "databaseId": 49471181797,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49471181797"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:08:28Z",
+      "databaseId": 49468563993,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49468563993"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:33:07Z",
+      "databaseId": 49463934521,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49463934521"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:28:29Z",
+      "databaseId": 49463306818,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49463306818"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:08:51Z",
+      "databaseId": 49460676051,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49460676051"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T03:54:54Z",
+      "databaseId": 49458804430,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458804430"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:54:48Z",
+      "databaseId": 49458791755,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458791755"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T03:54:45Z",
+      "databaseId": 49458785699,
+      "name": "Health 45 Agents Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458785699"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:54:15Z",
+      "databaseId": 49458718050,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458718050"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:54:15Z",
+      "databaseId": 49458718399,
+      "name": "Autofix",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458718399"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:54:15Z",
+      "databaseId": 49458718477,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458718477"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:54:15Z",
+      "databaseId": 49458718532,
+      "name": "keepalive-gate/v1 run=49457865376 attempt=1 pr=926",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458718532"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:54:15Z",
+      "databaseId": 49458718504,
+      "name": "Agents PR Event Hub",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458718504"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:54:11Z",
+      "databaseId": 49458707279,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458707279"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:53:52Z",
+      "databaseId": 49458665659,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458665659"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:49:00Z",
+      "databaseId": 49458017550,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458017550"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T03:48:57Z",
+      "databaseId": 49458012062,
+      "name": "Health 45 Agents Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49458012062"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:43Z",
+      "databaseId": 49457981256,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457981256"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:32Z",
+      "databaseId": 49457958880,
+      "name": "Health 45 Agents Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457958880"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:25Z",
+      "databaseId": 49457943052,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457943052"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:19Z",
+      "databaseId": 49457929552,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457929552"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:11Z",
+      "databaseId": 49457913099,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457913099"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:10Z",
+      "databaseId": 49457909886,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457909886"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:05Z",
+      "databaseId": 49457898916,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457898916"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:48:00Z",
+      "databaseId": 49457889117,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457889117"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T03:47:58Z",
+      "databaseId": 49457884457,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457884457"
+    },
+    {
+      "conclusion": "cancelled",
+      "createdAt": "2026-12-15T03:47:56Z",
+      "databaseId": 49457879624,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457879624"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:47:56Z",
+      "databaseId": 49457878767,
+      "name": "Health 45 Agents Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457878767"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:47:55Z",
+      "databaseId": 49457876993,
+      "name": "Auto-Label Issues",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457876993"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:47:55Z",
+      "databaseId": 49457876911,
+      "name": "Agents Issue Format Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457876911"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:47:53Z",
+      "databaseId": 49457872791,
+      "name": "Agents PR Event Hub",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457872791"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:47:51Z",
+      "databaseId": 49457868886,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49457868886"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:33:35Z",
+      "databaseId": 49455960568,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49455960568"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:29:57Z",
+      "databaseId": 49455450517,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49455450517"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T03:09:41Z",
+      "databaseId": 49452725863,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49452725863"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T02:34:13Z",
+      "databaseId": 49447838452,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49447838452"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T02:31:42Z",
+      "databaseId": 49447481483,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49447481483"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T02:10:30Z",
+      "databaseId": 49444515709,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49444515709"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T01:30:02Z",
+      "databaseId": 49438748800,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49438748800"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T01:28:18Z",
+      "databaseId": 49438504171,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49438504171"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T01:11:41Z",
+      "databaseId": 49436027834,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49436027834"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T00:49:41Z",
+      "databaseId": 49432666677,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49432666677"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T00:47:48Z",
+      "databaseId": 49432368550,
+      "name": "PR 46 Dependency Repair Contract",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49432368550"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T00:20:12Z",
+      "databaseId": 49428086430,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/learning-management-system/actions/runs/49428086430"
+    }
+  ],
+  "details": {}
+}

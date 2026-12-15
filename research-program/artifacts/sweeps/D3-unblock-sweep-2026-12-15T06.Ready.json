@@ -1,0 +1,463 @@
+{
+  "repo": "Ready",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIC88AAAACZuwwSw",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIC88AAAACZuwwYA",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIC88AAAAC1gTGLQ",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 752,
+      "title": "pre-existing: `Python CI / python 3.13` on sync PR stranske/Ready#746 (The unchanged CI fixture expects Python 3.14 while the workflow pins it to 3.15;)",
+      "updatedAt": "2026-12-09T09:19:56Z",
+      "url": "https://github.com/stranske/Ready/issues/752"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIC88AAAACrdvDlg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 320,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2026-12-15T04:21:14Z",
+      "url": "https://github.com/stranske/Ready/issues/320"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIC88AAAACrdvDlg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 167,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-14T06:20:58Z",
+      "url": "https://github.com/stranske/Ready/issues/167"
+    }
+  ],
+  "prs": [],
+  "runs": [
+    {
+      "conclusion": "",
+      "createdAt": "2026-12-15T07:22:22Z",
+      "databaseId": 49487379367,
+      "name": "Publication guard",
+      "status": "in_progress",
+      "url": "https://github.com/stranske/Ready/actions/runs/49487379367"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T07:22:22Z",
+      "databaseId": 49487379309,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49487379309"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T07:22:22Z",
+      "databaseId": 49487379773,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49487379773"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T07:06:00Z",
+      "databaseId": 49484949313,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49484949313"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T07:05:59Z",
+      "databaseId": 49484948641,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49484948641"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T07:05:59Z",
+      "databaseId": 49484948699,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49484948699"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T07:05:06Z",
+      "databaseId": 49484804669,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49484804669"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:58:39Z",
+      "databaseId": 49483834171,
+      "name": "Maint Coverage Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49483834171"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:48:23Z",
+      "databaseId": 49482364524,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49482364524"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:48:23Z",
+      "databaseId": 49482364588,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49482364588"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T06:48:23Z",
+      "databaseId": 49482364893,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49482364893"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:42:00Z",
+      "databaseId": 49481454431,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49481454431"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T06:32:16Z",
+      "databaseId": 49480089596,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49480089596"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:32:15Z",
+      "databaseId": 49480089226,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49480089226"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:32:15Z",
+      "databaseId": 49480089201,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49480089201"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:14:01Z",
+      "databaseId": 49477500315,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49477500315"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T06:14:01Z",
+      "databaseId": 49477500935,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49477500935"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:14:01Z",
+      "databaseId": 49477500264,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49477500264"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:05:41Z",
+      "databaseId": 49476327949,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49476327949"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T05:58:03Z",
+      "databaseId": 49475268790,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49475268790"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:58:02Z",
+      "databaseId": 49475268240,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49475268240"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:58:02Z",
+      "databaseId": 49475268405,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49475268405"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T05:41:09Z",
+      "databaseId": 49472971297,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49472971297"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:41:08Z",
+      "databaseId": 49472971007,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49472971007"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:41:08Z",
+      "databaseId": 49472971035,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49472971035"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:31:06Z",
+      "databaseId": 49471626040,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49471626040"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:24:38Z",
+      "databaseId": 49470755019,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49470755019"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T05:24:38Z",
+      "databaseId": 49470755376,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49470755376"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:24:38Z",
+      "databaseId": 49470754977,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49470754977"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T05:08:25Z",
+      "databaseId": 49468556948,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49468556948"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:08:25Z",
+      "databaseId": 49468556400,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49468556400"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:08:25Z",
+      "databaseId": 49468556236,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49468556236"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:03:45Z",
+      "databaseId": 49467934678,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49467934678"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:52:01Z",
+      "databaseId": 49466400601,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49466400601"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T04:52:01Z",
+      "databaseId": 49466401004,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49466401004"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:52:01Z",
+      "databaseId": 49466400533,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49466400533"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:36:21Z",
+      "databaseId": 49464363689,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49464363689"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:36:21Z",
+      "databaseId": 49464363667,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49464363667"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T04:36:21Z",
+      "databaseId": 49464364242,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49464364242"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:32:18Z",
+      "databaseId": 49463828535,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49463828535"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:21:18Z",
+      "databaseId": 49462363369,
+      "name": "Auto-Label Issues",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49462363369"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:21:18Z",
+      "databaseId": 49462363334,
+      "name": "Agents Issue Format Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49462363334"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:19:07Z",
+      "databaseId": 49462068667,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49462068667"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T04:19:07Z",
+      "databaseId": 49462068976,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49462068976"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:19:06Z",
+      "databaseId": 49462068489,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49462068489"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T04:15:00Z",
+      "databaseId": 49461508056,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49461508056"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T04:14:46Z",
+      "databaseId": 49461477958,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49461477958"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:14:35Z",
+      "databaseId": 49461452719,
+      "name": "Interop self-check",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49461452719"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2026-12-15T04:14:35Z",
+      "databaseId": 49461452940,
+      "name": "Cross-Repo Smoke",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49461452940"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T04:14:35Z",
+      "databaseId": 49461452765,
+      "name": "Publication guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Ready/actions/runs/49461452765"
+    }
+  ],
+  "details": {}
+}
