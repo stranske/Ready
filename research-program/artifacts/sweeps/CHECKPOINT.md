@@ -118,3 +118,19 @@
 2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Manager-Database: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
 2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Inv-Man-Intake: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
 2026-12-14T22:51:06.760203+00:00 | D3-unblock-sweep-2026-12-14T22 | Pension-Data: frozen 0; stalled PR 0; Gate unknown; ready 0; priority/open 0/2
+
+- D3-unblock-sweep-2026-12-15T23: Workflows read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+- D3-unblock-sweep-2026-12-15T23: Travel-Plan-Permission read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+- D3-unblock-sweep-2026-12-15T23: Trend_Model_Project read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+- D3-unblock-sweep-2026-12-15T23: Portable-Alpha-Extension-Model read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+- D3-unblock-sweep-2026-12-15T23: Counter_Risk read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+- D3-unblock-sweep-2026-12-15T23: Manager-Database read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+- D3-unblock-sweep-2026-12-15T23: Inv-Man-Intake read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+- D3-unblock-sweep-2026-12-15T23: Pension-Data read pass; details in D3-unblock-sweep-2026-12-15T23.md.
