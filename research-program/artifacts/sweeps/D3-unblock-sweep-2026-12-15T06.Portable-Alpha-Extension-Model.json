@@ -1,0 +1,128 @@
+{
+  "repo": "Portable-Alpha-Extension-Model",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACrdsv3g",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1958,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2026-12-15T04:39:00Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/1958"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACrdsv3g",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1707,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-14T06:14:32Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/1707"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2584 -->\n\n### Source Issue #2584: Verify the exact provider-generated Config Chat edit in the opt-in smoke\n\nBase: main\nHead: cursor/issue-2584\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2584\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe optional LLM smoke suite covers Explain and Compare. An accepted empty response or a Wizard heuristic can satisfy a weak Config Chat check without proving a provider made the edit.\n\n#### Tasks\n- [x] Reuse the smoke suite's effective provider configuration in `tests/test_llm_live_smoke.py`.\n- [x] Exercise the production callable without the Wizard heuristic wrapper in `pa_core/llm/config_patch_chain.py`.\n- [x] Assert the exact normalized patch for a requested simulation-count change in `tests/test_llm_live_smoke.py`.\n- [x] Add offline controls for empty and incorrect edits in `tests/test_llm_config_patch_chain.py`.\n- [x] Add the focused `test_weekly_review_verify_the_exact_provider_generated_config_chat_edit_in_the_opt_in_smoke` regression in `tests/test_llm_live_smoke.py`.\n\n#### Acceptance criteria\n- [x] The default test selection makes zero hosted provider calls.\n- [x] Empty replies, incorrect edits, or fallback output fail the provider-edit assertion.\n- [x] An opted-in run with supported credentials passes only when the provider produces the exact requested edit.\n- [x] The focused regression named in Tasks demonstrates these results under `python -m pytest tests/test_llm_live_smoke.py -k test_weekly_review_verify_the_exact_provider_generated_config_chat_edit_in_the_opt_in_smoke`. The targeted check should finish in under two minutes.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\nThe optional LLM smoke suite covers Explain and Compare. An accepted empty response or a Wizard heuristic can satisfy a weak Config Chat check without proving a provider made the edit.\n\n## Scope\n\nAfter the user-turn fix and effective provider-option fixture are available, exercise a synthetic Wizard edit through the configured provider callable and production patch parser.\n\n## Non-Goals\n\nProvider calls remain opt-in and use synthetic fixture content.\n\n## Tasks\n\n- [ ] Reuse the smoke suite's effective provider configuration in `tests/test_llm_live_smoke.py`.\n- [ ] Exercise the production callable without the Wizard heuristic wrapper in `pa_core/llm/config_patch_chain.py`.\n- [ ] Assert the exact normalized patch for a requested simulation-count change in `tests/test_llm_live_smoke.py`.\n- [ ] Add offline controls for empty and incorrect edits in `tests/test_llm_config_patch_chain.py`.\n- [ ] Add the focused `test_weekly_review_verify_the_exact_provider_generated_config_chat_edit_in_the_opt_in_smoke` regression in `tests/test_llm_live_smoke.py`.\n\n## Acceptance Criteria\n\n- [ ] The default test selection makes zero hosted provider calls.\n- [ ] Empty replies, incorrect edits, or fallback output fail the provider-edit assertion.\n- [ ] An opted-in run with supported credentials passes only when the provider produces the exact requested edit.\n- [ ] The focused regression named in Tasks demonstrates these results under `python -m pytest tests/test_llm_live_smoke.py -k test_weekly_review_verify_the_exact_provider_generated_config_chat_edit_in_the_opt_in_smoke`. The targeted check should finish in under two minutes.\n\n## Implementation Notes\n\nReviewed on December 12, 2026 at `56227c1645fc`. [`docs/llm_features.md:105-136`](https://github.com/stranske/Portable-Alpha-Extension-Model/blob/56227c1645fc253e2a361cc1211e57344efac942/docs/llm_features.md), [`dashboard/pages/3_Scenario_Wizard.py:301-335,337-431`](https://github.com/stranske/Portable-Alpha-Extension-Model/blob/56227c1645fc253e2a361cc1211e57344efac942/dashboard/pages/3_Scenario_Wizard.py), [`pa_core/llm/config_patch_chain.py:65-78,106-148,218-251`](https://github.com/stranske/Portable-Alpha-Extension-Model/blob/56227c1645fc253e2a361cc1211e57344efac942/pa_core/llm/config_patch_chain.py), [`pa_core/llm/config_patch.py:203-233`](https://github.com/stranske/Portable-Alpha-Extension-Model/blob/56227c1645fc253e2a361cc1211e57344efac942/pa_core/llm/config_patch.py), [`pyproject.toml:78-80`](https://github.com/stranske/Portable-Alpha-Extension-Model/blob/56227c1645fc253e2a361cc1211e57344efac942/pyproject.toml)\n\n<!-- repo-review-item: stranske/Portable-Alpha-Extension-Model#d7806a0f5100 -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Cursor.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2584 -->\n> **Source:** Issue #2584\n\nCloses #2584\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACvmrWEw",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        }
+      ],
+      "number": 2592,
+      "title": "Cursor bootstrap for #2584",
+      "updatedAt": "2026-12-15T06:44:39Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2592"
+    },
+    {
+      "body": "**Closer note (2026-12-14, cont.):** Renovate rebased to ad61141 (conflict cleared; langchain 1.6.0 / langchain-core 1.9.4 / langsmith 0.16.12 from #2594 kept). `verify:full` label created+applied and Gate dispatched (run 49402446660), but Python CI was **skipped**: Workflows path-classifier@40e80e5 (same on main) sets `is-docs-only=true` under force-full, and pr-00-gate skips python-ci when docs-only. Python CI cannot run on this PR until that is fixed in stranske/Workflows.\n\nThis PR contains the following updates:\n\n| Update | Change |\n|---|---|\n| lockFileMaintenance | All locks refreshed |\n\n\ud83d\udd27 This Pull Request updates lock files to use the latest dependency versions.\n\n---\n\n### Configuration\n\n\ud83d\udcc5 **Schedule**: (in timezone America/Chicago)\n\n- Branch creation\n  - \"on monday\"\n- Automerge\n  - At any time (no schedule defined)\n\n\ud83d\udea6 **Automerge**: Disabled by config. Please merge this manually once you are satisfied.\n\n\u267b **Rebasing**: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n\n\ud83d\udc7b **Immortal**: This PR will be recreated if closed unmerged. Get [config help](https://redirect.github.com/renovatebot/renovate/discussions) if that's undesired.\n\n---\n\n - [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check this box\n\n---\n\nThis PR was generated by [Mend Renovate](https://mend.io/renovate/). View the [repository job log](https://developer.mend.io/github/stranske/Portable-Alpha-Extension-Model).\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NS4yMC4xIiwibGFiZWxzIjpbImRlcGVuZGVuY2llcyJdLCJ0YXJnZXRCcmFuY2giOiJtYWluIiwidXBkYXRlZEluVmVyIjoiNDUuMzUuMCJ9-->\n\n\n\n\n---\n\n**Closer update (lock fidelity + contract trade-off):** Ran `uv lock --check` \u2192 exit 0 (`Resolved 251 packages`). Ran the named `uv pip compile ... --universal --output-file=requirements.check` \u2192 exit 1 in this sandbox: local Python 3.12.2 does not satisfy `Python>=3.13` required by `app-baseline-kit==0.2.0`, so no `requirements.check` was produced and the `diff` could not run (exit 2). This is an environment limit, not a lock mismatch; CI on Python 3.14 remains the lock-fidelity proof. Contract trade-off stands: contract checks every PR commit, so head `917dcab2` (human gate fix) fails `dependency-repair-contract` while Gate Python CI passes; bot-only head `ad61141` passed contract but skipped Python CI. Both cannot pass on this branch. Human choice needed: land the gate fix on `main` first and rebase, or approve a separate non-Renovate PR. No pins were edited.\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACndHQBw",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAADI2HfLw",
+          "name": "verify:full",
+          "description": "Force Gate to run full Python CI on this PR",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 2577,
+      "title": "chore(deps): refresh pip-compile outputs",
+      "updatedAt": "2026-12-15T00:40:24Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2577"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:43:54Z",
+      "databaseId": 49481727086,
+      "name": "keepalive-dispatch/v2 ordinary pr=2592",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/49481727086"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:43:53Z",
+      "databaseId": 49481723032,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/49481723032"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:43:43Z",
+      "databaseId": 49481700317,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/49481700317"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:09:04Z",
+      "databaseId": 49476801060,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/49476801060"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:32:48Z",
+      "databaseId": 49471852613,
+      "name": "keepalive-dispatch/v2 ordinary pr=2592",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/49471852613"
+    }
+  ],
+  "details": {}
+}

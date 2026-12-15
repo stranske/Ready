@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-15T06:47:15Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-15T07:05:14Z)
 
 Units: 533 — claimed 1, done 513, failed 15, superseded 4
 Paused: False   Phase stops: []
@@ -546,9 +546,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-14T22:47:25Z — D3-unblock-sweep-2026-12-14T22 — route — router picked codex from ['codex', 'cursor']
-- 2026-12-14T22:47:25Z — D3-unblock-sweep-2026-12-14T22 — claimed by driver (agent codex)
-- 2026-12-14T22:51:22Z — D3-unblock-sweep-2026-12-14T22 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-14T23:06:30Z — D3-unblock-sweep-2026-12-14T22 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-14T23:06:30Z — D3-unblock-sweep-2026-12-14T22 — claimed by driver (agent codex)
 - 2026-12-14T23:07:36Z — D3-unblock-sweep-2026-12-14T22 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -558,6 +555,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-15T06:47:15Z — unblock — enqueued D3-unblock-sweep-2026-12-15T06
 - 2026-12-15T06:47:15Z — D3-unblock-sweep-2026-12-15T06 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-15T06:47:15Z — D3-unblock-sweep-2026-12-15T06 — claimed by driver (agent codex)
+- 2026-12-15T06:50:05Z — D3-unblock-sweep-2026-12-15T06 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-15T07:05:14Z — D3-unblock-sweep-2026-12-15T06 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-15T07:05:14Z — D3-unblock-sweep-2026-12-15T06 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

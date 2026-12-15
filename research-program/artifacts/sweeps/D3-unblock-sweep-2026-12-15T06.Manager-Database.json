@@ -1,0 +1,138 @@
+{
+  "repo": "Manager-Database",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACxDIKDg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1164,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2026-12-15T05:14:07Z",
+      "url": "https://github.com/stranske/Manager-Database/issues/1164"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACxDIKDg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 927,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-14T06:28:05Z",
+      "url": "https://github.com/stranske/Manager-Database/issues/927"
+    }
+  ],
+  "prs": [
+    {
+      "body": "This PR contains the following updates:\n\n| Package | Change | [Age](https://docs.renovatebot.com/merge-confidence/) | [Confidence](https://docs.renovatebot.com/merge-confidence/) |\n|---|---|---|---|\n| [streamlit](https://redirect.github.com/streamlit/streamlit) ([changelog](https://docs.streamlit.io/develop/quick-reference/changelog)) | `==1.67.0` \u2192 `==1.68.0` | ![age](https://developer.mend.io/api/mc/badges/age/pypi/streamlit/1.68.0?slim=true) | ![confidence](https://developer.mend.io/api/mc/badges/confidence/pypi/streamlit/1.67.0/1.68.0?slim=true) |\n\n---\n\n> [!WARNING]\n> Some dependencies could not be looked up. Check the [Dependency Dashboard](../issues/1164) for more information.\n\n---\n\n### Release Notes\n\n<details>\n<summary>streamlit/streamlit (streamlit)</summary>\n\n### [`v1.68.0`](https://redirect.github.com/streamlit/streamlit/releases/tag/1.68.0)\n\n[Compare Source](https://redirect.github.com/streamlit/streamlit/compare/1.67.0...1.68.0)\n\n<!-- Release notes generated using configuration in .github/release.yml at 1.68.0 -->\n\n#### What's Changed\n\n##### Breaking Changes \ud83d\udee0\n\n- \\[fix] Add at.bottom and keep icons in AppTest pills options by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18069](https://redirect.github.com/streamlit/streamlit/pull/18069)\n\n##### New Features \ud83c\udf89\n\n- \\[feature] Add server.xsrfCookiePartitioned config option by [@&#8203;sfc-gh-gwatters](https://redirect.github.com/sfc-gh-gwatters) in [#&#8203;17886](https://redirect.github.com/streamlit/streamlit/pull/17886)\n- \\[feature] Auto-update global meta-skill on Streamlit start by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18019](https://redirect.github.com/streamlit/streamlit/pull/18019)\n- \\[feature] Add divider parameter to st.columns by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;18094](https://redirect.github.com/streamlit/streamlit/pull/18094)\n- \\[feature] Add gap parameter to st.divider by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;18107](https://redirect.github.com/streamlit/streamlit/pull/18107)\n- \\[feature] Add pixel size and icon_size to st.logo by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;18108](https://redirect.github.com/streamlit/streamlit/pull/18108)\n- \\[feature] Align datetime_input step with time_input by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;17962](https://redirect.github.com/streamlit/streamlit/pull/17962)\n- \\[feature] Add container env fallback to snowflake connection by [@&#8203;sfc-gh-gwatters](https://redirect.github.com/sfc-gh-gwatters) in [#&#8203;18118](https://redirect.github.com/streamlit/streamlit/pull/18118)\n\n##### Bug Fixes \ud83d\udc1b\n\n- \\[fix] Convert NumPy and pandas scalars in ECharts options by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17889](https://redirect.github.com/streamlit/streamlit/pull/17889)\n- \\[fix] Let grid.cell() fill content-height grid rows by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17891](https://redirect.github.com/streamlit/streamlit/pull/17891)\n- \\[fix] Prevent duplicate background cache refreshes by [@&#8203;sfc-gh-lwilby-1](https://redirect.github.com/sfc-gh-lwilby-1) in [#&#8203;17878](https://redirect.github.com/streamlit/streamlit/pull/17878)\n- \\[fix] Drop deltas without a delta path instead of crashing by [@&#8203;sfc-gh-lwilby-1](https://redirect.github.com/sfc-gh-lwilby-1) in [#&#8203;17899](https://redirect.github.com/streamlit/streamlit/pull/17899)\n- \\[fix] Remove stale fragment elements after back-to-back reruns by [@&#8203;sfc-gh-lwilby-1](https://redirect.github.com/sfc-gh-lwilby-1) in [#&#8203;17718](https://redirect.github.com/streamlit/streamlit/pull/17718)\n- \\[fix] Named tooltip placeholders on pie and funnel charts by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17906](https://redirect.github.com/streamlit/streamlit/pull/17906)\n- \\[fix] ECharts visualMap colors and margins under Streamlit theme by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17907](https://redirect.github.com/streamlit/streamlit/pull/17907)\n- \\[fix] Round ECharts bar corners to match baseRadius by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17915](https://redirect.github.com/streamlit/streamlit/pull/17915)\n- \\[fix] Low contrast of open tertiary popover/menu triggers by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17916](https://redirect.github.com/streamlit/streamlit/pull/17916)\n- \\[fix] Hash PIL image mode, size, and palette in cache keys by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17921](https://redirect.github.com/streamlit/streamlit/pull/17921)\n- \\[fix] Stop WebSocket origin checks from stalling the server by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17923](https://redirect.github.com/streamlit/streamlit/pull/17923)\n- \\[fix] Keep previous content mounted under standalone skeletons by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17924](https://redirect.github.com/streamlit/streamlit/pull/17924)\n- \\[fix] Make with st.skeleton() fill its slot and label spinners by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17920](https://redirect.github.com/streamlit/streamlit/pull/17920)\n- \\[fix] Hide chevron for menu-style icon param with empty label by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17954](https://redirect.github.com/streamlit/streamlit/pull/17954)\n- \\[fix] Reject reversed date_input query ranges by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;17960](https://redirect.github.com/streamlit/streamlit/pull/17960)\n- \\[fix] Reopen a fragment dialog after a main-script dismiss by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17967](https://redirect.github.com/streamlit/streamlit/pull/17967)\n- \\[fix] Handle unsupported images consistently in `st.image` by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17868](https://redirect.github.com/streamlit/streamlit/pull/17868)\n- \\[fix] Explicitly style disabled text-input placeholders by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;17963](https://redirect.github.com/streamlit/streamlit/pull/17963)\n- \\[fix] Transform printed dataframe into table and split tables across pages by [@&#8203;raethlein](https://redirect.github.com/raethlein) in [#&#8203;17854](https://redirect.github.com/streamlit/streamlit/pull/17854)\n- \\[fix] Stop ECharts markers replaying entry animations on rerun by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17980](https://redirect.github.com/streamlit/streamlit/pull/17980)\n- \\[fix] Skip duplicate-state warning for callback resets by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17983](https://redirect.github.com/streamlit/streamlit/pull/17983)\n- \\[fix] Evict changed modules in sessions opened after the change by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17981](https://redirect.github.com/streamlit/streamlit/pull/17981)\n- \\[fix] Keep bound query params in st.switch_page by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17982](https://redirect.github.com/streamlit/streamlit/pull/17982)\n- \\[fix] Theme ECharts marks, heatmap gaps, area fills, and fonts by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17986](https://redirect.github.com/streamlit/streamlit/pull/17986)\n- \\[fix] Shrink stacked chart card in print by [@&#8203;raethlein](https://redirect.github.com/raethlein) in [#&#8203;17984](https://redirect.github.com/streamlit/streamlit/pull/17984)\n- \\[fix] Stop runOnSave reruns from evicting modules mid-import by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17985](https://redirect.github.com/streamlit/streamlit/pull/17985)\n- \\[fix] Accept mixed int and float arguments in st.slider by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17990](https://redirect.github.com/streamlit/streamlit/pull/17990)\n- \\[fix] Name menu-style icon triggers \"More options\" for screen readers by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17991](https://redirect.github.com/streamlit/streamlit/pull/17991)\n- \\[fix] Use theme primary for omitted pydeck layer colors by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;17972](https://redirect.github.com/streamlit/streamlit/pull/17972)\n- \\[fix] Reload directory secrets when mounted files rotate by [@&#8203;sfc-gh-gwatters](https://redirect.github.com/sfc-gh-gwatters) in [#&#8203;17944](https://redirect.github.com/streamlit/streamlit/pull/17944)\n- \\[fix] Serve static assets when the static dir starts with // by [@&#8203;sfc-gh-gwatters](https://redirect.github.com/sfc-gh-gwatters) in [#&#8203;17767](https://redirect.github.com/streamlit/streamlit/pull/17767)\n- \\[fix] Rerun only the changed fragment or dialog in AppTest by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17997](https://redirect.github.com/streamlit/streamlit/pull/17997)\n- \\[fix] Match ECharts tooltip radius and opacity to Vega by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17998](https://redirect.github.com/streamlit/streamlit/pull/17998)\n- \\[fix] Drop .00 on whole amounts in metrics, sliders, charts by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17999](https://redirect.github.com/streamlit/streamlit/pull/17999)\n- \\[fix] Stale ECharts brush indices and multi-dataset Show data by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18002](https://redirect.github.com/streamlit/streamlit/pull/18002)\n- \\[fix] Accept string query param values in agent API by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18010](https://redirect.github.com/streamlit/streamlit/pull/18010)\n- \\[fix] Add AppTest support for st.echarts_chart by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18012](https://redirect.github.com/streamlit/streamlit/pull/18012)\n- \\[fix] Number formats in ECharts axis and series labels by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18016](https://redirect.github.com/streamlit/streamlit/pull/18016)\n- \\[fix] Let pixel-height dataframes grow their container on resize by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18022](https://redirect.github.com/streamlit/streamlit/pull/18022)\n- \\[fix] Hide clicked widgets that a rerun replaces by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18072](https://redirect.github.com/streamlit/streamlit/pull/18072)\n- \\[fix] Skip file watchers when watching is off by [@&#8203;raethlein](https://redirect.github.com/raethlein) in [#&#8203;18087](https://redirect.github.com/streamlit/streamlit/pull/18087)\n- \\[fix] Equal space above and below st.divider by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;18093](https://redirect.github.com/streamlit/streamlit/pull/18093)\n- \\[fix] Derive chart text and line colors from textColor by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;18143](https://redirect.github.com/streamlit/streamlit/pull/18143)\n- \\[fix] Log expected Arrow fallback without a full traceback by [@&#8203;sfc-gh-lwilby-1](https://redirect.github.com/sfc-gh-lwilby-1) in [#&#8203;18157](https://redirect.github.com/streamlit/streamlit/pull/18157)\n- \\[fix] Reject unparsable input in data editor number cells by [@&#8203;sfc-gh-lwilby-1](https://redirect.github.com/sfc-gh-lwilby-1) in [#&#8203;18160](https://redirect.github.com/streamlit/streamlit/pull/18160)\n- \\[fix] Fix st.query_params.from_dict on errors and bound params by [@&#8203;mayagbarnes](https://redirect.github.com/mayagbarnes) in [#&#8203;18164](https://redirect.github.com/streamlit/streamlit/pull/18164)\n\n##### Other Changes\n\n- \\[docs] Add border caution note to st.grid by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17890](https://redirect.github.com/streamlit/streamlit/pull/17890)\n- \\[chore] Release v1.67.0 by [@&#8203;github-actions](https://redirect.github.com/github-actions)\\[bot] in [#&#8203;17903](https://redirect.github.com/streamlit/streamlit/pull/17903)\n- \\[docs] Layout guidance for stretch and bento in the app skill by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17687](https://redirect.github.com/streamlit/streamlit/pull/17687)\n- \\[docs] Promote layout-first loading with skeletons in the embedded skill by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17946](https://redirect.github.com/streamlit/streamlit/pull/17946)\n- \\[docs] Refresh outdated model names in the bundled skill by [@&#8203;sfc-gh-nbellante](https://redirect.github.com/sfc-gh-nbellante) in [#&#8203;17959](https://redirect.github.com/streamlit/streamlit/pull/17959)\n- \\[docs] Refresh the skill's dashboard templates by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17966](https://redirect.github.com/streamlit/streamlit/pull/17966)\n- \\[docs] Document skeletons for a fragment's own reruns by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17955](https://redirect.github.com/streamlit/streamlit/pull/17955)\n- \\[docs] Add a BI dashboard template to the skill by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17958](https://redirect.github.com/streamlit/streamlit/pull/17958)\n- \\[docs] Document server.trustedUserHeaders config option by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;17994](https://redirect.github.com/streamlit/streamlit/pull/17994)\n- \\[docs] State the bundled ECharts version in docs and skill by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18000](https://redirect.github.com/streamlit/streamlit/pull/18000)\n- \\[docs] Add app modernization guidance to embedded skill by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18003](https://redirect.github.com/streamlit/streamlit/pull/18003)\n- \\[docs] Recommend st.echarts_chart as the default chart command by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18006](https://redirect.github.com/streamlit/streamlit/pull/18006)\n- \\[docs] Add compute and act app templates to the skill by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18008](https://redirect.github.com/streamlit/streamlit/pull/18008)\n- \\[refactor] Merge skill dashboard templates, add smoke tests by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18015](https://redirect.github.com/streamlit/streamlit/pull/18015)\n- \\[docs] Add a chat and agent app template to the skill by [@&#8203;lukasmasuch](https://redirect.github.com/lukasmasuch) in [#&#8203;18064](https://redirect.github.com/streamlit/streamlit/pull/18064)\n- \\[docs] Have the skill read the matching reference first by [@&#8203;sfc-gh-lwilby-1](https://redirect.github.com/sfc-gh-lwilby-1) in [#&#8203;18106](https://redirect.github.com/streamlit/streamlit/pull/18106)\n- \\[refactor] Share the file watcher's module path scan across sessions by [@&#8203;sfc-gh-lwilby-1](https://redirect.github.com/sfc-gh-lwilby-1) in [#&#8203;18162](https://redirect.github.com/streamlit/streamlit/pull/18162)\n\n#### New Contributors\n\n- [@&#8203;sfc-gh-lmasuch](https://redirect.github.com/sfc-gh-lmasuch) with [@&#8203;code-coverage-agent](https://redirect.github.com/code-coverage-agent)\\[bot] made their first contribution in [#&#8203;17922](https://redirect.github.com/streamlit/streamlit/pull/17922)\n\n**Full Changelog**: <https://github.com/streamlit/streamlit/compare/1.67.0...1.68.0>\n\n</details>\n\n---\n\n### Configuration\n\n\ud83d\udcc5 **Schedule**: (in timezone America/Chicago)\n\n- Branch creation\n  - \"on monday\"\n- Automerge\n  - At any time (no schedule defined)\n\n\ud83d\udea6 **Automerge**: Enabled.\n\n\u267b **Rebasing**: Whenever PR is behind base branch, or you tick the rebase/retry checkbox.\n\n\ud83d\udd15 **Ignore**: Close this PR and you won't be reminded about these updates again.\n\n---\n\n - [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check this box\n\n---\n\nThis PR was generated by [Mend Renovate](https://mend.io/renovate/). View the [repository job log](https://developer.mend.io/github/stranske/Manager-Database).\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NS4zNS4wIiwibGFiZWxzIjpbImRlcGVuZGVuY2llcyJdLCJ0YXJnZXRCcmFuY2giOiJtYWluIiwidXBkYXRlZEluVmVyIjoiNDUuMzUuMCJ9-->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACTkhWag",
+          "name": "autofix:escalated",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACndHS5g",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 2035,
+      "title": "fix(deps): update dependency streamlit to v1.68.0",
+      "updatedAt": "2026-12-15T05:14:04Z",
+      "url": "https://github.com/stranske/Manager-Database/pull/2035"
+    },
+    {
+      "body": "Promote the Renovate streamlit 1.68.0 bump from #2013 with dashboard review-recovery successor evidence.\n\n**Blocked previous attempt:** Gate failed `test_validate_dependency_test_setup` (hardcoded `streamlit==` assert in `streamlit_168_runtime_successor`) and `dependency-repair-contract` rejected the human-authored commit on the Renovate branch.\n\n**Fix:** Drop the `dependency_replacements` assert (replacements live in JSON); recompute `current_validator_sha256`; reset #2013 to renovate-only `c4ac1da`; promotion branch reproduces the bot delta then carries evidence commits.\n\n**Commands run (2026-12-10):**\n- `pytest -q tests/test_validate_dependency_test_setup.py tests/test_dashboard_read_failure_evidence.py` \u2192 exit 0 (49 passed)\n- `python scripts/sync_test_dependencies.py --verify` \u2192 \u2705 all test dependencies declared, exit 0\n- `python -m black --check --line-length 100 tests/test_dashboard_read_failure_evidence.py` \u2192 clean\n- `python -m ruff check` / `ruff format --check` on changed test file \u2192 clean\n\n<!-- dependency-repair-promotion:v1 {\"source_pr\":2013,\"source_base_sha\":\"b1d05966e76296bf70292a830f2309b501b16b9c\",\"source_head_sha\":\"c4ac1da1823b0ef6f893582da7737c307aa358a9\",\"promotion_base_sha\":\"b1d05966e76296bf70292a830f2309b501b16b9c\"} -->\nPromotion head: `38b54b601916eb13940f28037faa96be3f75896d`\n\nMade with [Cursor](https://cursor.com)\n\nCloses #2023\n\n**Closer continuation (2026-12-11).** The remaining review blocker was CodeRabbit thread `discussion_r4879261887`, now answered and resolved. Gate and the later dependency repair contract run passed on the same head.\n- `pytest -q tests/test_validate_dependency_test_setup.py tests/test_dashboard_read_failure_evidence.py` exited 0 with 49 tests passing. The dashboard replay verified ten intended assertion failures and ten restored passes on temporary copies.\n- `python scripts/sync_test_dependencies.py --verify` exited 0 and printed \u201cAll test dependencies are declared in the configured dependency declarations.\u201d\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACvmrUsg",
+          "name": "workflow:source-dependabot",
+          "description": "PR source is Dependabot or dependency automation",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACvmrU-Q",
+          "name": "dependency:repair-promotion",
+          "description": "Agent-owned replacement preserving a dependency-bot delta",
+          "color": "5319e7"
+        }
+      ],
+      "number": 2023,
+      "title": "deps: promote streamlit 1.68.0 repair for #2013",
+      "updatedAt": "2026-12-11T22:44:12Z",
+      "url": "https://github.com/stranske/Manager-Database/pull/2023"
+    },
+    {
+      "body": "This PR contains the following updates:\n\n| Update | Change |\n|---|---|\n| lockFileMaintenance | All locks refreshed |\n\n\ud83d\udd27 This Pull Request updates lock files to use the latest dependency versions.\n\n---\n\n### Configuration\n\n\ud83d\udcc5 **Schedule**: (in timezone America/Chicago)\n\n- Branch creation\n  - \"on monday\"\n- Automerge\n  - At any time (no schedule defined)\n\n\ud83d\udea6 **Automerge**: Disabled by config. Please merge this manually once you are satisfied.\n\n\u267b **Rebasing**: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n\n\ud83d\udc7b **Immortal**: This PR will be recreated if closed unmerged. Get [config help](https://redirect.github.com/renovatebot/renovate/discussions) if that's undesired.\n\n---\n\n - [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check this box\n\n---\n\nThis PR was generated by [Mend Renovate](https://mend.io/renovate/). View the [repository job log](https://developer.mend.io/github/stranske/Manager-Database).\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NS4yMC4xIiwibGFiZWxzIjpbImRlcGVuZGVuY2llcyJdLCJ0YXJnZXRCcmFuY2giOiJtYWluIiwidXBkYXRlZEluVmVyIjoiNDUuMjUuMCJ9-->\n\n---\n\n**Closer continuation (2026-12-10):** Blocker was branch **10 commits behind `main`** (stale base; `dependency-repair-contract` had passed on an old head). Rebased onto current `main`, re-ran `uv pip compile` for lock fidelity, pushed.\n\n**Local validation (Python 3.14 via `UV_PYTHON=3.14`):**\n- `uv pip compile pyproject.toml --extra dev --universal --output-file requirements.check` then `diff -u requirements.lock requirements.check` \u2014 differs only in the autogen command header line (package pins identical).\n- `black --check --line-length 100 --exclude '(\\.venv|\\.workflows-lib|node_modules)' .` \u2014 pass\n- `ruff check .` \u2014 pass\n- `pytest -m 'not nightly'` \u2014 pass (exit 0)",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACndHS5g",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 2014,
+      "title": "Refresh pip-compile outputs",
+      "updatedAt": "2026-12-11T00:52:25Z",
+      "url": "https://github.com/stranske/Manager-Database/pull/2014"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:44:04Z",
+      "databaseId": 49481748722,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/49481748722"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T06:10:49Z",
+      "databaseId": 49477054165,
+      "name": "Agents PR Health",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/49477054165"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:32:59Z",
+      "databaseId": 49471877947,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/49471877947"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:22:19Z",
+      "databaseId": 49470447497,
+      "name": "Database Snapshot",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/49470447497"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-15T05:14:10Z",
+      "databaseId": 49469339766,
+      "name": "Auto-Label Issues",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/49469339766"
+    }
+  ],
+  "details": {}
+}
