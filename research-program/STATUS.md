@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-15T22:03:50Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-15T22:06:44Z)
 
-Units: 535 — claimed 1, done 515, failed 15, superseded 4
+Units: 535 — done 516, failed 15, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -544,11 +544,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-12T21 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-13T21 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-14T21 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-15T22 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-15T22 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-15T07:05:14Z — D3-unblock-sweep-2026-12-15T06 — claimed by driver (agent codex)
 - 2026-12-15T07:06:38Z — D3-unblock-sweep-2026-12-15T06 — fail — codex did not write a fresh output artifact
 - 2026-12-15T07:21:43Z — D3-unblock-sweep-2026-12-15T06 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-15T07:21:44Z — D3-unblock-sweep-2026-12-15T06 — claimed by driver (agent cursor)
@@ -560,6 +559,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-15T22:03:49Z — verify — enqueued D4-verify-merged-2026-12-15T22
 - 2026-12-15T22:03:50Z — D4-verify-merged-2026-12-15T22 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-15T22:03:50Z — D4-verify-merged-2026-12-15T22 — claimed by driver (agent codex)
+- 2026-12-15T22:06:44Z — D4-verify-merged-2026-12-15T22 — done — codex produced 523 words at artifacts/verification/D4-verify-merged-2026-12-15T22.md in 130s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
