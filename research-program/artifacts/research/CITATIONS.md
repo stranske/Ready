@@ -8,7 +8,7 @@
 | C-skill-curriculum.md | 0 | 0 | 0 |
 | R1-legal-decomposition.md | 17 | 15 | 2 |
 | R2-consultant-report-diffing.md | 16 | 16 | 0 |
-| R3-manager-mosaic-synthesis.md | 12 | 12 | 0 |
+| R3-manager-mosaic-synthesis.md | 12 | 11 | 1 |
 | R4-document-access-substrate.md | 15 | 10 | 5 |
 | R5-output-substrate.md | 10 | 9 | 1 |
 | R6-public-corpora-and-synthetic-data.md | 26 | 19 | 7 |
@@ -22,6 +22,10 @@
 
 - https://kirasystems.com/files/ebooks/KiraSystems-Ebook-AiDrivenContractAnalysis.pdf
 - https://www.litera.com/blog/kira-grid-chat-cross-document-due-diligence
+
+## Unreachable in R3-manager-mosaic-synthesis.md
+
+- https://www.cascadeprotocol.org/docs/evidence/v1-draft/
 
 ## Unreachable in R4-document-access-substrate.md
 
