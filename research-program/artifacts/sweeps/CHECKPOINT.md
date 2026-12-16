@@ -134,3 +134,27 @@
 - D3-unblock-sweep-2026-12-15T23: Inv-Man-Intake read pass; details in D3-unblock-sweep-2026-12-15T23.md.
 
 - D3-unblock-sweep-2026-12-15T23: Pension-Data read pass; details in D3-unblock-sweep-2026-12-15T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Workflows
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Travel-Plan-Permission
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Trend_Model_Project
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Portable-Alpha-Extension-Model
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Counter_Risk
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Manager-Database
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Inv-Man-Intake
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-16T23 — Pension-Data
+- Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
