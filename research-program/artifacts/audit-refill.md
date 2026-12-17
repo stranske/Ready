@@ -1,4 +1,4 @@
-# Audit refill check 2026-12-17T11:16:43Z
+# Audit refill check 2026-12-17T23:32:07Z
 
 | repo | open agent-ready | last set | threshold | scorecard | broken/fab | unscored | ux | action |
 |---|---|---|---|---|---|---|---|---|
