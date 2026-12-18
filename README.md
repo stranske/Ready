@@ -116,13 +116,14 @@ and checks done-unit artifact presence and `research-program/CHECKPOINT.md`
 completion evidence.
 
 Diagnostics report only safe unit IDs and relative paths. Known output exceptions
-(`A-work-side-bundle` withdrawn report at `artifacts/work-bundle/00-RUN-REPORT.md`
-and `A-work-side-bundle-refresh` report recorded under
-`logs/work-bundle/00-RUN-REPORT-2.md`) are distinguished explicitly from unexpected
-missing artifacts. Unresolved engine-owned checkpoint gaps remain visible as
-advisory findings until the upstream engine appends matching completion events to
-`CHECKPOINT.md`; queue/status divergence, duplicate IDs, paired status swaps, or
-unexpected missing artifacts fail with a non-zero exit code.
+(`A-work-side-bundle` report withdrawn in `b93f48f7` at
+`artifacts/work-bundle/00-RUN-REPORT.md` and `A-work-side-bundle-refresh` report
+recorded under `logs/work-bundle/00-RUN-REPORT-2.md`) are distinguished explicitly
+from unexpected missing artifacts. Unresolved engine-owned checkpoint gaps (including
+the five known historical unfinished histories) remain visible as advisory findings
+with explicit dispositions until the upstream engine appends matching completion
+events to `CHECKPOINT.md`; queue/status divergence, duplicate IDs, paired status
+swaps, or unexpected missing artifacts fail with a non-zero exit code.
 `python -m pytest -q --no-cov tests/test_programme_status_consistency.py tests/test_prepare_publication.py`
 exercises the consistency fixtures alongside publication preparation without
 altering the repo-wide publication coverage gate.

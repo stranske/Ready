@@ -125,7 +125,8 @@ def test_clean_snapshot_passes_without_errors_or_advisories(
     assert (
         "queue_units=3 status_summary_units=3 status_table_units=3 "
         "done_units=1 artifacts_present=1 known_exceptions=0 "
-        "checkpoint_completions=1 checkpoint_gaps=0 errors=0"
+        "checkpoint_completions=1 checkpoint_gaps=0 "
+        "known_checkpoint_gaps=0 unexpected_checkpoint_gaps=0 errors=0"
     ) in output
     assert _tree_digest(root) == before
 
@@ -236,15 +237,16 @@ def test_missing_artifact_fails_while_known_exceptions_are_distinguished(
     assert exit_code == 0
     assert (
         "KNOWN_EXCEPTION: withdrawn-report: A-work-side-bundle "
-        "path=artifacts/work-bundle/00-RUN-REPORT.md"
+        "path=artifacts/work-bundle/00-RUN-REPORT.md "
+        "(withdrawn from published work-bundle in b93f48f7)"
     ) in output
     assert (
         "KNOWN_EXCEPTION: published-under-logs: A-work-side-bundle-refresh "
         "path=logs/work-bundle/00-RUN-REPORT-2.md"
     ) in output
     assert (
-        "artifacts_present=1 known_exceptions=2 checkpoint_completions=3 checkpoint_gaps=0 errors=0"
-        in output
+        "artifacts_present=1 known_exceptions=2 checkpoint_completions=3 "
+        "checkpoint_gaps=0 known_checkpoint_gaps=0 unexpected_checkpoint_gaps=0 errors=0" in output
     )
 
     missing_root = _build_snapshot(
@@ -318,14 +320,17 @@ def test_append_only_completion_clears_advisory_checkpoint_gap(
     assert (
         "ADVISORY: checkpoint-gap: D-audit-Workflows--2026-09-23T22-11-13Z "
         "path=artifacts/audits/Workflows-2026-09-23.md artifact=present "
-        "checkpoint=missing-completion-event (engine-owned)"
+        "checkpoint=missing-completion-event disposition=known-engine-owned"
     ) in before_out
     assert (
         "ADVISORY: checkpoint-gap: D3-unblock-sweep-2026-10-05T00 "
         "path=artifacts/sweeps/D3-unblock-sweep-2026-10-05T00.md artifact=present "
-        "checkpoint=missing-completion-event (engine-owned)"
+        "checkpoint=missing-completion-event disposition=known-engine-owned"
     ) in before_out
-    assert "checkpoint_completions=0 checkpoint_gaps=2 errors=0" in before_out
+    assert (
+        "checkpoint_completions=0 checkpoint_gaps=2 "
+        "known_checkpoint_gaps=2 unexpected_checkpoint_gaps=0 errors=0"
+    ) in before_out
 
     # Strict advisory mode fails while gaps remain open.
     assert checker.main(["--root", str(root), "--fail-on-advisories"]) == 1
@@ -344,7 +349,10 @@ def test_append_only_completion_clears_advisory_checkpoint_gap(
     assert after_one_code == 0
     assert "D-audit-Workflows--2026-09-23T22-11-13Z" not in after_one_out
     assert "ADVISORY: checkpoint-gap: D3-unblock-sweep-2026-10-05T00" in after_one_out
-    assert "checkpoint_completions=1 checkpoint_gaps=1 errors=0" in after_one_out
+    assert (
+        "checkpoint_completions=1 checkpoint_gaps=1 "
+        "known_checkpoint_gaps=1 unexpected_checkpoint_gaps=0 errors=0"
+    ) in after_one_out
 
     # Append completion for the second unit; all advisories disappear.
     with checkpoint_path.open("a", encoding="utf-8") as handle:
@@ -357,7 +365,10 @@ def test_append_only_completion_clears_advisory_checkpoint_gap(
     after_both_out = capsys.readouterr().out
     assert after_both_code == 0
     assert "ADVISORY:" not in after_both_out
-    assert "checkpoint_completions=2 checkpoint_gaps=0 errors=0" in after_both_out
+    assert (
+        "checkpoint_completions=2 checkpoint_gaps=0 "
+        "known_checkpoint_gaps=0 unexpected_checkpoint_gaps=0 errors=0"
+    ) in after_both_out
 
 
 def test_invalidated_completion_stays_advisory_until_recompleted(
@@ -379,7 +390,8 @@ def test_invalidated_completion_stays_advisory_until_recompleted(
     output = capsys.readouterr().out
     assert (
         "ADVISORY: checkpoint-gap: A-verify-Sample path=artifacts/dossiers/Sample.md "
-        "artifact=present checkpoint=invalidated-without-recompletion (engine-owned)"
+        "artifact=present checkpoint=invalidated-without-recompletion "
+        "disposition=unexpected-checkpoint-gap"
     ) in output
 
     with (root / "CHECKPOINT.md").open("a", encoding="utf-8") as handle:
@@ -388,7 +400,10 @@ def test_invalidated_completion_stays_advisory_until_recompleted(
     assert checker.main(["--root", str(root), "--fail-on-advisories"]) == 0
     cleared = capsys.readouterr().out
     assert "ADVISORY:" not in cleared
-    assert "checkpoint_completions=1 checkpoint_gaps=0 errors=0" in cleared
+    assert (
+        "checkpoint_completions=1 checkpoint_gaps=0 "
+        "known_checkpoint_gaps=0 unexpected_checkpoint_gaps=0 errors=0"
+    ) in cleared
 
 
 def test_diagnostics_report_only_safe_ids_and_relative_paths(
@@ -564,7 +579,12 @@ def test_real_published_snapshot_is_consistent_and_read_only() -> None:
     for gap in report.checkpoint_gaps:
         assert checker.SAFE_UNIT_ID.fullmatch(gap.unit_id)
         assert gap.relative_path is not None
-        assert f"ADVISORY: checkpoint-gap: {gap.unit_id} path={gap.relative_path}" in output
+        disposition = "known-engine-owned" if gap.known else "unexpected-checkpoint-gap"
+        assert (
+            f"ADVISORY: checkpoint-gap: {gap.unit_id} path={gap.relative_path} "
+            f"artifact={gap.artifact_state}"
+        ) in output
+        assert f"disposition={disposition}" in output
 
     # Checker leaves the published tree and publication gate unchanged.
     after = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in watched_files}
@@ -803,6 +823,71 @@ def test_known_exception_without_checkpoint_and_checkpoint_timestamps(
         "ADVISORY: checkpoint-gap: A-work-side-bundle "
         "path=artifacts/work-bundle/00-RUN-REPORT.md "
         "artifact=known-exception:withdrawn-report "
-        "checkpoint=missing-completion-event (engine-owned)"
+        "checkpoint=missing-completion-event disposition=unexpected-checkpoint-gap"
     ) in output
-    assert "known_exceptions=1 checkpoint_completions=1 checkpoint_gaps=1 errors=0" in output
+    assert (
+        "known_exceptions=1 checkpoint_completions=1 checkpoint_gaps=1 "
+        "known_checkpoint_gaps=0 unexpected_checkpoint_gaps=1 errors=0"
+    ) in output
+
+
+def test_five_known_checkpoint_gaps_distinguished_from_unexpected_gaps(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    expected_known_ids = [
+        "D-audit-Counter_Risk--2026-09-23T22-11-15Z",
+        "D-audit-Fine-Art-Archive--2026-09-23T09-11-19Z",
+        "D-audit-Workflows--2026-09-23T22-11-13Z",
+        "D-audit-Workflows--2026-09-27T05-11-48Z",
+        "D3-unblock-sweep-2026-10-05T00",
+    ]
+    assert frozenset(expected_known_ids) == checker.KNOWN_CHECKPOINT_GAPS
+
+    queue_units: list[dict[str, object]] = [
+        {
+            "id": unit_id,
+            "status": "done",
+            "out": f"[LOCAL_HOME]/.codex/automations/research-program/artifacts/audits/{index}.md",
+        }
+        for index, unit_id in enumerate(expected_known_ids)
+    ]
+    queue_units.append(
+        {
+            "id": "D-audit-New-Gap--2026-12-18T00-00-00Z",
+            "status": "done",
+            "out": "[LOCAL_HOME]/.codex/automations/research-program/artifacts/audits/new.md",
+        }
+    )
+    artifacts = [f"artifacts/audits/{index}.md" for index in range(len(expected_known_ids))] + [
+        "artifacts/audits/new.md"
+    ]
+    root = _build_snapshot(
+        tmp_path / "known-vs-unexpected-gaps",
+        queue_units=queue_units,
+        checkpoint_lines=[],
+        artifacts=artifacts,
+    )
+
+    report = checker.check_programme_status(root)
+    assert report.ok
+    assert [gap.unit_id for gap in report.checkpoint_gaps if gap.known] == sorted(
+        expected_known_ids
+    )
+    assert [gap.unit_id for gap in report.checkpoint_gaps if not gap.known] == [
+        "D-audit-New-Gap--2026-12-18T00-00-00Z"
+    ]
+
+    exit_code = checker.main(["--root", str(root)])
+    output = capsys.readouterr().out
+    assert exit_code == 0
+    for unit_id in expected_known_ids:
+        assert f"ADVISORY: checkpoint-gap: {unit_id}" in output
+        assert "disposition=known-engine-owned" in output
+    assert (
+        "ADVISORY: checkpoint-gap: D-audit-New-Gap--2026-12-18T00-00-00Z "
+        "path=artifacts/audits/new.md artifact=present "
+        "checkpoint=missing-completion-event disposition=unexpected-checkpoint-gap"
+    ) in output
+    assert (
+        "checkpoint_gaps=6 known_checkpoint_gaps=5 unexpected_checkpoint_gaps=1 errors=0" in output
+    )

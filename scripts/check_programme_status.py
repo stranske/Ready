@@ -43,7 +43,7 @@ KNOWN_OUTPUT_EXCEPTIONS: dict[tuple[str, str], KnownOutputException] = {
         unit_id="A-work-side-bundle",
         relative_path="artifacts/work-bundle/00-RUN-REPORT.md",
         category="withdrawn-report",
-        reason="withdrawn from published work-bundle during scope reduction",
+        reason="withdrawn from published work-bundle in b93f48f7",
     ),
     (
         "A-work-side-bundle-refresh",
@@ -55,6 +55,16 @@ KNOWN_OUTPUT_EXCEPTIONS: dict[tuple[str, str], KnownOutputException] = {
         reason="report recorded under logs/ outside the mirrored artifacts/ tree",
     ),
 }
+
+KNOWN_CHECKPOINT_GAPS: frozenset[str] = frozenset(
+    {
+        "D-audit-Fine-Art-Archive--2026-09-23T09-11-19Z",
+        "D-audit-Workflows--2026-09-23T22-11-13Z",
+        "D-audit-Counter_Risk--2026-09-23T22-11-15Z",
+        "D-audit-Workflows--2026-09-27T05-11-48Z",
+        "D3-unblock-sweep-2026-10-05T00",
+    }
+)
 
 
 @dataclass(frozen=True)
@@ -97,6 +107,7 @@ class CheckpointGap:
     relative_path: str | None
     artifact_state: str
     invalidated: bool
+    known: bool = False
 
 
 @dataclass(frozen=True)
@@ -571,6 +582,7 @@ def check_programme_status(root: Path) -> ProgrammeStatusReport:
                     relative_path=rel_path,
                     artifact_state=artifact_state,
                     invalidated=unit.unit_id in checkpoint_data.invalidated_ids,
+                    known=unit.unit_id in KNOWN_CHECKPOINT_GAPS,
                 )
             )
 
@@ -607,14 +619,17 @@ def format_report(report: ProgrammeStatusReport) -> str:
         checkpoint_state = (
             "invalidated-without-recompletion" if gap.invalidated else "missing-completion-event"
         )
+        disposition = "known-engine-owned" if gap.known else "unexpected-checkpoint-gap"
         lines.append(
             f"ADVISORY: checkpoint-gap: {safe_unit_label(gap.unit_id)} "
             f"path={path_display} artifact={gap.artifact_state} "
-            f"checkpoint={checkpoint_state} (engine-owned)"
+            f"checkpoint={checkpoint_state} disposition={disposition}"
         )
     summary_total = (
         str(report.status_summary_total) if report.status_summary_total is not None else "missing"
     )
+    known_gap_count = sum(1 for gap in report.checkpoint_gaps if gap.known)
+    unexpected_gap_count = len(report.checkpoint_gaps) - known_gap_count
     lines.append(
         f"queue_units={report.queue_total} "
         f"status_summary_units={summary_total} "
@@ -624,6 +639,8 @@ def format_report(report: ProgrammeStatusReport) -> str:
         f"known_exceptions={len(report.known_exceptions)} "
         f"checkpoint_completions={report.done_checkpoints_present} "
         f"checkpoint_gaps={len(report.checkpoint_gaps)} "
+        f"known_checkpoint_gaps={known_gap_count} "
+        f"unexpected_checkpoint_gaps={unexpected_gap_count} "
         f"errors={len(report.errors)}"
     )
     return "\n".join(lines)
