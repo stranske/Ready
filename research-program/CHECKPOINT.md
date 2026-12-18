@@ -5981,3 +5981,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-18T16:19:28Z — D3-unblock-sweep-2026-12-18T16 — claimed by driver (agent cursor)
 ## 2026-12-18T16:22:53Z — D3-unblock-sweep-2026-12-18T16 — done — cursor produced 719 words at artifacts/sweeps/D3-unblock-sweep-2026-12-18T16.md in 141s
 ## 2026-12-18T19:58:40Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
+## 2026-12-18T22:28:19Z — verify — enqueued D4-verify-merged-2026-12-18T22
+## 2026-12-18T22:28:28Z — D4-verify-merged-2026-12-18T22 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-18T22:28:28Z — D4-verify-merged-2026-12-18T22 — claimed by driver (agent cursor)
