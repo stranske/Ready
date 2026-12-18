@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-18T19:58:01Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-18T20:13:50Z)
 
 Units: 546 — done 527, failed 15, superseded 4
 Paused: False   Phase stops: []
@@ -559,7 +559,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-18T00:07:15Z — D3-unblock-sweep-2026-12-18T00 — done — cursor produced 808 words at artifacts/sweeps/D3-unblock-sweep-2026-12-18T00.md in 165s
 - 2026-12-18T06:24:45Z — mirror — deferred — Ready#778 exact-head sync review; publication resumes by 2026-12-18T08:24:12+00:00; local work continues
 - 2026-12-18T06:39:51Z — mirror — deferred — Ready#778 exact-head sync review; publication resumes by 2026-12-18T08:24:12+00:00; local work continues
 - 2026-12-18T06:54:54Z — mirror — deferred — Ready#778 exact-head sync review; publication resumes by 2026-12-18T08:24:12+00:00; local work continues
@@ -571,6 +570,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-18T16:19:28Z — D3-unblock-sweep-2026-12-18T16 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-18T16:19:28Z — D3-unblock-sweep-2026-12-18T16 — claimed by driver (agent cursor)
 - 2026-12-18T16:22:53Z — D3-unblock-sweep-2026-12-18T16 — done — cursor produced 719 words at artifacts/sweeps/D3-unblock-sweep-2026-12-18T16.md in 141s
+- 2026-12-18T19:58:40Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
