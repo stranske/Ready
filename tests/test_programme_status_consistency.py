@@ -552,7 +552,14 @@ def test_real_published_snapshot_is_consistent_and_read_only() -> None:
     # Report structure agrees across queue and STATUS and keeps any open checkpoint gaps visible.
     report = checker.check_programme_status(published_root)
     assert report.ok
-    assert report.queue_total == report.status_summary_total == report.status_table_total > 0
+    assert (
+        report.queue_total
+        == report.queue_unique_ids
+        == report.status_summary_total
+        == report.status_table_total
+        == report.status_unique_ids
+        > 0
+    )
     assert report.queue_counts == report.status_summary_counts == report.status_table_counts
     for gap in report.checkpoint_gaps:
         assert checker.SAFE_UNIT_ID.fullmatch(gap.unit_id)
@@ -562,3 +569,240 @@ def test_real_published_snapshot_is_consistent_and_read_only() -> None:
     # Checker leaves the published tree and publication gate unchanged.
     after = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in watched_files}
     assert after == before
+
+
+def test_queue_and_status_summary_edge_cases_and_malformed_tables(tmp_path: Path) -> None:
+    # Empty 0-unit snapshot passes cleanly.
+    empty_root = _build_snapshot(
+        tmp_path / "empty-snapshot",
+        queue_units=[],
+        status_rows=[],
+        summary_line="Units: 0",
+        checkpoint_lines=[],
+    )
+    empty_report = checker.check_programme_status(empty_root)
+    assert empty_report.ok
+    assert empty_report.queue_total == empty_report.queue_unique_ids == 0
+    assert empty_report.status_summary_total == empty_report.status_table_total == 0
+    assert "errors=0" in checker.format_report(empty_report)
+
+    # Zero-count summary bucket normalizes cleanly against queue and table counts.
+    zero_bucket_root = _build_snapshot(
+        tmp_path / "zero-bucket",
+        queue_units=[{"id": "u-done", "status": "done", "out": "artifacts/research/u-done.md"}],
+        summary_line="Units: 1 — done 1, failed 0",
+        checkpoint_lines=["## 2026-09-05T00:00:00Z — u-done — done — ok"],
+        artifacts=["artifacts/research/u-done.md"],
+    )
+    assert checker.check_programme_status(zero_bucket_root).ok
+
+    # Direct queue-vs-STATUS summary count divergence fails even when table is absent.
+    no_table_root = tmp_path / "no-table"
+    no_table_root.mkdir()
+    (no_table_root / "queue.jsonl").write_text(
+        '{"id": "u1", "status": "done", "out": "artifacts/u1.md"}\n'
+        '{"id": "u2", "status": "failed", "out": "artifacts/u2.md"}\n',
+        encoding="utf-8",
+    )
+    (no_table_root / "STATUS.md").write_text(
+        "# STATUS\n\nUnits: 2 — done 2\n",
+        encoding="utf-8",
+    )
+    (no_table_root / "CHECKPOINT.md").write_text(
+        "## 2026-09-05T00:00:00Z — u1 — done — ok\n",
+        encoding="utf-8",
+    )
+    (no_table_root / "artifacts").mkdir()
+    (no_table_root / "artifacts" / "u1.md").write_text("ok\n", encoding="utf-8")
+    no_table_report = checker.check_programme_status(no_table_root)
+    assert not no_table_report.ok
+    assert "STATUS.md: missing unit status table" in no_table_report.errors
+    assert (
+        "status-counts-mismatch: queue=done=1,failed=1 status_summary=done=2"
+        in no_table_report.errors
+    )
+
+    # Duplicate summary line, malformed summary buckets, duplicate bucket, and sum mismatch.
+    bad_summary = tmp_path / "bad-summary"
+    bad_summary.mkdir()
+    (bad_summary / "queue.jsonl").write_text("", encoding="utf-8")
+    (bad_summary / "STATUS.md").write_text(
+        "\n".join(
+            [
+                "Units: 3 — done 1, done 1, badtoken",
+                "Units: 3 — done 3",
+                "| id | status |",
+                "|---|",
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    (bad_summary / "CHECKPOINT.md").write_text("", encoding="utf-8")
+    bad_summary_report = checker.check_programme_status(bad_summary)
+    assert not bad_summary_report.ok
+    assert "STATUS.md:1: duplicate status bucket done" in bad_summary_report.errors
+    assert "STATUS.md:1: malformed status count in Units summary" in bad_summary_report.errors
+    assert "STATUS.md:2: duplicate Units summary line" in bad_summary_report.errors
+    assert "STATUS.md:4: invalid unit status table separator" in bad_summary_report.errors
+
+    # Malformed Units line, missing breakdown for non-zero total, duplicate header/table, and bad rows.
+    bad_table = tmp_path / "bad-table"
+    bad_table.mkdir()
+    (bad_table / "queue.jsonl").write_text(
+        "\n"
+        '["not-an-object"]\n'
+        '{"id": "u-nan", "status": "done", "score": NaN}\n'
+        '{"id": "bad id SECRET_ID", "status": "done"}\n'
+        '{"id": "u-bad-status", "status": "bad status SECRET_STATUS"}\n',
+        encoding="utf-8",
+    )
+    (bad_table / "STATUS.md").write_text(
+        "\n".join(
+            [
+                "Units: 2",
+                "| id | id | status |",
+                "| id | status |",
+                "|---|---|",
+                "| only-one-cell |",
+                "| bad row id SECRET_ROW | done |",
+                "| valid-id | bad row status SECRET_ROW_STATUS |",
+                "",
+                "| id | status |",
+                "|---|---|",
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    (bad_table / "CHECKPOINT.md").write_text("", encoding="utf-8")
+    bad_table_report = checker.check_programme_status(bad_table)
+    assert not bad_table_report.ok
+    assert "queue.jsonl:2: expected JSON object" in bad_table_report.errors
+    assert "queue.jsonl:3: invalid JSON record" in bad_table_report.errors
+    assert "queue.jsonl:4: invalid or missing unit id" in bad_table_report.errors
+    assert "queue.jsonl:5: u-bad-status: invalid or missing unit status" in bad_table_report.errors
+    assert "STATUS.md:1: Units summary missing status breakdown" in bad_table_report.errors
+    assert "STATUS.md:2: duplicate id or status column in table header" in bad_table_report.errors
+    assert "STATUS.md:9: duplicate unit status table" in bad_table_report.errors
+    assert "STATUS.md:5: malformed unit table row" in bad_table_report.errors
+    assert "STATUS.md:6: invalid or missing unit id" in bad_table_report.errors
+    assert "STATUS.md:7: valid-id: invalid or missing unit status" in bad_table_report.errors
+    rendered = checker.format_report(bad_table_report)
+    for secret in ("SECRET_ID", "SECRET_STATUS", "SECRET_ROW", "SECRET_ROW_STATUS"):
+        assert secret not in rendered
+
+    # Missing table separator and malformed Units summary line.
+    no_sep = tmp_path / "no-sep"
+    no_sep.mkdir()
+    (no_sep / "queue.jsonl").write_text("", encoding="utf-8")
+    (no_sep / "STATUS.md").write_text("Units: not-a-number\n| id | status |\n", encoding="utf-8")
+    (no_sep / "CHECKPOINT.md").write_text("", encoding="utf-8")
+    no_sep_report = checker.check_programme_status(no_sep)
+    assert "STATUS.md:1: malformed Units summary line" in no_sep_report.errors
+    assert "STATUS.md: missing unit status table separator" in no_sep_report.errors
+
+    # Summary bucket sum mismatch with valid table.
+    sum_mismatch = _build_snapshot(
+        tmp_path / "sum-mismatch",
+        queue_units=[{"id": "u1", "status": "done", "out": "artifacts/u1.md"}],
+        summary_line="Units: 2 — done 1",
+        checkpoint_lines=["## 2026-09-05T00:00:00Z — u1 — done — ok"],
+        artifacts=["artifacts/u1.md"],
+    )
+    sum_report = checker.check_programme_status(sum_mismatch)
+    assert "status-summary-mismatch: Units total=2 sum(buckets)=1" in sum_report.errors
+
+
+def test_output_path_normalization_safe_labels_and_unreadable_required_files(
+    tmp_path: Path,
+) -> None:
+    assert checker.safe_unit_label("good-id_1.0") == "good-id_1.0"
+    assert checker.safe_unit_label("bad id/secret") == "<unsafe-unit-id>"
+    assert checker.safe_status_label("done") == "done"
+    assert checker.safe_status_label("bad status") == "<invalid-status>"
+
+    assert checker.normalize_output_path(None) == (None, "missing output path")
+    assert checker.normalize_output_path("   ") == (None, "missing output path")
+    assert checker.normalize_output_path("artifacts/bad\\path.md") == (None, "invalid output path")
+    assert checker.normalize_output_path("artifacts/bad\npath.md") == (None, "invalid output path")
+    assert checker.normalize_output_path("/tmp/other/artifacts/r.md") == ("artifacts/r.md", None)
+    assert checker.normalize_output_path("/tmp/other/logs/r.md") == ("logs/r.md", None)
+    assert checker.normalize_output_path("C:/private/secret.md") == (None, "unmapped output path")
+    assert checker.normalize_output_path("STATUS.md") == (None, "unmapped output path")
+    assert checker.normalize_output_path(
+        "[LOCAL_HOME]/.codex/automations/research-program/STATUS.md"
+    ) == (None, "unmapped output path")
+    assert checker.normalize_output_path("artifacts/../STATUS.md") == (
+        None,
+        "invalid relative output path",
+    )
+
+    # Missing required files fail closed across queue, STATUS, and CHECKPOINT.
+    empty_dir = tmp_path / "missing-files"
+    empty_dir.mkdir()
+    missing_report = checker.check_programme_status(empty_dir)
+    assert not missing_report.ok
+    assert "queue.jsonl: required file is missing" in missing_report.errors
+    assert "STATUS.md: required file is missing" in missing_report.errors
+    assert "CHECKPOINT.md: required file is missing" in missing_report.errors
+
+    # Symlinked required file and invalid UTF-8 required file fail closed.
+    bad_files = tmp_path / "bad-files"
+    bad_files.mkdir()
+    outside = tmp_path / "outside.txt"
+    outside.write_text("outside\n", encoding="utf-8")
+    (bad_files / "queue.jsonl").symlink_to(outside)
+    (bad_files / "STATUS.md").write_bytes(b"\xff\xfe\xfd")
+    (bad_files / "CHECKPOINT.md").write_text("", encoding="utf-8")
+    bad_files_report = checker.check_programme_status(bad_files)
+    assert "queue.jsonl: symlinks are not allowed" in bad_files_report.errors
+    assert "STATUS.md: cannot read UTF-8 file" in bad_files_report.errors
+
+
+def test_known_exception_without_checkpoint_and_checkpoint_timestamps(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    root = _build_snapshot(
+        tmp_path / "exception-and-timestamps",
+        queue_units=[
+            {
+                "id": "A-work-side-bundle",
+                "status": "done",
+                "out": "[LOCAL_HOME]/.codex/automations/research-program/artifacts/work-bundle/00-RUN-REPORT.md",
+            },
+            {
+                "id": "A-verify-Sample",
+                "status": "done",
+                "out": "artifacts/dossiers/Sample.md",
+            },
+        ],
+        checkpoint_lines=[
+            "## not-a-timestamp — A-work-side-bundle — done — ignored",
+            "## 2026-09-04T17:00:00Z — bad id — done — ignored",
+            "## 2026-09-04T17:31:21Z — A-verify-Sample — done — first pass",
+            "## 2026-09-04T22:42:09Z — A-verify-Sample — completion invalidated: failed offload",
+            "## 2026-09-04T23:07:21Z — A-verify-Sample — done — validated",
+        ],
+        artifacts=["artifacts/dossiers/Sample.md"],
+    )
+
+    history = checker.load_checkpoint(root)
+    assert history.completed_ids == {"A-verify-Sample"}
+    assert history.completed_timestamps == {"A-verify-Sample": "2026-09-04T23:07:21Z"}
+    assert not history.invalidated_ids
+
+    exit_code = checker.main(["--root", str(root)])
+    output = capsys.readouterr().out
+    assert exit_code == 0
+    assert (
+        "KNOWN_EXCEPTION: withdrawn-report: A-work-side-bundle "
+        "path=artifacts/work-bundle/00-RUN-REPORT.md"
+    ) in output
+    assert (
+        "ADVISORY: checkpoint-gap: A-work-side-bundle "
+        "path=artifacts/work-bundle/00-RUN-REPORT.md "
+        "artifact=known-exception:withdrawn-report "
+        "checkpoint=missing-completion-event (engine-owned)"
+    ) in output
+    assert "known_exceptions=1 checkpoint_completions=1 checkpoint_gaps=1 errors=0" in output

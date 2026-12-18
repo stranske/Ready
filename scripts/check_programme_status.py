@@ -86,6 +86,7 @@ class StatusData:
 @dataclass(frozen=True)
 class CheckpointHistory:
     completed_ids: set[str]
+    completed_timestamps: dict[str, str]
     invalidated_ids: set[str]
     errors: list[str]
 
@@ -101,10 +102,12 @@ class CheckpointGap:
 @dataclass(frozen=True)
 class ProgrammeStatusReport:
     queue_total: int
+    queue_unique_ids: int
     queue_counts: Counter[str]
     status_summary_total: int | None
     status_summary_counts: Counter[str]
     status_table_total: int
+    status_unique_ids: int
     status_table_counts: Counter[str]
     done_total: int
     done_artifacts_present: int
@@ -166,6 +169,8 @@ def normalize_output_path(raw_out: object) -> tuple[str | None, str | None]:
         or not SAFE_RELATIVE_PATH.fullmatch(candidate)
     ):
         return None, "invalid relative output path"
+    if len(posix.parts) < 2 or posix.parts[0] not in {"artifacts", "logs"}:
+        return None, "unmapped output path"
     return candidate, None
 
 
@@ -280,8 +285,10 @@ def load_status(root: Path) -> StatusData:
     summary_total: int | None = None
     summary_counts: Counter[str] = Counter()
     summary_line_found = False
+    summary_has_breakdown = False
 
     table_header_index: int | None = None
+    header_width: int | None = None
     id_col: int | None = None
     status_col: int | None = None
 
@@ -298,6 +305,7 @@ def load_status(root: Path) -> StatusData:
             summary_total = int(match.group(1))
             breakdown = match.group(2)
             if breakdown is not None:
+                summary_has_breakdown = True
                 for token in breakdown.split(","):
                     bucket_match = SUMMARY_BUCKET.fullmatch(token.strip())
                     if bucket_match is None:
@@ -316,12 +324,20 @@ def load_status(root: Path) -> StatusData:
             elif summary_total != 0:
                 errors.append(f"STATUS.md:{index + 1}: Units summary missing status breakdown")
 
-        if table_header_index is None and line.lstrip().startswith("|"):
+        if line.lstrip().startswith("|"):
             cells = _split_markdown_row(line)
             if cells is not None and "id" in cells and "status" in cells:
-                table_header_index = index
-                id_col = cells.index("id")
-                status_col = cells.index("status")
+                if table_header_index is not None:
+                    errors.append(f"STATUS.md:{index + 1}: duplicate unit status table")
+                elif cells.count("id") != 1 or cells.count("status") != 1:
+                    errors.append(
+                        f"STATUS.md:{index + 1}: duplicate id or status column in table header"
+                    )
+                else:
+                    table_header_index = index
+                    header_width = len(cells)
+                    id_col = cells.index("id")
+                    status_col = cells.index("status")
 
     if not summary_line_found:
         errors.append("STATUS.md: missing Units summary line")
@@ -330,7 +346,7 @@ def load_status(root: Path) -> StatusData:
     table_counts: Counter[str] = Counter()
     table_total = 0
 
-    if table_header_index is None or id_col is None or status_col is None:
+    if table_header_index is None or header_width is None or id_col is None or status_col is None:
         errors.append("STATUS.md: missing unit status table")
         return StatusData(
             summary_total, summary_counts, table_total, table_statuses, table_counts, errors
@@ -344,8 +360,10 @@ def load_status(root: Path) -> StatusData:
         )
 
     separator_cells = _split_markdown_row(lines[separator_index])
-    if separator_cells is None or not all(
-        SEPARATOR_CELL.fullmatch(cell) for cell in separator_cells
+    if (
+        separator_cells is None
+        or len(separator_cells) != header_width
+        or not all(SEPARATOR_CELL.fullmatch(cell) for cell in separator_cells)
     ):
         errors.append(f"STATUS.md:{separator_index + 1}: invalid unit status table separator")
         return StatusData(
@@ -377,7 +395,7 @@ def load_status(root: Path) -> StatusData:
         table_statuses[unit_id] = status
 
     if summary_total is not None:
-        if summary_counts and sum(summary_counts.values()) != summary_total:
+        if summary_has_breakdown and sum(summary_counts.values()) != summary_total:
             errors.append(
                 "status-summary-mismatch: "
                 f"Units total={summary_total} sum(buckets)={sum(summary_counts.values())}"
@@ -386,10 +404,10 @@ def load_status(root: Path) -> StatusData:
             errors.append(
                 f"status-table-total-mismatch: summary={summary_total} table={table_total}"
             )
-        if summary_counts != table_counts:
+        if +summary_counts != +table_counts:
             errors.append(
                 "status-table-breakdown-mismatch: "
-                f"summary={_format_counts(summary_counts)} table={_format_counts(table_counts)}"
+                f"summary={_format_counts(+summary_counts)} table={_format_counts(+table_counts)}"
             )
 
     return StatusData(
@@ -401,9 +419,10 @@ def load_checkpoint(root: Path) -> CheckpointHistory:
     """Parse chronological completion and invalidation events from ``CHECKPOINT.md``."""
     text, read_error = _read_required_text(root, "CHECKPOINT.md")
     if read_error is not None or text is None:
-        return CheckpointHistory(set(), set(), [read_error or "CHECKPOINT.md: unreadable"])
+        return CheckpointHistory(set(), {}, set(), [read_error or "CHECKPOINT.md: unreadable"])
 
     completed_ids: set[str] = set()
+    completed_timestamps: dict[str, str] = {}
     invalidated_ids: set[str] = set()
 
     for line in text.splitlines():
@@ -412,18 +431,21 @@ def load_checkpoint(root: Path) -> CheckpointHistory:
         parts = [part.strip() for part in line[3:].split(" — ")]
         if len(parts) < 3 or not ISO_TIMESTAMP.fullmatch(parts[0]):
             continue
+        timestamp = parts[0]
         subject = parts[1]
         event = parts[2]
         if not SAFE_UNIT_ID.fullmatch(subject):
             continue
         if event == "done":
             completed_ids.add(subject)
+            completed_timestamps[subject] = timestamp
             invalidated_ids.discard(subject)
         elif event.startswith("completion invalidated"):
             completed_ids.discard(subject)
+            completed_timestamps.pop(subject, None)
             invalidated_ids.add(subject)
 
-    return CheckpointHistory(completed_ids, invalidated_ids, [])
+    return CheckpointHistory(completed_ids, completed_timestamps, invalidated_ids, [])
 
 
 def _format_counts(counts: Counter[str]) -> str:
@@ -437,10 +459,12 @@ def check_programme_status(root: Path) -> ProgrammeStatusReport:
     if not root.is_dir() or root.is_symlink():
         return ProgrammeStatusReport(
             queue_total=0,
+            queue_unique_ids=0,
             queue_counts=Counter(),
             status_summary_total=None,
             status_summary_counts=Counter(),
             status_table_total=0,
+            status_unique_ids=0,
             status_table_counts=Counter(),
             done_total=0,
             done_artifacts_present=0,
@@ -456,23 +480,27 @@ def check_programme_status(root: Path) -> ProgrammeStatusReport:
 
     errors: list[str] = [*queue_data.errors, *status_data.errors, *checkpoint_data.errors]
 
-    if (
-        status_data.summary_total is not None
-        and queue_data.total_records != status_data.summary_total
-    ):
-        errors.append(
-            "totals-mismatch: "
-            f"queue={queue_data.total_records} status_summary={status_data.summary_total}"
-        )
+    if status_data.summary_total is not None:
+        if queue_data.total_records != status_data.summary_total:
+            errors.append(
+                "totals-mismatch: "
+                f"queue={queue_data.total_records} status_summary={status_data.summary_total}"
+            )
+        if +queue_data.counts != +status_data.summary_counts:
+            errors.append(
+                "status-counts-mismatch: "
+                f"queue={_format_counts(+queue_data.counts)} "
+                f"status_summary={_format_counts(+status_data.summary_counts)}"
+            )
     if queue_data.total_records != status_data.table_total:
         errors.append(
             f"totals-mismatch: queue={queue_data.total_records} status_table={status_data.table_total}"
         )
-    if queue_data.counts != status_data.table_counts:
+    if +queue_data.counts != +status_data.table_counts:
         errors.append(
             "status-counts-mismatch: "
-            f"queue={_format_counts(queue_data.counts)} "
-            f"status_table={_format_counts(status_data.table_counts)}"
+            f"queue={_format_counts(+queue_data.counts)} "
+            f"status_table={_format_counts(+status_data.table_counts)}"
         )
 
     queue_ids = set(queue_data.units)
@@ -548,10 +576,12 @@ def check_programme_status(root: Path) -> ProgrammeStatusReport:
 
     return ProgrammeStatusReport(
         queue_total=queue_data.total_records,
+        queue_unique_ids=len(queue_data.units),
         queue_counts=queue_data.counts,
         status_summary_total=status_data.summary_total,
         status_summary_counts=status_data.summary_counts,
         status_table_total=status_data.table_total,
+        status_unique_ids=len(status_data.table_statuses),
         status_table_counts=status_data.table_counts,
         done_total=len(done_units),
         done_artifacts_present=done_artifacts_present,
