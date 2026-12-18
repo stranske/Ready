@@ -103,3 +103,26 @@ copy. Complete PEM private-key blocks (including PKCS#8, encrypted, RSA, OpenSSH
 EC and DSA forms) are removed in full; incomplete or mismatched blocks stop
 preparation. Redaction markers identify local evidence references; they are not
 repository paths to use for edits.
+
+### Advisory programme status consistency check
+
+Alongside the binding publication safety guard, run the read-only advisory check
+`python scripts/check_programme_status.py` (optionally with `--root <snapshot-dir>`
+or `--fail-on-advisories`) to verify consistency across the published
+`research-program/` tree without modifying it or changing the publication gate.
+It compares unit totals, unique unit ID membership in both directions, and per-ID
+states between `research-program/queue.jsonl` and `research-program/STATUS.md`,
+and checks done-unit artifact presence and `research-program/CHECKPOINT.md`
+completion evidence.
+
+Diagnostics report only safe unit IDs and relative paths. Known output exceptions
+(`A-work-side-bundle` withdrawn report at `artifacts/work-bundle/00-RUN-REPORT.md`
+and `A-work-side-bundle-refresh` report recorded under
+`logs/work-bundle/00-RUN-REPORT-2.md`) are distinguished explicitly from unexpected
+missing artifacts. Unresolved engine-owned checkpoint gaps remain visible as
+advisory findings until the upstream engine appends matching completion events to
+`CHECKPOINT.md`; queue/status divergence, duplicate IDs, paired status swaps, or
+unexpected missing artifacts fail with a non-zero exit code.
+`python -m pytest -q --no-cov tests/test_programme_status_consistency.py tests/test_prepare_publication.py`
+exercises the consistency fixtures alongside publication preparation without
+altering the repo-wide publication coverage gate.
