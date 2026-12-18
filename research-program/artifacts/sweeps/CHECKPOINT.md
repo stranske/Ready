@@ -158,3 +158,30 @@
 
 ## D3-unblock-sweep-2026-12-16T23 — Pension-Data
 - Read-only sweep complete; details in D3-unblock-sweep-2026-12-16T23.CHECKPOINT.md and unit scratch; report in D3-unblock-sweep-2026-12-16T23.md.
+
+## D3-unblock-sweep-2026-12-18T00 — Workflows
+- Frozen 0; stalled PRs #5878 #5606 need agent:auto (not applied); main amber; supply 2.
+
+## D3-unblock-sweep-2026-12-18T00 — Travel-Plan-Permission
+- Frozen 0; stalled 0; green; supply 0; priority 0/4.
+
+## D3-unblock-sweep-2026-12-18T00 — Trend_Model_Project
+- Frozen 0; stalled 0; green; supply 0; priority 0/2.
+
+## D3-unblock-sweep-2026-12-18T00 — Portable-Alpha-Extension-Model
+- Frozen 0; stalled 0; green; supply 0; priority 0/2.
+
+## D3-unblock-sweep-2026-12-18T00 — Counter_Risk
+- Frozen 0; stalled 0; green; supply 0; priority 0/2.
+
+## D3-unblock-sweep-2026-12-18T00 — Manager-Database
+- Frozen 0; stalled 0; green; supply 0; priority 0/2.
+
+## D3-unblock-sweep-2026-12-18T00 — Inv-Man-Intake
+- Frozen 0; stalled 0; green; supply 0; priority 0/2.
+
+## D3-unblock-sweep-2026-12-18T00 — Pension-Data
+- Frozen 0; stalled 0; green; supply 0; priority 0/2.
+
+## D3-unblock-sweep-2026-12-18T00 — complete
+- Eight repos covered; deferred Ready through Manager-Mosaic. Report: D3-unblock-sweep-2026-12-18T00.md.
