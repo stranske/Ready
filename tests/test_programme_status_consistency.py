@@ -229,7 +229,7 @@ def test_missing_artifact_fails_while_known_exceptions_are_distinguished(
             "## 2026-09-04T18:02:38Z — A-work-side-bundle-refresh — done — ok",
             "## 2026-09-04T18:10:00Z — R1-normal — done — ok",
         ],
-        artifacts=["artifacts/research/R1.md"],
+        artifacts=["artifacts/research/R1.md", "logs/work-bundle/00-RUN-REPORT-2.md"],
     )
 
     exit_code = checker.main(["--root", str(exceptions_root)])
@@ -245,7 +245,7 @@ def test_missing_artifact_fails_while_known_exceptions_are_distinguished(
         "path=logs/work-bundle/00-RUN-REPORT-2.md"
     ) in output
     assert (
-        "artifacts_present=1 known_exceptions=2 checkpoint_completions=3 "
+        "artifacts_present=2 known_exceptions=2 checkpoint_completions=3 "
         "checkpoint_gaps=0 known_checkpoint_gaps=0 unexpected_checkpoint_gaps=0 errors=0" in output
     )
 
@@ -285,6 +285,25 @@ def test_missing_artifact_fails_while_known_exceptions_are_distinguished(
     assert "ERROR: missing-artifact: Other-unit logs/work-bundle/00-RUN-REPORT-2.md" in output
     assert "known_exceptions=0" in output
     assert "errors=3" in output
+
+
+def test_published_under_logs_report_is_required(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    unit_id = "A-work-side-bundle-refresh"
+    relative_path = "logs/work-bundle/00-RUN-REPORT-2.md"
+    root = _build_snapshot(
+        tmp_path / "logs-report",
+        queue_units=[{"id": unit_id, "status": "done", "out": relative_path}],
+        checkpoint_lines=[f"## 2026-09-04T18:02:38Z — {unit_id} — done — ok"],
+        artifacts=[relative_path],
+    )
+    (root / relative_path).unlink()
+
+    assert checker.main(["--root", str(root)]) == 1
+    output = capsys.readouterr().out
+    assert f"ERROR: missing-artifact: {unit_id} {relative_path}" in output
+    assert "known_exceptions=0" in output
 
 
 def test_append_only_completion_clears_advisory_checkpoint_gap(
@@ -521,6 +540,13 @@ def test_symlinks_and_malformed_inputs_fail_closed(tmp_path: Path) -> None:
 
 def test_real_published_snapshot_is_consistent_and_read_only() -> None:
     published_root = REPO_ROOT / "research-program"
+    refresh_unit = "A-work-side-bundle-refresh"
+    refresh_path = "logs/work-bundle/00-RUN-REPORT-2.md"
+    # A checkout omits the engine logs that can accompany a retained snapshot.
+    refresh_present = (published_root / refresh_path).is_file()
+    expected_errors = (
+        [] if refresh_present else [f"missing-artifact: {refresh_unit} {refresh_path}"]
+    )
     watched_files = [
         published_root / "STATUS.md",
         published_root / "queue.jsonl",
@@ -544,7 +570,7 @@ def test_real_published_snapshot_is_consistent_and_read_only() -> None:
         check=False,
     )
 
-    assert proc.returncode == 0, proc.stdout + proc.stderr
+    assert proc.returncode == int(not refresh_present), proc.stdout + proc.stderr
     assert not proc.stderr
     output = proc.stdout
 
@@ -553,12 +579,11 @@ def test_real_published_snapshot_is_consistent_and_read_only() -> None:
         "KNOWN_EXCEPTION: withdrawn-report: A-work-side-bundle "
         "path=artifacts/work-bundle/00-RUN-REPORT.md"
     ) in output
-    assert (
-        "KNOWN_EXCEPTION: published-under-logs: A-work-side-bundle-refresh "
-        "path=logs/work-bundle/00-RUN-REPORT-2.md"
-    ) in output
-    assert "ERROR:" not in output
-    assert "errors=0" in output
+    refresh_label = f"KNOWN_EXCEPTION: published-under-logs: {refresh_unit} path={refresh_path}"
+    assert (refresh_label in output) == refresh_present
+    assert [line for line in output.splitlines() if line.startswith("ERROR:")] == [
+        f"ERROR: {error}" for error in expected_errors
+    ]
 
     # Output contains only safe unit IDs and relative paths (no host or local-home prefixes).
     for forbidden in ("/Users/", "[LOCAL_HOME]", "[LOCAL_WORKSPACE]", str(REPO_ROOT)):
@@ -566,7 +591,7 @@ def test_real_published_snapshot_is_consistent_and_read_only() -> None:
 
     # Report structure agrees across queue and STATUS and keeps any open checkpoint gaps visible.
     report = checker.check_programme_status(published_root)
-    assert report.ok
+    assert report.errors == expected_errors
     assert (
         report.queue_total
         == report.queue_unique_ids
@@ -732,6 +757,11 @@ def test_queue_and_status_summary_edge_cases_and_malformed_tables(tmp_path: Path
     )
     sum_report = checker.check_programme_status(sum_mismatch)
     assert "status-summary-mismatch: Units total=2 sum(buckets)=1" in sum_report.errors
+
+
+@pytest.mark.parametrize("path", ["artifacts/project/logs/report.md", "artifacts/logs/report.md"])
+def test_canonical_output_path_keeps_nested_logs(path: str) -> None:
+    assert checker.normalize_output_path(path) == (path, None)
 
 
 def test_output_path_normalization_safe_labels_and_unreadable_required_files(

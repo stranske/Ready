@@ -157,6 +157,22 @@ def normalize_output_path(raw_out: object) -> tuple[str | None, str | None]:
     ):
         return None, "invalid output path"
 
+    if raw_out.startswith(("artifacts/", "logs/")):
+        candidate = raw_out
+        posix = PurePosixPath(candidate)
+        if (
+            not candidate
+            or posix.is_absolute()
+            or ".." in posix.parts
+            or "." in posix.parts
+            or posix.as_posix() != candidate
+            or not SAFE_RELATIVE_PATH.fullmatch(candidate)
+        ):
+            return None, "invalid relative output path"
+        if len(posix.parts) < 2 or posix.parts[0] not in {"artifacts", "logs"}:
+            return None, "unmapped output path"
+        return candidate, None
+
     if "/research-program/" in raw_out:
         candidate = raw_out.rsplit("/research-program/", 1)[1]
     elif "/artifacts/" in raw_out:
@@ -557,6 +573,7 @@ def check_programme_status(root: Path) -> ProgrammeStatusReport:
             )
         else:
             artifact_path, inspect_error = _inspect_relative_file(root, rel_path)
+            exception = KNOWN_OUTPUT_EXCEPTIONS.get((unit.unit_id, rel_path))
             if inspect_error is not None:
                 errors.append(
                     f"unsafe-artifact-path: {safe_unit_label(unit.unit_id)} "
@@ -565,13 +582,13 @@ def check_programme_status(root: Path) -> ProgrammeStatusReport:
             elif artifact_path is not None:
                 done_artifacts_present += 1
                 artifact_state = "present"
-            else:
-                exception = KNOWN_OUTPUT_EXCEPTIONS.get((unit.unit_id, rel_path))
-                if exception is not None:
+                if exception is not None and exception.category == "published-under-logs":
                     known_exceptions.append(exception)
-                    artifact_state = f"known-exception:{exception.category}"
-                else:
-                    errors.append(f"missing-artifact: {safe_unit_label(unit.unit_id)} {rel_path}")
+            elif exception is not None and exception.category == "withdrawn-report":
+                known_exceptions.append(exception)
+                artifact_state = f"known-exception:{exception.category}"
+            else:
+                errors.append(f"missing-artifact: {safe_unit_label(unit.unit_id)} {rel_path}")
 
         if unit.unit_id in checkpoint_data.completed_ids:
             done_checkpoints_present += 1
