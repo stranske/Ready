@@ -1,0 +1,31 @@
+{
+  "exit": 0,
+  "error": "",
+  "searched": 100,
+  "hits": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:44:02Z",
+      "databaseId": 50450423663,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/50450423663"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:43:54Z",
+      "databaseId": 50450411876,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/50450411876"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:43:25Z",
+      "databaseId": 50450369990,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/50450369990"
+    }
+  ]
+}

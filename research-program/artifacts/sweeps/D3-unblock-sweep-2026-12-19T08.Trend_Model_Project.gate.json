@@ -1,0 +1,31 @@
+{
+  "exit": 0,
+  "error": "",
+  "searched": 100,
+  "hits": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:34:17Z",
+      "databaseId": 50449550808,
+      "name": "CI",
+      "status": "completed",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/50449550808"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:33:26Z",
+      "databaseId": 50449473842,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/50449473842"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:33:19Z",
+      "databaseId": 50449462217,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/50449462217"
+    }
+  ]
+}

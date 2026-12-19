@@ -1,0 +1,15 @@
+{
+  "exit": 0,
+  "error": "",
+  "searched": 100,
+  "hits": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:34:00Z",
+      "databaseId": 50449525723,
+      "name": "CI",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/50449525723"
+    }
+  ]
+}

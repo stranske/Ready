@@ -1,0 +1,31 @@
+{
+  "exit": 0,
+  "error": "",
+  "searched": 100,
+  "hits": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:37:05Z",
+      "databaseId": 50449807179,
+      "name": "CI",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/50449807179"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:10:02Z",
+      "databaseId": 50447299030,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/50447299030"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:09:54Z",
+      "databaseId": 50447287387,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/50447287387"
+    }
+  ]
+}

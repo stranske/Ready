@@ -1,0 +1,31 @@
+{
+  "exit": 0,
+  "error": "",
+  "searched": 100,
+  "hits": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:33:31Z",
+      "databaseId": 50449480316,
+      "name": "CI",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/50449480316"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:25:03Z",
+      "databaseId": 50448707180,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/50448707180"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:24:54Z",
+      "databaseId": 50448693971,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/50448693971"
+    }
+  ]
+}

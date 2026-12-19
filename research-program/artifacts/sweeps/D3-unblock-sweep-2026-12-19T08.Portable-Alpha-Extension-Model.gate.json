@@ -1,0 +1,31 @@
+{
+  "exit": 0,
+  "error": "",
+  "searched": 100,
+  "hits": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:37:45Z",
+      "databaseId": 50449864909,
+      "name": "CI",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/50449864909"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:08:58Z",
+      "databaseId": 50447199004,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/50447199004"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-19T05:08:55Z",
+      "databaseId": 50447192998,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/50447192998"
+    }
+  ]
+}
