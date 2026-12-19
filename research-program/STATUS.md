@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-19T16:31:06Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-19T16:33:33Z)
 
-Units: 550 — claimed 1, done 530, failed 15, superseded 4
+Units: 550 — done 531, failed 15, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -333,7 +333,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-18T16 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-19T00 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-19T08 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
-| D3-unblock-sweep-2026-12-19T16 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-19T16 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -563,7 +563,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-19T00:45:38Z — D3-unblock-sweep-2026-12-19T00 — route — router picked cursor from ['cursor']
 - 2026-12-19T00:45:38Z — D3-unblock-sweep-2026-12-19T00 — claimed by driver (agent cursor)
 - 2026-12-19T00:48:30Z — D3-unblock-sweep-2026-12-19T00 — done — cursor produced 751 words at artifacts/sweeps/D3-unblock-sweep-2026-12-19T00.md in 129s
 - 2026-12-19T05:20:31Z — mirror — deferred — Ready#779 exact-head sync review; publication resumes by 2026-12-19T07:15:50+00:00; local work continues
@@ -575,6 +574,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-19T16:31:06Z — unblock — enqueued D3-unblock-sweep-2026-12-19T16
 - 2026-12-19T16:31:06Z — D3-unblock-sweep-2026-12-19T16 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-19T16:31:06Z — D3-unblock-sweep-2026-12-19T16 — claimed by driver (agent codex)
+- 2026-12-19T16:33:33Z — D3-unblock-sweep-2026-12-19T16 — done — codex produced 435 words at artifacts/sweeps/D3-unblock-sweep-2026-12-19T16.md in 96s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
