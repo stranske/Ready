@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-20T22:58:11Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-20T23:16:42Z)
 
 Units: 555 — claimed 1, done 535, failed 15, superseded 4
 Paused: False   Phase stops: []
@@ -564,13 +564,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-17T22 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-18T22 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-19T22 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-20T22 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-20T22 | D | D | claimed | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-20T00:38:16Z — D3-unblock-sweep-2026-12-20T00 — done — codex produced 447 words at artifacts/sweeps/D3-unblock-sweep-2026-12-20T00.md in 128s
-- 2026-12-20T08:36:48Z — unblock — enqueued D3-unblock-sweep-2026-12-20T08
-- 2026-12-20T08:37:11Z — D3-unblock-sweep-2026-12-20T08 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-20T08:37:11Z — D3-unblock-sweep-2026-12-20T08 — claimed by driver (agent codex)
 - 2026-12-20T08:41:00Z — D3-unblock-sweep-2026-12-20T08 — done — codex produced 451 words at artifacts/sweeps/D3-unblock-sweep-2026-12-20T08.md in 123s
 - 2026-12-20T16:45:31Z — unblock — enqueued D3-unblock-sweep-2026-12-20T16
@@ -580,6 +577,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-20T22:57:57Z — verify — enqueued D4-verify-merged-2026-12-20T22
 - 2026-12-20T22:58:11Z — D4-verify-merged-2026-12-20T22 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-20T22:58:11Z — D4-verify-merged-2026-12-20T22 — claimed by driver (agent codex)
+- 2026-12-20T23:01:03Z — D4-verify-merged-2026-12-20T22 — fail — codex produced 324 words at [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-20T22.md (min 400); rotating agen
+- 2026-12-20T23:16:42Z — D4-verify-merged-2026-12-20T22 — route — router picked cursor from ['cursor']
+- 2026-12-20T23:16:42Z — D4-verify-merged-2026-12-20T22 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
