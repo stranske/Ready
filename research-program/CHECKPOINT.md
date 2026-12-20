@@ -6024,3 +6024,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-20T23:01:03Z — D4-verify-merged-2026-12-20T22 — fail — codex produced 324 words at [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-20T22.md (min 400); rotating agen
 ## 2026-12-20T23:16:42Z — D4-verify-merged-2026-12-20T22 — route — router picked cursor from ['cursor']
 ## 2026-12-20T23:16:42Z — D4-verify-merged-2026-12-20T22 — claimed by driver (agent cursor)
+## 2026-12-20T23:20:02Z — D4-verify-merged-2026-12-20T22 — fail — cursor produced 399 words at [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-20T22.md (min 400); rotating age
+## 2026-12-20T23:36:06Z — D4-verify-merged-2026-12-20T22 — route — router picked codex from ['codex', 'cursor']
+## 2026-12-20T23:36:06Z — D4-verify-merged-2026-12-20T22 — claimed by driver (agent codex)
