@@ -209,3 +209,21 @@ Read issues, PRs, main runs and selected issue comments; evidence: Inv-Man-Intak
 
 ## 2026-12-19T16:32:51.394746+00:00 — stranske/Pension-Data
 Read issues, PRs, main runs and selected issue comments; evidence: Pension-Data.json in unit workspace.
+
+- 2026-12-20T08:39:52.268500+00:00 — Workflows: collected 11 open issues, 4 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Workflows.json
+
+- 2026-12-20T08:39:55.021352+00:00 — Travel-Plan-Permission: collected 4 open issues, 0 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Travel-Plan-Permission.json
+
+- 2026-12-20T08:39:57.899633+00:00 — Trend_Model_Project: collected 2 open issues, 1 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Trend_Model_Project.json
+
+- 2026-12-20T08:40:00.715550+00:00 — Portable-Alpha-Extension-Model: collected 2 open issues, 0 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Portable-Alpha-Extension-Model.json
+
+- 2026-12-20T08:40:03.526093+00:00 — Counter_Risk: collected 2 open issues, 0 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Counter_Risk.json
+
+- 2026-12-20T08:40:06.280124+00:00 — Manager-Database: collected 3 open issues, 1 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Manager-Database.json
+
+- 2026-12-20T08:40:08.967932+00:00 — Inv-Man-Intake: collected 2 open issues, 1 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Inv-Man-Intake.json
+
+- 2026-12-20T08:40:11.850195+00:00 — Pension-Data: collected 2 open issues, 0 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Pension-Data.json
+
+- 2026-12-20T08:40Z — D3-unblock-sweep-2026-12-20T08 analysis complete for the eight collected repositories; see unit report for observations and prohibited label changes.
