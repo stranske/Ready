@@ -227,3 +227,19 @@ Read issues, PRs, main runs and selected issue comments; evidence: Pension-Data.
 - 2026-12-20T08:40:11.850195+00:00 — Pension-Data: collected 2 open issues, 0 open PRs, 5 main runs; details pending analysis. Raw: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-20T08/Pension-Data.json
 
 - 2026-12-20T08:40Z — D3-unblock-sweep-2026-12-20T08 analysis complete for the eight collected repositories; see unit report for observations and prohibited label changes.
+
+- 2026-12-21T01:05:48.210284+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Workflows covered; see unit checkpoint and report.
+
+- 2026-12-21T01:05:48.210358+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Travel-Plan-Permission covered; see unit checkpoint and report.
+
+- 2026-12-21T01:05:48.210360+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Trend_Model_Project covered; see unit checkpoint and report.
+
+- 2026-12-21T01:05:48.210362+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Portable-Alpha-Extension-Model covered; see unit checkpoint and report.
+
+- 2026-12-21T01:05:48.210363+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Counter_Risk covered; see unit checkpoint and report.
+
+- 2026-12-21T01:05:48.210365+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Manager-Database covered; see unit checkpoint and report.
+
+- 2026-12-21T01:05:48.210366+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Inv-Man-Intake covered; see unit checkpoint and report.
+
+- 2026-12-21T01:05:48.210367+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Pension-Data covered; see unit checkpoint and report.
