@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-21T00:44:29Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-21T01:02:04Z)
 
-Units: 555 — done 535, failed 16, superseded 4
+Units: 556 — claimed 1, done 535, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -337,6 +337,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-20T00 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-20T08 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-20T16 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-21T01 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -568,9 +569,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-20T16:45:55Z — D3-unblock-sweep-2026-12-20T16 — claimed by driver (agent cursor)
-- 2026-12-20T16:51:20Z — D3-unblock-sweep-2026-12-20T16 — done — cursor produced 799 words at artifacts/sweeps/D3-unblock-sweep-2026-12-20T16.md in 162s
-- 2026-12-20T22:57:57Z — verify — enqueued D4-verify-merged-2026-12-20T22
 - 2026-12-20T22:58:11Z — D4-verify-merged-2026-12-20T22 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-20T22:58:11Z — D4-verify-merged-2026-12-20T22 — claimed by driver (agent codex)
 - 2026-12-20T23:01:03Z — D4-verify-merged-2026-12-20T22 — fail — codex produced 324 words at [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-20T22.md (min 400); rotating agen
@@ -580,6 +578,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-20T23:36:06Z — D4-verify-merged-2026-12-20T22 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-20T23:36:06Z — D4-verify-merged-2026-12-20T22 — claimed by driver (agent codex)
 - 2026-12-20T23:38:33Z — D4-verify-merged-2026-12-20T22 — fail — codex produced 333 words at [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-20T22.md (min 400); rotating agen
+- 2026-12-21T01:01:58Z — unblock — enqueued D3-unblock-sweep-2026-12-21T01
+- 2026-12-21T01:02:03Z — D3-unblock-sweep-2026-12-21T01 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-21T01:02:04Z — D3-unblock-sweep-2026-12-21T01 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

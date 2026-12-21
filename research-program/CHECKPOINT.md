@@ -6028,3 +6028,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-20T23:36:06Z — D4-verify-merged-2026-12-20T22 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-20T23:36:06Z — D4-verify-merged-2026-12-20T22 — claimed by driver (agent codex)
 ## 2026-12-20T23:38:33Z — D4-verify-merged-2026-12-20T22 — fail — codex produced 333 words at [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-20T22.md (min 400); rotating agen
+## 2026-12-21T01:01:58Z — unblock — enqueued D3-unblock-sweep-2026-12-21T01
+## 2026-12-21T01:02:03Z — D3-unblock-sweep-2026-12-21T01 — route — router picked codex from ['codex', 'cursor']
+## 2026-12-21T01:02:04Z — D3-unblock-sweep-2026-12-21T01 — claimed by driver (agent codex)
