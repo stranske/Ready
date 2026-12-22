@@ -267,3 +267,24 @@ Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblo
 ## Pension-Data — complete — 2026-12-22T01:36:19.580839+00:00
 Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Pension-Data.json
 
+## Ready — complete — 2026-12-22T01:53:39.138223+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Ready.json
+
+## trip-planner — complete — 2026-12-22T01:53:41.306320+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/trip-planner.json
+
+## learning-management-system — complete — 2026-12-22T01:53:43.434245+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/learning-management-system.json
+
+## Fine-Art-Archive — complete — 2026-12-22T01:53:45.453011+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Fine-Art-Archive.json
+
+## Doc-Lineage — complete — 2026-12-22T01:53:48.313513+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Doc-Lineage.json
+
+## Deliverable-Render — complete — 2026-12-22T01:53:52.050890+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Deliverable-Render.json
+
+## Manager-Mosaic — complete — 2026-12-22T01:53:54.005512+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Manager-Mosaic.json
+
