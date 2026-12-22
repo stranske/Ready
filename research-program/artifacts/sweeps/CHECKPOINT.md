@@ -243,3 +243,27 @@ Read issues, PRs, main runs and selected issue comments; evidence: Pension-Data.
 - 2026-12-21T01:05:48.210366+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Inv-Man-Intake covered; see unit checkpoint and report.
 
 - 2026-12-21T01:05:48.210367+00:00 — D3-unblock-sweep-2026-12-21T01: stranske/Pension-Data covered; see unit checkpoint and report.
+## Workflows — complete — 2026-12-22T01:36:05.267884+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Workflows.json
+
+## Travel-Plan-Permission — complete — 2026-12-22T01:36:07.254944+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Travel-Plan-Permission.json
+
+## Trend_Model_Project — complete — 2026-12-22T01:36:09.329655+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Trend_Model_Project.json
+
+## Portable-Alpha-Extension-Model — complete — 2026-12-22T01:36:11.408691+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Portable-Alpha-Extension-Model.json
+
+## Counter_Risk — complete — 2026-12-22T01:36:13.266250+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Counter_Risk.json
+
+## Manager-Database — complete — 2026-12-22T01:36:15.280438+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Manager-Database.json
+
+## Inv-Man-Intake — complete — 2026-12-22T01:36:17.405264+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Inv-Man-Intake.json
+
+## Pension-Data — complete — 2026-12-22T01:36:19.580839+00:00
+Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Pension-Data.json
+
