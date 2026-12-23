@@ -6073,3 +6073,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-23T02:05:02Z — D3-unblock-sweep-2026-12-23T02 — done — codex produced 466 words at artifacts/sweeps/D3-unblock-sweep-2026-12-23T02.md in 101s
 ## 2026-12-23T05:23:28Z — mirror — deferred — Ready#787 exact-head sync review; publication resumes by 2026-12-23T07:17:50+00:00; local work continues
 ## 2026-12-23T05:38:58Z — mirror — deferred — Ready#787 exact-head sync review; publication resumes by 2026-12-23T07:17:50+00:00; local work continues
+## 2026-12-23T10:02:04Z — unblock — enqueued D3-unblock-sweep-2026-12-23T10
+## 2026-12-23T10:02:16Z — D3-unblock-sweep-2026-12-23T10 — route — router picked codex from ['codex', 'cursor']
+## 2026-12-23T10:02:16Z — D3-unblock-sweep-2026-12-23T10 — claimed by driver (agent codex)
