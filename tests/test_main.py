@@ -179,6 +179,23 @@ def test_capability_bundle_rejection_omits_payloads(
             assert canary not in violation["path"]
 
 
+def test_bundled_backplane_registry_has_no_enrolled_participants() -> None:
+    """Ready must stay opt-in: the bundled registry must not enroll backplane consumers."""
+    payload = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+    assert payload == {"participants": []}
+
+
+def test_capability_bundle_schema_forbids_confidential_top_level_fields() -> None:
+    """Bundled capability-bundle schema must keep not/required guards for confidential fields."""
+    schema = json.loads(
+        (SCHEMA_DIR / "capability-bundle-v1.schema.json").read_text(encoding="utf-8")
+    )
+    not_block = schema.get("not", {}).get("anyOf", [])
+    required_fields = {tuple(item["required"]) for item in not_block if "required" in item}
+    assert ("raw_prompt",) in required_fields
+    assert ("credentials",) in required_fields
+
+
 def test_default_registry_skips_backplane_validation(
     tmp_path: Path,
     capsys: pytest.CaptureFixture[str],
