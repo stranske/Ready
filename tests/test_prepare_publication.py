@@ -813,10 +813,17 @@ def test_packaged_vocabulary_is_preserved_then_scan_rejected(tmp_path, capsys, r
     assert {p.name: p.read_bytes() for p in source.iterdir()} == originals
 
 
+@pytest.mark.parametrize(
+    "namespace",
+    [
+        "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+        "http://purl.oclc.org/ooxml/wordprocessingml/main",
+    ],
+)
 @pytest.mark.parametrize("hexadecimal", [False, True])
 @pytest.mark.parametrize("element", ["instrText", "delText"])
 def test_docx_field_and_revision_text_preserved_then_scan_rejected(
-    tmp_path, capsys, element, hexadecimal
+    tmp_path, capsys, namespace, element, hexadecimal
 ):
     source = tmp_path / "source"
     source.mkdir()
@@ -825,16 +832,16 @@ def test_docx_field_and_revision_text_preserved_then_scan_rejected(
     references = "".join(
         f"&#x{ord(char):x};" if hexadecimal else f"&#{ord(char)};" for char in marker
     )
-    xml = (
-        '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
-        f"<w:body><w:p><w:r><w:{element}>{references}</w:{element}></w:r></w:p></w:body>"
-        "</w:document>"
-    )
+    run = f"<w:r><w:{element}>{references}</w:{element}></w:r>"
+    if element == "delText":
+        run = f'<w:del w:id="1" w:author="reviewer">{run}</w:del>'
+    xml = f'<w:document xmlns:w="{namespace}"><w:body><w:p>{run}</w:p></w:body></w:document>'
     assert not guard.RULES["home-path"].search(xml.encode())
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         archive.writestr("word/document.xml", xml)
     originals = {path.name: path.read_bytes(), "note.txt": b"clones/public-note\n"}
     (source / "note.txt").write_bytes(originals["note.txt"])
+    assert not guard.RULES["home-path"].search(originals[path.name])
     stage = tmp_path / "stage"
     shutil.copytree(source, stage)
 

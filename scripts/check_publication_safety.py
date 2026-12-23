@@ -250,7 +250,8 @@ def package_text_lines(
                         paragraphs.append([])
                         pending.append((node, True))
                     elif (
-                        node.tag in (namespace + "t", namespace + "instrText", namespace + "delText")
+                        node.tag
+                        in (namespace + "t", namespace + "instrText", namespace + "delText")
                         and paragraphs
                     ):
                         paragraphs[-1].append(node.text or "")
