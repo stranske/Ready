@@ -111,11 +111,43 @@ def test_validate_envelope_rejects_invalid_capability_bundle_consumer() -> None:
     )
     assert not report.conformant
     assert report.violations
+    assert any("ingested-as-capability-bundle/v1" in v.message for v in report.violations)
+    for violation in report.violations:
+        assert violation.path.startswith("/")
+        assert "(" in violation.message and ")" in violation.message
 
 
 CANARY_RAW_PROMPT = "CANARY_RAW_PROMPT_XYZ791"
 CANARY_CREDENTIALS = "CANARY_CREDENTIALS_XYZ791"
 CANARY_BAD_CONTENT_HASH = "CANARY_BAD_CONTENT_HASH_XYZ791"
+
+
+def _run_capability_bundle_cli(
+    *,
+    tmp_path: Path,
+    envelope: dict[str, object],
+    report_path: Path | None = None,
+) -> tuple[int, str, dict[str, object]]:
+    """Drive validate_run_contract.main with --report-json for a temp envelope."""
+    registry_path = tmp_path / "registry.json"
+    registry_path.write_text(json.dumps(_capability_bundle_consumer_registry()), encoding="utf-8")
+    envelope_path = tmp_path / "capability-bundle.json"
+    envelope_path.write_text(json.dumps(envelope), encoding="utf-8")
+    report_file = report_path or (tmp_path / "report.json")
+    args = [
+        str(envelope_path),
+        "--registry",
+        str(registry_path),
+        "--repo",
+        "stranske/Ready",
+        "--schema-dir",
+        str(SCHEMA_DIR),
+        "--report-json",
+        str(report_file),
+    ]
+    exit_code = validate_run_contract_main(args)
+    report_text = report_file.read_text(encoding="utf-8")
+    return exit_code, report_text, json.loads(report_text)
 
 
 @pytest.mark.parametrize(
@@ -136,37 +168,17 @@ def test_capability_bundle_rejection_omits_payloads(
     mutator,
 ) -> None:
     """Rejected capability-bundle fields must not appear in CLI or report-json output."""
-    registry_path = tmp_path / "registry.json"
-    registry_path.write_text(json.dumps(_capability_bundle_consumer_registry()), encoding="utf-8")
-    envelope_path = tmp_path / "capability-bundle.json"
-    envelope_path.write_text(
-        json.dumps(mutator(_valid_capability_bundle())),
-        encoding="utf-8",
-    )
-    report_path = tmp_path / "report.json"
-
-    exit_code = validate_run_contract_main(
-        [
-            str(envelope_path),
-            "--registry",
-            str(registry_path),
-            "--repo",
-            "stranske/Ready",
-            "--schema-dir",
-            str(SCHEMA_DIR),
-            "--report-json",
-            str(report_path),
-        ]
+    exit_code, report_text, report = _run_capability_bundle_cli(
+        tmp_path=tmp_path,
+        envelope=mutator(_valid_capability_bundle()),
     )
 
     captured = capsys.readouterr()
-    report_text = report_path.read_text(encoding="utf-8")
     combined = captured.out + captured.err + report_text
     for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
         assert canary not in combined
 
     assert exit_code == 1
-    report = json.loads(report_text)
     assert not report["conformant"]
     assert report["violations"]
     assert any("ingested-as-capability-bundle/v1" in v["message"] for v in report["violations"])
