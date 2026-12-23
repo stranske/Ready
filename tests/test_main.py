@@ -171,9 +171,35 @@ def test_capability_bundle_rejection_omits_payloads(
     assert report["violations"]
     assert any("ingested-as-capability-bundle/v1" in v["message"] for v in report["violations"])
     for violation in report["violations"]:
+        assert "(" in violation["message"] and ")" in violation["message"]
         for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
             assert canary not in violation["message"]
             assert canary not in violation.get("path", "")
+
+
+def test_default_registry_skips_backplane_validation(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """Bundled empty registry must skip validation and print the opt-in skip line."""
+    envelope_path = tmp_path / "run.json"
+    envelope_path.write_text("{}", encoding="utf-8")
+
+    exit_code = validate_run_contract_main(
+        [
+            str(envelope_path),
+            "--registry",
+            str(REGISTRY_PATH),
+            "--repo",
+            "stranske/Ready",
+            "--schema-dir",
+            str(SCHEMA_DIR),
+        ]
+    )
+
+    captured = capsys.readouterr()
+    assert exit_code == 0
+    assert "not a (yet-emitting) backplane participant (opt-in); skipping" in captured.out
 
 
 def test_self_smoke_validates_all_schema_files(capsys: pytest.CaptureFixture[str]) -> None:
