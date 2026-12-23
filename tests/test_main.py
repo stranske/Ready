@@ -172,6 +172,7 @@ def test_capability_bundle_rejection_omits_payloads(
     assert any("ingested-as-capability-bundle/v1" in v["message"] for v in report["violations"])
     for violation in report["violations"]:
         assert set(violation.keys()) == {"path", "message"}
+        assert violation["path"].startswith("/")
         assert "(" in violation["message"] and ")" in violation["message"]
         for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
             assert canary not in violation["message"]
