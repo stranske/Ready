@@ -1409,6 +1409,92 @@ def test_docx_numeric_character_references_are_decoded(tmp_path, member, unsafe,
     assert path.read_bytes() == original
 
 
+def write_docx_word_paragraph_text(
+    path,
+    text,
+    *,
+    element="t",
+    member="word/document.xml",
+    visible_control=False,
+):
+    """Build DOCX fixtures with w:t, w:instrText, or w:delText paragraph content."""
+    import zipfile
+    from xml.sax.saxutils import escape
+
+    if visible_control:
+        body = (
+            "<w:p>"
+            "<w:r><w:t>Public </w:t></w:r>"
+            f"<w:r><w:{element}>{text}</w:{element}></w:r>"
+            "<w:r><w:t> report</w:t></w:r>"
+            "</w:p>"
+        )
+    elif text == "Public report":
+        body = f"<w:p><w:r><w:{element}>{escape(text)}</w:{element}></w:r></w:p>"
+    else:
+        body = f"<w:p><w:r><w:{element}>{text}</w:{element}></w:r></w:p>"
+    xml = (
+        '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+        f"<w:body>{body}</w:body></w:document>"
+    )
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr(
+            "word/document.xml",
+            (
+                xml
+                if member == "word/document.xml"
+                else '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"/>'
+            ),
+        )
+        if member != "word/document.xml":
+            archive.writestr(member, xml)
+
+
+@pytest.mark.parametrize("hexadecimal", [False, True])
+@pytest.mark.parametrize("unsafe", [False, True])
+@pytest.mark.parametrize("visible_control", [False, True])
+@pytest.mark.parametrize("element", ["instrText", "delText"])
+@pytest.mark.parametrize(
+    "member", ["word/document.xml", "word/header1.xml", "word/footer1.xml", "word/footnotes.xml"]
+)
+def test_docx_decoded_field_and_revision_text(
+    tmp_path, member, element, visible_control, unsafe, hexadecimal
+):
+    scanner = load_scanner()
+    path = tmp_path / "report.docx"
+    text = "/Users/SYNTHETIC/report" if unsafe else "Public report"
+    references = "".join(
+        f"&#x{ord(char):x};" if hexadecimal else f"&#{ord(char)};" for char in text
+    )
+    write_docx_word_paragraph_text(
+        path,
+        references,
+        element=element,
+        member=member,
+        visible_control=visible_control and not unsafe,
+    )
+    original = path.read_bytes()
+    assert not any(pattern.search(original) for pattern in scanner.RULES.values())
+
+    result = run_guard(tmp_path)
+
+    assert result.returncode == int(unsafe)
+    assert f"home-path={int(unsafe)}" in result.stdout
+    assert "errors=0" in result.stdout
+    if unsafe:
+        assert result.stdout.splitlines() == [
+            "report.docx:1: home-path (1 hit(s))",
+            "files_scanned=1 home-path=1 credential=0 private-key=0 "
+            "scratch-path=0 internal-host=0 allowed_hits=0 errors=0",
+        ]
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert member not in result.stdout + result.stderr
+    assert "instrText" not in result.stdout + result.stderr
+    assert "delText" not in result.stdout + result.stderr
+    assert not result.stderr
+    assert path.read_bytes() == original
+
+
 @pytest.mark.parametrize("hexadecimal", [False, True])
 @pytest.mark.parametrize(
     ("text", "rule"),

@@ -249,7 +249,10 @@ def package_text_lines(
                     if node.tag == namespace + "p":
                         paragraphs.append([])
                         pending.append((node, True))
-                    elif node.tag == namespace + "t" and paragraphs:
+                    elif (
+                        node.tag in (namespace + "t", namespace + "instrText", namespace + "delText")
+                        and paragraphs
+                    ):
                         paragraphs[-1].append(node.text or "")
                     pending.extend((child, False) for child in reversed(node))
     return lines
