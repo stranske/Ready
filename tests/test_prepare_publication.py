@@ -814,6 +814,59 @@ def test_packaged_vocabulary_is_preserved_then_scan_rejected(tmp_path, capsys, r
 
 
 @pytest.mark.parametrize(
+    "namespace",
+    [
+        "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+        "http://purl.oclc.org/ooxml/wordprocessingml/main",
+    ],
+)
+@pytest.mark.parametrize("hexadecimal", [False, True])
+@pytest.mark.parametrize("element", ["instrText", "delText"])
+def test_docx_field_and_revision_text_preserved_then_scan_rejected(
+    tmp_path, capsys, namespace, element, hexadecimal
+):
+    source = tmp_path / "source"
+    source.mkdir()
+    path = source / "report.docx"
+    marker = "/Users/SYNTHETIC/report"
+    references = "".join(
+        f"&#x{ord(char):x};" if hexadecimal else f"&#{ord(char)};" for char in marker
+    )
+    run = f"<w:r><w:{element}>{references}</w:{element}></w:r>"
+    if element == "delText":
+        run = f'<w:del w:id="1" w:author="reviewer">{run}</w:del>'
+    xml = f'<w:document xmlns:w="{namespace}"><w:body><w:p>{run}</w:p></w:body></w:document>'
+    assert not guard.RULES["home-path"].search(xml.encode())
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("word/document.xml", xml)
+    originals = {path.name: path.read_bytes(), "note.txt": b"clones/public-note\n"}
+    (source / "note.txt").write_bytes(originals["note.txt"])
+    assert not guard.RULES["home-path"].search(originals[path.name])
+    stage = tmp_path / "stage"
+    shutil.copytree(source, stage)
+
+    counts = prepare.prepare_copy(stage)
+
+    assert counts["files_scanned"] == 2
+    assert counts["files_redacted"] == 1
+    assert (stage / path.name).read_bytes() == originals[path.name]
+    assert (stage / "note.txt").read_bytes() == b"[LOCAL_WORKSPACE]/public-note\n"
+    assert guard.scan(stage) == 1
+    output = capsys.readouterr()
+    assert output.out.splitlines() == [
+        "report.docx:1: home-path (1 hit(s))",
+        "files_scanned=2 home-path=1 credential=0 private-key=0 "
+        "scratch-path=0 internal-host=0 allowed_hits=0 errors=0",
+    ]
+    assert marker not in output.out + output.err
+    assert "SYNTHETIC" not in output.out + output.err
+    assert element not in output.out + output.err
+    assert "word/document.xml" not in output.out + output.err
+    assert not output.err
+    assert {p.name: p.read_bytes() for p in source.iterdir()} == originals
+
+
+@pytest.mark.parametrize(
     "label",
     [
         "PRIVATE KEY",

@@ -1409,6 +1409,169 @@ def test_docx_numeric_character_references_are_decoded(tmp_path, member, unsafe,
     assert path.read_bytes() == original
 
 
+def write_docx_word_paragraph_text(
+    path,
+    text,
+    *,
+    element="t",
+    member="word/document.xml",
+    namespace="http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+    visible_control=False,
+    compressed=True,
+):
+    """Build DOCX fixtures with w:t, w:instrText, or w:delText paragraph content."""
+    import zipfile
+
+    run = f"<w:r><w:{element}>{text}</w:{element}></w:r>"
+    if element == "delText":
+        run = f'<w:del w:id="1" w:author="reviewer">{run}</w:del>'
+    if visible_control:
+        body = f"<w:p><w:r><w:t>Public </w:t></w:r>{run}<w:r><w:t> report</w:t></w:r></w:p>"
+    else:
+        body = f"<w:p>{run}</w:p>"
+    xml = f'<w:document xmlns:w="{namespace}"><w:body>{body}</w:body></w:document>'
+    compression = zipfile.ZIP_DEFLATED if compressed else zipfile.ZIP_STORED
+    with zipfile.ZipFile(path, "w", compression=compression) as archive:
+        archive.writestr(
+            "word/document.xml",
+            xml if member == "word/document.xml" else f'<w:document xmlns:w="{namespace}"/>',
+        )
+        if member != "word/document.xml":
+            archive.writestr(member, xml)
+
+
+@pytest.mark.parametrize("hexadecimal", [False, True])
+@pytest.mark.parametrize("unsafe", [False, True])
+@pytest.mark.parametrize("element", ["t", "instrText", "delText"])
+@pytest.mark.parametrize(
+    "member", ["word/document.xml", "word/header1.xml", "word/footer1.xml", "word/footnotes.xml"]
+)
+def test_docx_decoded_field_and_revision_text(tmp_path, member, element, unsafe, hexadecimal):
+    scanner = load_scanner()
+    path = tmp_path / "report.docx"
+    text = "/Users/SYNTHETIC/report" if unsafe else "Public report"
+    references = "".join(
+        f"&#x{ord(char):x};" if hexadecimal else f"&#{ord(char)};" for char in text
+    )
+    write_docx_word_paragraph_text(
+        path,
+        references,
+        element=element,
+        member=member,
+    )
+    original = path.read_bytes()
+    assert not any(pattern.search(original) for pattern in scanner.RULES.values())
+
+    result = run_guard(tmp_path)
+
+    assert result.returncode == int(unsafe)
+    expected = [
+        f"files_scanned=1 home-path={int(unsafe)} credential=0 private-key=0 "
+        "scratch-path=0 internal-host=0 allowed_hits=0 errors=0",
+    ]
+    if unsafe:
+        expected.insert(0, "report.docx:1: home-path (1 hit(s))")
+    assert result.stdout.splitlines() == expected
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert "/Users/" not in result.stdout + result.stderr
+    assert member not in result.stdout + result.stderr
+    assert "instrText" not in result.stdout + result.stderr
+    assert "delText" not in result.stdout + result.stderr
+    assert not result.stderr
+    assert path.read_bytes() == original
+
+
+@pytest.mark.parametrize(
+    "namespace",
+    [
+        "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+        "http://purl.oclc.org/ooxml/wordprocessingml/main",
+    ],
+)
+@pytest.mark.parametrize("visible_control", [False, True])
+@pytest.mark.parametrize("unsafe", [False, True])
+@pytest.mark.parametrize("element", ["instrText", "delText"])
+def test_docx_decoded_field_and_revision_text_strict_and_mixed_runs(
+    tmp_path, namespace, visible_control, unsafe, element
+):
+    scanner = load_scanner()
+    path = tmp_path / "report.docx"
+    payload = "&#47;Users&#x2f;SYNTHETIC&#47;report" if unsafe else "Public&#32;report"
+    write_docx_word_paragraph_text(
+        path,
+        payload,
+        element=element,
+        namespace=namespace,
+        visible_control=visible_control,
+    )
+    original = path.read_bytes()
+    assert not any(pattern.search(original) for pattern in scanner.RULES.values())
+
+    result = run_guard(tmp_path)
+
+    assert result.returncode == int(unsafe)
+    expected = [
+        f"files_scanned=1 home-path={int(unsafe)} credential=0 private-key=0 "
+        "scratch-path=0 internal-host=0 allowed_hits=0 errors=0",
+    ]
+    if unsafe:
+        expected.insert(0, "report.docx:1: home-path (1 hit(s))")
+    assert result.stdout.splitlines() == expected
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert "/Users/" not in result.stdout + result.stderr
+    assert "word/document.xml" not in result.stdout + result.stderr
+    assert element not in result.stdout + result.stderr
+    assert not result.stderr
+    assert path.read_bytes() == original
+
+
+@pytest.mark.parametrize("compressed", [False, True])
+@pytest.mark.parametrize(
+    "namespace",
+    [
+        "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+        "http://purl.oclc.org/ooxml/wordprocessingml/main",
+    ],
+)
+@pytest.mark.parametrize("element", ["instrText", "delText"])
+def test_docx_field_and_revision_literal_marker_counts_once_across_layers(
+    tmp_path, compressed, namespace, element
+):
+    """A literal marker in instrText/delText must count once across byte, member, and visible layers."""
+    scanner = load_scanner()
+    path = tmp_path / "report.docx"
+    write_docx_word_paragraph_text(
+        path,
+        "/Users/SYNTHETIC/report",
+        element=element,
+        namespace=namespace,
+        visible_control=True,
+        compressed=compressed,
+    )
+    original = path.read_bytes()
+    if not compressed:
+        assert scanner.RULES["home-path"].search(original)
+    member_lines: list[bytes] = []
+    visible_lines = scanner.package_text_lines(original, docx=True, raw_lines=member_lines)
+    assert any(scanner.RULES["home-path"].search(line) for line in member_lines)
+    assert any(scanner.RULES["home-path"].search(line) for line in visible_lines)
+
+    result = run_guard(tmp_path)
+
+    assert result.returncode == 1
+    assert result.stdout.splitlines() == [
+        "report.docx:1: home-path (1 hit(s))",
+        "files_scanned=1 home-path=1 credential=0 private-key=0 "
+        "scratch-path=0 internal-host=0 allowed_hits=0 errors=0",
+    ]
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert "/Users/" not in result.stdout + result.stderr
+    assert "word/document.xml" not in result.stdout + result.stderr
+    assert element not in result.stdout + result.stderr
+    assert not result.stderr
+    assert path.read_bytes() == original
+
+
 @pytest.mark.parametrize("hexadecimal", [False, True])
 @pytest.mark.parametrize(
     ("text", "rule"),
