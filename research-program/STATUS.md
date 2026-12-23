@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-23T18:36:56Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-23T19:09:25Z)
 
 Units: 566 — done 546, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=ok cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Claude conservation: off (weekly window available)
@@ -579,7 +579,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-23T10:02:16Z — D3-unblock-sweep-2026-12-23T10 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-23T10:02:16Z — D3-unblock-sweep-2026-12-23T10 — claimed by driver (agent codex)
 - 2026-12-23T10:06:35Z — D3-unblock-sweep-2026-12-23T10 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-23T10:21:44Z — D3-unblock-sweep-2026-12-23T10 — route — router picked cursor from ['cursor']
@@ -591,6 +590,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-23T18:14:18Z — D3-unblock-sweep-2026-12-23T18 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-23T18:14:18Z — D3-unblock-sweep-2026-12-23T18 — claimed by driver (agent cursor)
 - 2026-12-23T18:20:03Z — D3-unblock-sweep-2026-12-23T18 — done — cursor produced 539 words at artifacts/sweeps/D3-unblock-sweep-2026-12-23T18.md in 179s
+- 2026-12-23T18:54:13Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
