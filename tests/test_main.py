@@ -228,6 +228,39 @@ def test_consumer_ingest_diagnostics_ignore_jsonschema_instance_messages(
     assert all(v.path.startswith("/") for v in report.violations)
 
 
+def test_capability_bundle_cli_report_json_hides_canaries_in_stdio(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """Drive main with --report-json; stdout, stderr, and report file must omit rejected values."""
+    envelope = {**_valid_capability_bundle(), "credentials": CANARY_CREDENTIALS}
+    exit_code, report_text, report = _run_capability_bundle_cli(
+        tmp_path=tmp_path,
+        envelope=envelope,
+    )
+    captured = capsys.readouterr()
+    combined = captured.out + captured.err + report_text
+    assert CANARY_CREDENTIALS not in combined
+    assert exit_code == 1
+    assert not report["conformant"]
+    assert report["violations"]
+    for violation in report["violations"]:
+        assert set(violation.keys()) == {"path", "message"}
+        assert CANARY_CREDENTIALS not in violation["message"]
+        assert CANARY_CREDENTIALS not in violation["path"]
+
+
+def test_validate_consumer_avoids_jsonschema_error_messages() -> None:
+    """Consumer ingest path must not report jsonschema err.message (instance echo risk)."""
+    script_path = REPO_ROOT / "scripts" / "validate_run_contract.py"
+    source = script_path.read_text(encoding="utf-8")
+    start = source.index("def _validate_consumer(")
+    end = source.index("\ndef _sha256_file(", start)
+    consumer_block = source[start:end]
+    assert "e.message" not in consumer_block
+    assert "err.message" not in consumer_block
+
+
 def test_bundled_backplane_registry_has_no_enrolled_participants() -> None:
     """Ready must stay opt-in: the bundled registry must not enroll backplane consumers."""
     payload = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
@@ -241,8 +274,12 @@ def test_capability_bundle_schema_forbids_confidential_top_level_fields() -> Non
     )
     not_block = schema.get("not", {}).get("anyOf", [])
     required_fields = {tuple(item["required"]) for item in not_block if "required" in item}
-    assert ("raw_prompt",) in required_fields
-    assert ("credentials",) in required_fields
+    assert required_fields == {
+        ("raw_prompt",),
+        ("credentials",),
+        ("local_weights",),
+        ("posterior_weights",),
+    }
 
 
 def test_default_registry_skips_backplane_validation(
