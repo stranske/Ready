@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-24T02:00:28Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-24T02:14:19Z)
 
-Units: 568 — claimed 1, done 547, failed 16, superseded 4
+Units: 568 — done 548, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -577,11 +577,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-20T22 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-21T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-23T23 | D | D | claimed | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-23T23:21:50Z — verify — enqueued D4-verify-merged-2026-12-23T23
 - 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — claimed by driver (agent cursor)
 - 2026-12-24T01:30:07Z — D4-verify-merged-2026-12-23T23 — claim released (stale)
@@ -593,6 +592,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-24T01:43:42Z — D-audit-Workflows--2026-12-24T01-30-12Z — evidence — 1 of 1 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-24T01-30-12Z
 - 2026-12-24T02:00:28Z — D4-verify-merged-2026-12-23T23 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-24T02:00:28Z — D4-verify-merged-2026-12-23T23 — claimed by driver (agent cursor)
+- 2026-12-24T02:14:19Z — D4-verify-merged-2026-12-23T23 — done — cursor produced 879 words at artifacts/verification/D4-verify-merged-2026-12-23T23.md in 625s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
