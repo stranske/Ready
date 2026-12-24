@@ -6125,3 +6125,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-24T21:55:07Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] open issue #1343 ([P2] Show how close each counterparty is to its limit: write limit_utilization.csv on every run) already asks for this. K
 ## 2026-12-24T21:55:09Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-24T21:55:09Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)
+## 2026-12-24T22:08:41Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
+## 2026-12-24T22:25:05Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-24T22:25:05Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)

@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-24T21:55:09Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-24T22:25:06Z)
 
 Units: 572 — claimed 1, done 551, failed 16, superseded 4
 Paused: False   Phase stops: []
@@ -586,9 +586,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-24T18:52:15Z — D3-unblock-sweep-2026-12-24T18 — claimed by driver (agent cursor)
-- 2026-12-24T18:56:21Z — D3-unblock-sweep-2026-12-24T18 — done — cursor produced 616 words at artifacts/sweeps/D3-unblock-sweep-2026-12-24T18.md in 160s
-- 2026-12-24T21:33:22Z — forward — queued D5-forward-Counter_Risk--2026-12-24T21-33-22Z
 - 2026-12-24T21:38:31Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-24T21:38:31Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)
 - 2026-12-24T21:39:35Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — released
@@ -598,6 +595,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-24T21:55:07Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] open issue #1343 ([P2] Show how close each counterparty is to its limit: write limit_utilization.csv on every run) already asks for this. K
 - 2026-12-24T21:55:09Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-24T21:55:09Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)
+- 2026-12-24T22:08:41Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
+- 2026-12-24T22:25:05Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-24T22:25:05Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
