@@ -6097,3 +6097,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-24T01:43:40Z — D-audit-Workflows--2026-12-24T01-30-12Z — done — cursor produced 727 words at artifacts/audits/Workflows-2026-12-24.md in 584s
 ## 2026-12-24T01:43:41Z — D-audit-Workflows--2026-12-24T01-30-12Z — refutation posted — stranske/Workflows#5722
 ## 2026-12-24T01:43:42Z — D-audit-Workflows--2026-12-24T01-30-12Z — evidence — 1 of 1 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-24T01-30-12Z
+## 2026-12-24T02:00:28Z — D4-verify-merged-2026-12-23T23 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-24T02:00:28Z — D4-verify-merged-2026-12-23T23 — claimed by driver (agent cursor)
