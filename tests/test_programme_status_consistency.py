@@ -921,3 +921,34 @@ def test_five_known_checkpoint_gaps_distinguished_from_unexpected_gaps(
     assert (
         "checkpoint_gaps=6 known_checkpoint_gaps=5 unexpected_checkpoint_gaps=1 errors=0" in output
     )
+
+
+def test_actions_summary_shows_new_error_when_exit_code_stays_one(tmp_path: Path) -> None:
+    refresh_id = "A-work-side-bundle-refresh"
+    refresh_log = "logs/work-bundle/00-RUN-REPORT-2.md"
+    sweep_id = "QX-002-sweep"
+    sweep = "artifacts/research/QX-002-sweep.md"
+    root = _build_snapshot(
+        tmp_path / "snapshot",
+        queue_units=[
+            {"id": refresh_id, "status": "done", "out": f"[LOCAL_HOME]/.codex/automations/research-program/{refresh_log}"},
+            {"id": sweep_id, "status": "done", "out": f"[LOCAL_HOME]/.codex/automations/research-program/{sweep}"},
+        ],
+        artifacts=[sweep],
+    )
+    initial = tmp_path / "initial-summary"
+    after = tmp_path / "changed-summary"
+
+    assert checker.main(["--root", str(root), "--github-summary", str(initial)]) == 1
+    (root / sweep).unlink()
+    assert checker.main(["--root", str(root), "--github-summary", str(after)]) == 1
+
+    before_summary = initial.read_text()
+    after_summary = after.read_text()
+    for summary in (before_summary, after_summary):
+        assert "Checker exit status: 1" in summary
+        assert f"ERROR: missing-artifact: {refresh_id} {refresh_log}" in summary
+    assert "errors=1" in before_summary
+    assert f"ERROR: missing-artifact: {sweep_id} {sweep}" not in before_summary
+    assert f"ERROR: missing-artifact: {sweep_id} {sweep}" in after_summary
+    assert "errors=2" in after_summary

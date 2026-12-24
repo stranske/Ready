@@ -50,3 +50,17 @@ jobs:
             --staging-root "$staging/research-program" \
             --allowlist "$selected_allowlist"
           python scripts/check_publication_safety.py --root "$staging/research-program" --allowlist "$selected_allowlist"
+
+  programme-status-advisory:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - name: Check programme status
+        run: python scripts/check_programme_status.py --github-summary "$GITHUB_STEP_SUMMARY"
