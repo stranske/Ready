@@ -191,6 +191,48 @@ def test_capability_bundle_rejection_omits_payloads(
             assert canary not in violation["path"]
 
 
+def test_deliberate_break_legacy_consumer_diagnostics_echo_canary(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Pre-#791 _validate_consumer used jsonschema err.message and leaked canaries (RED gate)."""
+    import scripts.validate_run_contract as vrc
+
+    def legacy_validate_consumer(
+        *,
+        document: object,
+        schema_dir: Path,
+        entry: dict[str, object],
+        report: vrc.Report,
+    ) -> vrc.Report:
+        ingests = list(entry.get("ingests", []) or [])
+        schema_tokens = [t for t in ingests if t in vrc.INGEST_SCHEMA_FILES]
+        per_schema_errors: dict[str, list[str]] = {}
+        for token in schema_tokens:
+            validator = vrc._validator_for_schema(schema_dir, vrc.INGEST_SCHEMA_FILES[token])
+            errs = [e.message for e in validator.iter_errors(document)]
+            if not errs:
+                vrc._scan_unsafe(document, report)
+                return report
+            per_schema_errors[token] = errs
+        best = min(per_schema_errors.items(), key=lambda kv: len(kv[1]))
+        for msg in best[1]:
+            report.fail(f"ingested-as-{best[0]}: {msg}")
+        return report
+
+    monkeypatch.setattr(vrc, "_validate_consumer", legacy_validate_consumer)
+
+    envelope = {**_valid_capability_bundle(), "credentials": CANARY_CREDENTIALS}
+    report = validate_envelope(
+        envelope=envelope,
+        schema_dir=SCHEMA_DIR,
+        registry=_capability_bundle_consumer_registry(),
+        repo="stranske/Ready",
+        manifest=None,
+    )
+    combined = " ".join(f"{v.path} {v.message}" for v in report.violations)
+    assert CANARY_CREDENTIALS in combined
+
+
 def test_consumer_ingest_diagnostics_ignore_jsonschema_instance_messages(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
