@@ -181,7 +181,10 @@ def test_capability_bundle_rejection_omits_payloads(
     assert exit_code == 1
     assert not report["conformant"]
     assert report["violations"]
-    assert any("ingested-as-capability-bundle/v1" in v["message"] for v in report["violations"])
+    for violation in report["violations"]:
+        msg = violation["message"]
+        assert msg.startswith("ingested-as-capability-bundle/v1: (")
+        assert msg.endswith(")")
     for violation in report["violations"]:
         assert set(violation.keys()) == {"path", "message"}
         assert violation["path"].startswith("/")
