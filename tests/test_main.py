@@ -250,6 +250,34 @@ def test_capability_bundle_cli_report_json_hides_canaries_in_stdio(
         assert CANARY_CREDENTIALS not in violation["path"]
 
 
+def test_capability_bundle_report_json_excludes_envelope_fields(
+    tmp_path: Path,
+) -> None:
+    """--report-json must serialize only Report metadata, never the ingested document."""
+    envelope = {
+        **_valid_capability_bundle(),
+        "credentials": CANARY_CREDENTIALS,
+        "raw_prompt": CANARY_RAW_PROMPT,
+    }
+    exit_code, report_text, report = _run_capability_bundle_cli(
+        tmp_path=tmp_path,
+        envelope=envelope,
+    )
+
+    assert exit_code == 1
+    assert set(report.keys()) == {"repo", "role", "conformant", "skipped", "violations"}
+    for forbidden in (
+        "fragments",
+        "capability_id",
+        "content_hash",
+        "raw_prompt",
+        "credentials",
+        CANARY_RAW_PROMPT,
+        CANARY_CREDENTIALS,
+    ):
+        assert forbidden not in report_text
+
+
 def test_validate_consumer_avoids_jsonschema_error_messages() -> None:
     """Consumer ingest path must not report jsonschema err.message (instance echo risk)."""
     script_path = REPO_ROOT / "scripts" / "validate_run_contract.py"
