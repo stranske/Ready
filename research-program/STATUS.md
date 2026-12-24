@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-24T01:13:46Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-24T01:30:29Z)
 
-Units: 567 — claimed 1, done 546, failed 16, superseded 4
+Units: 568 — claimed 1, done 546, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=warn vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -461,6 +461,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-11-02T22-17-34Z | D | D | done | codex | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-02: covera | 5W/0P/0B/0F of 7 |
 | D-audit-Workflows--2026-11-03T10-30-09Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-02: covera | 7W/0P/0B/0F of 7 |
 | D-audit-Workflows--2026-12-04T06-48-01Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-03 is 31d  | 7W/0P/0B/0F of 7 |
+| D-audit-Workflows--2026-12-24T01-30-12Z | D | D | claimed | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-23: covera |  |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -576,14 +577,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-20T22 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-21T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-23T23 | D | D | claimed | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-23T23 | D | D | queued | cursor |  | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-23T10:21:44Z — D3-unblock-sweep-2026-12-23T10 — claimed by driver (agent cursor)
-- 2026-12-23T10:24:29Z — D3-unblock-sweep-2026-12-23T10 — done — cursor produced 601 words at artifacts/sweeps/D3-unblock-sweep-2026-12-23T10.md in 115s
-- 2026-12-23T17:26:19Z — mirror — deferred — Ready#789 exact-head sync review; publication resumes by 2026-12-23T19:20:27+00:00; local work continues
-- 2026-12-23T17:41:42Z — mirror — deferred — Ready#789 exact-head sync review; publication resumes by 2026-12-23T19:20:27+00:00; local work continues
 - 2026-12-23T18:14:15Z — unblock — enqueued D3-unblock-sweep-2026-12-23T18
 - 2026-12-23T18:14:18Z — D3-unblock-sweep-2026-12-23T18 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-23T18:14:18Z — D3-unblock-sweep-2026-12-23T18 — claimed by driver (agent cursor)
@@ -592,6 +589,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-23T23:21:50Z — verify — enqueued D4-verify-merged-2026-12-23T23
 - 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — claimed by driver (agent cursor)
+- 2026-12-24T01:30:07Z — D4-verify-merged-2026-12-23T23 — claim released (stale)
+- 2026-12-24T01:30:12Z — refill — Workflows: scorecard 2026-12-23: coverage debt 3 (not exercised 1 + unscored 2) not reduced since 2026-12-04 (0) → audit queued
+- 2026-12-24T01:30:29Z — D-audit-Workflows--2026-12-24T01-30-12Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-24T01:30:29Z — D-audit-Workflows--2026-12-24T01-30-12Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 

@@ -6090,3 +6090,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-23T23:21:50Z — verify — enqueued D4-verify-merged-2026-12-23T23
 ## 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — claimed by driver (agent cursor)
+## 2026-12-24T01:30:07Z — D4-verify-merged-2026-12-23T23 — claim released (stale)
+## 2026-12-24T01:30:12Z — refill — Workflows: scorecard 2026-12-23: coverage debt 3 (not exercised 1 + unscored 2) not reduced since 2026-12-04 (0) → audit queued
+## 2026-12-24T01:30:29Z — D-audit-Workflows--2026-12-24T01-30-12Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-24T01:30:29Z — D-audit-Workflows--2026-12-24T01-30-12Z — claimed by driver (agent cursor)
