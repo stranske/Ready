@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-24T23:35:20Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-24T23:58:26Z)
 
-Units: 573 — claimed 1, done 552, failed 16, superseded 4
+Units: 573 — done 552, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=shed claude=shed cursor=ok gemini=warn vibe=ok muse=ok
+Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=warn vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: next in 3.0 days
@@ -582,13 +582,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-21T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-24T23 | D | D | claimed | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-24T23 | D | D | queued | cursor |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-24T21:54:16Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
-- 2026-12-24T21:55:07Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] open issue #1343 ([P2] Show how close each counterparty is to its limit: write limit_utilization.csv on every run) already asks for this. K
 - 2026-12-24T21:55:09Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-24T21:55:09Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)
 - 2026-12-24T22:08:41Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
@@ -599,6 +597,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-24T23:35:14Z — verify — enqueued D4-verify-merged-2026-12-24T23
 - 2026-12-24T23:35:20Z — D4-verify-merged-2026-12-24T23 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-24T23:35:20Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent cursor)
+- 2026-12-24T23:42:40Z — D4-verify-merged-2026-12-24T23 — fail — offload to cursor exited 70; offload profile completion persistence is pending
+- 2026-12-24T23:43:01Z — D4-verify-merged-2026-12-24T23 — evidence — 1 unscored offload run(s) recorded FAIL (executor driver report)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
