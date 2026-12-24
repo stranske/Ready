@@ -6094,3 +6094,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-24T01:30:12Z — refill — Workflows: scorecard 2026-12-23: coverage debt 3 (not exercised 1 + unscored 2) not reduced since 2026-12-04 (0) → audit queued
 ## 2026-12-24T01:30:29Z — D-audit-Workflows--2026-12-24T01-30-12Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-24T01:30:29Z — D-audit-Workflows--2026-12-24T01-30-12Z — claimed by driver (agent cursor)
+## 2026-12-24T01:43:40Z — D-audit-Workflows--2026-12-24T01-30-12Z — done — cursor produced 727 words at artifacts/audits/Workflows-2026-12-24.md in 584s
+## 2026-12-24T01:43:41Z — D-audit-Workflows--2026-12-24T01-30-12Z — refutation posted — stranske/Workflows#5722
+## 2026-12-24T01:43:42Z — D-audit-Workflows--2026-12-24T01-30-12Z — evidence — 1 of 1 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-24T01-30-12Z

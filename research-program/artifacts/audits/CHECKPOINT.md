@@ -1,5 +1,14 @@
 # Audits CHECKPOINT (append-only)
 
+## 2026-12-24 — Workflows Track D (D-audit-Workflows--2026-12-24T01-30-12Z)
+- Phase 1.5 scorecard: 5 work / 8 partial / 0 broken / 0 fabricated / 0 not exercised of 13; journey passes; surfaces unscored 0; C=1
+- Tip: `33f9a61d`
+- Coverage debt: 3→0 (packages scored; C15 PARTIAL probe)
+- Phase 3 candidates: 3 (filed #6121; dropped 2)
+- Filed: #6121 (pr-verification-evidence-plan stale gate_detect gap)
+- REFUTED: #5722 (host wiring live)
+- OUT: `artifacts/audits/Workflows-2026-12-24.md`
+
 ## 2026-12-04 — Workflows Track D (D-audit-Workflows--2026-12-04T06-48-01Z)
 - Phase 1.5 scorecard: 7 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 7; journey passes; surfaces unscored 0; C=0
 - Tip: `fc930681`
