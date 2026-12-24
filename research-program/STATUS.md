@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-23T22:59:43Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-24T00:01:31Z)
 
-Units: 566 — done 546, failed 16, superseded 4
+Units: 567 — claimed 1, done 546, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=ok cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=warn claude=shed cursor=ok gemini=warn vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Claude conservation: off (weekly window available)
@@ -576,12 +576,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-20T22 | D | D | failed | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-21T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-23T23 | D | D | claimed | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 
 ## Last checkpoints
 
-- 2026-12-23T10:02:16Z — D3-unblock-sweep-2026-12-23T10 — claimed by driver (agent codex)
-- 2026-12-23T10:06:35Z — D3-unblock-sweep-2026-12-23T10 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
-- 2026-12-23T10:21:44Z — D3-unblock-sweep-2026-12-23T10 — route — router picked cursor from ['cursor']
 - 2026-12-23T10:21:44Z — D3-unblock-sweep-2026-12-23T10 — claimed by driver (agent cursor)
 - 2026-12-23T10:24:29Z — D3-unblock-sweep-2026-12-23T10 — done — cursor produced 601 words at artifacts/sweeps/D3-unblock-sweep-2026-12-23T10.md in 115s
 - 2026-12-23T17:26:19Z — mirror — deferred — Ready#789 exact-head sync review; publication resumes by 2026-12-23T19:20:27+00:00; local work continues
@@ -591,6 +589,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-23T18:14:18Z — D3-unblock-sweep-2026-12-23T18 — claimed by driver (agent cursor)
 - 2026-12-23T18:20:03Z — D3-unblock-sweep-2026-12-23T18 — done — cursor produced 539 words at artifacts/sweeps/D3-unblock-sweep-2026-12-23T18.md in 179s
 - 2026-12-23T18:54:13Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+- 2026-12-23T23:21:50Z — verify — enqueued D4-verify-merged-2026-12-23T23
+- 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-23T23:21:52Z — D4-verify-merged-2026-12-23T23 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
