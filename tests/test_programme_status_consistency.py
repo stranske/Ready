@@ -928,11 +928,12 @@ def test_actions_summary_shows_new_error_when_exit_code_stays_one(tmp_path: Path
     refresh_log = "logs/work-bundle/00-RUN-REPORT-2.md"
     sweep_id = "QX-002-sweep"
     sweep = "artifacts/research/QX-002-sweep.md"
+    published_path = "[LOCAL_HOME]/.codex/automations/research-program"
     root = _build_snapshot(
         tmp_path / "snapshot",
         queue_units=[
-            {"id": refresh_id, "status": "done", "out": f"[LOCAL_HOME]/.codex/automations/research-program/{refresh_log}"},
-            {"id": sweep_id, "status": "done", "out": f"[LOCAL_HOME]/.codex/automations/research-program/{sweep}"},
+            {"id": refresh_id, "status": "done", "out": f"{published_path}/{refresh_log}"},
+            {"id": sweep_id, "status": "done", "out": f"{published_path}/{sweep}"},
         ],
         artifacts=[sweep],
     )
