@@ -191,6 +191,43 @@ def test_capability_bundle_rejection_omits_payloads(
             assert canary not in violation["path"]
 
 
+def test_consumer_ingest_diagnostics_ignore_jsonschema_instance_messages(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Consumer violations must use validator keywords, never jsonschema err.message."""
+    import scripts.validate_run_contract as vrc
+
+    class FakeError:
+        message = f"instance echoed forbidden value {CANARY_RAW_PROMPT}"
+        validator = "not"
+        absolute_path = ["raw_prompt"]
+
+    class FakeValidator:
+        def iter_errors(self, document: object):
+            return [FakeError()]
+
+    monkeypatch.setattr(
+        vrc,
+        "_validator_for_schema",
+        lambda schema_dir, schema_file: FakeValidator(),
+    )
+
+    report = validate_envelope(
+        envelope=_valid_capability_bundle(),
+        schema_dir=SCHEMA_DIR,
+        registry=_capability_bundle_consumer_registry(),
+        repo="stranske/Ready",
+        manifest=None,
+    )
+
+    assert not report.conformant
+    assert report.violations
+    combined = " ".join(f"{v.path} {v.message}" for v in report.violations)
+    assert CANARY_RAW_PROMPT not in combined
+    assert all("(not)" in v.message for v in report.violations)
+    assert all(v.path.startswith("/") for v in report.violations)
+
+
 def test_bundled_backplane_registry_has_no_enrolled_participants() -> None:
     """Ready must stay opt-in: the bundled registry must not enroll backplane consumers."""
     payload = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
