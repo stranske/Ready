@@ -6130,3 +6130,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-24T22:25:05Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)
 ## 2026-12-24T23:02:24Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — done — cursor produced 814 words at artifacts/forward/Counter_Risk-2026-12-24-DIRECTION.md in 2048s; Forward half: NOT PASSED: 4 partial, 5 thin, 6 partial, 7 partial,
 ## 2026-12-24T23:02:45Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — evidence — 1 unscored offload run(s) recorded PASS (executor driver report)
+## 2026-12-24T23:35:14Z — verify — enqueued D4-verify-merged-2026-12-24T23
+## 2026-12-24T23:35:20Z — D4-verify-merged-2026-12-24T23 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-24T23:35:20Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent cursor)
