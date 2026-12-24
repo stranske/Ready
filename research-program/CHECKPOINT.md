@@ -6128,3 +6128,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-24T22:08:41Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
 ## 2026-12-24T22:25:05Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-24T22:25:05Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — claimed by driver (agent cursor)
+## 2026-12-24T23:02:24Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — done — cursor produced 814 words at artifacts/forward/Counter_Risk-2026-12-24-DIRECTION.md in 2048s; Forward half: NOT PASSED: 4 partial, 5 thin, 6 partial, 7 partial,
+## 2026-12-24T23:02:45Z — D5-forward-Counter_Risk--2026-12-24T21-33-22Z — evidence — 1 unscored offload run(s) recorded PASS (executor driver report)
