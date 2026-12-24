@@ -9,6 +9,7 @@ and relative paths under the published root.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 from collections import Counter
@@ -676,12 +677,23 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="exit non-zero when unresolved checkpoint completion gaps are present",
     )
+    parser.add_argument(
+        "--github-summary",
+        type=Path,
+        help="append the checker exit status and safe diagnostics to a job summary",
+    )
     args = parser.parse_args(argv)
     report = check_programme_status(args.root)
-    print(format_report(report))
-    if report.errors or (args.fail_on_advisories and report.checkpoint_gaps):
-        return 1
-    return 0
+    output = format_report(report)
+    print(output)
+    status = int(bool(report.errors or (args.fail_on_advisories and report.checkpoint_gaps)))
+    if args.github_summary:
+        with args.github_summary.open("a", encoding="utf-8") as summary:
+            summary.write(
+                f"### Programme consistency\n\nChecker exit status: {status}\n\n"
+                f"<pre>{html.escape(output)}</pre>\n"
+            )
+    return status
 
 
 if __name__ == "__main__":
