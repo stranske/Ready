@@ -57,3 +57,13 @@ STATUS prints `Worker write boundary: on | BLOCKING n | OFF`. BLOCKING means the
 predates `write_boundary`; syncing the mirror clears it, and units wait as `not-ready` without burning
 attempts. Kill switch: `RP_WORKER_BOUNDARY=0` restores the old cwd and wrapper exactly. Snapshot of the
 pre-change directory: `~/.codex/backups/research-program-2026-10-11/`.
+
+## 2026-12-24 forward reviews (owner: "Finish it")
+
+`forward.py` adds two unit kinds that only the driver runs. `D5-forward-<Repo>` asks what a product should do next (dimensions 4 to 8 of the
+repo-audit skill). The driver grades it with the skill's own `audit_gate.grade_files`, using two model families that did not write it, for at most three rounds.
+Its one top recommendation is filed only if the dimension it comes from was graded substantial. `D6-check-<Repo>` runs when that issue closes: an agent that
+did not build it uses it in the product. "No" reopens the issue once; a second "no", "not planned" or 60 days unbuilt drops it.
+One review at a time, 3 days apart, each product again after 90 days, behind defect rounds. No step asks for a person.
+See it: `python3 program.py forward-status` (also a line in STATUS.md). State: `forward-ledger.json`. Tests: `test_forward.py`.
+Off switch: delete the `forward-check` call in `cmd_tick_prelude`. Undo: the `.bak-2026-12-24-forward-review` files. Plan: `Code/Audits/repo-audit-gate-2026-12/FINISH_PLAN.md`.
