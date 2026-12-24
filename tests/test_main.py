@@ -113,7 +113,7 @@ def test_validate_envelope_rejects_invalid_capability_bundle_consumer() -> None:
     assert report.violations
     assert any("ingested-as-capability-bundle/v1" in v.message for v in report.violations)
     for violation in report.violations:
-        assert violation.path.startswith("/")
+        assert violation.path == ""
         assert "(" in violation.message and ")" in violation.message
 
 
@@ -144,7 +144,7 @@ def test_validate_consumer_reports_closest_ingest_schema() -> None:
     assert report.violations
     for violation in report.violations:
         assert violation.message.startswith("ingested-as-capability-bundle/v1: (")
-        assert violation.path == "/"
+        assert violation.path == ""
 
 
 CANARY_RAW_PROMPT = "CANARY_RAW_PROMPT_XYZ791"
@@ -181,14 +181,18 @@ def _run_capability_bundle_cli(
 
 
 @pytest.mark.parametrize(
-    "mutator",
+    ("mutator", "expected_keyword", "expected_path"),
     [
-        lambda bundle: {**bundle, "raw_prompt": CANARY_RAW_PROMPT},
-        lambda bundle: {**bundle, "credentials": CANARY_CREDENTIALS},
-        lambda bundle: {
-            **bundle,
-            "content_hash": f"sha256:{CANARY_BAD_CONTENT_HASH}",
-        },
+        (lambda bundle: {**bundle, "raw_prompt": CANARY_RAW_PROMPT}, "not", ""),
+        (lambda bundle: {**bundle, "credentials": CANARY_CREDENTIALS}, "not", ""),
+        (
+            lambda bundle: {
+                **bundle,
+                "content_hash": f"sha256:{CANARY_BAD_CONTENT_HASH}",
+            },
+            "pattern",
+            "/content_hash",
+        ),
     ],
     ids=["raw_prompt", "credentials", "content_hash"],
 )
@@ -196,6 +200,8 @@ def test_capability_bundle_rejection_omits_payloads(
     tmp_path: Path,
     capsys: pytest.CaptureFixture[str],
     mutator,
+    expected_keyword: str,
+    expected_path: str,
 ) -> None:
     """Rejected capability-bundle fields must not appear in CLI or report-json output."""
     exit_code, report_text, report = _run_capability_bundle_cli(
@@ -204,6 +210,10 @@ def test_capability_bundle_rejection_omits_payloads(
     )
 
     captured = capsys.readouterr()
+    assert "ingested-as-capability-bundle/v1" in captured.err
+    for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
+        assert canary not in captured.err
+
     combined = captured.out + captured.err + report_text
     for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
         assert canary not in combined
@@ -211,13 +221,18 @@ def test_capability_bundle_rejection_omits_payloads(
     assert exit_code == 1
     assert not report["conformant"]
     assert report["violations"]
+    matching = [
+        v
+        for v in report["violations"]
+        if v["path"] == expected_path and f"({expected_keyword})" in v["message"]
+    ]
+    assert matching, report["violations"]
     for violation in report["violations"]:
         msg = violation["message"]
         assert msg.startswith("ingested-as-capability-bundle/v1: (")
         assert msg.endswith(")")
     for violation in report["violations"]:
         assert set(violation.keys()) == {"path", "message"}
-        assert violation["path"].startswith("/")
         assert "(" in violation["message"] and ")" in violation["message"]
         for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
             assert canary not in violation["message"]
@@ -300,7 +315,7 @@ def test_consumer_ingest_diagnostics_ignore_jsonschema_instance_messages(
     combined = " ".join(f"{v.path} {v.message}" for v in report.violations)
     assert CANARY_RAW_PROMPT not in combined
     assert all("(not)" in v.message for v in report.violations)
-    assert all(v.path.startswith("/") for v in report.violations)
+    assert all(v.path == "/raw_prompt" for v in report.violations)
 
 
 def test_capability_bundle_cli_report_json_hides_canaries_in_stdio(

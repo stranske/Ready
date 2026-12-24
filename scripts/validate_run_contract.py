@@ -947,7 +947,7 @@ def _validate_consumer(
     # Matched none of the ingested schemas: report the closest (fewest errors).
     best = min(per_schema_errors.items(), key=lambda kv: len(kv[1]))
     for validator_kw, pointer in best[1]:
-        loc = f"/{pointer}" if pointer else "/"
+        loc = f"/{pointer}" if pointer else ""
         report.fail(f"ingested-as-{best[0]}: ({validator_kw})", loc)
     return report
 
