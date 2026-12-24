@@ -117,6 +117,36 @@ def test_validate_envelope_rejects_invalid_capability_bundle_consumer() -> None:
         assert "(" in violation.message and ")" in violation.message
 
 
+def test_validate_consumer_reports_closest_ingest_schema() -> None:
+    """With multiple declared ingests, violations must name the fewest-error schema."""
+    registry = {
+        "participants": [
+            {
+                "repo": "stranske/Ready",
+                "role": "consumer",
+                "status": "emitting",
+                "ingests": ["evidence-object/v1", "capability-bundle/v1"],
+            }
+        ]
+    }
+    almost_bundle = _valid_capability_bundle()
+    del almost_bundle["content_hash"]
+
+    report = validate_envelope(
+        envelope=almost_bundle,
+        schema_dir=SCHEMA_DIR,
+        registry=registry,
+        repo="stranske/Ready",
+        manifest=None,
+    )
+
+    assert not report.conformant
+    assert report.violations
+    for violation in report.violations:
+        assert violation.message.startswith("ingested-as-capability-bundle/v1: (")
+        assert violation.path == "/"
+
+
 CANARY_RAW_PROMPT = "CANARY_RAW_PROMPT_XYZ791"
 CANARY_CREDENTIALS = "CANARY_CREDENTIALS_XYZ791"
 CANARY_BAD_CONTENT_HASH = "CANARY_BAD_CONTENT_HASH_XYZ791"
