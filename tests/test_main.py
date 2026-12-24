@@ -1,5 +1,6 @@
 """Tests for my_project module and backplane contract validation."""
 
+import json
 import sys
 from pathlib import Path
 from types import ModuleType
@@ -11,6 +12,7 @@ from scripts.validate_run_contract import (
     _self_smoke,
     validate_envelope,
 )
+from scripts.validate_run_contract import main as validate_run_contract_main
 
 from my_project import __version__, add, greet
 
@@ -109,6 +111,318 @@ def test_validate_envelope_rejects_invalid_capability_bundle_consumer() -> None:
     )
     assert not report.conformant
     assert report.violations
+    assert any("ingested-as-capability-bundle/v1" in v.message for v in report.violations)
+    for violation in report.violations:
+        assert violation.path == ""
+        assert "(" in violation.message and ")" in violation.message
+
+
+def test_validate_consumer_reports_closest_ingest_schema() -> None:
+    """With multiple declared ingests, violations must name the fewest-error schema."""
+    registry = {
+        "participants": [
+            {
+                "repo": "stranske/Ready",
+                "role": "consumer",
+                "status": "emitting",
+                "ingests": ["evidence-object/v1", "capability-bundle/v1"],
+            }
+        ]
+    }
+    almost_bundle = _valid_capability_bundle()
+    del almost_bundle["content_hash"]
+
+    report = validate_envelope(
+        envelope=almost_bundle,
+        schema_dir=SCHEMA_DIR,
+        registry=registry,
+        repo="stranske/Ready",
+        manifest=None,
+    )
+
+    assert not report.conformant
+    assert report.violations
+    for violation in report.violations:
+        assert violation.message.startswith("ingested-as-capability-bundle/v1: (")
+        assert violation.path == ""
+
+
+CANARY_RAW_PROMPT = "CANARY_RAW_PROMPT_XYZ791"
+CANARY_CREDENTIALS = "CANARY_CREDENTIALS_XYZ791"
+CANARY_BAD_CONTENT_HASH = "CANARY_BAD_CONTENT_HASH_XYZ791"
+
+
+def _run_capability_bundle_cli(
+    *,
+    tmp_path: Path,
+    envelope: dict[str, object],
+    report_path: Path | None = None,
+) -> tuple[int, str, dict[str, object]]:
+    """Drive validate_run_contract.main with --report-json for a temp envelope."""
+    registry_path = tmp_path / "registry.json"
+    registry_path.write_text(json.dumps(_capability_bundle_consumer_registry()), encoding="utf-8")
+    envelope_path = tmp_path / "capability-bundle.json"
+    envelope_path.write_text(json.dumps(envelope), encoding="utf-8")
+    report_file = report_path or (tmp_path / "report.json")
+    args = [
+        str(envelope_path),
+        "--registry",
+        str(registry_path),
+        "--repo",
+        "stranske/Ready",
+        "--schema-dir",
+        str(SCHEMA_DIR),
+        "--report-json",
+        str(report_file),
+    ]
+    exit_code = validate_run_contract_main(args)
+    report_text = report_file.read_text(encoding="utf-8")
+    return exit_code, report_text, json.loads(report_text)
+
+
+@pytest.mark.parametrize(
+    ("mutator", "expected_keyword", "expected_path"),
+    [
+        (lambda bundle: {**bundle, "raw_prompt": CANARY_RAW_PROMPT}, "not", ""),
+        (lambda bundle: {**bundle, "credentials": CANARY_CREDENTIALS}, "not", ""),
+        (
+            lambda bundle: {
+                **bundle,
+                "content_hash": f"sha256:{CANARY_BAD_CONTENT_HASH}",
+            },
+            "pattern",
+            "/content_hash",
+        ),
+    ],
+    ids=["raw_prompt", "credentials", "content_hash"],
+)
+def test_capability_bundle_rejection_omits_payloads(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+    mutator,
+    expected_keyword: str,
+    expected_path: str,
+) -> None:
+    """Rejected capability-bundle fields must not appear in CLI or report-json output."""
+    exit_code, report_text, report = _run_capability_bundle_cli(
+        tmp_path=tmp_path,
+        envelope=mutator(_valid_capability_bundle()),
+    )
+
+    captured = capsys.readouterr()
+    assert "ingested-as-capability-bundle/v1" in captured.err
+    for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
+        assert canary not in captured.err
+
+    combined = captured.out + captured.err + report_text
+    for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
+        assert canary not in combined
+
+    assert exit_code == 1
+    assert not report["conformant"]
+    assert report["violations"]
+    matching = [
+        v
+        for v in report["violations"]
+        if v["path"] == expected_path and f"({expected_keyword})" in v["message"]
+    ]
+    assert matching, report["violations"]
+    for violation in report["violations"]:
+        msg = violation["message"]
+        assert msg.startswith("ingested-as-capability-bundle/v1: (")
+        assert msg.endswith(")")
+    for violation in report["violations"]:
+        assert set(violation.keys()) == {"path", "message"}
+        assert "(" in violation["message"] and ")" in violation["message"]
+        for canary in (CANARY_RAW_PROMPT, CANARY_CREDENTIALS, CANARY_BAD_CONTENT_HASH):
+            assert canary not in violation["message"]
+            assert canary not in violation["path"]
+
+
+def test_deliberate_break_legacy_consumer_diagnostics_echo_canary(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Pre-#791 _validate_consumer used jsonschema err.message and leaked canaries (RED gate)."""
+    import scripts.validate_run_contract as vrc
+
+    def legacy_validate_consumer(
+        *,
+        document: object,
+        schema_dir: Path,
+        entry: dict[str, object],
+        report: vrc.Report,
+    ) -> vrc.Report:
+        ingests = list(entry.get("ingests", []) or [])
+        schema_tokens = [t for t in ingests if t in vrc.INGEST_SCHEMA_FILES]
+        per_schema_errors: dict[str, list[str]] = {}
+        for token in schema_tokens:
+            validator = vrc._validator_for_schema(schema_dir, vrc.INGEST_SCHEMA_FILES[token])
+            errs = [e.message for e in validator.iter_errors(document)]
+            if not errs:
+                vrc._scan_unsafe(document, report)
+                return report
+            per_schema_errors[token] = errs
+        best = min(per_schema_errors.items(), key=lambda kv: len(kv[1]))
+        for msg in best[1]:
+            report.fail(f"ingested-as-{best[0]}: {msg}")
+        return report
+
+    monkeypatch.setattr(vrc, "_validate_consumer", legacy_validate_consumer)
+
+    envelope = {**_valid_capability_bundle(), "credentials": CANARY_CREDENTIALS}
+    report = validate_envelope(
+        envelope=envelope,
+        schema_dir=SCHEMA_DIR,
+        registry=_capability_bundle_consumer_registry(),
+        repo="stranske/Ready",
+        manifest=None,
+    )
+    combined = " ".join(f"{v.path} {v.message}" for v in report.violations)
+    assert CANARY_CREDENTIALS in combined
+
+
+def test_consumer_ingest_diagnostics_ignore_jsonschema_instance_messages(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Consumer violations must use validator keywords, never jsonschema err.message."""
+    import scripts.validate_run_contract as vrc
+
+    class FakeError:
+        message = f"instance echoed forbidden value {CANARY_RAW_PROMPT}"
+        validator = "not"
+        absolute_path = ["raw_prompt"]
+
+    class FakeValidator:
+        def iter_errors(self, document: object):
+            return [FakeError()]
+
+    monkeypatch.setattr(
+        vrc,
+        "_validator_for_schema",
+        lambda schema_dir, schema_file: FakeValidator(),
+    )
+
+    report = validate_envelope(
+        envelope=_valid_capability_bundle(),
+        schema_dir=SCHEMA_DIR,
+        registry=_capability_bundle_consumer_registry(),
+        repo="stranske/Ready",
+        manifest=None,
+    )
+
+    assert not report.conformant
+    assert report.violations
+    combined = " ".join(f"{v.path} {v.message}" for v in report.violations)
+    assert CANARY_RAW_PROMPT not in combined
+    assert all("(not)" in v.message for v in report.violations)
+    assert all(v.path == "/raw_prompt" for v in report.violations)
+
+
+def test_capability_bundle_cli_report_json_hides_canaries_in_stdio(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """Drive main with --report-json; stdout, stderr, and report file must omit rejected values."""
+    envelope = {**_valid_capability_bundle(), "credentials": CANARY_CREDENTIALS}
+    exit_code, report_text, report = _run_capability_bundle_cli(
+        tmp_path=tmp_path,
+        envelope=envelope,
+    )
+    captured = capsys.readouterr()
+    combined = captured.out + captured.err + report_text
+    assert CANARY_CREDENTIALS not in combined
+    assert exit_code == 1
+    assert not report["conformant"]
+    assert report["violations"]
+    for violation in report["violations"]:
+        assert set(violation.keys()) == {"path", "message"}
+        assert CANARY_CREDENTIALS not in violation["message"]
+        assert CANARY_CREDENTIALS not in violation["path"]
+
+
+def test_capability_bundle_report_json_excludes_envelope_fields(
+    tmp_path: Path,
+) -> None:
+    """--report-json must serialize only Report metadata, never the ingested document."""
+    envelope = {
+        **_valid_capability_bundle(),
+        "credentials": CANARY_CREDENTIALS,
+        "raw_prompt": CANARY_RAW_PROMPT,
+    }
+    exit_code, report_text, report = _run_capability_bundle_cli(
+        tmp_path=tmp_path,
+        envelope=envelope,
+    )
+
+    assert exit_code == 1
+    assert set(report.keys()) == {"repo", "role", "conformant", "skipped", "violations"}
+    for forbidden in (
+        "fragments",
+        "capability_id",
+        "content_hash",
+        "raw_prompt",
+        "credentials",
+        CANARY_RAW_PROMPT,
+        CANARY_CREDENTIALS,
+    ):
+        assert forbidden not in report_text
+
+
+def test_validate_consumer_avoids_jsonschema_error_messages() -> None:
+    """Consumer ingest path must not report jsonschema err.message (instance echo risk)."""
+    script_path = REPO_ROOT / "scripts" / "validate_run_contract.py"
+    source = script_path.read_text(encoding="utf-8")
+    start = source.index("def _validate_consumer(")
+    end = source.index("\ndef _sha256_file(", start)
+    consumer_block = source[start:end]
+    assert "e.message" not in consumer_block
+    assert "err.message" not in consumer_block
+
+
+def test_bundled_backplane_registry_has_no_enrolled_participants() -> None:
+    """Ready must stay opt-in: the bundled registry must not enroll backplane consumers."""
+    payload = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+    assert payload == {"participants": []}
+
+
+def test_capability_bundle_schema_forbids_confidential_top_level_fields() -> None:
+    """Bundled capability-bundle schema must keep not/required guards for confidential fields."""
+    schema = json.loads(
+        (SCHEMA_DIR / "capability-bundle-v1.schema.json").read_text(encoding="utf-8")
+    )
+    not_block = schema.get("not", {}).get("anyOf", [])
+    required_fields = {tuple(item["required"]) for item in not_block if "required" in item}
+    assert required_fields == {
+        ("raw_prompt",),
+        ("credentials",),
+        ("local_weights",),
+        ("posterior_weights",),
+    }
+
+
+def test_default_registry_skips_backplane_validation(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """Bundled empty registry must skip validation and print the opt-in skip line."""
+    envelope_path = tmp_path / "run.json"
+    envelope_path.write_text("{}", encoding="utf-8")
+
+    exit_code = validate_run_contract_main(
+        [
+            str(envelope_path),
+            "--registry",
+            str(REGISTRY_PATH),
+            "--repo",
+            "stranske/Ready",
+            "--schema-dir",
+            str(SCHEMA_DIR),
+        ]
+    )
+
+    captured = capsys.readouterr()
+    assert exit_code == 0
+    assert "not a (yet-emitting) backplane participant (opt-in); skipping" in captured.out
 
 
 def test_self_smoke_validates_all_schema_files(capsys: pytest.CaptureFixture[str]) -> None:
