@@ -6187,3 +6187,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-25T14:37:49Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — claimed by driver (agent cursor)
 ## 2026-12-25T14:53:41Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — done — cursor produced 413 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md in 928s
 ## 2026-12-25T14:53:41Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — evidence — 2 of 2 filed finding(s) recorded on stranske/portable-alpha-extension-model:d-audit:2026-12-25T13-50-11Z
+## 2026-12-25T19:14:21Z — unblock — enqueued D3-unblock-sweep-2026-12-25T19
+## 2026-12-25T19:14:37Z — D3-unblock-sweep-2026-12-25T19 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-25T19:14:37Z — D3-unblock-sweep-2026-12-25T19 — claimed by driver (agent cursor)

@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T18:58:49Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T19:14:37Z)
 
-Units: 582 — done 562, failed 16, superseded 4
+Units: 583 — claimed 1, done 562, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=ok cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -352,6 +352,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-24T18 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-25T02 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-25T11 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-25T19 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -596,9 +597,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T13:50:13Z — refill — Pension-Data: scorecard 2026-11-24 is 31d old (> 30) → audit queued
-- 2026-12-25T13:50:26Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-25T13:50:26Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — claimed by driver (agent cursor)
 - 2026-12-25T14:00:50Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — done — cursor produced 870 words at artifacts/audits/Manager-Mosaic-2026-12-25.md in 612s
 - 2026-12-25T14:16:06Z — D-audit-Pension-Data--2026-12-25T13-50-13Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T14:16:06Z — D-audit-Pension-Data--2026-12-25T13-50-13Z — claimed by driver (agent cursor)
@@ -608,6 +606,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T14:37:49Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — claimed by driver (agent cursor)
 - 2026-12-25T14:53:41Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — done — cursor produced 413 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md in 928s
 - 2026-12-25T14:53:41Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — evidence — 2 of 2 filed finding(s) recorded on stranske/portable-alpha-extension-model:d-audit:2026-12-25T13-50-11Z
+- 2026-12-25T19:14:21Z — unblock — enqueued D3-unblock-sweep-2026-12-25T19
+- 2026-12-25T19:14:37Z — D3-unblock-sweep-2026-12-25T19 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-25T19:14:37Z — D3-unblock-sweep-2026-12-25T19 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
