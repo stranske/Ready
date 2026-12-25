@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T04:19:29Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T04:47:53Z)
 
 Units: 578 — claimed 1, done 557, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: D5-forward-Orchestrator--2026-12-25T02-24-17Z is open
@@ -592,9 +592,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T02:59:13Z — unblock — enqueued D3-unblock-sweep-2026-12-25T02
-- 2026-12-25T02:59:59Z — D3-unblock-sweep-2026-12-25T02 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-25T03:00:00Z — D3-unblock-sweep-2026-12-25T02 — claimed by driver (agent cursor)
 - 2026-12-25T03:08:14Z — D3-unblock-sweep-2026-12-25T02 — done — cursor produced 815 words at artifacts/sweeps/D3-unblock-sweep-2026-12-25T02.md in 446s
 - 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — route — router picked codex from ['codex']
 - 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent codex)
@@ -604,10 +601,13 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T04:04:09Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
 - 2026-12-25T04:19:29Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
 - 2026-12-25T04:19:29Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
+- 2026-12-25T04:32:25Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [5] The Inspect-style voting claim ('removes 50% false labels') has no ground truth. Two models agreeing on 8 of 10 cases shows consistency, not correctness, an
+- 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
+- 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
 
-## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
+## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
-- none
+- `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (0 d old, expires in 14 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 
 ## Questions
 
