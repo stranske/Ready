@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-24T23:58:26Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T00:14:28Z)
 
 Units: 573 — done 552, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=warn vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: next in 3.0 days
+Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: next in 2.9 days
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
