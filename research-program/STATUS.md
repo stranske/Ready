@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T03:30:16Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T03:45:27Z)
 
-Units: 578 — done 557, failed 16, queued 1, superseded 4
+Units: 578 — claimed 1, done 557, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: D5-forward-Orchestrator--2026-12-25T02-24-17Z is open
@@ -587,13 +587,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-24T23 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | queued | codex |  | Forward review of stranske/Orchestrator: what it should do next, tried |  |
+| D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | claimed | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-25T02:24:17Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — queued first; waits for codex
-- 2026-12-25T02:26:29Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T02:26:29Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — claimed by driver (agent cursor)
 - 2026-12-25T02:41:21Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — done — cursor produced 454 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md in 866s
 - 2026-12-25T02:41:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — evidence — 2 of 2 filed finding(s) recorded on stranske/portable-alpha-extension-model:d-audit:2026-12-25T01-46-27Z
@@ -604,6 +602,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — route — router picked codex from ['codex']
 - 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent codex)
 - 2026-12-25T03:30:16Z — D4-verify-merged-2026-12-24T23 — done — gemini produced 1363 words at artifacts/verification/D4-verify-merged-2026-12-24T23.md in 414s
+- 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
+- 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
