@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T03:08:14Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T03:23:16Z)
 
-Units: 578 — done 556, failed 16, queued 2, superseded 4
+Units: 578 — claimed 1, done 556, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -586,14 +586,12 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-21T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-24T23 | D | D | queued | cursor |  | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-24T23 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | queued | codex |  | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-25T02:06:29Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-25T02:06:29Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — claimed by driver (agent cursor)
 - 2026-12-25T02:10:21Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — done — cursor produced 602 words at artifacts/audits/Pension-Data-2026-12-25.md in 224s
 - 2026-12-25T02:24:17Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — queued first; waits for codex
 - 2026-12-25T02:26:29Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — route — router picked cursor from ['codex', 'cursor']
@@ -604,6 +602,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T02:59:59Z — D3-unblock-sweep-2026-12-25T02 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T03:00:00Z — D3-unblock-sweep-2026-12-25T02 — claimed by driver (agent cursor)
 - 2026-12-25T03:08:14Z — D3-unblock-sweep-2026-12-25T02 — done — cursor produced 815 words at artifacts/sweeps/D3-unblock-sweep-2026-12-25T02.md in 446s
+- 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — route — router picked codex from ['codex']
+- 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
