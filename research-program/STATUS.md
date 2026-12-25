@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T02:10:38Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T02:26:29Z)
 
-Units: 576 — done 554, failed 16, queued 2, superseded 4
+Units: 577 — claimed 1, done 554, failed 16, queued 2, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: next in 2.9 days
+Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: D5-forward-Orchestrator--2026-12-25T02-24-17Z is open
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -432,7 +432,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Portable-Alpha-Extension-Model--2026-09-23T22-11-14Z | D | D | done | cursor | codex | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/1P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-10-24T04-03-27Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-11-24T04-25-43Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
-| D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z | D | D | queued | claude |  | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca |  |
+| D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z | D | D | claimed | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca |  |
 | D-audit-Ready--2026-09-07T04-47-33Z | D | D | done | codex | driver | Audit stranske/Ready and file issues (supply 1 <= 2) |  |
 | D-audit-Travel-Plan-Permission--2026-09-05T16-11-36Z | D | D | done | codex | codex | Audit stranske/Travel-Plan-Permission and file issues (supply 3 <= 3) |  |
 | D-audit-Travel-Plan-Permission--2026-09-06T04-25-49Z | D | D | done | codex | driver | Audit stranske/Travel-Plan-Permission and file issues (supply 1 <= 2) |  |
@@ -586,13 +586,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-24T23 | D | D | queued | cursor |  | Verify merged PRs against their issues' acceptance criteria |  |
+| D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | queued | codex |  | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-24T23:35:20Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent cursor)
-- 2026-12-24T23:42:40Z — D4-verify-merged-2026-12-24T23 — fail — offload to cursor exited 70; offload profile completion persistence is pending
-- 2026-12-24T23:43:01Z — D4-verify-merged-2026-12-24T23 — evidence — 1 unscored offload run(s) recorded FAIL (executor driver report)
 - 2026-12-25T01:46:24Z — refill — Manager-Mosaic: scorecard 2026-11-24 is 31d old (> 30) → audit queued
 - 2026-12-25T01:46:27Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 31d old (> 30) → audit queued
 - 2026-12-25T01:46:29Z — refill — Pension-Data: scorecard 2026-11-24 is 31d old (> 30) → audit queued
@@ -602,6 +600,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T02:06:29Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T02:06:29Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — claimed by driver (agent cursor)
 - 2026-12-25T02:10:21Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — done — cursor produced 602 words at artifacts/audits/Pension-Data-2026-12-25.md in 224s
+- 2026-12-25T02:24:17Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — queued first; waits for codex
+- 2026-12-25T02:26:29Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-25T02:26:29Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
