@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T02:41:34Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T03:00:00Z)
 
-Units: 577 — done 555, failed 16, queued 2, superseded 4
+Units: 578 — claimed 1, done 555, failed 16, queued 2, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: D5-forward-Orchestrator--2026-12-25T02-24-17Z is open
@@ -350,6 +350,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-24T02 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-24T10 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-24T18 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-25T02 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -591,9 +592,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T01:46:29Z — refill — Pension-Data: scorecard 2026-11-24 is 31d old (> 30) → audit queued
-- 2026-12-25T01:46:35Z — D-audit-Manager-Mosaic--2026-12-25T01-46-24Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-25T01:46:35Z — D-audit-Manager-Mosaic--2026-12-25T01-46-24Z — claimed by driver (agent cursor)
 - 2026-12-25T01:51:05Z — D-audit-Manager-Mosaic--2026-12-25T01-46-24Z — done — cursor produced 585 words at artifacts/audits/Manager-Mosaic-2026-12-25.md in 261s
 - 2026-12-25T02:06:29Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T02:06:29Z — D-audit-Pension-Data--2026-12-25T01-46-29Z — claimed by driver (agent cursor)
@@ -603,6 +601,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T02:26:29Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — claimed by driver (agent cursor)
 - 2026-12-25T02:41:21Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — done — cursor produced 454 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md in 866s
 - 2026-12-25T02:41:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — evidence — 2 of 2 filed finding(s) recorded on stranske/portable-alpha-extension-model:d-audit:2026-12-25T01-46-27Z
+- 2026-12-25T02:59:13Z — unblock — enqueued D3-unblock-sweep-2026-12-25T02
+- 2026-12-25T02:59:59Z — D3-unblock-sweep-2026-12-25T02 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-25T03:00:00Z — D3-unblock-sweep-2026-12-25T02 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
