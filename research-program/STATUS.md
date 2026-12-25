@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T23:37:38Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T23:48:25Z)
 
-Units: 584 — claimed 1, done 563, failed 16, superseded 4
+Units: 584 — done 564, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=ok cursor=ok gemini=ok vibe=ok muse=shed
+Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 2.2 days
@@ -592,13 +592,12 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-24T23 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-25T23 | D | D | claimed | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-25T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-25T14:22:09Z — D-audit-Pension-Data--2026-12-25T13-50-13Z — refutation posted — stranske/Pension-Data#1164
 - 2026-12-25T14:37:49Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T14:37:49Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — claimed by driver (agent cursor)
 - 2026-12-25T14:53:41Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — done — cursor produced 413 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md in 928s
@@ -610,6 +609,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T23:37:00Z — verify — enqueued D4-verify-merged-2026-12-25T23
 - 2026-12-25T23:37:38Z — D4-verify-merged-2026-12-25T23 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T23:37:38Z — D4-verify-merged-2026-12-25T23 — claimed by driver (agent cursor)
+- 2026-12-25T23:48:24Z — D4-verify-merged-2026-12-25T23 — done — cursor produced 840 words at artifacts/verification/D4-verify-merged-2026-12-25T23.md in 594s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
