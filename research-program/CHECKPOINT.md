@@ -6158,3 +6158,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-25T03:30:16Z — D4-verify-merged-2026-12-24T23 — done — gemini produced 1363 words at artifacts/verification/D4-verify-merged-2026-12-24T23.md in 414s
 ## 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
 ## 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
+## 2026-12-25T04:04:09Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
+## 2026-12-25T04:19:29Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
+## 2026-12-25T04:19:29Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)

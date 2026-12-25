@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T03:45:27Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T04:19:29Z)
 
 Units: 578 — claimed 1, done 557, failed 16, superseded 4
 Paused: False   Phase stops: []
@@ -592,9 +592,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T02:26:29Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — claimed by driver (agent cursor)
-- 2026-12-25T02:41:21Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — done — cursor produced 454 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md in 866s
-- 2026-12-25T02:41:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z — evidence — 2 of 2 filed finding(s) recorded on stranske/portable-alpha-extension-model:d-audit:2026-12-25T01-46-27Z
 - 2026-12-25T02:59:13Z — unblock — enqueued D3-unblock-sweep-2026-12-25T02
 - 2026-12-25T02:59:59Z — D3-unblock-sweep-2026-12-25T02 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T03:00:00Z — D3-unblock-sweep-2026-12-25T02 — claimed by driver (agent cursor)
@@ -604,6 +601,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T03:30:16Z — D4-verify-merged-2026-12-24T23 — done — gemini produced 1363 words at artifacts/verification/D4-verify-merged-2026-12-24T23.md in 414s
 - 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
 - 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
+- 2026-12-25T04:04:09Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
+- 2026-12-25T04:19:29Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
+- 2026-12-25T04:19:29Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 0 live, 0 expired
 
