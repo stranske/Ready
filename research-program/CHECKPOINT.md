@@ -6164,3 +6164,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-25T04:32:25Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [5] The Inspect-style voting claim ('removes 50% false labels') has no ground truth. Two models agreeing on 8 of 10 cases shows consistency, not correctness, an
 ## 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
 ## 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
+## 2026-12-25T05:02:28Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — done — gemini produced 3688 words at artifacts/forward/Orchestrator-2026-12-25-DIRECTION.md in 784s; Forward half: NOT PASSED: 5 partial, 6 partial, 8 partial, graded 
+## 2026-12-25T05:02:31Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — evidence — 1 of 1 filed finding(s) recorded on stranske/orchestrator:d5-forward:2026-12-25T02-24-17Z

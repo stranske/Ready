@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T04:47:53Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T05:02:31Z)
 
-Units: 578 — claimed 1, done 557, failed 16, superseded 4
+Units: 578 — done 558, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 1, passed 0; top ideas: working 0, in flight 0 (filed 0, being checked 0), dropped 0; next: D5-forward-Orchestrator--2026-12-25T02-24-17Z is open
+Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 3.0 days
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -587,12 +587,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-22T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-24T23 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | claimed | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
+| D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-25T03:08:14Z — D3-unblock-sweep-2026-12-25T02 — done — cursor produced 815 words at artifacts/sweeps/D3-unblock-sweep-2026-12-25T02.md in 446s
 - 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — route — router picked codex from ['codex']
 - 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent codex)
 - 2026-12-25T03:30:16Z — D4-verify-merged-2026-12-24T23 — done — gemini produced 1363 words at artifacts/verification/D4-verify-merged-2026-12-24T23.md in 414s
@@ -604,6 +603,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T04:32:25Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [5] The Inspect-style voting claim ('removes 50% false labels') has no ground truth. Two models agreeing on 8 of 10 cases shows consistency, not correctness, an
 - 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
 - 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
+- 2026-12-25T05:02:28Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — done — gemini produced 3688 words at artifacts/forward/Orchestrator-2026-12-25-DIRECTION.md in 784s; Forward half: NOT PASSED: 5 partial, 6 partial, 8 partial, graded
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
