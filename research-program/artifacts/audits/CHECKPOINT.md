@@ -1,5 +1,12 @@
 # Audits CHECKPOINT (append-only)
 
+## 2026-12-25 — Manager-Mosaic Track D (D-audit-Manager-Mosaic--2026-12-25T01-46-24Z)
+- Phase 1.5 scorecard: 8 work / 0 partial / 0 broken / 0 fabricated / 1 not exercised of 9; journey passes; surfaces unscored 0; C=0
+- Tip: `26d691f`
+- Phase 3 candidates: 4 (0 filed)
+- Filed: none (open #262–#269)
+- OUT: `artifacts/audits/Manager-Mosaic-2026-12-25.md`
+
 ## 2026-12-24 — Workflows Track D (D-audit-Workflows--2026-12-24T01-30-12Z)
 - Phase 1.5 scorecard: 5 work / 8 partial / 0 broken / 0 fabricated / 0 not exercised of 13; journey passes; surfaces unscored 0; C=1
 - Tip: `33f9a61d`
