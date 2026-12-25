@@ -1,5 +1,13 @@
 # Audits CHECKPOINT (append-only)
 
+## 2026-12-25 — Manager-Mosaic Track D (D-audit-Manager-Mosaic--2026-12-25T13-50-08Z)
+- Phase 1.5 scorecard: 9 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 9; journey passes; surfaces unscored 0; C=0
+- Tip: `0700b82`
+- Coverage debt: CF-9 not-exercised cleared (mosaic-run e2e with runner-requirements venv)
+- Phase 3 candidates: 5 (0 filed; dedup #258, #278)
+- Filed: none
+- OUT: `artifacts/audits/Manager-Mosaic-2026-12-25.md`
+
 ## 2026-12-25 — Pension-Data Track D (D-audit-Pension-Data--2026-12-25T01-46-29Z)
 - Phase 1.5 scorecard: 3 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 3; journey passes; surfaces unscored 0; C=0
 - Tip: `984a6e1`
