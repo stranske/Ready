@@ -6135,3 +6135,8 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-24T23:35:20Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent cursor)
 ## 2026-12-24T23:42:40Z — D4-verify-merged-2026-12-24T23 — fail — offload to cursor exited 70; offload profile completion persistence is pending
 ## 2026-12-24T23:43:01Z — D4-verify-merged-2026-12-24T23 — evidence — 1 unscored offload run(s) recorded FAIL (executor driver report)
+## 2026-12-25T01:46:24Z — refill — Manager-Mosaic: scorecard 2026-11-24 is 31d old (> 30) → audit queued
+## 2026-12-25T01:46:27Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 31d old (> 30) → audit queued
+## 2026-12-25T01:46:29Z — refill — Pension-Data: scorecard 2026-11-24 is 31d old (> 30) → audit queued
+## 2026-12-25T01:46:35Z — D-audit-Manager-Mosaic--2026-12-25T01-46-24Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-25T01:46:35Z — D-audit-Manager-Mosaic--2026-12-25T01-46-24Z — claimed by driver (agent cursor)
