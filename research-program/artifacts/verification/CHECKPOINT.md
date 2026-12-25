@@ -203,3 +203,6 @@ PARTIAL against #921; exact focused command exits 1 on coverage threshold and na
 PARTIAL against #5945: tracked PR #5944 Gate failed after merge on distinct Codex pin assertions. Follow-up not filed due to offload permissions. See unit report and unit checkpoint.
 ## 2026-12-19T22:53Z — D4-verify-merged-2026-12-19T22 — Travel-Plan-Permission #1838
 VERIFIED against #1832; one eligible PR in 36-hour window; PR CI exercised both override/default portal tests. Unit checkpoint and report contain evidence and limitations.
+
+## 2026-12-25T03:30Z — D4-verify-merged-2026-12-24T23 (Attempt 2)
+Resumed from Attempt 1 ledger (20 VERIFIED) and verified the next 20 oldest unverified issue-linked PRs (17 VERIFIED, 3 PARTIAL: Workflows#6088 repaired by #6110 + AC3 in #6115; Manager-Database#2059 tracked in #2063; Pension-Data#1143 repaired by #1146; 0 NOT IMPLEMENTED, 0 new follow-ups needed, 0 belt-ledger-only defects). ~78 non-chore PRs remain in window starting at Workflows#6122.
