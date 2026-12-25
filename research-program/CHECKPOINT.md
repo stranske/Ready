@@ -6169,3 +6169,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-25T11:10:14Z — unblock — enqueued D3-unblock-sweep-2026-12-25T11
 ## 2026-12-25T11:10:20Z — D3-unblock-sweep-2026-12-25T11 — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-25T11:10:20Z — D3-unblock-sweep-2026-12-25T11 — claimed by driver (agent codex)
+## 2026-12-25T11:13:28Z — D3-unblock-sweep-2026-12-25T11 — fail — offload to codex exited 70; offload profile completion persistence is pending
+## 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — route — router picked cursor from ['cursor']
+## 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — claimed by driver (agent cursor)

@@ -288,3 +288,27 @@ Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblo
 ## Manager-Mosaic — complete — 2026-12-22T01:53:54.005512+00:00
 Raw evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2026-12-22T01/raw/Manager-Mosaic.json
 
+
+## 2026-12-25T11:11:42.574558+00:00 — stranske/Workflows
+Read 60 issues, 43 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 52. See unit artifact for details.
+
+## 2026-12-25T11:11:44.229935+00:00 — stranske/Travel-Plan-Permission
+Read 11 issues, 9 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 7. See unit artifact for details.
+
+## 2026-12-25T11:11:46.200728+00:00 — stranske/Trend_Model_Project
+Read 9 issues, 9 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 7. See unit artifact for details.
+
+## 2026-12-25T11:11:50.452757+00:00 — stranske/Portable-Alpha-Extension-Model
+Read 7 issues, 7 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 5. See unit artifact for details.
+
+## 2026-12-25T11:11:52.130583+00:00 — stranske/Counter_Risk
+Read 7 issues, 6 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 5. See unit artifact for details.
+
+## 2026-12-25T11:11:53.959492+00:00 — stranske/Manager-Database
+Read 4 issues, 2 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 1. See unit artifact for details.
+
+## 2026-12-25T11:11:55.642484+00:00 — stranske/Inv-Man-Intake
+Read 5 issues, 4 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 3. See unit artifact for details.
+
+## 2026-12-25T11:11:57.332970+00:00 — stranske/Pension-Data
+Read 7 issues, 6 PRs, 5 runs; frozen 0; stale agent PRs 1; agent-ready 5. See unit artifact for details.
