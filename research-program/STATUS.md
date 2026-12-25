@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T13:34:59Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T13:50:26Z)
 
-Units: 579 — done 559, failed 16, superseded 4
+Units: 582 — claimed 1, done 559, failed 16, queued 2, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -423,11 +423,13 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Manager-Mosaic--2026-10-24T20-01-15Z | D | D | done | cursor | driver | Audit stranske/Manager-Mosaic and file issues (scorecard 2026-10-24: c | 7W/0P/0B/0F of 7 |
 | D-audit-Manager-Mosaic--2026-11-24T04-25-42Z | D | D | done | cursor | driver | Audit stranske/Manager-Mosaic and file issues (scorecard 2026-10-24 is | 7W/0P/0B/0F of 7 |
 | D-audit-Manager-Mosaic--2026-12-25T01-46-24Z | D | D | done | cursor | driver | Audit stranske/Manager-Mosaic and file issues (scorecard 2026-11-24 is | 8W/0P/0B/0F of 9 |
+| D-audit-Manager-Mosaic--2026-12-25T13-50-08Z | D | D | claimed | cursor | driver | Audit stranske/Manager-Mosaic and file issues (scorecard 2026-12-25: c |  |
 | D-audit-Pension-Data--2026-09-23T09-11-18Z | D | D | done | cursor | codex | Audit stranske/Pension-Data and file issues (scorecard 2026-09-20 has  | 2W/1P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-09-23T22-11-16Z | D | D | done | cursor | codex | Audit stranske/Pension-Data and file issues (scorecard 2026-09-23 has  | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-10-24T04-03-29Z | D | D | done | codex | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-09-23 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-11-24T04-25-45Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-10-24 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-12-25T01-46-29Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 | 3W/0P/0B/0F of 3 |
+| D-audit-Pension-Data--2026-12-25T13-50-13Z | D | D | queued | claude |  | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T04-47-31Z | D | D | done | codex | codex | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T17-01-44Z | D | D | done | codex | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-23T09-11-16Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/1P/0B/0F of 6 |
@@ -435,6 +437,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Portable-Alpha-Extension-Model--2026-10-24T04-03-27Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-11-24T04-25-43Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
+| D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z | D | D | queued | claude |  | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca |  |
 | D-audit-Ready--2026-09-07T04-47-33Z | D | D | done | codex | driver | Audit stranske/Ready and file issues (supply 1 <= 2) |  |
 | D-audit-Travel-Plan-Permission--2026-09-05T16-11-36Z | D | D | done | codex | codex | Audit stranske/Travel-Plan-Permission and file issues (supply 3 <= 3) |  |
 | D-audit-Travel-Plan-Permission--2026-09-06T04-25-49Z | D | D | done | codex | driver | Audit stranske/Travel-Plan-Permission and file issues (supply 1 <= 2) |  |
@@ -593,11 +596,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T04:32:25Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [5] The Inspect-style voting claim ('removes 50% false labels') has no ground truth. Two models agreeing on 8 of 10 cases shows consistency, not correctness, an
-- 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
-- 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
-- 2026-12-25T05:02:28Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — done — gemini produced 3688 words at artifacts/forward/Orchestrator-2026-12-25-DIRECTION.md in 784s; Forward half: NOT PASSED: 5 partial, 6 partial, 8 partial, graded 
-- 2026-12-25T05:02:31Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — evidence — 1 of 1 filed finding(s) recorded on stranske/orchestrator:d5-forward:2026-12-25T02-24-17Z
 - 2026-12-25T11:10:14Z — unblock — enqueued D3-unblock-sweep-2026-12-25T11
 - 2026-12-25T11:10:20Z — D3-unblock-sweep-2026-12-25T11 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-25T11:10:20Z — D3-unblock-sweep-2026-12-25T11 — claimed by driver (agent codex)
@@ -605,6 +603,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — route — router picked cursor from ['cursor']
 - 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — claimed by driver (agent cursor)
 - 2026-12-25T11:31:49Z — D3-unblock-sweep-2026-12-25T11 — done — cursor produced 837 words at artifacts/sweeps/D3-unblock-sweep-2026-12-25T11.md in 166s
+- 2026-12-25T13:50:08Z — refill — Manager-Mosaic: scorecard 2026-12-25: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-11-24 (0) → audit queued
+- 2026-12-25T13:50:11Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 31d old (> 30) → audit queued
+- 2026-12-25T13:50:13Z — refill — Pension-Data: scorecard 2026-11-24 is 31d old (> 30) → audit queued
+- 2026-12-25T13:50:26Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-25T13:50:26Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

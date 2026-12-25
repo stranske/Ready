@@ -6173,3 +6173,8 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — route — router picked cursor from ['cursor']
 ## 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — claimed by driver (agent cursor)
 ## 2026-12-25T11:31:49Z — D3-unblock-sweep-2026-12-25T11 — done — cursor produced 837 words at artifacts/sweeps/D3-unblock-sweep-2026-12-25T11.md in 166s
+## 2026-12-25T13:50:08Z — refill — Manager-Mosaic: scorecard 2026-12-25: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-11-24 (0) → audit queued
+## 2026-12-25T13:50:11Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 31d old (> 30) → audit queued
+## 2026-12-25T13:50:13Z — refill — Pension-Data: scorecard 2026-11-24 is 31d old (> 30) → audit queued
+## 2026-12-25T13:50:26Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-25T13:50:26Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — claimed by driver (agent cursor)
