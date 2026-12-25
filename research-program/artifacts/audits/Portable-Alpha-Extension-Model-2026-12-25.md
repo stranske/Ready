@@ -1,61 +1,60 @@
-Scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; journey: passes (CLI `pa run` + Excel artifact + library sweep witness); surfaces unscored 0; closed-still-broken 0.
+Scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; journey: passes via `run_single` theta and `alpha_shares` sweep probes; stops at first-run `pa run --packet` (no PPTX, exit 0; open #2638); surfaces unscored 0; closed-still-broken 0
 Forward half: separate review, see forward-status
 Phase 3 candidates: 2
 
+Issues filed: 2 (#2664, #2665)
+
 ## Run report — Track D refill 2026-12-25
 
+**Unit:** `D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z`  
 **Repository:** [stranske/Portable-Alpha-Extension-Model](https://github.com/stranske/Portable-Alpha-Extension-Model)  
-**Audited tip:** `8b542f4d18ea7028326d9288587203cb398ddd45` (main, CI green 2026-12-25)  
+**Audited tip:** `529746399730e4c52bbdc1c1cb7b57c843c7ab79` (`main`; CI workflow success on this SHA 2026-12-25)  
 **Trigger:** scorecard 2026-11-24 age > 30d (`artifacts/audit-refill.md`)
 
-### Scope
+### Phase 0–1 (orient)
 
-App code (`pa_core/`, `dashboard/`, `tests/`, `docs/`, `config/`, `examples/`). Synced `.github/` automation treated as upstream unless repo-owned gate. Dimensions 1–3 + scorecard only (D4–D8 deferred per unit brief).
+- pytest collect 2473/2477 (4 deselected `live_llm`).
+- Python product LOC ~229k (whole-tree `*.py` incl. tests/tools).
+- Prior scorecard 2026-11-24 at `690cefd3`; tip advanced through bootstrap/doc fixes (#2654, #2655 closed).
 
-### Scorecard summary
+### Phase 1.5 (scorecard)
 
-| ID | Score | Evidence |
-|----|-------|----------|
-| F1 | WORKS | theta_extpa 0.2 vs 0.8 → terminal_AnnReturn 0.0381 vs 0.0443 |
-| F2 | WORKS | `test_sweep_theta_endpoints_match_validated_controls` |
-| F3 | PARTIAL | Excel via `pa run`; PNG not probed (Plotly 6.x / CI) |
-| F4 | PARTIAL | Wizard apptest harness; local pyarrow/numpy env failure not treated as product defect |
-| F5 | PARTIAL | Scenario Grid module tests |
-| F6 | PARTIAL | Stress Lab flow tests stub presets (#2655) |
+- F1/F2 live probes on `examples/scenarios/my_first_scenario.yml` and `active_extension_diminishing_returns.yml` with varying inputs (see `Portable-Alpha-Extension-Model-2026-12-25-SCORECARD.md`).
+- Golden tutorials: 11/11 pass.
+- F6 preset sensitivity: `tests/test_stress_lab.py::test_stress_lab_preset_changes_displayed_metrics` passes (addresses closed #2655).
+- Surface inventory: `Portable-Alpha-Extension-Model-2026-12-25-surface-inventory.txt` (unchanged user surfaces).
 
-Surface inventory unchanged vs 2026-11-24 (15 surfaces). Artifact: `Portable-Alpha-Extension-Model-2026-12-25-surface-inventory.txt`, full scorecard: `Portable-Alpha-Extension-Model-2026-12-25-SCORECARD.md`.
+### Phases 2–3 (dimensions 1–3 + verification)
 
-### Phase 3 (adversarial verification)
+| Key | Disposition | Summary |
+|-----|-------------|---------|
+| C1 | filed #2664 | Stress Lab / Scenario Grid index upload uses first numeric column, not `Monthly_TR` |
+| C2 | filed #2665 | Stress Lab constraint sidebar ignores session `sleeve_max_*` from wizard |
 
-| Key | Disposition | Claim |
-|-----|-------------|-------|
-| C1 | filed #2654 | README packaging claims Python 3.12 floor; `pyproject.toml` requires >=3.13 |
-| C2 | filed #2655 | Stress Lab tests monkeypatch `apply_stress_preset`; F6 preset sensitivity unverified |
+**Dedup:** Open backlog already tracks wizard mode/alpha (#2641), packet first-run (#2638), manifest prev-run (#2619), README convert (#2645). Not re-filed.
 
-Closed issues re-checked: #2534 regime disclaimer fixed on tip (`pa_core/reporting/disclaimers.py:20-22`, README:87); #2428 `pa run --help` delegates to CLI flags.
+**Closed-issue checks:** #2534 regime disclaimer fixed (`pa_core/reporting/disclaimers.py:20-22`); #2654 README Python 3.13 floor fixed; #2655 preset test landed.
 
-### Issues filed (2)
+**Re-verified open defects on tip:** #2641 reproduction (`get_default_config(CAPITAL)` → `AnalysisMode.RETURNS`); #2638 first-run `--packet` ambiguous-array diff, exit 0; #2645 `python pa_core/pa.py convert` still fails relative import.
 
-1. https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2654 — README Python floor doc drift  
-2. https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2655 — Stress Lab preset test gap  
+### Issues filed
 
-Format guard: `Agents Issue Format Guard` workflow completed success for #2655 on issue open (2026-12-25). #2654 intake triggered similarly.
+1. https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2664 — dashboard index CSV column selection (F5/F6 upload path)
+2. https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2665 — Stress Lab constraint limits vs session config
 
-### Dimensions 1–3 (concise)
+Intake log: appended two `repo|body-file|url` lines to `~/.codex/orchestrator/measurement/intake-2026-09-04.log`.
 
-- **D1:** Documentation hygiene — README/Python floor (#2654); no new P0 code defects beyond existing open backlog (#2641–#2645, #2638, #2619).
-- **D2:** No new AST-level duplication worth filing; bootstrap PR churn only.
-- **D3:** F6 wiring witness gap (#2655); core simulation paths (`run_single`, sweep) respond to inputs as probed.
+### Agent-ready backlog
 
-### Open backlog context (not filed this round — dedup)
+Open issues (excl. trackers): #2664, #2665, #2662, #2645, #2641, #2638, #2619 — recent filings expand agent-ready supply after refill trigger (5 open at queue time per `audit-refill.md`).
 
-Recent agent-bootstrap issues already cover wizard alpha labeling (#2641), silent config keys (#2642), UserGuide sweep docs (#2643), packet diff (#2638), manifest prev-run (#2619), README convert (#2645).
+### Artifacts
 
-### Continuity artifacts
-
-- Checkpoint: `D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z.CHECKPOINT.md`
-- Issue bodies: `Portable-Alpha-Extension-Model-2026-12-25-issue-*.md`
+- Scorecard: `artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25-SCORECARD.md`
+- Issue bodies: `artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25-issue-*.md`
+- Checkpoint: `artifacts/audits/D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z.CHECKPOINT.md`
 
 ## Not performed: outside this offload's permissions
 
-- **Dropbox `Code/Audits/` ledger and repo README update** — canonical path `[LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits/` is outside the unit WRITE ONLY boundary; scorecard mirror written under `artifacts/audits/` instead. A lane with Dropbox write should append an AUDIT_LEDGER row with the scorecard headline above and links to #2654/#2655.
+- **Dropbox `Code/Audits/` ledger mirror:** Brief asks for `AUDIT_LEDGER.md` and `Code/Audits/Portable-Alpha-Extension-Model/` updates; write boundary for this unit allows only `artifacts/audits/` (OUT, checkpoint, unit artifacts). A lane with Dropbox write access should append:  
+  `Scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; … — tip 5297463; filed #2664 #2665; unit D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z.`

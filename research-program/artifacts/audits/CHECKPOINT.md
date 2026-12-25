@@ -1,5 +1,12 @@
 # Audits CHECKPOINT (append-only)
 
+## 2026-12-25 — Portable-Alpha-Extension-Model Track D (D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z)
+- Phase 1.5 scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; journey passes via CLI/sweep probes; stops first-run --packet (#2638); surfaces unscored 0; C=0
+- Tip: `5297463`
+- Phase 3 candidates: 2 (filed #2664, #2665)
+- Filed: #2664, #2665
+- OUT: `artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md`
+
 ## 2026-12-25 — Pension-Data Track D (D-audit-Pension-Data--2026-12-25T13-50-13Z)
 - Phase 1.5 scorecard: 3 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 3; journey passes; surfaces unscored 0; C=0
 - Tip: `868e734`
