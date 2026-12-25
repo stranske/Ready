@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T05:02:31Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T05:17:36Z)
 
 Units: 578 — done 558, failed 16, superseded 4
 Paused: False   Phase stops: []
@@ -592,7 +592,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — route — router picked codex from ['codex']
 - 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent codex)
 - 2026-12-25T03:30:16Z — D4-verify-merged-2026-12-24T23 — done — gemini produced 1363 words at artifacts/verification/D4-verify-merged-2026-12-24T23.md in 414s
 - 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
@@ -603,7 +602,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T04:32:25Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [5] The Inspect-style voting claim ('removes 50% false labels') has no ground truth. Two models agreeing on 8 of 10 cases shows consistency, not correctness, an
 - 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
 - 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
-- 2026-12-25T05:02:28Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — done — gemini produced 3688 words at artifacts/forward/Orchestrator-2026-12-25-DIRECTION.md in 784s; Forward half: NOT PASSED: 5 partial, 6 partial, 8 partial, graded
+- 2026-12-25T05:02:28Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — done — gemini produced 3688 words at artifacts/forward/Orchestrator-2026-12-25-DIRECTION.md in 784s; Forward half: NOT PASSED: 5 partial, 6 partial, 8 partial, graded 
+- 2026-12-25T05:02:31Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — evidence — 1 of 1 filed finding(s) recorded on stranske/orchestrator:d5-forward:2026-12-25T02-24-17Z
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
