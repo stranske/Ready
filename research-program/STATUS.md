@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T10:54:52Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T11:10:20Z)
 
-Units: 578 — done 558, failed 16, superseded 4
+Units: 579 — claimed 1, done 558, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 2.8 days
+Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 2.7 days
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -351,6 +351,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-24T10 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-24T18 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-25T02 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-25T11 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -592,9 +593,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T03:23:16Z — D4-verify-merged-2026-12-24T23 — claimed by driver (agent codex)
-- 2026-12-25T03:30:16Z — D4-verify-merged-2026-12-24T23 — done — gemini produced 1363 words at artifacts/verification/D4-verify-merged-2026-12-24T23.md in 414s
-- 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
 - 2026-12-25T03:45:27Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
 - 2026-12-25T04:04:09Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — revise — [top recommendation] the issue body fails the format validator: This issue is **not yet agent-processable**. See `templates/consumer-repo/docs/AGENT_ISSUE_FORMA
 - 2026-12-25T04:19:29Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — route — router picked codex from ['codex']
@@ -604,6 +602,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T04:47:53Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — claimed by driver (agent codex)
 - 2026-12-25T05:02:28Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — done — gemini produced 3688 words at artifacts/forward/Orchestrator-2026-12-25-DIRECTION.md in 784s; Forward half: NOT PASSED: 5 partial, 6 partial, 8 partial, graded 
 - 2026-12-25T05:02:31Z — D5-forward-Orchestrator--2026-12-25T02-24-17Z — evidence — 1 of 1 filed finding(s) recorded on stranske/orchestrator:d5-forward:2026-12-25T02-24-17Z
+- 2026-12-25T11:10:14Z — unblock — enqueued D3-unblock-sweep-2026-12-25T11
+- 2026-12-25T11:10:20Z — D3-unblock-sweep-2026-12-25T11 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-25T11:10:20Z — D3-unblock-sweep-2026-12-25T11 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
