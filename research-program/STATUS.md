@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-25T14:16:06Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-25T14:22:21Z)
 
-Units: 582 — claimed 1, done 560, failed 16, queued 1, superseded 4
+Units: 582 — done 561, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -429,7 +429,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Pension-Data--2026-10-24T04-03-29Z | D | D | done | codex | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-09-23 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-11-24T04-25-45Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-10-24 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-12-25T01-46-29Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 | 3W/0P/0B/0F of 3 |
-| D-audit-Pension-Data--2026-12-25T13-50-13Z | D | D | claimed | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 |  |
+| D-audit-Pension-Data--2026-12-25T13-50-13Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T04-47-31Z | D | D | done | codex | codex | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T17-01-44Z | D | D | done | codex | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-23T09-11-16Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/1P/0B/0F of 6 |
@@ -596,8 +596,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T11:13:28Z — D3-unblock-sweep-2026-12-25T11 — fail — offload to codex exited 70; offload profile completion persistence is pending
-- 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — route — router picked cursor from ['cursor']
 - 2026-12-25T11:28:47Z — D3-unblock-sweep-2026-12-25T11 — claimed by driver (agent cursor)
 - 2026-12-25T11:31:49Z — D3-unblock-sweep-2026-12-25T11 — done — cursor produced 837 words at artifacts/sweeps/D3-unblock-sweep-2026-12-25T11.md in 166s
 - 2026-12-25T13:50:08Z — refill — Manager-Mosaic: scorecard 2026-12-25: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-11-24 (0) → audit queued
@@ -608,6 +606,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-25T14:00:50Z — D-audit-Manager-Mosaic--2026-12-25T13-50-08Z — done — cursor produced 870 words at artifacts/audits/Manager-Mosaic-2026-12-25.md in 612s
 - 2026-12-25T14:16:06Z — D-audit-Pension-Data--2026-12-25T13-50-13Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T14:16:06Z — D-audit-Pension-Data--2026-12-25T13-50-13Z — claimed by driver (agent cursor)
+- 2026-12-25T14:22:08Z — D-audit-Pension-Data--2026-12-25T13-50-13Z — done — cursor produced 519 words at artifacts/audits/Pension-Data-2026-12-25.md in 348s
+- 2026-12-25T14:22:09Z — D-audit-Pension-Data--2026-12-25T13-50-13Z — refutation posted — stranske/Pension-Data#1164
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

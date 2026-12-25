@@ -1,7 +1,12 @@
-GET /api/metric-history/{entity_id}
-GET /api/saved-views/funding-trend
-GET /config
 GET /health
-POST /api/findings/compare
-POST /api/findings/explain
+GET /config
+GET /api/saved-views/funding-trend
+GET /api/metric-history/{entity_id}
 POST /api/nl/query
+POST /api/findings/explain
+POST /api/findings/compare
+CLI one-pdf-pilot
+CLI pension-data-serve
+CLI reviewable-findings-artifact
+CLI import-staging-consultant-engagements
+CLI python -m pension_data.interop.resolve_report

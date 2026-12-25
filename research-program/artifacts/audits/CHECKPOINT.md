@@ -1,5 +1,12 @@
 # Audits CHECKPOINT (append-only)
 
+## 2026-12-25 — Pension-Data Track D (D-audit-Pension-Data--2026-12-25T13-50-13Z)
+- Phase 1.5 scorecard: 3 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 3; journey passes; surfaces unscored 0; C=0
+- Tip: `868e734`
+- Phase 3 candidates: 4 (0 filed; REFUTED #1164)
+- Filed: none
+- OUT: `artifacts/audits/Pension-Data-2026-12-25.md`
+
 ## 2026-12-25 — Manager-Mosaic Track D (D-audit-Manager-Mosaic--2026-12-25T13-50-08Z)
 - Phase 1.5 scorecard: 9 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 9; journey passes; surfaces unscored 0; C=0
 - Tip: `0700b82`
