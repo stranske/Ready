@@ -1,53 +1,60 @@
-Scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; journey: passes via golden runs, sweep/theta witness tests, and library probes; stops at live `--packet` when Kaleido/Chromium unavailable (exit 1, no PPTX); surfaces unscored 0; closed-still-broken 0
+Scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; journey: passes via baseline adapter F1/F2 and CLI `pa run` Excel on bundled sample, stops at optional Kaleido/Chromium PNG in local audit env; surfaces unscored 0; closed-still-broken 0
 Forward half: separate review, see forward-status
-Phase 3 candidates: 2
+Phase 3 candidates: 5
 
-Issues filed: 0
+## Run report — Track D refill (2026-12-26)
 
-## Run report — Track D refill 2026-12-26
+**Repo:** [stranske/Portable-Alpha-Extension-Model](https://github.com/stranske/Portable-Alpha-Extension-Model)  
+**Tip:** `81ed385de347eeb77525739782adb9c805bc4002` (one commit since 2026-11-24 scorecard: first-run `--packet` run-diff guard, #2651)  
+**Unit:** `D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z`  
+**Issues filed this round:** 0 (verified open backlog covers live defects)
 
-**Unit:** `D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z`  
-**Repository:** [stranske/Portable-Alpha-Extension-Model](https://github.com/stranske/Portable-Alpha-Extension-Model)  
-**Audited tip:** `81ed385de347eeb77525739782adb9c805bc4002` (`main`; CI success on this SHA 2026-12-25)  
-**Trigger:** scorecard 2026-11-24 age > 30d (`artifacts/audit-refill.md`); interim round 2026-12-25 filed #2664–#2665 on prior tip `5297463`
+### Phase 1 — Orient
 
-### Phase 0–1 (orient)
+- Pytest collect: 2505/2509 (4 deselected).
+- CI on `main`: recent workflow conclusions success (e.g. Agents PR Health 2026-12-26).
+- Surface inventory: unchanged vs `2026-11-24-surface-inventory.txt` (15 surfaces).
+- Golden tutorials: 11/11 passed (`tests/golden/`).
 
-- pytest collect 2505/2509 (4 deselected `live_llm`).
-- Tip delta since 2026-12-25: merge commit #2651 closes #2638 and bundles wizard/stress-lab/convert regression tests (~1207 LOC test+fix).
-- Surface inventory unchanged (`Portable-Alpha-Extension-Model-2026-12-26-surface-inventory.txt`).
-- Golden tutorials: 11/11 pass.
+### Phase 1.5 — Scorecard
 
-### Phase 1.5 (scorecard)
+| id | score | how exercised | varying-input |
+|---|---|---|---|
+| F1 | WORKS | `tests/baseline/adapter.run` with `theta_extpa` 0.2 vs 0.8; CLI `pa run` → Excel | ExternalPA `terminal_AnnReturn` Δ ≈ 0.00585 |
+| F2 | WORKS | CLI `pa run --mode alpha_shares` | 187 grid points completed |
+| F3 | PARTIAL | Excel OK; PNG not asserted (Plotly `<7` pin; local Kaleido/Chromium) | — |
+| F4 | PARTIAL | Wizard journey tests (AppTest); not browser-driven | — |
+| F5 | PARTIAL | `tests/test_scenario_grid.py` (11 passed) | grid tests vary capital/theta |
+| F6 | PARTIAL | `tests/test_stress_lab.py` including preset sensitivity | preset metric deltas asserted in tests |
 
-- Core matrix and evidence: `Portable-Alpha-Extension-Model-2026-12-26-SCORECARD.md`.
-- Live F3: isolated `--packet` run prints Kaleido failure and exits **1** (not the pre-#2638 silent success).
-- Adversarial #2664 repro: Stress Lab `_read_index_csv` returns `[5, 6]` vs wizard `load_index_returns` `[0.01, -0.02]` on `Date,Other,Monthly_TR` CSV.
+**Closed-issue re-runs:** #2280 (InternalPA capital scaling) — **does not reproduce** on tip (returns 0.00266 vs 0.01674 for scaled totals). #2534 regime disclaimer — closed; `pa_core/reporting/disclaimers.py` matches README regime text.
 
-### Phases 2–3 (dimensions 1–3 + verification)
+### Dimensions 1–3 (defect scan)
 
-| Key | Disposition | Summary |
-|-----|-------------|---------|
-| C1 | kept (open #2664) | `dashboard/pages/5_Scenario_Grid.py:294-300`, `dashboard/pages/6_Stress_Lab.py:38-46` first numeric column, not `Monthly_TR` |
-| C2 | kept (open #2619) | `pa_core/cli.py:1051-1058` loads prior Summary via `cli_args.output` only |
+**D1 (code quality):** Targeted pytest batches green (`test_cli_packet_diff`, `test_export_backend`, `test_sweep_config`, baseline directional 13/13). One local-only failure in `test_wizard_run_request_cleared_when_leaving_step_5` from host `pyarrow` requiring NumPy 2.x while anaconda has 1.26.4 — **not attributed to repo** (CI pins env).
 
-No additional verified defects on tip beyond open backlog. Dimension 1–3 pass did not surface new filable wiring/quality issues outside synced `.github` infra (excluded per scope).
+**D2 (duplication):** No new consolidation candidates beyond known shared CSV readers on dashboard pages (same defect class as open #2664).
 
-**Dedup:** Did not re-file #2664, #2619, #2662 (adversarial process tracker).
+**D3 (wiring / output):**
 
-**Closed-issue checks:** #2638, #2641, #2645, #2665, #2534 re-verified on tip (see scorecard table).
+| candidate | verdict | notes |
+|---|---|---|
+| C1 Grid/Stress index column | **keep — already filed** | Reproduced on tip: `6_Stress_Lab.py:38-46` reads first numeric column → DivYield not `Monthly_TR`; open [#2664](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2664) |
+| C2 CLI prior workbook resolution | **keep — already filed** | `pa_core/cli.py:1052` still prefers `cli_args.output`; open [#2619](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2619) |
+| C3 `model_copy` theta in probe | **drop** | Misleading probe; `model_validate` path (baseline adapter) shows F1 WORKS |
+| C4 `Scenario.sleeves` unwired | **drop** | Acknowledged limitation (`pa_core/schema.py:156-161`, README); not a new defect |
+| C5 README i.i.d. vs regimes | **drop** | Regime text aligned with code/disclaimers post-#2534; i.i.d. caveat is separate documented limitation |
 
 ### Issues filed
 
-None this round (supply already expanded 2026-12-25; remaining agent-ready: #2664, #2619, #2662).
+None — both verified P1 wiring defects already on open issues ([#2664](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2664), [#2619](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2619)). Tracker-only open: #2662, #1958, #1707.
 
 ### Artifacts
 
-- Scorecard: `artifacts/audits/Portable-Alpha-Extension-Model-2026-12-26-SCORECARD.md`
-- Surface inventory: `artifacts/audits/Portable-Alpha-Extension-Model-2026-12-26-surface-inventory.txt`
-- Checkpoint: `artifacts/audits/D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z.CHECKPOINT.md`
+- Canonical: `Code/Audits/Portable-Alpha-Extension-Model/2026-12-26-{SCORECARD,audit-run}.md`
+- Evidence: unit scratch `scratch/evidence/` (probes, CLI run log)
+- Prior scorecard: `2026-11-24-SCORECARD.md` (32d stale trigger per `audit-refill.md`)
 
-## Not performed: outside this offload's permissions
+### Confidence
 
-- **Dropbox `Code/Audits/` ledger mirror:** Append scorecard line + tip `81ed385` + “issues filed 0” to `AUDIT_LEDGER.md` and `Code/Audits/Portable-Alpha-Extension-Model/` (write boundary allows `artifacts/audits/` only).
-- **`~/.codex/orchestrator/measurement/intake-2026-09-04.log`:** No new issues filed; intake append skipped.
+High on scorecard F1/F2 and on dedup to #2664/#2619. Medium that no additional P1 hides in dashboard pages not covered by page tests — supply refill satisfied by reaffirming open agent-ready backlog, not by duplicating filings.

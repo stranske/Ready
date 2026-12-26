@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T11:59:33Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T14:07:36Z)
 
-Units: 594 — done 574, failed 16, superseded 4
+Units: 595 — done 575, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 1.7 days
+Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 1.6 days
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -447,6 +447,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
+| D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Ready--2026-09-07T04-47-33Z | D | D | done | codex | driver | Audit stranske/Ready and file issues (supply 1 <= 2) |  |
 | D-audit-Travel-Plan-Permission--2026-09-05T16-11-36Z | D | D | done | codex | codex | Audit stranske/Travel-Plan-Permission and file issues (supply 3 <= 3) |  |
 | D-audit-Travel-Plan-Permission--2026-09-06T04-25-49Z | D | D | done | codex | driver | Audit stranske/Travel-Plan-Permission and file issues (supply 1 <= 2) |  |
@@ -608,18 +609,18 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-26T06:39:49Z — D-audit-learning-management-system--2026-12-26T01-53-37Z — done — cursor produced 373 words at artifacts/audits/learning-management-system-2026-12-26.md in 849s
-- 2026-12-26T06:39:49Z — D-audit-learning-management-system--2026-12-26T01-53-37Z — evidence — 4 of 4 filed finding(s) recorded on stranske/learning-management-system:d-audit:2026-12-26T01-53-37Z
-- 2026-12-26T06:39:50Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
-- 2026-12-26T06:55:42Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
-- 2026-12-26T07:10:46Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
-- 2026-12-26T07:25:48Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
-- 2026-12-26T07:40:52Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
-- 2026-12-26T07:55:54Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
-- 2026-12-26T11:42:32Z — unblock — enqueued D3-unblock-sweep-2026-12-26T11
-- 2026-12-26T11:42:33Z — D3-unblock-sweep-2026-12-26T11 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-26T11:42:33Z — D3-unblock-sweep-2026-12-26T11 — claimed by driver (agent cursor)
-- 2026-12-26T11:44:31Z — D3-unblock-sweep-2026-12-26T11 — done — cursor produced 573 words at artifacts/sweeps/D3-unblock-sweep-2026-12-26T11.md in 111s
+- 2026-12-26T12:14:37Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T12:29:39Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T12:44:58Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T13:00:31Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T13:15:34Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T13:30:36Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T13:45:38Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T14:00:42Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 32d old (> 30) → audit queued
+- 2026-12-26T14:01:22Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-26T14:01:23Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — claimed by driver (agent cursor)
+- 2026-12-26T14:01:24Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+- 2026-12-26T14:07:36Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — done — cursor produced 533 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-26.md in 355s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

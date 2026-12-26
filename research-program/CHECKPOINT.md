@@ -6247,3 +6247,16 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-26T11:42:33Z — D3-unblock-sweep-2026-12-26T11 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-26T11:42:33Z — D3-unblock-sweep-2026-12-26T11 — claimed by driver (agent cursor)
 ## 2026-12-26T11:44:31Z — D3-unblock-sweep-2026-12-26T11 — done — cursor produced 573 words at artifacts/sweeps/D3-unblock-sweep-2026-12-26T11.md in 111s
+## 2026-12-26T12:14:35Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+## 2026-12-26T12:14:37Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T12:29:39Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T12:44:58Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T13:00:31Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T13:15:34Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T13:30:36Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T13:45:38Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T14:00:42Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 32d old (> 30) → audit queued
+## 2026-12-26T14:01:22Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-26T14:01:23Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — claimed by driver (agent cursor)
+## 2026-12-26T14:01:24Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
+## 2026-12-26T14:07:36Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — done — cursor produced 533 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-26.md in 355s

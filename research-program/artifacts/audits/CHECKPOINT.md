@@ -1,3 +1,8 @@
+## 2026-12-26 — Portable-Alpha-Extension-Model (D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z) — COMPLETE
+- Phases 0–3 + scorecard @ tip `81ed385`; dimensions 1–3 only; forward half deferred.
+- Scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; Phase 3 candidates 5; issues filed 0 (dedup #2664, #2619).
+- OUT: `Portable-Alpha-Extension-Model-2026-12-26.md` (refreshed)
+
 ## 2026-12-26 — learning-management-system (D-audit-learning-management-system--2026-12-26T01-53-37Z) — COMPLETE
 - Phases 0–3 + scorecard; dimensions 1–3 only; forward half deferred.
 - Scorecard: 5 work / 2 partial / 0 broken / 0 fabricated / 0 not exercised of 7; Phase 3 candidates 15; issues filed 4 (#946–#949).
