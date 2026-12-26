@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T02:58:19Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T03:14:14Z)
 
-Units: 592 — claimed 1, done 566, failed 16, queued 5, superseded 4
+Units: 592 — done 567, failed 16, queued 5, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -400,7 +400,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Fine-Art-Archive--2026-10-25T08-11-13Z | D | D | done | codex | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-10-24: | 5W/0P/0B/0F of 5 |
 | D-audit-Fine-Art-Archive--2026-10-25T20-34-28Z | D | D | done | cursor | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-10-24: | 5W/0P/0B/0F of 5 |
 | D-audit-Fine-Art-Archive--2026-11-25T04-28-18Z | D | D | done | cursor | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-10-25  | 5W/0P/0B/0F of 5 |
-| D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z | D | D | claimed | cursor | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-11-25  |  |
+| D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z | D | D | done | cursor | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-11-25  | 9W/0P/0B/0F of 9 |
 | D-audit-Inv-Man-Intake--2026-09-23T09-11-17Z | D | D | done | cursor | claude | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-20 ha | 5W/2P/0B/0F of 7 |
 | D-audit-Inv-Man-Intake--2026-09-23T22-11-16Z | D | D | done | cursor | codex | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-23 ha | 5W/2P/0B/0F of 7 |
 | D-audit-Inv-Man-Intake--2026-09-24T01-13-11Z | D | D | done | cursor | driver | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-23 ha | 5W/2P/0B/0F of 7 |
@@ -606,8 +606,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-26T01:53:36Z — refill — Pension-Data: scorecard 2026-11-24 is 32d old (> 30) → audit queued
-- 2026-12-26T01:53:37Z — refill — learning-management-system: scorecard 2026-11-25 is 31d old (> 30) → audit queued
 - 2026-12-26T01:53:37Z — refill — Fine-Art-Archive: scorecard 2026-11-25 is 31d old (> 30) → audit queued
 - 2026-12-26T01:53:38Z — refill — Doc-Lineage: scorecard 2026-11-25 is 31d old (> 30) → audit queued
 - 2026-12-26T01:54:22Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — route — router picked cursor from ['codex', 'cursor']
@@ -618,6 +616,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-26T02:41:33Z — D-audit-Doc-Lineage--2026-12-26T01-53-38Z — done — cursor produced 747 words at artifacts/audits/Doc-Lineage-2026-12-26.md in 1224s
 - 2026-12-26T02:58:19Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T02:58:19Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — claimed by driver (agent cursor)
+- 2026-12-26T03:13:53Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — done — cursor produced 492 words at artifacts/audits/Fine-Art-Archive-2026-12-26.md in 844s
+- 2026-12-26T03:14:14Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — evidence — 2 of 2 filed finding(s) recorded on stranske/fine-art-archive:d-audit:2026-12-26T01-53-37Z
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
