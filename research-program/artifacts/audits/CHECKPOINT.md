@@ -1,5 +1,12 @@
 # Audits CHECKPOINT (append-only)
 
+## 2026-12-26 — Deliverable-Render Track D (D-audit-Deliverable-Render--2026-12-26T01-53-31Z)
+- Phase 1.5 scorecard: 8 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 8; journey passes; surfaces unscored 0; C=0
+- Tip: `4110d39`
+- Phase 3 candidates: 1 (0 filed)
+- Filed: none
+- OUT: `artifacts/audits/Deliverable-Render-2026-12-26.md`
+
 ## 2026-12-25 — Portable-Alpha-Extension-Model Track D (D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z)
 - Phase 1.5 scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; journey passes via CLI/sweep probes; stops first-run --packet (#2638); surfaces unscored 0; C=0
 - Tip: `5297463`

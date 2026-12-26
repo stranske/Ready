@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T01:54:22Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T02:03:09Z)
 
-Units: 592 — claimed 1, done 564, failed 16, queued 7, superseded 4
+Units: 592 — done 565, failed 16, queued 7, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -382,7 +382,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Deliverable-Render--2026-10-25T08-11-07Z | D | D | done | codex | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-09-2 | 7W/0P/0B/0F of 7 |
 | D-audit-Deliverable-Render--2026-10-25T20-34-21Z | D | D | done | codex | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-09-2 | 7W/0P/0B/0F of 7 |
 | D-audit-Deliverable-Render--2026-11-25T04-28-12Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-10-2 | 7W/0P/0B/0F of 7 |
-| D-audit-Deliverable-Render--2026-12-26T01-53-31Z | D | D | claimed | cursor | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-11-2 |  |
+| D-audit-Deliverable-Render--2026-12-26T01-53-31Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-11-2 | 8W/0P/0B/0F of 8 |
 | D-audit-Doc-Lineage--2026-09-19T20-12-10Z | D | D | done | codex | codex | Audit stranske/Doc-Lineage and file issues (supply 2 <= 2) |  |
 | D-audit-Doc-Lineage--2026-09-23T09-11-20Z | D | D | done | cursor | driver | Audit stranske/Doc-Lineage and file issues (scorecard 2026-09-20 has n | 4W/1P/0B/0F of 5 |
 | D-audit-Doc-Lineage--2026-09-23T22-11-18Z | D | D | done | cursor | driver | Audit stranske/Doc-Lineage and file issues (scorecard 2026-09-23 has n | 4W/1P/0B/0F of 5 |
@@ -606,7 +606,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T23:37:38Z — D4-verify-merged-2026-12-25T23 — claimed by driver (agent cursor)
 - 2026-12-25T23:48:24Z — D4-verify-merged-2026-12-25T23 — done — cursor produced 840 words at artifacts/verification/D4-verify-merged-2026-12-25T23.md in 594s
 - 2026-12-26T01:53:31Z — refill — Deliverable-Render: scorecard 2026-11-25 is 31d old (> 30) → audit queued
 - 2026-12-26T01:53:34Z — refill — Trend_Model_Project: scorecard 2026-11-25 is 31d old (> 30) → audit queued
@@ -618,6 +617,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-26T01:53:38Z — refill — Doc-Lineage: scorecard 2026-11-25 is 31d old (> 30) → audit queued
 - 2026-12-26T01:54:22Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T01:54:22Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — claimed by driver (agent cursor)
+- 2026-12-26T02:03:03Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — done — cursor produced 478 words at artifacts/audits/Deliverable-Render-2026-12-26.md in 507s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
