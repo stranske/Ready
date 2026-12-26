@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T01:37:57Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T01:54:22Z)
 
-Units: 584 — done 564, failed 16, superseded 4
+Units: 592 — claimed 1, done 564, failed 16, queued 7, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -382,6 +382,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Deliverable-Render--2026-10-25T08-11-07Z | D | D | done | codex | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-09-2 | 7W/0P/0B/0F of 7 |
 | D-audit-Deliverable-Render--2026-10-25T20-34-21Z | D | D | done | codex | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-09-2 | 7W/0P/0B/0F of 7 |
 | D-audit-Deliverable-Render--2026-11-25T04-28-12Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-10-2 | 7W/0P/0B/0F of 7 |
+| D-audit-Deliverable-Render--2026-12-26T01-53-31Z | D | D | claimed | cursor | driver | Audit stranske/Deliverable-Render and file issues (scorecard 2026-11-2 |  |
 | D-audit-Doc-Lineage--2026-09-19T20-12-10Z | D | D | done | codex | codex | Audit stranske/Doc-Lineage and file issues (supply 2 <= 2) |  |
 | D-audit-Doc-Lineage--2026-09-23T09-11-20Z | D | D | done | cursor | driver | Audit stranske/Doc-Lineage and file issues (scorecard 2026-09-20 has n | 4W/1P/0B/0F of 5 |
 | D-audit-Doc-Lineage--2026-09-23T22-11-18Z | D | D | done | cursor | driver | Audit stranske/Doc-Lineage and file issues (scorecard 2026-09-23 has n | 4W/1P/0B/0F of 5 |
@@ -389,6 +390,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Doc-Lineage--2026-10-25T08-11-13Z | D | D | done | codex | driver | Audit stranske/Doc-Lineage and file issues (scorecard 2026-09-24 is 31 | 6W/2P/0B/0F of 8 |
 | D-audit-Doc-Lineage--2026-10-25T20-34-28Z | D | D | done | codex | driver | Audit stranske/Doc-Lineage and file issues (scorecard 2026-09-24 is 31 | 6W/2P/0B/0F of 8 |
 | D-audit-Doc-Lineage--2026-11-25T04-28-19Z | D | D | done | cursor | driver | Audit stranske/Doc-Lineage and file issues (scorecard 2026-10-25 is 31 | 6W/2P/0B/0F of 8 |
+| D-audit-Doc-Lineage--2026-12-26T01-53-38Z | D | D | queued | claude |  | Audit stranske/Doc-Lineage and file issues (scorecard 2026-11-25 is 31 |  |
 | D-audit-Fine-Art-Archive--2026-09-05T04-00-31Z | D | D | done | codex | codex | Audit stranske/Fine-Art-Archive and file issues (supply 1 <= 2) |  |
 | D-audit-Fine-Art-Archive--2026-09-06T04-25-53Z | D | D | done | codex | driver | Audit stranske/Fine-Art-Archive and file issues (supply 1 <= 3) |  |
 | D-audit-Fine-Art-Archive--2026-09-23T09-11-19Z | D | D | done | cursor |  | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-09-20  |  |
@@ -398,6 +400,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Fine-Art-Archive--2026-10-25T08-11-13Z | D | D | done | codex | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-10-24: | 5W/0P/0B/0F of 5 |
 | D-audit-Fine-Art-Archive--2026-10-25T20-34-28Z | D | D | done | cursor | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-10-24: | 5W/0P/0B/0F of 5 |
 | D-audit-Fine-Art-Archive--2026-11-25T04-28-18Z | D | D | done | cursor | driver | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-10-25  | 5W/0P/0B/0F of 5 |
+| D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z | D | D | queued | claude |  | Audit stranske/Fine-Art-Archive and file issues (scorecard 2026-11-25  |  |
 | D-audit-Inv-Man-Intake--2026-09-23T09-11-17Z | D | D | done | cursor | claude | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-20 ha | 5W/2P/0B/0F of 7 |
 | D-audit-Inv-Man-Intake--2026-09-23T22-11-16Z | D | D | done | cursor | codex | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-23 ha | 5W/2P/0B/0F of 7 |
 | D-audit-Inv-Man-Intake--2026-09-24T01-13-11Z | D | D | done | cursor | driver | Audit stranske/Inv-Man-Intake and file issues (scorecard 2026-09-23 ha | 5W/2P/0B/0F of 7 |
@@ -416,6 +419,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Manager-Database--2026-10-24T20-01-20Z | D | D | done | codex | driver | Audit stranske/Manager-Database and file issues (scorecard 2026-10-24: | 8W/0P/0B/0F of 8 |
 | D-audit-Manager-Database--2026-10-25T08-11-11Z | D | D | done | cursor | driver | Audit stranske/Manager-Database and file issues (scorecard 2026-10-24: | 8W/0P/0B/0F of 8 |
 | D-audit-Manager-Database--2026-11-25T04-28-16Z | D | D | done | cursor | driver | Audit stranske/Manager-Database and file issues (scorecard 2026-10-25  | 8W/0P/0B/0F of 8 |
+| D-audit-Manager-Database--2026-12-26T01-53-35Z | D | D | queued | claude |  | Audit stranske/Manager-Database and file issues (scorecard 2026-11-25  |  |
 | D-audit-Manager-Mosaic--2026-09-05T04-00-25Z | D | D | done | codex | driver | Audit stranske/Manager-Mosaic and file issues (supply 2 <= 2) |  |
 | D-audit-Manager-Mosaic--2026-09-19T20-12-04Z | D | D | done | codex | codex | Audit stranske/Manager-Mosaic and file issues (supply 3 <= 3) |  |
 | D-audit-Manager-Mosaic--2026-09-23T09-11-14Z | D | D | done | cursor | driver | Audit stranske/Manager-Mosaic and file issues (scorecard 2026-09-20 ha | 5W/1P/0B/0F of 6 |
@@ -431,6 +435,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Pension-Data--2026-11-24T04-25-45Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-10-24 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-12-25T01-46-29Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-12-25T13-50-13Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 | 3W/0P/0B/0F of 3 |
+| D-audit-Pension-Data--2026-12-26T01-53-36Z | D | D | queued | claude |  | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T04-47-31Z | D | D | done | codex | codex | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T17-01-44Z | D | D | done | codex | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-23T09-11-16Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/1P/0B/0F of 6 |
@@ -439,6 +444,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Portable-Alpha-Extension-Model--2026-11-24T04-25-43Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
+| D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z | D | D | queued | claude |  | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca |  |
 | D-audit-Ready--2026-09-07T04-47-33Z | D | D | done | codex | driver | Audit stranske/Ready and file issues (supply 1 <= 2) |  |
 | D-audit-Travel-Plan-Permission--2026-09-05T16-11-36Z | D | D | done | codex | codex | Audit stranske/Travel-Plan-Permission and file issues (supply 3 <= 3) |  |
 | D-audit-Travel-Plan-Permission--2026-09-06T04-25-49Z | D | D | done | codex | driver | Audit stranske/Travel-Plan-Permission and file issues (supply 1 <= 2) |  |
@@ -463,6 +469,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Trend_Model_Project--2026-10-25T08-11-09Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-09- | 3W/1P/0B/0F of 4 |
 | D-audit-Trend_Model_Project--2026-11-25T04-28-15Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-10- | 4W/0P/0B/0F of 4 |
 | D-audit-Trend_Model_Project--2026-11-25T16-43-02Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-10- | 4W/0P/0B/0F of 4 |
+| D-audit-Trend_Model_Project--2026-12-26T01-53-34Z | D | D | queued | claude |  | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-11- |  |
 | D-audit-Workflows--2026-09-23T09-11-15Z | D | D | done | codex | codex | Audit stranske/Workflows and file issues (scorecard 2026-09-20 has no  | 4W/0P/1B/0F of 7 |
 | D-audit-Workflows--2026-09-23T22-11-13Z | D | D | done | cursor |  | Audit stranske/Workflows and file issues (scorecard 2026-09-23 has no  |  |
 | D-audit-Workflows--2026-09-24T11-10-38Z | D | D | done | cursor | codex | Audit stranske/Workflows and file issues (scorecard 2026-09-24: 1 brok | 4W/0P/1B/0F of 7 |
@@ -487,6 +494,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-learning-management-system--2026-10-24T20-01-21Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (scorecard 2 | 2W/5P/0B/0F of 7 |
 | D-audit-learning-management-system--2026-10-25T08-11-12Z | D | D | done | cursor | driver | Audit stranske/learning-management-system and file issues (scorecard 2 | 2W/5P/0B/0F of 7 |
 | D-audit-learning-management-system--2026-11-25T04-28-18Z | D | D | done | cursor | driver | Audit stranske/learning-management-system and file issues (scorecard 2 | 5W/2P/0B/0F of 7 |
+| D-audit-learning-management-system--2026-12-26T01-53-37Z | D | D | queued | claude |  | Audit stranske/learning-management-system and file issues (scorecard 2 |  |
 | D-audit-trip-planner--2026-09-07T04-47-34Z | D | D | done | codex | codex | Audit stranske/trip-planner and file issues (supply 2 <= 2) |  |
 | D-audit-trip-planner--2026-10-02T10-11-06Z | D | D | done | codex | codex | Audit stranske/trip-planner and file issues (scorecard 2026-10-01: 1 p | 7W/1P/0B/0F of 8 |
 | D-audit-trip-planner--2026-11-02T10-02-45Z | D | D | done | cursor | driver | Audit stranske/trip-planner and file issues (scorecard 2026-10-02 is 3 | 6W/1P/0B/0F of 8 |
@@ -598,18 +606,18 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-25T14:37:49Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-25T14:37:49Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — claimed by driver (agent cursor)
-- 2026-12-25T14:53:41Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — done — cursor produced 413 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-25.md in 928s
-- 2026-12-25T14:53:41Z — D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z — evidence — 2 of 2 filed finding(s) recorded on stranske/portable-alpha-extension-model:d-audit:2026-12-25T13-50-11Z
-- 2026-12-25T19:14:21Z — unblock — enqueued D3-unblock-sweep-2026-12-25T19
-- 2026-12-25T19:14:37Z — D3-unblock-sweep-2026-12-25T19 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-25T19:14:37Z — D3-unblock-sweep-2026-12-25T19 — claimed by driver (agent cursor)
-- 2026-12-25T19:17:40Z — D3-unblock-sweep-2026-12-25T19 — done — cursor produced 509 words at artifacts/sweeps/D3-unblock-sweep-2026-12-25T19.md in 171s
-- 2026-12-25T23:37:00Z — verify — enqueued D4-verify-merged-2026-12-25T23
-- 2026-12-25T23:37:38Z — D4-verify-merged-2026-12-25T23 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-25T23:37:38Z — D4-verify-merged-2026-12-25T23 — claimed by driver (agent cursor)
 - 2026-12-25T23:48:24Z — D4-verify-merged-2026-12-25T23 — done — cursor produced 840 words at artifacts/verification/D4-verify-merged-2026-12-25T23.md in 594s
+- 2026-12-26T01:53:31Z — refill — Deliverable-Render: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+- 2026-12-26T01:53:34Z — refill — Trend_Model_Project: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+- 2026-12-26T01:53:34Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 32d old (> 30) → audit queued
+- 2026-12-26T01:53:35Z — refill — Manager-Database: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+- 2026-12-26T01:53:36Z — refill — Pension-Data: scorecard 2026-11-24 is 32d old (> 30) → audit queued
+- 2026-12-26T01:53:37Z — refill — learning-management-system: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+- 2026-12-26T01:53:37Z — refill — Fine-Art-Archive: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+- 2026-12-26T01:53:38Z — refill — Doc-Lineage: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+- 2026-12-26T01:54:22Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-26T01:54:22Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

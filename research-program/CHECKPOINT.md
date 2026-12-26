@@ -6195,3 +6195,13 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-25T23:37:38Z — D4-verify-merged-2026-12-25T23 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-25T23:37:38Z — D4-verify-merged-2026-12-25T23 — claimed by driver (agent cursor)
 ## 2026-12-25T23:48:24Z — D4-verify-merged-2026-12-25T23 — done — cursor produced 840 words at artifacts/verification/D4-verify-merged-2026-12-25T23.md in 594s
+## 2026-12-26T01:53:31Z — refill — Deliverable-Render: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+## 2026-12-26T01:53:34Z — refill — Trend_Model_Project: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+## 2026-12-26T01:53:34Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 32d old (> 30) → audit queued
+## 2026-12-26T01:53:35Z — refill — Manager-Database: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+## 2026-12-26T01:53:36Z — refill — Pension-Data: scorecard 2026-11-24 is 32d old (> 30) → audit queued
+## 2026-12-26T01:53:37Z — refill — learning-management-system: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+## 2026-12-26T01:53:37Z — refill — Fine-Art-Archive: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+## 2026-12-26T01:53:38Z — refill — Doc-Lineage: scorecard 2026-11-25 is 31d old (> 30) → audit queued
+## 2026-12-26T01:54:22Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-26T01:54:22Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — claimed by driver (agent cursor)
