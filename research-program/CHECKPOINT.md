@@ -6213,3 +6213,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-26T02:58:19Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — claimed by driver (agent cursor)
 ## 2026-12-26T03:13:53Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — done — cursor produced 492 words at artifacts/audits/Fine-Art-Archive-2026-12-26.md in 844s
 ## 2026-12-26T03:14:14Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — evidence — 2 of 2 filed finding(s) recorded on stranske/fine-art-archive:d-audit:2026-12-26T01-53-37Z
+## 2026-12-26T03:30:03Z — unblock — enqueued D3-unblock-sweep-2026-12-26T03
+## 2026-12-26T03:30:28Z — D3-unblock-sweep-2026-12-26T03 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-26T03:30:28Z — D3-unblock-sweep-2026-12-26T03 — claimed by driver (agent cursor)
