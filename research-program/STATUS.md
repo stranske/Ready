@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T05:10:34Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T05:25:39Z)
 
-Units: 593 — done 569, failed 16, queued 4, superseded 4
+Units: 593 — claimed 1, done 569, failed 16, queued 3, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -436,7 +436,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Pension-Data--2026-11-24T04-25-45Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-10-24 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-12-25T01-46-29Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 | 3W/0P/0B/0F of 3 |
 | D-audit-Pension-Data--2026-12-25T13-50-13Z | D | D | done | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 | 3W/0P/0B/0F of 3 |
-| D-audit-Pension-Data--2026-12-26T01-53-36Z | D | D | queued | claude |  | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 |  |
+| D-audit-Pension-Data--2026-12-26T01-53-36Z | D | D | claimed | cursor | driver | Audit stranske/Pension-Data and file issues (scorecard 2026-11-24 is 3 |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T04-47-31Z | D | D | done | codex | codex | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-07T17-01-44Z | D | D | done | codex | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (supply  |  |
 | D-audit-Portable-Alpha-Extension-Model--2026-09-23T09-11-16Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/1P/0B/0F of 6 |
@@ -607,8 +607,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-26T02:58:19Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-26T02:58:19Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — claimed by driver (agent cursor)
 - 2026-12-26T03:13:53Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — done — cursor produced 492 words at artifacts/audits/Fine-Art-Archive-2026-12-26.md in 844s
 - 2026-12-26T03:14:14Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — evidence — 2 of 2 filed finding(s) recorded on stranske/fine-art-archive:d-audit:2026-12-26T01-53-37Z
 - 2026-12-26T03:30:03Z — unblock — enqueued D3-unblock-sweep-2026-12-26T03
@@ -619,6 +617,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-26T04:40:35Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T04:40:35Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — claimed by driver (agent cursor)
 - 2026-12-26T05:10:33Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — done — cursor produced 424 words at artifacts/audits/Manager-Database-2026-12-26.md in 1793s
+- 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
