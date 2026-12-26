@@ -1,0 +1,19 @@
+tip=ebdbdb4066f88b8e1f2ec691e06c95e6a3c37252
+prior_tip=29aaa8a9f6dee84f29622c03b699ab7c9684974c
+commits_since_prior=1 (#1169 pipe table year-column alignment; includes Workflows template sync in squash)
+
+F1 one-pdf-pilot (--effective-date 2024-06-30 --ingestion-date 2024-07-01):
+  SYN-PLAN (tests/golden/one_pdf_pilot/fixture_synthetic.pdf) last metric row funded_ratio=0.784
+  CA-PERS (tests/parser/fixtures/calpers_fy2024_excerpt.pdf) funded_ratio=0.768
+  command: PYTHONPATH=src python -m pension_data.ops.one_pdf_pilot_cli ...
+
+F2 tests/api/test_app_serving.py::test_metric_history_serves_two_plans_under_one_artifact_root PASSED
+
+F3 tests/web/test_build_workspace_bundle.py — 34 passed in batch
+
+OpenAPI inventory (PYTHONPATH=src):
+  GET /health GET /config GET /api/saved-views/funding-trend
+  GET /api/metric-history/{entity_id} POST /api/nl/query POST /api/findings/explain POST /api/findings/compare
+  diff vs 2026-11-24: unchanged
+
+CI main ci.yml: success 2026-12-25T23:49:26Z (displayTitle: pipe table fix #1169)

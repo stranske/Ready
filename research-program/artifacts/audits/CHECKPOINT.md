@@ -1,4 +1,9 @@
 
+## 2026-12-26 — Pension-Data (D-audit-Pension-Data--2026-12-26T01-53-36Z) — COMPLETE
+- Phases 0–5 done; dimensions 1–3 only; forward half deferred.
+- Scorecard: 3 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 3; issues filed 0.
+- OUT: `Pension-Data-2026-12-26.md`
+
 ## 2026-12-26 — Manager-Database (D-audit-Manager-Database--2026-12-26T01-53-35Z) — COMPLETE
 - Phases 0–5 done; dimensions 1–3 only; forward half deferred.
 - Scorecard: 7 work / 1 partial / 0 broken / 0 fabricated / 0 not exercised of 8; issues filed 0 (MDB-3 partial = open #2056).
