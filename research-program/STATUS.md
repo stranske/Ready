@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T03:34:23Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T04:40:35Z)
 
-Units: 593 — done 568, failed 16, queued 5, superseded 4
+Units: 593 — claimed 1, done 568, failed 16, queued 4, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 2.1 days
+Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 2.0 days
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -420,7 +420,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Manager-Database--2026-10-24T20-01-20Z | D | D | done | codex | driver | Audit stranske/Manager-Database and file issues (scorecard 2026-10-24: | 8W/0P/0B/0F of 8 |
 | D-audit-Manager-Database--2026-10-25T08-11-11Z | D | D | done | cursor | driver | Audit stranske/Manager-Database and file issues (scorecard 2026-10-24: | 8W/0P/0B/0F of 8 |
 | D-audit-Manager-Database--2026-11-25T04-28-16Z | D | D | done | cursor | driver | Audit stranske/Manager-Database and file issues (scorecard 2026-10-25  | 8W/0P/0B/0F of 8 |
-| D-audit-Manager-Database--2026-12-26T01-53-35Z | D | D | queued | claude |  | Audit stranske/Manager-Database and file issues (scorecard 2026-11-25  |  |
+| D-audit-Manager-Database--2026-12-26T01-53-35Z | D | D | claimed | cursor | driver | Audit stranske/Manager-Database and file issues (scorecard 2026-11-25  |  |
 | D-audit-Manager-Mosaic--2026-09-05T04-00-25Z | D | D | done | codex | driver | Audit stranske/Manager-Mosaic and file issues (supply 2 <= 2) |  |
 | D-audit-Manager-Mosaic--2026-09-19T20-12-04Z | D | D | done | codex | codex | Audit stranske/Manager-Mosaic and file issues (supply 3 <= 3) |  |
 | D-audit-Manager-Mosaic--2026-09-23T09-11-14Z | D | D | done | cursor | driver | Audit stranske/Manager-Mosaic and file issues (scorecard 2026-09-20 ha | 5W/1P/0B/0F of 6 |
@@ -607,9 +607,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-26T02:03:03Z — D-audit-Deliverable-Render--2026-12-26T01-53-31Z — done — cursor produced 478 words at artifacts/audits/Deliverable-Render-2026-12-26.md in 507s
-- 2026-12-26T02:19:56Z — D-audit-Doc-Lineage--2026-12-26T01-53-38Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-26T02:19:56Z — D-audit-Doc-Lineage--2026-12-26T01-53-38Z — claimed by driver (agent cursor)
 - 2026-12-26T02:41:33Z — D-audit-Doc-Lineage--2026-12-26T01-53-38Z — done — cursor produced 747 words at artifacts/audits/Doc-Lineage-2026-12-26.md in 1224s
 - 2026-12-26T02:58:19Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T02:58:19Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — claimed by driver (agent cursor)
@@ -619,6 +616,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-26T03:30:28Z — D3-unblock-sweep-2026-12-26T03 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T03:30:28Z — D3-unblock-sweep-2026-12-26T03 — claimed by driver (agent cursor)
 - 2026-12-26T03:34:10Z — D3-unblock-sweep-2026-12-26T03 — done — cursor produced 578 words at artifacts/sweeps/D3-unblock-sweep-2026-12-26T03.md in 213s
+- 2026-12-26T03:50:27Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-26T04:40:35Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-26T04:40:35Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
