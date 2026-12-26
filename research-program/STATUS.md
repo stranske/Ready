@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T23:28:19Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T23:43:21Z)
 
-Units: 596 — done 576, failed 16, superseded 4
+Units: 597 — claimed 1, done 576, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -605,14 +605,12 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-23T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-24T23 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-25T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-26T23 | D | D | claimed | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-26T13:15:34Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
-- 2026-12-26T13:30:36Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
-- 2026-12-26T13:45:38Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
 - 2026-12-26T14:00:42Z — refill — Portable-Alpha-Extension-Model: scorecard 2026-11-24 is 32d old (> 30) → audit queued
 - 2026-12-26T14:01:22Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T14:01:23Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — claimed by driver (agent cursor)
@@ -622,6 +620,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-26T19:55:00Z — D3-unblock-sweep-2026-12-26T19 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T19:55:00Z — D3-unblock-sweep-2026-12-26T19 — claimed by driver (agent cursor)
 - 2026-12-26T19:57:14Z — D3-unblock-sweep-2026-12-26T19 — done — cursor produced 611 words at artifacts/sweeps/D3-unblock-sweep-2026-12-26T19.md in 129s
+- 2026-12-26T23:43:20Z — verify — enqueued D4-verify-merged-2026-12-26T23
+- 2026-12-26T23:43:21Z — D4-verify-merged-2026-12-26T23 — route — router picked codex from ['codex', 'cursor']
+- 2026-12-26T23:43:21Z — D4-verify-merged-2026-12-26T23 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
