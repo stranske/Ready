@@ -6224,3 +6224,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — claimed by driver (agent cursor)
 ## 2026-12-26T05:28:29Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — done — cursor produced 269 words at artifacts/audits/Pension-Data-2026-12-26.md in 160s
+## 2026-12-26T05:43:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-26T05:43:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z — claimed by driver (agent cursor)

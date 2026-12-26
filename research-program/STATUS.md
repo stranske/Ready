@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T05:28:30Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T05:43:34Z)
 
-Units: 593 — done 570, failed 16, queued 3, superseded 4
+Units: 593 — claimed 1, done 570, failed 16, queued 2, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -445,7 +445,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Portable-Alpha-Extension-Model--2026-11-24T04-25-43Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-12-25T01-46-27Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
 | D-audit-Portable-Alpha-Extension-Model--2026-12-25T13-50-11Z | D | D | done | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca | 2W/4P/0B/0F of 6 |
-| D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z | D | D | queued | claude |  | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca |  |
+| D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z | D | D | claimed | cursor | driver | Audit stranske/Portable-Alpha-Extension-Model and file issues (scoreca |  |
 | D-audit-Ready--2026-09-07T04-47-33Z | D | D | done | codex | driver | Audit stranske/Ready and file issues (supply 1 <= 2) |  |
 | D-audit-Travel-Plan-Permission--2026-09-05T16-11-36Z | D | D | done | codex | codex | Audit stranske/Travel-Plan-Permission and file issues (supply 3 <= 3) |  |
 | D-audit-Travel-Plan-Permission--2026-09-06T04-25-49Z | D | D | done | codex | driver | Audit stranske/Travel-Plan-Permission and file issues (supply 1 <= 2) |  |
@@ -607,8 +607,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-26T03:14:14Z — D-audit-Fine-Art-Archive--2026-12-26T01-53-37Z — evidence — 2 of 2 filed finding(s) recorded on stranske/fine-art-archive:d-audit:2026-12-26T01-53-37Z
-- 2026-12-26T03:30:03Z — unblock — enqueued D3-unblock-sweep-2026-12-26T03
 - 2026-12-26T03:30:28Z — D3-unblock-sweep-2026-12-26T03 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T03:30:28Z — D3-unblock-sweep-2026-12-26T03 — claimed by driver (agent cursor)
 - 2026-12-26T03:34:10Z — D3-unblock-sweep-2026-12-26T03 — done — cursor produced 578 words at artifacts/sweeps/D3-unblock-sweep-2026-12-26T03.md in 213s
@@ -619,6 +617,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — claimed by driver (agent cursor)
 - 2026-12-26T05:28:29Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — done — cursor produced 269 words at artifacts/audits/Pension-Data-2026-12-26.md in 160s
+- 2026-12-26T05:43:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-26T05:43:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
