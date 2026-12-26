@@ -1,0 +1,15 @@
+cli describe
+cli run
+cli validate
+cli sweep
+cli registry
+cli calibrate
+cli convert
+dashboard 1_Asset_Library
+dashboard 2_Portfolio_Builder
+dashboard 3_Scenario_Wizard
+dashboard 4_Results
+dashboard 5_Scenario_Grid
+dashboard 6_Stress_Lab
+dashboard 7_Run_Logs
+web stlite index.html
