@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T16:23:55Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T16:38:58Z)
 
 Units: 595 — done 575, failed 16, superseded 4
 Paused: False   Phase stops: []
@@ -624,7 +624,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
-- `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (1 d old, expires in 13 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
+- `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (2 d old, expires in 12 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 
 ## Questions
 
