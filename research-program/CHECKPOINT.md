@@ -6260,3 +6260,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-26T14:01:23Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — claimed by driver (agent cursor)
 ## 2026-12-26T14:01:24Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T14:06:00+00:00; local work continues
 ## 2026-12-26T14:07:36Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z — done — cursor produced 533 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-26.md in 355s
+## 2026-12-26T19:54:58Z — unblock — enqueued D3-unblock-sweep-2026-12-26T19
+## 2026-12-26T19:55:00Z — D3-unblock-sweep-2026-12-26T19 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-26T19:55:00Z — D3-unblock-sweep-2026-12-26T19 — claimed by driver (agent cursor)
