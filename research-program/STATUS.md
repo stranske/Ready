@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-26T05:49:45Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-26T08:10:55Z)
 
-Units: 593 — done 571, failed 16, queued 2, superseded 4
+Units: 593 — done 573, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=ok cursor=ok gemini=shed vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 2.0 days
+Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 1.9 days
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -470,7 +470,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Trend_Model_Project--2026-10-25T08-11-09Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-09- | 3W/1P/0B/0F of 4 |
 | D-audit-Trend_Model_Project--2026-11-25T04-28-15Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-10- | 4W/0P/0B/0F of 4 |
 | D-audit-Trend_Model_Project--2026-11-25T16-43-02Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-10- | 4W/0P/0B/0F of 4 |
-| D-audit-Trend_Model_Project--2026-12-26T01-53-34Z | D | D | queued | claude |  | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-11- |  |
+| D-audit-Trend_Model_Project--2026-12-26T01-53-34Z | D | D | done | cursor | driver | Audit stranske/Trend_Model_Project and file issues (scorecard 2026-11- | 4W/0P/0B/0F of 4 |
 | D-audit-Workflows--2026-09-23T09-11-15Z | D | D | done | codex | codex | Audit stranske/Workflows and file issues (scorecard 2026-09-20 has no  | 4W/0P/1B/0F of 7 |
 | D-audit-Workflows--2026-09-23T22-11-13Z | D | D | done | cursor |  | Audit stranske/Workflows and file issues (scorecard 2026-09-23 has no  |  |
 | D-audit-Workflows--2026-09-24T11-10-38Z | D | D | done | cursor | codex | Audit stranske/Workflows and file issues (scorecard 2026-09-24: 1 brok | 4W/0P/1B/0F of 7 |
@@ -495,7 +495,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-learning-management-system--2026-10-24T20-01-21Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (scorecard 2 | 2W/5P/0B/0F of 7 |
 | D-audit-learning-management-system--2026-10-25T08-11-12Z | D | D | done | cursor | driver | Audit stranske/learning-management-system and file issues (scorecard 2 | 2W/5P/0B/0F of 7 |
 | D-audit-learning-management-system--2026-11-25T04-28-18Z | D | D | done | cursor | driver | Audit stranske/learning-management-system and file issues (scorecard 2 | 5W/2P/0B/0F of 7 |
-| D-audit-learning-management-system--2026-12-26T01-53-37Z | D | D | queued | claude |  | Audit stranske/learning-management-system and file issues (scorecard 2 |  |
+| D-audit-learning-management-system--2026-12-26T01-53-37Z | D | D | done | cursor | driver | Audit stranske/learning-management-system and file issues (scorecard 2 | 5W/2P/0B/0F of 7 |
 | D-audit-trip-planner--2026-09-07T04-47-34Z | D | D | done | codex | codex | Audit stranske/trip-planner and file issues (supply 2 <= 2) |  |
 | D-audit-trip-planner--2026-10-02T10-11-06Z | D | D | done | codex | codex | Audit stranske/trip-planner and file issues (scorecard 2026-10-01: 1 p | 7W/1P/0B/0F of 8 |
 | D-audit-trip-planner--2026-11-02T10-02-45Z | D | D | done | cursor | driver | Audit stranske/trip-planner and file issues (scorecard 2026-10-02 is 3 | 6W/1P/0B/0F of 8 |
@@ -607,18 +607,18 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-26T03:30:28Z — D3-unblock-sweep-2026-12-26T03 — claimed by driver (agent cursor)
-- 2026-12-26T03:34:10Z — D3-unblock-sweep-2026-12-26T03 — done — cursor produced 578 words at artifacts/sweeps/D3-unblock-sweep-2026-12-26T03.md in 213s
-- 2026-12-26T03:50:27Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-26T04:40:35Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-26T04:40:35Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — claimed by driver (agent cursor)
-- 2026-12-26T05:10:33Z — D-audit-Manager-Database--2026-12-26T01-53-35Z — done — cursor produced 424 words at artifacts/audits/Manager-Database-2026-12-26.md in 1793s
-- 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-26T05:25:39Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — claimed by driver (agent cursor)
-- 2026-12-26T05:28:29Z — D-audit-Pension-Data--2026-12-26T01-53-36Z — done — cursor produced 269 words at artifacts/audits/Pension-Data-2026-12-26.md in 160s
-- 2026-12-26T05:43:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-26T05:43:34Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z — claimed by driver (agent cursor)
-- 2026-12-26T05:49:37Z — D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z — done — cursor produced 341 words at artifacts/audits/Portable-Alpha-Extension-Model-2026-12-26.md in 350s
+- 2026-12-26T06:10:30Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
+- 2026-12-26T06:25:33Z — D-audit-learning-management-system--2026-12-26T01-53-37Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-26T06:25:33Z — D-audit-learning-management-system--2026-12-26T01-53-37Z — claimed by driver (agent cursor)
+- 2026-12-26T06:25:34Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
+- 2026-12-26T06:39:49Z — D-audit-learning-management-system--2026-12-26T01-53-37Z — done — cursor produced 373 words at artifacts/audits/learning-management-system-2026-12-26.md in 849s
+- 2026-12-26T06:39:49Z — D-audit-learning-management-system--2026-12-26T01-53-37Z — evidence — 4 of 4 filed finding(s) recorded on stranske/learning-management-system:d-audit:2026-12-26T01-53-37Z
+- 2026-12-26T06:39:50Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
+- 2026-12-26T06:55:42Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
+- 2026-12-26T07:10:46Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
+- 2026-12-26T07:25:48Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
+- 2026-12-26T07:40:52Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
+- 2026-12-26T07:55:54Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-26T07:58:42+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

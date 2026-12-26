@@ -1,3 +1,12 @@
+## 2026-12-26 — learning-management-system (D-audit-learning-management-system--2026-12-26T01-53-37Z) — COMPLETE
+- Phases 0–3 + scorecard; dimensions 1–3 only; forward half deferred.
+- Scorecard: 5 work / 2 partial / 0 broken / 0 fabricated / 0 not exercised of 7; Phase 3 candidates 15; issues filed 4 (#946–#949).
+- OUT: `learning-management-system-2026-12-26.md`
+
+## 2026-12-26 — Trend_Model_Project (D-audit-Trend_Model_Project--2026-12-26T01-53-34Z) — COMPLETE
+- Phases 0–3 + scorecard; dimensions 1–3 only; forward half deferred.
+- Scorecard: 4 work / 0 partial / 0 broken / 0 fabricated / 0 not exercised of 4; issues filed 0 (open #6363, #6365).
+- OUT: `Trend_Model_Project-2026-12-26.md`
 
 ## 2026-12-26 — Portable-Alpha-Extension-Model (D-audit-Portable-Alpha-Extension-Model--2026-12-26T01-53-34Z) — COMPLETE
 - Phases 0–3 done; dimensions 1–3 only; forward half deferred.

@@ -1,0 +1,6 @@
+CLI: check run report stress mc[list|validate|run|viz] app quick-report explain nl
+Streamlit pages: 1_Data.py 2_Model.py 3_Results.py 4_Help.py 5_Monte_Carlo.py
+FastAPI GET: / /health POST: /config/patch /config/patch/preview
+Python API: trend_analysis.api.run_simulation
+Jupyter: trend_analysis.gui.app.launch
+WASM: demo/wasm/index.html
