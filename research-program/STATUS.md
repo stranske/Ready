@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-27T11:02:53Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-27T11:06:39Z)
 
-Units: 600 — claimed 1, done 579, failed 16, superseded 4
+Units: 600 — done 580, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -609,12 +609,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-25T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-26T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
-| D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | claimed | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
+| D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-27T02:24:27Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — claimed by driver (agent cursor)
 - 2026-12-27T02:40:54Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — done — cursor produced 503 words at artifacts/audits/Counter_Risk-2026-12-27.md in 983s
 - 2026-12-27T03:56:04Z — unblock — enqueued D3-unblock-sweep-2026-12-27T03
 - 2026-12-27T03:56:04Z — D3-unblock-sweep-2026-12-27T03 — route — router picked codex from ['codex', 'cursor']
@@ -626,6 +625,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-27T11:02:53Z — forward — queued D6-check-Orchestrator--2026-12-27T11-02-53Z
 - 2026-12-27T11:02:53Z — D6-check-Orchestrator--2026-12-27T11-02-53Z — route — router picked codex from ['codex', 'gemini']
 - 2026-12-27T11:02:53Z — D6-check-Orchestrator--2026-12-27T11-02-53Z — claimed by driver (agent codex)
+- 2026-12-27T11:06:39Z — D6-check-Orchestrator--2026-12-27T11-02-53Z — done — codex produced 389 words at artifacts/forward-checks/Orchestrator--2026-12-27T11-02-53Z.md in 221s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
