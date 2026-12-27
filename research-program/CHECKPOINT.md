@@ -6298,3 +6298,15 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-27T14:14:29Z — D-audit-Counter_Risk--2026-12-27T14-14-24Z — claimed by driver (agent cursor)
 ## 2026-12-27T14:29:11Z — D-audit-Counter_Risk--2026-12-27T14-14-24Z — done — cursor produced 485 words at artifacts/audits/Counter_Risk-2026-12-27.md in 877s
 ## 2026-12-27T14:29:11Z — D-audit-Counter_Risk--2026-12-27T14-14-24Z — evidence — 1 of 1 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-27T14-14-24Z
+## 2026-12-27T20:04:22Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
+## 2026-12-27T20:19:17Z — unblock — enqueued D3-unblock-sweep-2026-12-27T20
+## 2026-12-27T20:19:18Z — D3-unblock-sweep-2026-12-27T20 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-27T20:19:18Z — D3-unblock-sweep-2026-12-27T20 — claimed by driver (agent cursor)
+## 2026-12-27T20:19:18Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
+## 2026-12-27T20:22:11Z — D3-unblock-sweep-2026-12-27T20 — done — cursor produced 833 words at artifacts/sweeps/D3-unblock-sweep-2026-12-27T20.md in 159s
+## 2026-12-27T20:22:13Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
+## 2026-12-27T20:37:16Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
+## 2026-12-27T20:52:20Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-27T21:08:18Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+## 2026-12-27T21:08:23Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-27T21:23:22Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
