@@ -76,6 +76,16 @@ def _contains_future_runtime(value: Any) -> bool:
     return _contains_runtime_pattern(value, _FUTURE_RUNTIME)
 
 
+# The two whole-suite callers also test 3.15 (owner, 2026-12-27); every other pin stays on 3.13/3.14.
+CALLER_VERSIONS = ["3.13", "3.14", "3.15"]
+APPROVED_315_LOCATIONS = {
+    "ci.yml.jobs.python.with.python-versions",
+    "pr-00-gate.yml.jobs.python-ci.with.python-versions",
+}
+# The shared env file is delivered by Workflows sync, so accept it before and after that delivery.
+SHARED_ENV_VERSIONS = (["3.13", "3.14"], CALLER_VERSIONS)
+
+
 def test_workflow_python_pins_follow_standard() -> None:
     workflows = {
         path.name: yaml.load(path.read_text(encoding="utf-8"), Loader=_UniqueKeyLoader)
@@ -92,7 +102,7 @@ def test_workflow_python_pins_follow_standard() -> None:
     assert not offenders, f"Python 3.12 runtime pins remain: {offenders}"
     for filename, job in (("ci.yml", "python"), ("pr-00-gate.yml", "python-ci")):
         config = workflows[filename]["jobs"][job]
-        assert json.loads(config["with"]["python-versions"]) == ["3.13", "3.14"]
+        assert json.loads(config["with"]["python-versions"]) == CALLER_VERSIONS
         assert config["with"]["primary-python-version"] == "3.14"
         assert not config.get("continue-on-error", False)
 
@@ -108,7 +118,7 @@ def test_workflow_python_pins_follow_standard() -> None:
         location
         for filename, workflow in workflows.items()
         for location, value in _runtime_pins(workflow, filename)
-        if _contains_future_runtime(value)
+        if location not in APPROVED_315_LOCATIONS and _contains_future_runtime(value)
     ]
     assert not future_offenders, f"Unapproved Python 3.15+ runtime pins remain: {future_offenders}"
 
@@ -119,7 +129,7 @@ def _workflow_callers_match_ci_python_versions_env(
     """Managed env pins must match CI/Gate/integration callers (sync-core pin-conflict guard)."""
     env = _parse_dotenv(env_path)
     versions = [part.strip() for part in env["CI_PYTHON_VERSIONS"].split(",")]
-    assert versions == ["3.13", "3.14"]
+    assert versions in SHARED_ENV_VERSIONS
     primary = env["CI_PYTHON_VERSION"]
     assert primary == "3.14"
 
@@ -129,7 +139,7 @@ def _workflow_callers_match_ci_python_versions_env(
     }
     for filename, job in (("ci.yml", "python"), ("pr-00-gate.yml", "python-ci")):
         config = workflows[filename]["jobs"][job]
-        assert json.loads(config["with"]["python-versions"]) == versions
+        assert json.loads(config["with"]["python-versions"]) == CALLER_VERSIONS
         assert config["with"]["primary-python-version"] == primary
 
     integration_steps = workflows["publication-guard.yml"]["jobs"]["publication-safety"]["steps"]
@@ -261,7 +271,7 @@ def test_runtime_standard_detects_matrix_break_and_revert(
     path = workflow_directory / filename
     original = path.read_text(encoding="utf-8")
     test_workflow_python_pins_follow_standard()
-    broken = original.replace('["3.13", "3.14"]', '["3.12", "3.14"]', 1)
+    broken = original.replace('["3.13", "3.14", "3.15"]', '["3.12", "3.14"]', 1)
     assert broken != original, "The probe must change a matrix pin"
     try:
         path.write_text(broken, encoding="utf-8")
@@ -578,5 +588,5 @@ def test_ci_python_versions_env_matches_standard() -> None:
             continue
         key, value = stripped.split("=", 1)
         values[key.strip()] = value.strip()
-    assert values.get("CI_PYTHON_VERSIONS") == "3.13,3.14"
+    assert values.get("CI_PYTHON_VERSIONS", "").split(",") in SHARED_ENV_VERSIONS
     assert values.get("CI_PYTHON_VERSION") == "3.14"
