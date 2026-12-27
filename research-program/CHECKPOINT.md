@@ -6274,3 +6274,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-27T02:08:52Z — refill — Counter_Risk: scorecard 2026-11-26 is 31d old (> 30) → audit queued
 ## 2026-12-27T02:08:56Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-27T02:08:56Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — claimed by driver (agent codex)
+## 2026-12-27T02:09:25Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+## 2026-12-27T02:24:27Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — route — router picked cursor from ['cursor']
+## 2026-12-27T02:24:27Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — claimed by driver (agent cursor)
