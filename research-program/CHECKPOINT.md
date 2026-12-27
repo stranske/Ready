@@ -6278,3 +6278,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-27T02:24:27Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — route — router picked cursor from ['cursor']
 ## 2026-12-27T02:24:27Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — claimed by driver (agent cursor)
 ## 2026-12-27T02:40:54Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — done — cursor produced 503 words at artifacts/audits/Counter_Risk-2026-12-27.md in 983s
+## 2026-12-27T03:56:04Z — unblock — enqueued D3-unblock-sweep-2026-12-27T03
+## 2026-12-27T03:56:04Z — D3-unblock-sweep-2026-12-27T03 — route — router picked codex from ['codex', 'cursor']
+## 2026-12-27T03:56:04Z — D3-unblock-sweep-2026-12-27T03 — claimed by driver (agent codex)
