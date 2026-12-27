@@ -1,3 +1,8 @@
+## 2026-12-27 — Counter_Risk (D-audit-Counter_Risk--2026-12-27T02-08-52Z) — COMPLETE
+- Phases 0–3 + scorecard @ tip `90eb13bd`; dimensions 1–3 only; forward half deferred.
+- Scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; Phase 3 candidates 7; issues filed 0 (15 issues closed 2026-12-20–26 cover recent defects).
+- OUT: `Counter_Risk-2026-12-27.md`
+
 ## 2026-12-26 — Portable-Alpha-Extension-Model (D-audit-Portable-Alpha-Extension-Model--2026-12-26T14-00-42Z) — COMPLETE
 - Phases 0–3 + scorecard @ tip `81ed385`; dimensions 1–3 only; forward half deferred.
 - Scorecard: 2 work / 4 partial / 0 broken / 0 fabricated / 0 not exercised of 6; Phase 3 candidates 5; issues filed 0 (dedup #2664, #2619).
