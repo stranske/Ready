@@ -155,6 +155,22 @@ def test_ci_python_versions_env_matches_workflow_callers() -> None:
     _workflow_callers_match_ci_python_versions_env()
 
 
+@pytest.mark.parametrize("versions", ["3.13,3.14", "3.13,3.14,3.15"])
+def test_both_shared_env_delivery_states_pass_both_validators(
+    versions: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The matrix change and the Workflows env sync land separately, in either order."""
+    for filename in ("ci.yml", "pr-00-gate.yml", "publication-guard.yml"):
+        shutil.copy(WORKFLOWS / filename, tmp_path / filename)
+    env_copy = tmp_path / "ci-python-versions.env"
+    env_copy.write_text(
+        f"CI_PYTHON_VERSIONS={versions}\nCI_PYTHON_VERSION=3.14\n", encoding="utf-8"
+    )
+    monkeypatch.setattr(f"{__name__}.WORKFLOWS", tmp_path)
+    _workflow_callers_match_ci_python_versions_env(env_copy)
+    test_ci_python_versions_env_matches_standard()
+
+
 def test_ci_python_versions_env_detects_publication_guard_primary_break_and_revert(
     tmp_path: Path,
 ) -> None:
