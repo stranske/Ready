@@ -1,0 +1,47 @@
+{
+  "repository": "stranske/Counter_Risk",
+  "tip": "90eb13bd9aa466684fa2194131498b9b5fbf58f7",
+  "candidates": [
+    {
+      "key": "C1",
+      "claim": "run.json missing breaks backplane conformance",
+      "citations": ["docs/contracts/run-contract-v1.md:16-17"]
+    },
+    {
+      "key": "C2",
+      "claim": "OutputContext.warnings is a dead duplicate warnings channel",
+      "citations": ["src/counter_risk/outputs/base.py:22"]
+    },
+    {
+      "key": "C3",
+      "claim": "percent_of_total limit denominator still mixes granularities",
+      "citations": ["src/counter_risk/compute/limits.py:294-305", "tests/compute/test_limits.py"]
+    },
+    {
+      "key": "C4",
+      "claim": "change_attribution still double-counts priors (#1370)",
+      "citations": ["tests/test_change_attribution_report.py"]
+    },
+    {
+      "key": "C5",
+      "claim": "Euro-formatted FCM cells stay silent (#1353)",
+      "citations": ["tests/parsers/test_cprs_fcm.py:227"]
+    },
+    {
+      "key": "C6",
+      "claim": "docs/audit/20-functionality-wiring.md body claims superseded BLOCKERs and removed config field",
+      "citations": ["docs/audit/20-functionality-wiring.md:5", "docs/audit/20-functionality-wiring.md:57-58", "src/counter_risk/config.py"]
+    },
+    {
+      "key": "C7",
+      "claim": "PyInstaller frozen path resolution still crashes reconciliation",
+      "citations": ["docs/RELEASE_CHECKLIST.md"]
+    },
+    {
+      "key": "C8",
+      "claim": "PRODUCT_CONTRACT status column frozen at 2026-09-27",
+      "citations": ["docs/PRODUCT_CONTRACT.md:11"]
+    }
+  ],
+  "defects": ["C6"]
+}

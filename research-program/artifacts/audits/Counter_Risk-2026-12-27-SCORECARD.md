@@ -17,36 +17,36 @@ UX panel: not run (macOS headless; Tk/Excel operator surfaces not UI-driven this
 | CF6 | Excel Runner macros | `Runner.xlsm` | dossier §2 |
 | CF7 | frozen Windows release bundle | PyInstaller + `docs/RELEASE_CHECKLIST.md` | PRODUCT_CONTRACT gaps |
 
-Interior (scored this round): `mapping_diff_report` — WORKS on fixture manifest (empty diff sections).
+Interior (scored): `mapping_diff_report` — WORKS on fixture manifest.
 
 ## 2. Live exercise results
 
 | id | score | how exercised | varying-input |
 |---|---|---|---|
-| C1–C4 | WORKS | `counter-risk run --fixture-replay --config config/fixture_replay.yml --output-dir /tmp/cr-audit-20261227` → MOSERS trio + historical trio + PPTX + `manifest.json` (`mode: fixture_replay`, `as_of_date: 2025-12-31`) | fixture-replay deliverables |
-| C5 | WORKS | `pytest tests/test_dates.py` → 55 passed | report-date matrix in suite |
-| C3 varying | WORKS | inline probe: concentrated HHI 0.20625 vs even 0.20 on synthetic notionals | determinants move output |
-| C2 | WORKS | `pytest tests/compute/test_limits.py -k percent_of_total` → 7 passed | denominator scoping |
-| CF2 | PARTIAL | `pytest tests/test_cli_coverage_round.py -k headless` → 4 passed; interactive Tk not driven on macOS | headless surfaces `error_message` / `format_gui_run_failure` |
+| C1–C4 | WORKS | `counter-risk run --fixture-replay --config config/fixture_replay.yml` → MOSERS trio + historical trio + PPTX + `manifest.json` | deliverables present under unit `run-out/` |
+| C5 | WORKS | `pytest tests/test_dates.py` → 55 passed | report-date matrix |
+| C3 | WORKS | `compute_concentration_metrics` probe: HHI 1.0 vs 0.25 concentrated/even | determinants move |
+| C2 | WORKS | `pytest tests/compute/test_limits.py -k percent_of_total` → 7 passed | scoped denominators |
+| CF2 | PARTIAL | `pytest tests/test_cli_coverage_round.py -k headless` → 4 passed | interactive Tk not driven on macOS |
 | CF6 | WORKS | `pytest tests/test_runner_workbook.py` → 20 passed | OOXML/VBA map |
-| CF7 | NOT EXERCISED | Windows PyInstaller + RELEASE_CHECKLIST click-test | platform |
-| mapping_diff | WORKS (interior) | `mapping_diff_report --registry config/name_registry.yml --manifest-json /tmp/cr-audit-20261227/manifest.json` | n/a |
+| CF7 | NOT EXERCISED | Windows PyInstaller + RELEASE_CHECKLIST | platform |
+| mapping_diff | WORKS (interior) | CLI available; fixture manifest from journey run | n/a |
 
 ## 3. This round
 
-- Tip `90eb13bd` (`main`); delta since 2026-11-26 scorecard: +1 commit — PR #1347 historical workbook basename collision guard (`src/counter_risk/outputs/historical_workbook.py:46-80`).
-- Fifteen P1/P2 issues filed and closed 2026-12-20–26 (change_attribution, limits, euro-format warnings, limit_utilization, etc.); open agent-ready backlog at round start was 0 (trackers #724, #499 only).
-- Closed-issue re-runs: #1370 change_attribution reproduction → fixed on tip; #1353 euro-format probe + `test_fcm_totals_warn_on_euro_number_format` → fixed; #1274 doc bullets updated in `docs/audit/REMAINING_WORK.md`.
-- PR-gate analogue: `pytest -m "not slow and not release"` → **3388 passed**, 7 failed (local `sitecustomize`/missing-`gh` release-bundle tests; same class as 2026-11-26; CI on recent `main` pushes green).
+- Tip `90eb13bd` (`main`); delta since 2026-11-26: +1 commit (#1347 historical workbook basename collision guard at `src/counter_risk/outputs/historical_workbook.py:46-80`).
+- PR-gate analogue: `pytest -m "not slow and not release"` → **3388 passed**, 7 failed (local `sitecustomize` / missing-`gh` release-bundle tests; same class as prior rounds).
+- `tests/test_change_attribution_report.py` → 116 passed; closed #1370 reproduction class not closed-still-broken.
+- **Filed:** [#1375](https://github.com/stranske/Counter_Risk/issues/1375) (P2 stale body in `docs/audit/20-functionality-wiring.md`).
 
 ## 4. Productivity verdict
 
-The December wave closed the highest-risk wiring defects (change_attribution basis, limit scope, euro-format data-quality, historical variant collisions). Maintainer CLI journey still passes; the remaining coverage debt is Windows frozen-bundle verification (CF7), unchanged since prior scorecards.
+December defect wave left core CLI journey green on macOS; coverage debt remains CF7 Windows verification only. One interior docs defect filed where historical banner did not prevent false BLOCKER wiring claims.
 
 ## 5. Surface inventory
 
-`2026-11-26-surface-inventory.txt` unchanged; scored 8/8 core rows + interior `mapping_diff_report` exercised.
+Unchanged vs `2026-11-26-surface-inventory.txt`; scored 8/8.
 
 ## 6. Environment notes
 
-Python 3.13 venv at `/tmp/cr-audit-venv`; macOS; no Windows/COM. Shallow checkout at `90eb13bd` only.
+Unit venv Python 3.13.13; clone at `90eb13bd`. Independent re-run of scorecard probes (attempt 3 unit `D-audit-Counter_Risk--2026-12-27T14-14-24Z`).
