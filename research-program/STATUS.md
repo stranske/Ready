@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-27T03:56:04Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-27T04:12:40Z)
 
 Units: 599 — claimed 1, done 578, failed 16, superseded 4
 Paused: False   Phase stops: []
@@ -356,7 +356,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-26T03 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-26T11 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-26T19 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
-| D3-unblock-sweep-2026-12-27T03 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-27T03 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -613,9 +613,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-27T00:00:09Z — D4-verify-merged-2026-12-26T23 — claimed by driver (agent cursor)
-- 2026-12-27T00:07:46Z — D4-verify-merged-2026-12-26T23 — done — cursor produced 1008 words at artifacts/verification/D4-verify-merged-2026-12-26T23.md in 450s
-- 2026-12-27T02:08:52Z — refill — Counter_Risk: scorecard 2026-11-26 is 31d old (> 30) → audit queued
 - 2026-12-27T02:08:56Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-27T02:08:56Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — claimed by driver (agent codex)
 - 2026-12-27T02:09:25Z — D-audit-Counter_Risk--2026-12-27T02-08-52Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -625,6 +622,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-27T03:56:04Z — unblock — enqueued D3-unblock-sweep-2026-12-27T03
 - 2026-12-27T03:56:04Z — D3-unblock-sweep-2026-12-27T03 — route — router picked codex from ['codex', 'cursor']
 - 2026-12-27T03:56:04Z — D3-unblock-sweep-2026-12-27T03 — claimed by driver (agent codex)
+- 2026-12-27T03:57:36Z — D3-unblock-sweep-2026-12-27T03 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-27T04:12:40Z — D3-unblock-sweep-2026-12-27T03 — route — router picked cursor from ['cursor']
+- 2026-12-27T04:12:40Z — D3-unblock-sweep-2026-12-27T03 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
