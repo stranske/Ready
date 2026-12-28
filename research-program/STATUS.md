@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-27T22:09:46Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T00:20:01Z)
 
-Units: 603 — done 583, failed 16, superseded 4
+Units: 605 — done 585, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=ok claude=warn cursor=ok gemini=ok vibe=ok muse=shed
+Capacity (Orchestrator): codex=shed claude=shed cursor=ok gemini=ok vibe=ok muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 1, being checked 0), dropped 0; next: next in 0.3 days
+Forward reviews: finished 2, passed 0; top ideas: working 0, in flight 1 (filed 0, being checked 1), dropped 0; next: next in 0.2 days
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -611,24 +611,26 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-24T23 | D | D | done | codex | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-25T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-26T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-27T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
+| D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-27T20:04:22Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
-- 2026-12-27T20:19:17Z — unblock — enqueued D3-unblock-sweep-2026-12-27T20
-- 2026-12-27T20:19:18Z — D3-unblock-sweep-2026-12-27T20 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-27T20:19:18Z — D3-unblock-sweep-2026-12-27T20 — claimed by driver (agent cursor)
-- 2026-12-27T20:19:18Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
-- 2026-12-27T20:22:11Z — D3-unblock-sweep-2026-12-27T20 — done — cursor produced 833 words at artifacts/sweeps/D3-unblock-sweep-2026-12-27T20.md in 159s
-- 2026-12-27T20:22:13Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
-- 2026-12-27T20:37:16Z — mirror — deferred — Ready#797 exact-head sync review; publication resumes by 2026-12-27T21:57:37+00:00; local work continues
-- 2026-12-27T20:52:20Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
-- 2026-12-27T21:08:18Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
-- 2026-12-27T21:08:23Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
-- 2026-12-27T21:23:22Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+- 2026-12-27T23:25:42Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — route — router picked gemini from ['codex', 'gemini']
+- 2026-12-27T23:25:42Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — claimed by driver (agent gemini)
+- 2026-12-27T23:25:43Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+- 2026-12-27T23:29:14Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — done — gemini produced 1012 words at artifacts/forward-checks/Orchestrator--2026-12-27T23-25-42Z.md in 207s
+- 2026-12-27T23:29:14Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+- 2026-12-27T23:44:16Z — verify — enqueued D4-verify-merged-2026-12-27T23
+- 2026-12-27T23:44:19Z — D4-verify-merged-2026-12-27T23 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-27T23:44:19Z — D4-verify-merged-2026-12-27T23 — claimed by driver (agent cursor)
+- 2026-12-27T23:44:20Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+- 2026-12-27T23:49:53Z — D4-verify-merged-2026-12-27T23 — done — cursor produced 1165 words at artifacts/verification/D4-verify-merged-2026-12-27T23.md in 329s
+- 2026-12-27T23:49:54Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+- 2026-12-28T00:04:57Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

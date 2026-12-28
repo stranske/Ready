@@ -6310,3 +6310,20 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-27T21:08:18Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 ## 2026-12-27T21:08:23Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 ## 2026-12-27T21:23:22Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+## 2026-12-27T22:24:54Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-27T22:40:06Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-27T22:55:38Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-27T23:10:40Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-27T23:25:42Z — forward — queued D6-check-Orchestrator--2026-12-27T23-25-42Z
+## 2026-12-27T23:25:42Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — route — router picked gemini from ['codex', 'gemini']
+## 2026-12-27T23:25:42Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — claimed by driver (agent gemini)
+## 2026-12-27T23:25:43Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-27T23:29:14Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — done — gemini produced 1012 words at artifacts/forward-checks/Orchestrator--2026-12-27T23-25-42Z.md in 207s
+## 2026-12-27T23:29:14Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-27T23:44:16Z — verify — enqueued D4-verify-merged-2026-12-27T23
+## 2026-12-27T23:44:19Z — D4-verify-merged-2026-12-27T23 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-27T23:44:19Z — D4-verify-merged-2026-12-27T23 — claimed by driver (agent cursor)
+## 2026-12-27T23:44:20Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-27T23:49:53Z — D4-verify-merged-2026-12-27T23 — done — cursor produced 1165 words at artifacts/verification/D4-verify-merged-2026-12-27T23.md in 329s
+## 2026-12-27T23:49:54Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-28T00:04:57Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
