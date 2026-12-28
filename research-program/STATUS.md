@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T12:44:15Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T12:47:36Z)
 
-Units: 609 — claimed 1, done 588, failed 16, superseded 4
+Units: 609 — done 589, failed 16, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -360,7 +360,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-27T12 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-27T20 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-28T04 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
-| D3-unblock-sweep-2026-12-28T12 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-28T12 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -623,7 +623,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-28T02:55:10Z — D-audit-Workflows--2026-12-28T02-23-14Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-28T02:55:10Z — D-audit-Workflows--2026-12-28T02-23-14Z — claimed by driver (agent cursor)
 - 2026-12-28T02:58:52Z — D-audit-Workflows--2026-12-28T02-23-14Z — done — cursor produced 827 words at artifacts/audits/Workflows-2026-12-28.md in 212s
 - 2026-12-28T04:30:25Z — unblock — enqueued D3-unblock-sweep-2026-12-28T04
@@ -635,6 +634,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-28T12:44:15Z — unblock — enqueued D3-unblock-sweep-2026-12-28T12
 - 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — claimed by driver (agent cursor)
+- 2026-12-28T12:47:36Z — D3-unblock-sweep-2026-12-28T12 — done — cursor produced 768 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T12.md in 195s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
