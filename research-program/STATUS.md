@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T12:13:42Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T12:29:12Z)
 
 Units: 608 — done 588, failed 16, superseded 4
 Paused: False   Phase stops: []
@@ -622,7 +622,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — claimed by driver (agent cursor)
 - 2026-12-28T02:40:06Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — done — cursor produced 553 words at artifacts/audits/Counter_Risk-2026-12-28.md in 998s
 - 2026-12-28T02:40:07Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — evidence — 1 of 1 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-28T02-23-16Z
@@ -634,6 +633,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-28T04:30:25Z — D3-unblock-sweep-2026-12-28T04 — claimed by driver (agent cursor)
 - 2026-12-28T04:33:14Z — D3-unblock-sweep-2026-12-28T04 — done — cursor produced 801 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T04.md in 164s
 - 2026-12-28T05:05:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+- 2026-12-28T12:29:12Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
