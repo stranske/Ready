@@ -6360,3 +6360,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-28T15:20:00Z — D-audit-Workflows--2026-12-28T14-33-29Z — done — cursor produced 672 words at artifacts/audits/Workflows-2026-12-28.md in 314s
 ## 2026-12-28T15:20:00Z — D-audit-Workflows--2026-12-28T14-33-29Z — evidence — 1 of 1 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-28T14-33-29Z
 ## 2026-12-28T17:50:55Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-28T20:51:58Z — unblock — enqueued D3-unblock-sweep-2026-12-28T20
+## 2026-12-28T20:51:59Z — D3-unblock-sweep-2026-12-28T20 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-28T20:51:59Z — D3-unblock-sweep-2026-12-28T20 — claimed by driver (agent cursor)
