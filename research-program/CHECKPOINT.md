@@ -6327,3 +6327,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-27T23:49:53Z — D4-verify-merged-2026-12-27T23 — done — cursor produced 1165 words at artifacts/verification/D4-verify-merged-2026-12-27T23.md in 329s
 ## 2026-12-27T23:49:54Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
 ## 2026-12-28T00:04:57Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+## 2026-12-28T02:23:14Z — refill — Workflows: scorecard 2026-12-27: 2 broken / 0 fabricated → audit queued
+## 2026-12-28T02:23:16Z — refill — Counter_Risk: scorecard 2026-12-27: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-11-26 (1) → audit queued
+## 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — claimed by driver (agent cursor)

@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T02:08:06Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T02:23:22Z)
 
-Units: 605 — done 585, failed 16, superseded 4
+Units: 607 — claimed 1, done 585, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -379,6 +379,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Counter_Risk--2026-11-26T04-50-05Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-25: cov | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-27T02-08-52Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-27T14-14-24Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
+| D-audit-Counter_Risk--2026-12-28T02-23-16Z | D | D | claimed | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-27: cov |  |
 | D-audit-Deliverable-Render--2026-09-20T08-24-39Z | D | D | superseded | codex |  | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-20T20-25-18Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-21T08-38-08Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 2 <= 2) |  |
@@ -491,6 +492,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-11-03T10-30-09Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-02: covera | 7W/0P/0B/0F of 7 |
 | D-audit-Workflows--2026-12-04T06-48-01Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-03 is 31d  | 7W/0P/0B/0F of 7 |
 | D-audit-Workflows--2026-12-24T01-30-12Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-23: covera | 5W/8P/0B/0F of 13 |
+| D-audit-Workflows--2026-12-28T02-23-14Z | D | D | queued | claude |  | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 2 brok |  |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -619,10 +621,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-27T23:25:42Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — route — router picked gemini from ['codex', 'gemini']
-- 2026-12-27T23:25:42Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — claimed by driver (agent gemini)
-- 2026-12-27T23:25:43Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
-- 2026-12-27T23:29:14Z — D6-check-Orchestrator--2026-12-27T23-25-42Z — done — gemini produced 1012 words at artifacts/forward-checks/Orchestrator--2026-12-27T23-25-42Z.md in 207s
 - 2026-12-27T23:29:14Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
 - 2026-12-27T23:44:16Z — verify — enqueued D4-verify-merged-2026-12-27T23
 - 2026-12-27T23:44:19Z — D4-verify-merged-2026-12-27T23 — route — router picked cursor from ['codex', 'cursor']
@@ -631,6 +629,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-27T23:49:53Z — D4-verify-merged-2026-12-27T23 — done — cursor produced 1165 words at artifacts/verification/D4-verify-merged-2026-12-27T23.md in 329s
 - 2026-12-27T23:49:54Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
 - 2026-12-28T00:04:57Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
+- 2026-12-28T02:23:14Z — refill — Workflows: scorecard 2026-12-27: 2 broken / 0 fabricated → audit queued
+- 2026-12-28T02:23:16Z — refill — Counter_Risk: scorecard 2026-12-27: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-11-26 (1) → audit queued
+- 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
