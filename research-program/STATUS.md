@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T17:35:49Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T18:05:56Z)
 
 Units: 611 — done 591, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
+Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 2, passed 0; top ideas: working 1, in flight 2 (filed 2, being checked 0), dropped 0; next: none due
@@ -625,7 +625,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-28T14:33:32Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
 - 2026-12-28T14:33:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-28T14:33:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — claimed by driver (agent codex)
 - 2026-12-28T14:34:53Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -637,6 +636,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-28T15:14:41Z — D-audit-Workflows--2026-12-28T14-33-29Z — claimed by driver (agent cursor)
 - 2026-12-28T15:20:00Z — D-audit-Workflows--2026-12-28T14-33-29Z — done — cursor produced 672 words at artifacts/audits/Workflows-2026-12-28.md in 314s
 - 2026-12-28T15:20:00Z — D-audit-Workflows--2026-12-28T14-33-29Z — evidence — 1 of 1 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-28T14-33-29Z
+- 2026-12-28T17:50:55Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
