@@ -6346,3 +6346,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — claimed by driver (agent cursor)
 ## 2026-12-28T12:47:36Z — D3-unblock-sweep-2026-12-28T12 — done — cursor produced 768 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T12.md in 195s
+## 2026-12-28T14:33:29Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
+## 2026-12-28T14:33:32Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
+## 2026-12-28T14:33:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-28T14:33:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — claimed by driver (agent codex)

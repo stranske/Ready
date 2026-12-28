@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T14:18:07Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T14:33:56Z)
 
-Units: 609 — done 589, failed 16, superseded 4
+Units: 611 — claimed 1, done 589, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -382,6 +382,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Counter_Risk--2026-12-27T02-08-52Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-27T14-14-24Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-28T02-23-16Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-27: cov | 6W/1P/0B/0F of 8 |
+| D-audit-Counter_Risk--2026-12-28T14-33-32Z | D | D | claimed | codex | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-28: cov |  |
 | D-audit-Deliverable-Render--2026-09-20T08-24-39Z | D | D | superseded | codex |  | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-20T20-25-18Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-21T08-38-08Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 2 <= 2) |  |
@@ -495,6 +496,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-12-04T06-48-01Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-11-03 is 31d  | 7W/0P/0B/0F of 7 |
 | D-audit-Workflows--2026-12-24T01-30-12Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-23: covera | 5W/8P/0B/0F of 13 |
 | D-audit-Workflows--2026-12-28T02-23-14Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 2 brok | 4W/13P/2B/0F of 20 |
+| D-audit-Workflows--2026-12-28T14-33-29Z | D | D | queued | claude |  | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok |  |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -623,10 +625,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-28T02:55:10Z — D-audit-Workflows--2026-12-28T02-23-14Z — claimed by driver (agent cursor)
-- 2026-12-28T02:58:52Z — D-audit-Workflows--2026-12-28T02-23-14Z — done — cursor produced 827 words at artifacts/audits/Workflows-2026-12-28.md in 212s
-- 2026-12-28T04:30:25Z — unblock — enqueued D3-unblock-sweep-2026-12-28T04
-- 2026-12-28T04:30:25Z — D3-unblock-sweep-2026-12-28T04 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-28T04:30:25Z — D3-unblock-sweep-2026-12-28T04 — claimed by driver (agent cursor)
 - 2026-12-28T04:33:14Z — D3-unblock-sweep-2026-12-28T04 — done — cursor produced 801 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T04.md in 164s
 - 2026-12-28T05:05:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
@@ -635,6 +633,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — claimed by driver (agent cursor)
 - 2026-12-28T12:47:36Z — D3-unblock-sweep-2026-12-28T12 — done — cursor produced 768 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T12.md in 195s
+- 2026-12-28T14:33:29Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
+- 2026-12-28T14:33:32Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
+- 2026-12-28T14:33:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — route — router picked codex from ['codex', 'cursor']
+- 2026-12-28T14:33:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
