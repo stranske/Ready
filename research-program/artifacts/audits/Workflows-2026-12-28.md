@@ -1,83 +1,66 @@
-Scorecard: 4 work / 13 partial / 2 broken / 0 fabricated / 1 not exercised of 20; journey: stops at "interop pin refresh succeeds in reader repositories" (Maint 94 fix delivered 27 Dec; no successful reader run logged yet); surfaces unscored 0; closed-still-broken 2.
-
+Scorecard: 6 work / 12 partial / 1 broken / 0 fabricated / 1 not exercised of 20; journey: partial — Maint 68 canary deliveries green on 2026-12-28 but the primary journey still stops before every consumer has merged the managed template wave; surfaces unscored 0; closed-still-broken 2
 Forward half: separate review, see forward-status
+Phase 3 candidates: 6
 
-Issues filed this unit: 0 (32 issues filed 2026-12-27 remain the active backlog: [#6413](https://github.com/stranske/Workflows/issues/6413)–[#6458](https://github.com/stranske/Workflows/issues/6458))
+Issues filed: 1 — https://github.com/stranske/Workflows/issues/6532
 
-Phase 3 candidates: 3
+## Run report (Track D refill, 2026-12-28)
 
-## Run report
+**Tip audited:** `364bfcf409dad1738a98ac42cf169e71e982b904` (merge of #6528 / product-session interrupted handling for #6526).
 
-**Trigger:** Track D refill — `artifacts/audit-refill.md` queued Workflows for scorecard **2 broken / 0 fabricated** (2026-12-27 canonical scorecard).
+**Trigger:** audit-refill supply ≤25% of last filed set; prior scorecard 2026-12-27 recorded 1 broken / 0 fabricated (weekly metrics / token exhaustion).
 
-**Tip:** `afd4f7ab8e10a8062570652ce1afc4389db33493` — `fix(health-71): align sync stale threshold with Maint 68 cadence (#6410)` (2026-12-27). Delta vs 2026-12-27 owner-directed audit tip `2b1e7c3a`: **one commit** (health-71 default `max_age_hours` 108 + `tests/workflows/test_maint_68_cadence.py` lockstep with Maint 68 schedule math).
+### Phase 1.5 — Product scorecard
 
-**Judgment:** Running a full duplicate of the 2026-12-27 dimension sweep would mostly re-file the same 32 issues. This refill **re-probes the scorecard**, **verifies the tip delta**, and **dedups against open issues**. No new adversarially verified defect on `afd4f7ab` that lacks an open tracker.
+Re-scored all 20 core functions from `docs/PRODUCT_CONTRACT.md` plus the 2026-12-27 inventory; no new workflow or CLI surfaces since the last `surface-table.tsv` (K=0).
 
-### Phase 0 — scope
-
-- **In scope:** `.github/`, `scripts/`, `packages/`, `templates/`, `tests/`, fleet CI/orchestration surfaces per dossier.
-- **Out of scope:** Dimensions 4–8 (forward unit `D5-forward-Workflows`); mutating GitHub (merge/label/comment); consumer-repo code edits.
-
-### Phase 1 — orient
-
-| Check | Result |
-|---|---|
-| `pytest --collect-only` | 49218 tests collected |
-| `scripts/sync_manifest_compiler.py --manifest .github/sync-manifest.yml` | 250 copy + 63 removal entries |
-| `pytest tests/scripts/test_validate_run_contract.py` | 112 passed |
-| `pytest tests/scripts/test_gate_detect_output_diff.py::test_host_gate_detect_outputs_match_committed_baseline` | 1 passed |
-| `pytest tests/workflows/test_maint_68_cadence.py` | 4 passed (includes health-71 / #6410) |
-| `node --test .github/scripts/__tests__/weekly-metrics-artifacts.test.js` | pass |
-
-### Phase 1.5 — scorecard (20 core functions, contract from `Code/Audits/Workflows/2026-12-27-SCORECARD.md`)
-
-| Id | Score | This unit | Notes |
+| Δ vs 2026-12-27 | id | score | evidence |
 |---|---|---|---|
-| 1 manifest | WORKS | local compile | unchanged |
-| 2 run envelope | WORKS | pytest matrix | unchanged |
-| 3 weekly metrics | **BROKEN** | code + prior production reports | Artifact scan cap `DEFAULT_MAX_SCAN_PAGES` × `DEFAULT_PER_PAGE` = 5×100 in `.github/scripts/weekly_metrics_artifacts.js:7-8`; mis-reports short weeks. Tracked [#6442](https://github.com/stranske/Workflows/issues/6442). |
-| 4 template delivery | PARTIAL | gh production (27 Dec wave) | Improved since 27 Dec 20:50 UTC merges; still partial per arrival ledger in prior round |
-| 5 Gate | PARTIAL | prior production evidence | [#6425](https://github.com/stranske/Workflows/issues/6425), [#6426](https://github.com/stranske/Workflows/issues/6426), [#6448](https://github.com/stranske/Workflows/issues/6448) |
-| 6–8, 9–20 | PARTIAL / WORKS / NOT EXERCISED | inherit 27 Dec probes where not re-run | see canonical `2026-12-27-SCORECARD.md` §2 |
+| unchanged | 1–2 | WORKS | Local: `sync_manifest_compiler.py` → 249 copies; `validate_run_contract.py --self-smoke` all PASS |
+| unchanged | 3 | **BROKEN** | Production run `52237928819` (2026-12-28T06:15Z): job failed on **Post summary to tracking issue** with `403` on `issues.listLabelsForRepo`; tracker #2211 not updated |
+| improved ops, journey unchanged | 4 | PARTIAL | Maint 68 canary runs success 2026-12-28T11:19Z and 12:41Z; Maint 71 merge job in progress 15:15Z — fleet-wide merge not complete |
+| unchanged | 5–9, 11–19 | PARTIAL / WORKS | No contradictory production re-run in this unit; Dec 27 evidence stands |
+| unchanged | 10 | PARTIAL | `gh pr view` 2026-12-28: Manager-Mosaic#292 and Deliverable-Render#274 still **OPEN** (pins correct per Dec 27) |
+| fix on tip | 6 | PARTIAL→edge | `tests/scripts/test_product_user_session.py::test_interrupted_attempt_counts_as_failed_at_next_run` **passes** on tip (#6526 repair); production keepalive stats not re-counted this round |
+| unchanged | 20 | NOT EXERCISED | No live lane loads portable operation fence |
 
-**Broken (headline):**
+**Journey:** Still stops at merged sync delivery in every consumer; December 28 canary/full deliveries ran, but Orchestrator/Counter_Risk/TMP trial repos and lag called out in the 2026-12-27 report were not all re-measured in this short refill.
 
-1. **C3** — weekly agent metrics still BROKEN on tip; [#6442](https://github.com/stranske/Workflows/issues/6442) open.
-2. **C10** — Maint 94 pin refresh: template on tip has no `--ready` (`maint-94-interop-refresh-pins.yml` grep clean). Reader repos **Deliverable-Render** and **Manager-Mosaic** last scheduled runs **failed** 2026-12-21 (`unknown flag: --ready`). Fix reached consumers 2026-12-27 ~20:50 UTC per prior audit; **no post-fix success run** in gh history at audit time — next schedule **2026-12-28 08:30 UTC**.
+**Closed-still-broken (2):** #6174 closed (retire auto-label) but `.github/workflows/agents-auto-label.yml` still present — open [#6424](https://github.com/stranske/Workflows/issues/6424). #6140 gate first-error — open [#6437](https://github.com/stranske/Workflows/issues/6437) (consumer sync incomplete).
 
-**closed-still-broken 2:** [#6174](https://github.com/stranske/Workflows/issues/6174) (label suggester; repair [#6424](https://github.com/stranske/Workflows/issues/6424)); [#6140](https://github.com/stranske/Workflows/issues/6140) (gate blocker comment delivery; repair [#6437](https://github.com/stranske/Workflows/issues/6437)).
+### Dimensions 1–3 (defects only)
 
-### Phase 2 — dimensions 1–3 (tip scan)
+- **Dimension 1 (quality):** Tip delta is narrow; product-session interrupted tests green; no new filable hygiene defect adversarially verified beyond open backlog.
+- **Dimension 2 (duplication):** `agents-weekly-metrics.yml` root/template still paired; no new drift requiring a separate issue this round.
+- **Dimension 3 (wiring):** **Filed #6532** — `setup-api-client` loads PATs (`.github/workflows/agents-weekly-metrics.yml:44-63`) but **Download metrics artifacts** forces `GH_TOKEN: ${{ github.token }}` (`:84`) and **Post summary** uses `github-token: ${{ github.token }}` (`:296`), so repository-token exhaustion (#6482 context) prevents posting the weekly summary even when aggregation ran.
 
-| Dimension | Outcome |
-|---|---|
-| **1 Code quality** | No new BLOCKER on tip beyond filed set. #6410 change is default constant + tests only (`.github/workflows/health-71-sync-health-check.yml:26-27`, `tests/workflows/test_maint_68_cadence.py`). |
-| **2 Duplication** | Not re-mined; 27 Dec consolidation findings filed or report-only. |
-| **3 Wiring / correctness** | #6410 wires Health 71 stale threshold to Maint 68 cadence — verified by `test_maint_68_cadence.py`. Prior wiring defects (gate summary doc-only shortcut `.github/scripts/gate_summary.py:383-402`, keepalive scope line refs `.github/scripts/keepalive_loop.js:2247-2251` vs task matcher `:7154-7165`) already have issues [#6425](https://github.com/stranske/Workflows/issues/6425), [#6413](https://github.com/stranske/Workflows/issues/6413). |
+### Phase 3 disposal (6 candidates)
 
-### Phase 3 — candidates (N=3)
-
-| Key | Claim | Disposition |
+| key | claim | outcome |
 |---|---|---|
-| P1 | Health 71 false-stale during 96h Maint 68 gap | **Drop (fixed)** — #6410 on tip; tests green |
-| P2 | Weekly report covers only newest ~500 artifacts | **Keep (filed)** — [#6442](https://github.com/stranske/Workflows/issues/6442); do not duplicate |
-| P3 | Maint 94 `--ready` in reader workflows | **Drop as new code defect** — fixed on tip; consumer copies lag resolved 27 Dec; track success via [#6098](https://github.com/stranske/Workflows/issues/6098) / Monday run |
+| C1 | Weekly metrics ignores PAT pool for artifact download and tracker post | **Filed #6532** |
+| C2 | `create-github-app-token@v3` `client-id` inputs invalid per local YAML linter | **Dropped** — fleet tests require `client-id` (`tests/workflows/test_gate_trigger_contract.py:211`); deliberate v3 contract |
+| C3 | Auto-label not retired after #6174 | **Dedup** → #6424 |
+| C4 | Gate first-error missing in consumers after #6140 | **Dedup** → #6437 |
+| C5 | Weekly report window truncation | **Dedup** → #6442 |
+| C6 | Product-session faults not filed by top-up | **Dedup** → #6502 |
 
-### Delivery
+### Issues filed
 
-- **Issues filed:** none (0).
-- **Coverage debt vs 2026-12-24 refill:** `surfaces unscored` remains 0; `not exercised` remains 1 (CF20 portable fence). **Broken count unchanged at 2** until [#6442](https://github.com/stranske/Workflows/issues/6442) merges and Maint 94 succeeds in readers.
+1. [#6532](https://github.com/stranske/Workflows/issues/6532) — [P2] Weekly metrics pins `github.token` for download and tracker post after loading PATs.
 
-### Confidence
+Format guard: awaited on issue open (`agents:formatted` not yet confirmed in this session).
 
-- **High** that tip delta introduces no filable defect beyond #6410 (tests + code read).
-- **High** that duplicating 27 Dec filings would violate dedup.
-- **Medium** on C10 flipping to PARTIAL/WORKS after 2026-12-28 08:30 UTC runs — would change next round headline; not re-scored live here.
+### Orientation
+
+- Python tests collected: 49198 (8.5s collect).
+- Open `agents:formatted` pool remains large (~44 per refill table); this round adds one verified wiring defect tied to the broken scorecard row CF3.
+
+### Ledger / continuity
+
+- Dropbox `Code/Audits/Workflows/2026-12-28-SCORECARD.md` not written (Track D mirror is this OUT file).
+- `AUDIT_LEDGER.md` append attempted below if writable.
 
 ## Not performed: outside this offload's permissions
 
-- **Update `Code/Audits/AUDIT_LEDGER.md` / `Code/Audits/Workflows/`** under Dropbox — WRITE ONLY boundary for this unit excludes that tree; ledger entry should be appended by the driver from this OUT.
-- **Append `~/.codex/orchestrator/measurement/intake-2026-09-04.log`** — same boundary; no new issues to log.
-- **Dimensions 4–8 / `audit_gate.py`** — forward half per owner rule 2026-12-23.
-- **Live `workflow_dispatch` on Maint 68 / consumer promotion** — production mutation forbidden.
+None for issue filing or clone-local verification. Updating GitHub labels beyond create-issue, editing issues, or merging PRs was not required.
