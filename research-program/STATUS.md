@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T14:49:56Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T14:59:37Z)
 
-Units: 611 — claimed 1, done 589, failed 16, queued 1, superseded 4
+Units: 611 — done 590, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -382,7 +382,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Counter_Risk--2026-12-27T02-08-52Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-27T14-14-24Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-28T02-23-16Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-27: cov | 6W/1P/0B/0F of 8 |
-| D-audit-Counter_Risk--2026-12-28T14-33-32Z | D | D | claimed | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-28: cov |  |
+| D-audit-Counter_Risk--2026-12-28T14-33-32Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-28: cov | 6W/1P/0B/0F of 8 |
 | D-audit-Deliverable-Render--2026-09-20T08-24-39Z | D | D | superseded | codex |  | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-20T20-25-18Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-21T08-38-08Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 2 <= 2) |  |
@@ -625,8 +625,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-28T12:29:12Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
-- 2026-12-28T12:44:15Z — unblock — enqueued D3-unblock-sweep-2026-12-28T12
 - 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — claimed by driver (agent cursor)
 - 2026-12-28T12:47:36Z — D3-unblock-sweep-2026-12-28T12 — done — cursor produced 768 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T12.md in 195s
@@ -637,6 +635,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-28T14:34:53Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-28T14:49:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — route — router picked cursor from ['cursor']
 - 2026-12-28T14:49:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — claimed by driver (agent cursor)
+- 2026-12-28T14:59:37Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — done — cursor produced 550 words at artifacts/audits/Counter_Risk-2026-12-28.md in 576s
+- 2026-12-28T14:59:37Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — evidence — 2 of 2 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-28T14-33-32Z
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

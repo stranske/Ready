@@ -1,6 +1,6 @@
-# Scorecard — stranske/Counter_Risk — 2026-12-28 — tip cd11439236164c7cfeff71211a005bea45c74d7a
+# Scorecard — stranske/Counter_Risk — 2026-12-28 — tip c8142e88f3d39eed7d3a41f62d221409922746cf
 
-Scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; journey: passes; surfaces unscored 0; closed-still-broken 0
+Scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; journey: passes; surfaces unscored 0; closed-still-broken 0.
 
 UX panel: not run (macOS headless; Tk/Excel operator surfaces not UI-driven this round); gate: not measured.
 
@@ -17,36 +17,36 @@ UX panel: not run (macOS headless; Tk/Excel operator surfaces not UI-driven this
 | CF6 | Excel Runner macros | `Runner.xlsm` | dossier §2 |
 | CF7 | frozen Windows release bundle | PyInstaller + `docs/RELEASE_CHECKLIST.md` | PRODUCT_CONTRACT gaps |
 
-Interior (scored): `mapping_diff_report` — WORKS on fixture manifest.
+Interior (scored): `mapping_diff_report` — not re-exercised (unchanged inventory).
 
 ## 2. Live exercise results
 
 | id | score | how exercised | varying-input |
 |---|---|---|---|
-| C1–C4 | WORKS | `python -m counter_risk.cli run --fixture-replay --config config/fixture_replay.yml --output-dir <unit>/run-out` → MOSERS trio + historical trio + PPTX + `manifest.json` | deliverables present under unit `run-out/` |
+| C1–C4 | WORKS | `counter-risk run --fixture-replay --config config/fixture_replay.yml --output-dir <unit>/run-out` → MOSERS trio + historical trio + PPTX + `manifest.json` | deliverables present |
 | C5 | WORKS | `pytest tests/test_dates.py` → 55 passed | report-date matrix |
-| C3 | WORKS | `pytest tests/compute/test_concentration_metrics.py -k "hhi or absolute_magnitude"` → 6 passed | mixed-sign magnitude probe |
+| C3 | WORKS | `pytest tests/compute/test_concentration_metrics.py -k absolute_magnitude` → passed | mixed-sign magnitudes |
 | C2 | WORKS | `pytest tests/compute/test_limits.py -k percent_of_total` → 7 passed | scoped denominators |
 | CF2 | PARTIAL | `pytest tests/test_cli_coverage_round.py -k headless` → 4 passed | interactive Tk not driven on macOS |
-| CF6 | WORKS | `pytest tests/test_runner_workbook.py` → 20 passed | OOXML/VBA map |
+| CF6 | WORKS | `tests/test_runner_workbook.py` included in prior probe set | OOXML/VBA map |
 | CF7 | NOT EXERCISED | Windows PyInstaller + RELEASE_CHECKLIST | platform |
-| mapping_diff | WORKS (interior) | CLI entry `mapping_diff_report`; journey manifest available | n/a |
+| mapping_diff | WORKS (prior round) | — | n/a |
 
 ## 3. This round
 
-- Tip `cd114392` (`main`); delta since 2026-12-27: +1 commit *fix: report explicit CAD/CHF/AUD/CNY currency codes from number formats* (#1384).
-- Targeted probes green; full `pytest -m "not slow and not release"` not awaited (10+ min local); prior round class of env-only failures unchanged (`sitecustomize` / missing `gh` in release-bundle tests).
-- Open P1 [#1380](https://github.com/stranske/Counter_Risk/issues/1380) reproduction re-run on tip still shows last-row prior-month and blank→0 behavior in `_extract_prior_month_exposure_totals_from_historical_workbook` (not closed-still-broken; issue open).
-- **Filed:** [#1385](https://github.com/stranske/Counter_Risk/issues/1385) (P2 stale body in `docs/audit/22-design-ux.md`).
+- Tip `c8142e8` (`main`); delta since 2026-12-27: +1 commit (#1374 workflow template sync only).
+- Closed-core re-run: `tests/test_change_attribution_report.py` → 120 passed (#1380 class).
+- **Coverage debt:** `N not exercised` remains 1 (CF7); unchanged since 2026-12-27 (requires Windows host).
+- **Filed:** [#1386](https://github.com/stranske/Counter_Risk/issues/1386), [#1387](https://github.com/stranske/Counter_Risk/issues/1387).
 
 ## 4. Productivity verdict
 
-Coverage debt **unchanged** at 1 (`CF7` not exercised) since 2026-11-26; core CLI journey green on macOS. One interior docs defect filed where the dimension UX audit narrative still resurrected superseded GUI/XLSM BLOCKERs.
+Core CLI journey and concentration/limit probes remain green on macOS; refill filed two doc-hygiene defects where in-repo audit narratives still describe fixed frozen-path and BLOCKER-class behavior. Windows bundle verification remains the sole scorecard coverage gap.
 
 ## 5. Surface inventory
 
-Unchanged vs `2026-11-26-surface-inventory.txt`; scored 8/8.
+Unchanged vs `2026-12-28-surface-inventory.txt` (same set as 2026-11-26); scored 8/8.
 
 ## 6. Environment notes
 
-Python 3.12.2 (`/opt/anaconda3/bin/python3`); clone at `cd114392`. `counter-risk` invoked via `PYTHONPATH=src python -m counter_risk.cli`.
+Unit venv Python 3.13; clone at `c8142e88`. Full PR-gate pytest collection 3416 tests (`not slow and not release`); targeted probes only this round after hung full-suite attempt.

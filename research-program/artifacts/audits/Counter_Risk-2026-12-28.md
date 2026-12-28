@@ -1,74 +1,79 @@
-Scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; journey: passes; surfaces unscored 0; closed-still-broken 0
+Scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; journey: passes; surfaces unscored 0; closed-still-broken 0.
 Forward half: separate review, see forward-status
 
-**Issues filed:** 1 — [#1385](https://github.com/stranske/Counter_Risk/issues/1385) (P2 stale `docs/audit/22-design-ux.md` body claims superseded XLSM/GUI BLOCKERs).
+**Issues filed:** 2 — [#1386](https://github.com/stranske/Counter_Risk/issues/1386) (P2 stale `AUDIT_REPORT.md` executive summary), [#1387](https://github.com/stranske/Counter_Risk/issues/1387) (P2 stale `23-windows-readiness.md` frozen crash/skip narrative).
 
-**Phase 3 candidates:** 9
+**Phase 3 candidates:** 8
 
 ## Run summary
 
 | Item | Value |
 |------|--------|
-| Unit | `D-audit-Counter_Risk--2026-12-28T02-23-16Z` (attempt 1) |
-| Tip audited | `main` @ `cd11439236164c7cfeff71211a005bea45c74d7a` |
-| Trigger | audit-refill: open agent-ready ≤25% of last set; coverage debt 1 unchanged since 2026-11-26 |
+| Unit | `D-audit-Counter_Risk--2026-12-28T14-33-32Z` (attempt 2) |
+| Tip audited | `main` @ `c8142e88f3d39eed7d3a41f62d221409922746cf` |
+| Trigger | audit-refill: coverage debt 1 (`not exercised` CF7) unchanged since 2026-12-27 |
 | Prior scorecard | 2026-12-27 @ `90eb13bd9aa466684fa2194131498b9b5fbf58f7` |
 
 ## Phase 0 — scope
 
 - **In scope:** `src/counter_risk/`, `config/`, `tests/`, operator docs; dimensions 1–3 + mandatory scorecard.
-- **Out of scope:** `.github/` (Workflows sync), `design-system/`, `node_modules/`, dimensions 4–8 (forward unit `D5-forward-Counter_Risk`, graded 2026-12-24).
+- **Out of scope:** `.github/` (Workflows sync), `design-system/`, `node_modules/`, dimensions 4–8 (forward unit graded 2026-12-24).
 - **Verification:** live CLI/pytest on macOS; CF7 Windows bundle not exercised.
 
 ## Phase 1 — orient
 
-- 3509 tests collected (`pytest --collect-only`).
-- Tip commit: explicit CAD/CHF/AUD/CNY currency format reporting (#1384).
-- CI: recent `Gate` workflow runs on side branches queued 25–50h; no fresh main Gate conclusion in the last five runs list entries.
+- 3513 tests collected; 3416 match `not slow and not release`.
+- Tip commit: workflow template sync (#1374); no application-code delta since prior audit.
 
 ## Phase 1.5 — scorecard
 
 Canonical mirror: `artifacts/audits/Counter_Risk-2026-12-28-SCORECARD.md`.
 
-- Primary journey: fixture-replay run → full package + `manifest.json` (unitdir `run-out/`).
-- Varying-input: concentration mixed-sign/HHI tests; limit `percent_of_total` scoping tests.
-- [#1380](https://github.com/stranske/Counter_Risk/issues/1380) reproduction block re-run on tip (prior-month row selection still wrong; issue remains open).
+- Primary journey: fixture-replay → full package + `manifest.json` (`run-out/`).
+- Varying-input: mixed-sign concentration regression; limit percent denominator tests; report-date suite.
+- **Coverage debt:** CF7 remains `NOT EXERCISED` (unchanged; cannot drain off macOS).
 
 ## Dimensions 1–3
 
 | Dim | Result |
 |-----|--------|
-| D1 | No new correctness defect verified on tip beyond already-open [#1380](https://github.com/stranske/Counter_Risk/issues/1380) (P1 change_attribution prior-month) and [#1382](https://github.com/stranske/Counter_Risk/issues/1382) (P3 utilization band float edge). Currency format expansion (#1384) covered by `tests/parsers/test_numeric.py`. |
-| D2 | Parser/coercer consolidation debt documented in-repo; no new isolated duplication defect this round. |
-| D3 | **Docs defect:** `docs/audit/22-design-ux.md` summary and body still describe inert XLSM labels, missing Ask-about, and main-thread GUI freeze despite fixes → filed [#1385](https://github.com/stranske/Counter_Risk/issues/1385). `docs/audit/23-windows-readiness.md` still cites pre-`resolve_runtime_path` frozen-path BLOCKERs at stale line refs — deduped (no second filing; same historical-snapshot class as [#1375](https://github.com/stranske/Counter_Risk/issues/1375)/#1385). `run.json` still absent by documented contract only (`docs/contracts/run-contract-v1.md:16-17`). |
+| D1 | No new runtime defect verified; concentration/limit regressions green on targeted pytest. |
+| D2 | No new consolidation defect filed (dead `pipeline.py` module already absent). |
+| D3 | Two **documentation** defects filed where dimension audit bodies contradict frozen-path and limit-escalation fixes on tip (#1386, #1387). Open code defect [#1382](https://github.com/stranske/Counter_Risk/issues/1382) (float band at 90%) already tracked. |
 
-## Phase 3 — adversarial disposal
+## Phase 3 — adversarial verification (disposition)
 
-| key | disposition |
-|-----|-------------|
-| C1 22-design-ux stale body | **Keep → #1385** |
-| C2 #1380 change_attribution | Drop — already open; reproduction confirmed on tip |
-| C3 #1382 utilization 90% band | Drop — already open |
-| C4 run.json emitter | Drop — documented no emitter; gate skips by design |
-| C5 percent denominator | Drop — fixed on tip; tests green |
-| C6 frozen path reconciliation | Drop — code uses `_name_registry_path` / `_resolve_limits_config_path` with `resolve_runtime_path` when frozen; doc stale only |
-| C7 CF7 frozen bundle | Drop — NOT EXERCISED (CF7) |
-| C8 #1375 wiring doc | Drop — closed; `20-functionality-wiring.md` body now matches tip |
-| C9 GUI headless operator errors | Drop — [#1272](https://github.com/stranske/Counter_Risk/issues/1272) closed; headless tests pass |
+| key | claim | disposition |
+|-----|-------|-------------|
+| C1 | `AUDIT_REPORT.md` executive summary lists fixed BLOCKERs as current | **Filed #1386** |
+| C2 | `23-windows-readiness.md` claims frozen reconciliation crash / skipped limits | **Filed #1387** |
+| C3 | `10-pipeline.md` body still claims fail-breach never RED | Drop: same fixes cited in #1386 scope; defer separate doc issue |
+| C4 | `22-design-ux.md` body XLSM/GUI BLOCKER narrative | Drop: open [#1385](https://github.com/stranske/Counter_Risk/issues/1385) |
+| C5 | Utilization band wrong at exactly 90% for some limits | Drop: open [#1382](https://github.com/stranske/Counter_Risk/issues/1382) |
+| C6 | NaN WAL via `exposure_maturity_schedule` | INSUFFICIENT_EVIDENCE: coercer path refactored; no `_coerce_float` on tip |
+| C7 | Shadow `pipeline.py` duplicate module | INSUFFICIENT_EVIDENCE: module absent |
+| C8 | CF7 frozen bundle path | NOT EXERCISED: platform boundary |
 
-## Filing
+## Dedup / closed-issue checks
 
-- [#1385](https://github.com/stranske/Counter_Risk/issues/1385) — `priority:normal` + `bug` at create; format guard verdict not yet visible in `gh run list` (~minutes after create).
+- #1375 (wiring doc): **CLOSED** on tip; body matches current code.
+- #1380 (change attribution): `tests/test_change_attribution_report.py` 120 passed — not closed-still-broken.
 
-## Continuity
+## Issue filing
 
-- Intake log: appended `stranske/Counter_Risk|…/issue-body-22-design-ux.md|https://github.com/stranske/Counter_Risk/issues/1385` to `~/.codex/orchestrator/measurement/intake-2026-09-04.log`.
-- Checkpoint: `artifacts/audits/D-audit-Counter_Risk--2026-12-28T02-23-16Z.CHECKPOINT.md`.
+| Issue | Title |
+|-------|--------|
+| [#1386](https://github.com/stranske/Counter_Risk/issues/1386) | AUDIT_REPORT executive summary stale BLOCKERs |
+| [#1387](https://github.com/stranske/Counter_Risk/issues/1387) | 23-windows-readiness frozen crash narrative stale |
 
-## Not performed: outside this offload's permissions
+Format guard: no new workflow run yet for #1386/#1387 (issue open ~1 min); recheck `gh run list -R stranske/Counter_Risk` on accept.
 
-- None.
+## Storage
 
-## Coverage debt note
+- Scorecard: `Code/Audits/Counter_Risk/2026-12-28-SCORECARD.md` (mirror under `artifacts/audits/`).
+- Ledger: appended `AUDIT_LEDGER.md` entry 2026-12-28.
+- Intake log: `intake-2026-09-04.log` lines for #1386–#1387.
 
-`N not exercised` remains **1** (`CF7` Windows frozen bundle), unchanged since 2026-11-26 per refill trigger. Reducing it requires a Windows host running `docs/RELEASE_CHECKLIST.md`, not macOS audit capacity.
+## Verdict
+
+Product core path **works** on macOS maintainer CLI; **coverage debt unchanged** at 1 (`CF7` Windows verification). Refill restored agent-ready backlog with two verified doc defects; no new runtime BLOCKER found on tip.
