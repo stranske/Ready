@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T02:23:22Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-28T02:40:07Z)
 
-Units: 607 — claimed 1, done 585, failed 16, queued 1, superseded 4
+Units: 607 — done 586, failed 16, queued 1, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -379,7 +379,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Counter_Risk--2026-11-26T04-50-05Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-25: cov | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-27T02-08-52Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-27T14-14-24Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-11-26 is 3 | 6W/1P/0B/0F of 8 |
-| D-audit-Counter_Risk--2026-12-28T02-23-16Z | D | D | claimed | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-27: cov |  |
+| D-audit-Counter_Risk--2026-12-28T02-23-16Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-27: cov | 6W/1P/0B/0F of 8 |
 | D-audit-Deliverable-Render--2026-09-20T08-24-39Z | D | D | superseded | codex |  | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-20T20-25-18Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-21T08-38-08Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 2 <= 2) |  |
@@ -621,8 +621,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-27T23:29:14Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
-- 2026-12-27T23:44:16Z — verify — enqueued D4-verify-merged-2026-12-27T23
 - 2026-12-27T23:44:19Z — D4-verify-merged-2026-12-27T23 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-27T23:44:19Z — D4-verify-merged-2026-12-27T23 — claimed by driver (agent cursor)
 - 2026-12-27T23:44:20Z — mirror — deferred — Ready#804 exact-head sync review; publication resumes by 2026-12-28T00:15:36+00:00; local work continues
@@ -633,6 +631,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-28T02:23:16Z — refill — Counter_Risk: scorecard 2026-12-27: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-11-26 (1) → audit queued
 - 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — claimed by driver (agent cursor)
+- 2026-12-28T02:40:06Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — done — cursor produced 553 words at artifacts/audits/Counter_Risk-2026-12-28.md in 998s
+- 2026-12-28T02:40:07Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — evidence — 1 of 1 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-28T02-23-16Z
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

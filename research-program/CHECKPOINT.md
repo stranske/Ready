@@ -6331,3 +6331,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-28T02:23:16Z — refill — Counter_Risk: scorecard 2026-12-27: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-11-26 (1) → audit queued
 ## 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-28T02:23:22Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — claimed by driver (agent cursor)
+## 2026-12-28T02:40:06Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — done — cursor produced 553 words at artifacts/audits/Counter_Risk-2026-12-28.md in 998s
+## 2026-12-28T02:40:07Z — D-audit-Counter_Risk--2026-12-28T02-23-16Z — evidence — 1 of 1 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-28T02-23-16Z
