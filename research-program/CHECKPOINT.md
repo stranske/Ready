@@ -6342,3 +6342,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-28T04:33:14Z — D3-unblock-sweep-2026-12-28T04 — done — cursor produced 801 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T04.md in 164s
 ## 2026-12-28T05:05:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 ## 2026-12-28T12:29:12Z — inbox — read FAILED — gh: API rate limit exceeded for user ID 23046322. If you reach out to GitHub Support for help, pleas
+## 2026-12-28T12:44:15Z — unblock — enqueued D3-unblock-sweep-2026-12-28T12
+## 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-28T12:44:15Z — D3-unblock-sweep-2026-12-28T12 — claimed by driver (agent cursor)
