@@ -6430,3 +6430,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T15:24:26Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
 ## 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
+## 2026-12-29T16:19:29Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
+## 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent cursor)

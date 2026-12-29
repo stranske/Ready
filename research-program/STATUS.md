@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T15:39:28Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T16:34:32Z)
 
 Units: 622 — claimed 1, done 597, failed 19, queued 1, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=ok claude=warn cursor=ok gemini=ok vibe=shed muse=ok
+Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 2, passed 0; top ideas: working 1, in flight 1 (filed 0, being checked 1), dropped 1; next: none due
@@ -387,7 +387,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Counter_Risk--2026-12-28T02-23-16Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-27: cov | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-28T14-33-32Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-28: cov | 6W/1P/0B/0F of 8 |
 | D-audit-Counter_Risk--2026-12-29T02-35-34Z | D | D | done | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-28: cov | 6W/1P/0B/0F of 8 |
-| D-audit-Counter_Risk--2026-12-29T14-44-22Z | D | D | claimed | codex | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-28: cov |  |
+| D-audit-Counter_Risk--2026-12-29T14-44-22Z | D | D | claimed | cursor | driver | Audit stranske/Counter_Risk and file issues (scorecard 2026-12-28: cov |  |
 | D-audit-Deliverable-Render--2026-09-20T08-24-39Z | D | D | superseded | codex |  | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-20T20-25-18Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 1 <= 2) |  |
 | D-audit-Deliverable-Render--2026-09-21T08-38-08Z | D | D | done | cursor | driver | Audit stranske/Deliverable-Render and file issues (supply 2 <= 2) |  |
@@ -636,9 +636,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-29T13:23:19Z — D3-unblock-sweep-2026-12-29T13 — claimed by driver (agent cursor)
-- 2026-12-29T13:25:34Z — D3-unblock-sweep-2026-12-29T13 — done — cursor produced 773 words at artifacts/sweeps/D3-unblock-sweep-2026-12-29T13.md in 130s
-- 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked gemini from ['codex', 'gemini']
 - 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent gemini)
 - 2026-12-29T13:43:51Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — offload to gemini exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2026-12-29T14:44:20Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
@@ -648,12 +645,15 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T15:24:26Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
 - 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
+- 2026-12-29T16:19:29Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
+- 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
 - `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (0 d old, expires in 14 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
 - `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (0 d old, expires in 14 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
-- `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (4 d old, expires in 10 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
+- `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (5 d old, expires in 9 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 
 ## Questions
 
