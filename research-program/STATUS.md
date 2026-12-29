@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T14:44:25Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T15:39:28Z)
 
 Units: 622 — claimed 1, done 597, failed 19, queued 1, superseded 4
 Paused: False   Phase stops: []
@@ -636,9 +636,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-29T13:08:13Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — offload to codex exited 124; timed out after 2400s
-- 2026-12-29T13:23:18Z — unblock — enqueued D3-unblock-sweep-2026-12-29T13
-- 2026-12-29T13:23:19Z — D3-unblock-sweep-2026-12-29T13 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-29T13:23:19Z — D3-unblock-sweep-2026-12-29T13 — claimed by driver (agent cursor)
 - 2026-12-29T13:25:34Z — D3-unblock-sweep-2026-12-29T13 — done — cursor produced 773 words at artifacts/sweeps/D3-unblock-sweep-2026-12-29T13.md in 130s
 - 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked gemini from ['codex', 'gemini']
@@ -648,6 +645,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T14:44:22Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
 - 2026-12-29T14:44:25Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-29T14:44:25Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
+- 2026-12-29T15:24:26Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
+- 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
+- 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 

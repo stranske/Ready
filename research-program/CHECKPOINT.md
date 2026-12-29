@@ -6427,3 +6427,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T14:44:22Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
 ## 2026-12-29T14:44:25Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-29T14:44:25Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
+## 2026-12-29T15:24:26Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
+## 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
