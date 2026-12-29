@@ -312,3 +312,14 @@ Read 5 issues, 4 PRs, 5 runs; frozen 0; stale agent PRs 0; agent-ready 3. See un
 
 ## 2026-12-25T11:11:57.332970+00:00 — stranske/Pension-Data
 Read 7 issues, 6 PRs, 5 runs; frozen 0; stale agent PRs 1; agent-ready 5. See unit artifact for details.
+
+## D3-unblock-sweep-2026-12-29T21 — completed repositories
+- Workflows
+- Travel-Plan-Permission
+- Trend_Model_Project
+- Portable-Alpha-Extension-Model
+- Counter_Risk
+- Manager-Database
+- Inv-Man-Intake
+- Pension-Data
+See D3-unblock-sweep-2026-12-29T21.CHECKPOINT.md and OUT for evidence and limitations.
