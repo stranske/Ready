@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T18:09:31Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T18:14:47Z)
 
-Units: 623 — claimed 1, done 599, failed 19, superseded 4
+Units: 623 — done 600, failed 19, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=ok cursor=warn gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -632,12 +632,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D6-check-Orchestrator--2026-12-28T23-56-13Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-29T06-04-21Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
 | D6-check-Workflows--2026-12-29T12-09-24Z | D | D | failed | gemini |  | Use what stranske/Workflows/issues/6458 added to Workflows and say whe |  |
-| D6-check-Workflows--2026-12-29T18-09-31Z | D | D | claimed | gemini | driver | Use what stranske/Workflows/issues/6458 added to Workflows and say whe |  |
+| D6-check-Workflows--2026-12-29T18-09-31Z | D | D | done | gemini | driver | Use what stranske/Workflows/issues/6458 added to Workflows and say whe |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent cursor)
 - 2026-12-29T16:41:51Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — done — cursor produced 603 words at artifacts/audits/Counter_Risk-2026-12-29.md in 434s
 - 2026-12-29T16:56:55Z — D-audit-Workflows--2026-12-29T14-44-20Z — route — router picked codex from ['codex', 'cursor']
@@ -649,6 +648,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T18:09:31Z — forward — queued D6-check-Workflows--2026-12-29T18-09-31Z
 - 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — route — router picked gemini from ['codex', 'cursor', 'gemini']
 - 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — claimed by driver (agent gemini)
+- 2026-12-29T18:14:47Z — D6-check-Workflows--2026-12-29T18-09-31Z — done — gemini produced 1045 words at artifacts/forward-checks/Workflows--2026-12-29T18-09-31Z.md in 311s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
