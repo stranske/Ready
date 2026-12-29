@@ -7,7 +7,7 @@
 | B7-PROGRAM-PLAN-v3.md | 2 | 2 | 0 |
 | C-skill-curriculum.md | 0 | 0 | 0 |
 | R1-legal-decomposition.md | 17 | 14 | 3 |
-| R2-consultant-report-diffing.md | 16 | 16 | 0 |
+| R2-consultant-report-diffing.md | 16 | 15 | 1 |
 | R3-manager-mosaic-synthesis.md | 12 | 12 | 0 |
 | R4-document-access-substrate.md | 15 | 10 | 5 |
 | R5-output-substrate.md | 10 | 9 | 1 |
@@ -23,6 +23,10 @@
 - https://kirasystems.com/files/ebooks/KiraSystems-Ebook-AiDrivenContractAnalysis.pdf
 - https://repository.tudelft.nl/file/File_e0c6743a-a0db-46b6-8227-557db173ea98
 - https://www.litera.com/blog/kira-grid-chat-cross-document-due-diligence
+
+## Unreachable in R2-consultant-report-diffing.md
+
+- https://aclanthology.org/D19-1136
 
 ## Unreachable in R4-document-access-substrate.md
 
