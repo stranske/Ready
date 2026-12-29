@@ -6423,3 +6423,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked gemini from ['codex', 'gemini']
 ## 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent gemini)
 ## 2026-12-29T13:43:51Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — offload to gemini exited 70; agent reported OFFLOAD_INCOMPLETE
+## 2026-12-29T14:44:20Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
+## 2026-12-29T14:44:22Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
+## 2026-12-29T14:44:25Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-29T14:44:25Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
