@@ -6434,3 +6434,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent cursor)
 ## 2026-12-29T16:41:51Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — done — cursor produced 603 words at artifacts/audits/Counter_Risk-2026-12-29.md in 434s
+## 2026-12-29T16:56:55Z — D-audit-Workflows--2026-12-29T14-44-20Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-29T16:56:55Z — D-audit-Workflows--2026-12-29T14-44-20Z — claimed by driver (agent codex)
