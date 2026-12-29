@@ -6364,3 +6364,18 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-28T20:51:59Z — D3-unblock-sweep-2026-12-28T20 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-28T20:51:59Z — D3-unblock-sweep-2026-12-28T20 — claimed by driver (agent cursor)
 ## 2026-12-28T20:54:12Z — D3-unblock-sweep-2026-12-28T20 — done — cursor produced 707 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T20.md in 128s
+## 2026-12-28T23:26:00Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+## 2026-12-28T23:41:10Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+## 2026-12-28T23:56:12Z — verify — enqueued D4-verify-merged-2026-12-28T23
+## 2026-12-28T23:56:13Z — forward — queued D6-check-Orchestrator--2026-12-28T23-56-13Z
+## 2026-12-28T23:56:15Z — D4-verify-merged-2026-12-28T23 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-28T23:56:15Z — D4-verify-merged-2026-12-28T23 — claimed by driver (agent cursor)
+## 2026-12-28T23:56:15Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+## 2026-12-29T00:04:46Z — D4-verify-merged-2026-12-28T23 — done — cursor produced 805 words at artifacts/verification/D4-verify-merged-2026-12-28T23.md in 507s
+## 2026-12-29T00:04:46Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+## 2026-12-29T00:19:48Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-29T00:19:48Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent codex)
+## 2026-12-29T00:19:49Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+## 2026-12-29T00:21:35Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — codex left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-28T23-56-13Z.md; rotatin
+## 2026-12-29T00:37:07Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked cursor from ['cursor']
+## 2026-12-29T00:37:07Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent cursor)

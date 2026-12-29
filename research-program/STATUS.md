@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-28T23:10:57Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T00:37:07Z)
 
-Units: 612 — done 592, failed 16, superseded 4
+Units: 614 — claimed 1, done 593, failed 16, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=warn vibe=ok muse=ok
+Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 2, passed 0; top ideas: working 1, in flight 2 (filed 2, being checked 0), dropped 0; next: none due
+Forward reviews: finished 2, passed 0; top ideas: working 1, in flight 2 (filed 1, being checked 1), dropped 0; next: none due
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -619,25 +619,27 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-25T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-26T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-27T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-28T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
+| D6-check-Orchestrator--2026-12-28T23-56-13Z | D | D | claimed | cursor | driver | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-28T14:49:56Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — claimed by driver (agent cursor)
-- 2026-12-28T14:59:37Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — done — cursor produced 550 words at artifacts/audits/Counter_Risk-2026-12-28.md in 576s
-- 2026-12-28T14:59:37Z — D-audit-Counter_Risk--2026-12-28T14-33-32Z — evidence — 2 of 2 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-28T14-33-32Z
-- 2026-12-28T15:14:41Z — D-audit-Workflows--2026-12-28T14-33-29Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-28T15:14:41Z — D-audit-Workflows--2026-12-28T14-33-29Z — claimed by driver (agent cursor)
-- 2026-12-28T15:20:00Z — D-audit-Workflows--2026-12-28T14-33-29Z — done — cursor produced 672 words at artifacts/audits/Workflows-2026-12-28.md in 314s
-- 2026-12-28T15:20:00Z — D-audit-Workflows--2026-12-28T14-33-29Z — evidence — 1 of 1 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-28T14-33-29Z
-- 2026-12-28T17:50:55Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
-- 2026-12-28T20:51:58Z — unblock — enqueued D3-unblock-sweep-2026-12-28T20
-- 2026-12-28T20:51:59Z — D3-unblock-sweep-2026-12-28T20 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-28T20:51:59Z — D3-unblock-sweep-2026-12-28T20 — claimed by driver (agent cursor)
-- 2026-12-28T20:54:12Z — D3-unblock-sweep-2026-12-28T20 — done — cursor produced 707 words at artifacts/sweeps/D3-unblock-sweep-2026-12-28T20.md in 128s
+- 2026-12-28T23:56:13Z — forward — queued D6-check-Orchestrator--2026-12-28T23-56-13Z
+- 2026-12-28T23:56:15Z — D4-verify-merged-2026-12-28T23 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-28T23:56:15Z — D4-verify-merged-2026-12-28T23 — claimed by driver (agent cursor)
+- 2026-12-28T23:56:15Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+- 2026-12-29T00:04:46Z — D4-verify-merged-2026-12-28T23 — done — cursor produced 805 words at artifacts/verification/D4-verify-merged-2026-12-28T23.md in 507s
+- 2026-12-29T00:04:46Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+- 2026-12-29T00:19:48Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
+- 2026-12-29T00:19:48Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent codex)
+- 2026-12-29T00:19:49Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
+- 2026-12-29T00:21:35Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — codex left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-28T23-56-13Z.md; rotatin
+- 2026-12-29T00:37:07Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked cursor from ['cursor']
+- 2026-12-29T00:37:07Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
