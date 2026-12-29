@@ -6415,3 +6415,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T12:12:25Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Workflows--2026-12-29T12-09-24Z.md; rotating 
 ## 2026-12-29T12:28:08Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked codex from ['codex', 'gemini']
 ## 2026-12-29T12:28:08Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent codex)
+## 2026-12-29T13:08:13Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — offload to codex exited 124; timed out after 2400s
+## 2026-12-29T13:23:18Z — unblock — enqueued D3-unblock-sweep-2026-12-29T13
+## 2026-12-29T13:23:19Z — D3-unblock-sweep-2026-12-29T13 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-29T13:23:19Z — D3-unblock-sweep-2026-12-29T13 — claimed by driver (agent cursor)
