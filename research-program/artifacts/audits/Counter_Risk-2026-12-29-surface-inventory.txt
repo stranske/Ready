@@ -1,0 +1,5 @@
+counter-risk run
+counter-risk gui
+counter-risk --log-level
+counter-risk --log-file
+mapping_diff_report

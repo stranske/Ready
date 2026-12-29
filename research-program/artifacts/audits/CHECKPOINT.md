@@ -1,3 +1,8 @@
+## 2026-12-29 — Counter_Risk (D-audit-Counter_Risk--2026-12-29T02-35-34Z) — COMPLETE
+- Phases 0–3 + scorecard @ tip `981cc0f`; dimensions 1–3 only; forward half deferred.
+- Scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; Phase 3 candidates 7; issues filed 1 ([#1396](https://github.com/stranske/Counter_Risk/issues/1396)).
+- OUT: `Counter_Risk-2026-12-29.md` (refill; coverage debt CF7 unchanged).
+
 ## 2026-12-28 — Workflows (D-audit-Workflows--2026-12-28T14-33-29Z) — COMPLETE
 - Phases 0–3 + scorecard @ tip `364bfcf4`; dimensions 1–3 only; forward half deferred.
 - Scorecard: 6 work / 12 partial / 1 broken / 0 fabricated / 1 not exercised of 20; Phase 3 candidates 6; issues filed 1 ([#6532](https://github.com/stranske/Workflows/issues/6532)).
