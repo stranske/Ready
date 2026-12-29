@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T00:55:04Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T01:50:08Z)
 
-Units: 614 — claimed 1, done 593, failed 16, superseded 4
+Units: 614 — done 593, failed 17, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -623,12 +623,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
-| D6-check-Orchestrator--2026-12-28T23-56-13Z | D | D | claimed | codex | driver | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
+| D6-check-Orchestrator--2026-12-28T23-56-13Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-28T23:56:15Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
 - 2026-12-29T00:04:46Z — D4-verify-merged-2026-12-28T23 — done — cursor produced 805 words at artifacts/verification/D4-verify-merged-2026-12-28T23.md in 507s
 - 2026-12-29T00:04:46Z — mirror — deferred — Ready#818 exact-head sync review; publication resumes by 2026-12-29T01:14:56+00:00; local work continues
 - 2026-12-29T00:19:48Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
@@ -640,6 +639,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T00:39:27Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-28T23-56-13Z.md; rotati
 - 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent codex)
+- 2026-12-29T01:35:05Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — offload to codex exited 124; timed out after 2400s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
