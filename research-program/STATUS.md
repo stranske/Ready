@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T17:52:01Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T17:54:29Z)
 
-Units: 622 — claimed 1, done 598, failed 19, superseded 4
+Units: 622 — done 599, failed 19, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=ok cursor=warn gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -503,7 +503,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-12-28T02-23-14Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 2 brok | 4W/13P/2B/0F of 20 |
 | D-audit-Workflows--2026-12-28T14-33-29Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 6W/12P/1B/0F of 20 |
 | D-audit-Workflows--2026-12-29T02-35-32Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/6P/1B/0F of 11 |
-| D-audit-Workflows--2026-12-29T14-44-20Z | D | D | claimed | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok |  |
+| D-audit-Workflows--2026-12-29T14-44-20Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/7P/0B/0F of 11 |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -636,7 +636,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-29T15:24:26Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
 - 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-29T15:39:28Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent codex)
 - 2026-12-29T16:19:29Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — fail — offload to codex exited 124; timed out after 2400s
@@ -648,6 +647,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T17:36:57Z — D-audit-Workflows--2026-12-29T14-44-20Z — fail — offload to codex exited 124; timed out after 2400s
 - 2026-12-29T17:52:01Z — D-audit-Workflows--2026-12-29T14-44-20Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-29T17:52:01Z — D-audit-Workflows--2026-12-29T14-44-20Z — claimed by driver (agent cursor)
+- 2026-12-29T17:54:29Z — D-audit-Workflows--2026-12-29T14-44-20Z — done — cursor produced 760 words at artifacts/audits/Workflows-2026-12-29.md in 142s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 

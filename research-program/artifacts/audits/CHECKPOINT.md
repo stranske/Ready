@@ -1,3 +1,9 @@
+## 2026-12-29 — Workflows (D-audit-Workflows--2026-12-29T14-44-20Z) — COMPLETE
+- Attempt 2; phases 0–3 + scorecard @ tip `57e0bc904`; dimensions 1–3 only; forward half deferred.
+- Scorecard: 4 work / 7 partial / 0 broken / 0 fabricated / 0 not exercised of 11; Phase 3 candidates 5; issues filed 0.
+- Δ vs `e15e49ae` refill: CF3 **broken→partial** ([#6532](https://github.com/stranske/Workflows/issues/6532)/[#6610](https://github.com/stranske/Workflows/pull/6610)); closed-still-broken 2→1 ([#6424](https://github.com/stranske/Workflows/issues/6424) cleared).
+- OUT: `Workflows-2026-12-29.md` (attempt 2 overwrites mirror with tip `57e0bc904`).
+
 ## 2026-12-29 — Counter_Risk (D-audit-Counter_Risk--2026-12-29T14-44-22Z) — COMPLETE
 - Phases 0–3 + scorecard @ tip `ae7a356`; dimensions 1–3 only; forward half deferred.
 - Scorecard: 6 work / 1 partial / 0 broken / 0 fabricated / 1 not exercised of 8; Phase 3 candidates 6; issues filed 0 (open #1387; #1396 closed on tip).
