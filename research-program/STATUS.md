@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T02:56:29Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T03:00:11Z)
 
-Units: 616 — claimed 1, done 594, failed 17, superseded 4
+Units: 616 — done 595, failed 17, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=ok muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -499,7 +499,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-12-24T01-30-12Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-23: covera | 5W/8P/0B/0F of 13 |
 | D-audit-Workflows--2026-12-28T02-23-14Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 2 brok | 4W/13P/2B/0F of 20 |
 | D-audit-Workflows--2026-12-28T14-33-29Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 6W/12P/1B/0F of 20 |
-| D-audit-Workflows--2026-12-29T02-35-32Z | D | D | claimed | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok |  |
+| D-audit-Workflows--2026-12-29T02-35-32Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/6P/1B/0F of 11 |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -630,7 +630,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-29T00:37:07Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent cursor)
 - 2026-12-29T00:39:27Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-28T23-56-13Z.md; rotati
 - 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent codex)
@@ -642,6 +641,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T02:41:20Z — D-audit-Counter_Risk--2026-12-29T02-35-34Z — done — cursor produced 570 words at artifacts/audits/Counter_Risk-2026-12-29.md in 337s
 - 2026-12-29T02:56:29Z — D-audit-Workflows--2026-12-29T02-35-32Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-29T02:56:29Z — D-audit-Workflows--2026-12-29T02-35-32Z — claimed by driver (agent cursor)
+- 2026-12-29T03:00:11Z — D-audit-Workflows--2026-12-29T02-35-32Z — done — cursor produced 716 words at artifacts/audits/Workflows-2026-12-29.md in 214s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
