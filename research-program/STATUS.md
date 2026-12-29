@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T12:09:24Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T12:28:08Z)
 
 Units: 619 — claimed 1, done 596, failed 18, superseded 4
 Paused: False   Phase stops: []
@@ -628,14 +628,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-28T23-56-13Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-29T06-04-21Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
-| D6-check-Workflows--2026-12-29T12-09-24Z | D | D | claimed | cursor | driver | Use what stranske/Workflows/issues/6458 added to Workflows and say whe |  |
+| D6-check-Workflows--2026-12-29T12-09-24Z | D | D | claimed | codex | driver | Use what stranske/Workflows/issues/6458 added to Workflows and say whe |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-29T06:04:22Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — route — router picked codex from ['codex', 'cursor']
-- 2026-12-29T06:04:22Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — claimed by driver (agent codex)
-- 2026-12-29T06:44:47Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — fail — offload to codex exited 124; timed out after 2400s
 - 2026-12-29T07:02:38Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-29T07:02:38Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — claimed by driver (agent cursor)
 - 2026-12-29T07:04:28Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-29T06-04-21Z.md; rotati
@@ -645,9 +642,13 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T12:09:24Z — forward — queued D6-check-Workflows--2026-12-29T12-09-24Z
 - 2026-12-29T12:09:24Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked cursor from ['codex', 'cursor', 'gemini']
 - 2026-12-29T12:09:24Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent cursor)
+- 2026-12-29T12:12:25Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Workflows--2026-12-29T12-09-24Z.md; rotating 
+- 2026-12-29T12:28:08Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked codex from ['codex', 'gemini']
+- 2026-12-29T12:28:08Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent codex)
 
-## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 2 live, 0 expired
+## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
+- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (0 d old, expires in 14 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
 - `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (0 d old, expires in 14 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
 - `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (4 d old, expires in 10 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 

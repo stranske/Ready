@@ -6412,3 +6412,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T12:09:24Z — forward — queued D6-check-Workflows--2026-12-29T12-09-24Z
 ## 2026-12-29T12:09:24Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked cursor from ['codex', 'cursor', 'gemini']
 ## 2026-12-29T12:09:24Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent cursor)
+## 2026-12-29T12:12:25Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Workflows--2026-12-29T12-09-24Z.md; rotating 
+## 2026-12-29T12:28:08Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked codex from ['codex', 'gemini']
+## 2026-12-29T12:28:08Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent codex)
