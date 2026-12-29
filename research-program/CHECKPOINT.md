@@ -6440,3 +6440,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T17:52:01Z — D-audit-Workflows--2026-12-29T14-44-20Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-29T17:52:01Z — D-audit-Workflows--2026-12-29T14-44-20Z — claimed by driver (agent cursor)
 ## 2026-12-29T17:54:29Z — D-audit-Workflows--2026-12-29T14-44-20Z — done — cursor produced 760 words at artifacts/audits/Workflows-2026-12-29.md in 142s
+## 2026-12-29T18:09:31Z — forward — queued D6-check-Workflows--2026-12-29T18-09-31Z
+## 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — route — router picked gemini from ['codex', 'cursor', 'gemini']
+## 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — claimed by driver (agent gemini)
