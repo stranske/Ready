@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T13:25:35Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T13:40:38Z)
 
-Units: 620 — done 597, failed 18, queued 1, superseded 4
+Units: 620 — claimed 1, done 597, failed 18, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -629,13 +629,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-28T23-56-13Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-29T06-04-21Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
-| D6-check-Workflows--2026-12-29T12-09-24Z | D | D | queued | codex |  | Use what stranske/Workflows/issues/6458 added to Workflows and say whe |  |
+| D6-check-Workflows--2026-12-29T12-09-24Z | D | D | claimed | gemini | driver | Use what stranske/Workflows/issues/6458 added to Workflows and say whe |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-29T07:22:36Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — fail — gemini left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-29T06-04-21Z.md; rotati
-- 2026-12-29T12:09:24Z — forward — queued D6-check-Workflows--2026-12-29T12-09-24Z
 - 2026-12-29T12:09:24Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked cursor from ['codex', 'cursor', 'gemini']
 - 2026-12-29T12:09:24Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent cursor)
 - 2026-12-29T12:12:25Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Workflows--2026-12-29T12-09-24Z.md; rotating 
@@ -646,6 +644,8 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T13:23:19Z — D3-unblock-sweep-2026-12-29T13 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-29T13:23:19Z — D3-unblock-sweep-2026-12-29T13 — claimed by driver (agent cursor)
 - 2026-12-29T13:25:34Z — D3-unblock-sweep-2026-12-29T13 — done — cursor produced 773 words at artifacts/sweeps/D3-unblock-sweep-2026-12-29T13.md in 130s
+- 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked gemini from ['codex', 'gemini']
+- 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent gemini)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
