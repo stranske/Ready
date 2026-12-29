@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T06:04:22Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T07:02:38Z)
 
 Units: 618 — claimed 1, done 596, failed 17, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=ok claude=shed cursor=ok gemini=ok vibe=shed muse=ok
+Capacity (Orchestrator): codex=warn claude=warn cursor=ok gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 2, passed 0; top ideas: working 1, in flight 2 (filed 1, being checked 1), dropped 0; next: none due
@@ -627,14 +627,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-28T23-56-13Z | D | D | failed | codex |  | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
-| D6-check-Orchestrator--2026-12-29T06-04-21Z | D | D | claimed | codex | driver | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
+| D6-check-Orchestrator--2026-12-29T06-04-21Z | D | D | claimed | cursor | driver | Use what stranske/Orchestrator/issues/2191 added to Orchestrator and s |  |
 | D5-forward-Counter_Risk--2026-12-24T21-33-22Z | D | D | done | cursor | driver | Forward review of stranske/Counter_Risk: what it should do next, tried |  |
 
 ## Last checkpoints
 
-- 2026-12-29T03:00:11Z — D-audit-Workflows--2026-12-29T02-35-32Z — done — cursor produced 716 words at artifacts/audits/Workflows-2026-12-29.md in 214s
-- 2026-12-29T03:45:50Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
-- 2026-12-29T04:01:13Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
 - 2026-12-29T04:16:18Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
 - 2026-12-29T04:31:22Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
 - 2026-12-29T05:01:28Z — unblock — enqueued D3-unblock-sweep-2026-12-29T05
@@ -644,6 +641,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T06:04:21Z — forward — queued D6-check-Orchestrator--2026-12-29T06-04-21Z
 - 2026-12-29T06:04:22Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-29T06:04:22Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — claimed by driver (agent codex)
+- 2026-12-29T06:44:47Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — fail — offload to codex exited 124; timed out after 2400s
+- 2026-12-29T07:02:38Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-29T07:02:38Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 

@@ -6402,3 +6402,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T06:04:21Z — forward — queued D6-check-Orchestrator--2026-12-29T06-04-21Z
 ## 2026-12-29T06:04:22Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-29T06:04:22Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — claimed by driver (agent codex)
+## 2026-12-29T06:44:47Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — fail — offload to codex exited 124; timed out after 2400s
+## 2026-12-29T07:02:38Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-29T07:02:38Z — D6-check-Orchestrator--2026-12-29T06-04-21Z — claimed by driver (agent cursor)
