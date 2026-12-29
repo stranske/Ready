@@ -6379,3 +6379,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T00:21:35Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — codex left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-28T23-56-13Z.md; rotatin
 ## 2026-12-29T00:37:07Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked cursor from ['cursor']
 ## 2026-12-29T00:37:07Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent cursor)
+## 2026-12-29T00:39:27Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-28T23-56-13Z.md; rotati
+## 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent codex)
