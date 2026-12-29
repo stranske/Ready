@@ -6422,3 +6422,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T13:25:34Z — D3-unblock-sweep-2026-12-29T13 — done — cursor produced 773 words at artifacts/sweeps/D3-unblock-sweep-2026-12-29T13.md in 130s
 ## 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — route — router picked gemini from ['codex', 'gemini']
 ## 2026-12-29T13:40:38Z — D6-check-Workflows--2026-12-29T12-09-24Z — claimed by driver (agent gemini)
+## 2026-12-29T13:43:51Z — D6-check-Workflows--2026-12-29T12-09-24Z — fail — offload to gemini exited 70; agent reported OFFLOAD_INCOMPLETE
