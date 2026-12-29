@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T21:16:28Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T21:31:31Z)
 
-Units: 623 — done 600, failed 19, superseded 4
+Units: 624 — claimed 1, done 600, failed 19, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=ok cursor=warn gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -364,6 +364,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-28T20 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-29T05 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-29T13 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-29T21 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -637,9 +638,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-29T16:34:32Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — claimed by driver (agent cursor)
-- 2026-12-29T16:41:51Z — D-audit-Counter_Risk--2026-12-29T14-44-22Z — done — cursor produced 603 words at artifacts/audits/Counter_Risk-2026-12-29.md in 434s
-- 2026-12-29T16:56:55Z — D-audit-Workflows--2026-12-29T14-44-20Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-29T16:56:55Z — D-audit-Workflows--2026-12-29T14-44-20Z — claimed by driver (agent codex)
 - 2026-12-29T17:36:57Z — D-audit-Workflows--2026-12-29T14-44-20Z — fail — offload to codex exited 124; timed out after 2400s
 - 2026-12-29T17:52:01Z — D-audit-Workflows--2026-12-29T14-44-20Z — route — router picked cursor from ['codex', 'cursor']
@@ -649,6 +647,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — route — router picked gemini from ['codex', 'cursor', 'gemini']
 - 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — claimed by driver (agent gemini)
 - 2026-12-29T18:14:47Z — D6-check-Workflows--2026-12-29T18-09-31Z — done — gemini produced 1045 words at artifacts/forward-checks/Workflows--2026-12-29T18-09-31Z.md in 311s
+- 2026-12-29T21:31:30Z — unblock — enqueued D3-unblock-sweep-2026-12-29T21
+- 2026-12-29T21:31:31Z — D3-unblock-sweep-2026-12-29T21 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-29T21:31:31Z — D3-unblock-sweep-2026-12-29T21 — claimed by driver (agent cursor)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
