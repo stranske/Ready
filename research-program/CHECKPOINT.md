@@ -6391,3 +6391,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T02:56:29Z — D-audit-Workflows--2026-12-29T02-35-32Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-29T02:56:29Z — D-audit-Workflows--2026-12-29T02-35-32Z — claimed by driver (agent cursor)
 ## 2026-12-29T03:00:11Z — D-audit-Workflows--2026-12-29T02-35-32Z — done — cursor produced 716 words at artifacts/audits/Workflows-2026-12-29.md in 214s
+## 2026-12-29T03:45:50Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
+## 2026-12-29T04:01:13Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
+## 2026-12-29T04:16:18Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
+## 2026-12-29T04:31:22Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues

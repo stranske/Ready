@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T03:30:17Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-29T04:46:23Z)
 
 Units: 616 — done 595, failed 17, superseded 4
 Paused: False   Phase stops: []
@@ -630,10 +630,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-29T00:39:27Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — cursor left no 'Works: yes|no' line at [LOCAL_HOME]/.codex/automations/research-program/artifacts/forward-checks/Orchestrator--2026-12-28T23-56-13Z.md; rotati
-- 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
-- 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent codex)
-- 2026-12-29T01:35:05Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — offload to codex exited 124; timed out after 2400s
 - 2026-12-29T02:35:32Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
 - 2026-12-29T02:35:34Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
 - 2026-12-29T02:35:38Z — D-audit-Counter_Risk--2026-12-29T02-35-34Z — route — router picked cursor from ['codex', 'cursor']
@@ -642,6 +638,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-29T02:56:29Z — D-audit-Workflows--2026-12-29T02-35-32Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-29T02:56:29Z — D-audit-Workflows--2026-12-29T02-35-32Z — claimed by driver (agent cursor)
 - 2026-12-29T03:00:11Z — D-audit-Workflows--2026-12-29T02-35-32Z — done — cursor produced 716 words at artifacts/audits/Workflows-2026-12-29.md in 214s
+- 2026-12-29T03:45:50Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
+- 2026-12-29T04:01:13Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
+- 2026-12-29T04:16:18Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
+- 2026-12-29T04:31:22Z — mirror — deferred — Ready#823 exact-head sync review; publication resumes by 2026-12-29T05:43:46+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 1 live, 0 expired
 
