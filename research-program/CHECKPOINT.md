@@ -6383,3 +6383,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-29T00:55:04Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — claimed by driver (agent codex)
 ## 2026-12-29T01:35:05Z — D6-check-Orchestrator--2026-12-28T23-56-13Z — fail — offload to codex exited 124; timed out after 2400s
+## 2026-12-29T02:35:32Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
+## 2026-12-29T02:35:34Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
+## 2026-12-29T02:35:38Z — D-audit-Counter_Risk--2026-12-29T02-35-34Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-29T02:35:38Z — D-audit-Counter_Risk--2026-12-29T02-35-34Z — claimed by driver (agent cursor)
