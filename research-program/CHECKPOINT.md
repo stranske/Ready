@@ -6487,3 +6487,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-30T15:04:11Z — D-audit-Workflows--2026-12-30T15-04-06Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-30T15:04:11Z — D-audit-Workflows--2026-12-30T15-04-06Z — claimed by driver (agent cursor)
 ## 2026-12-30T15:16:13Z — D-audit-Workflows--2026-12-30T15-04-06Z — done — gemini produced 1760 words at artifacts/audits/Workflows-2026-12-30.md in 716s
+## 2026-12-30T21:50:07Z — unblock — enqueued D3-unblock-sweep-2026-12-30T21
+## 2026-12-30T21:50:07Z — D3-unblock-sweep-2026-12-30T21 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-30T21:50:07Z — D3-unblock-sweep-2026-12-30T21 — claimed by driver (agent cursor)
