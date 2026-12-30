@@ -6468,3 +6468,10 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-30T02:57:57Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — evidence — 1 of 1 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-30T02-53-13Z
 ## 2026-12-30T03:13:01Z — D-audit-Workflows--2026-12-30T02-53-11Z — route — router picked codex from ['codex', 'cursor']
 ## 2026-12-30T03:13:01Z — D-audit-Workflows--2026-12-30T02-53-11Z — claimed by driver (agent codex)
+## 2026-12-30T03:14:40Z — D-audit-Workflows--2026-12-30T02-53-11Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+## 2026-12-30T03:30:59Z — D-audit-Workflows--2026-12-30T02-53-11Z — route — router picked cursor from ['cursor']
+## 2026-12-30T03:30:59Z — D-audit-Workflows--2026-12-30T02-53-11Z — claimed by driver (agent cursor)
+## 2026-12-30T03:31:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-30T03:51:18Z — D-audit-Workflows--2026-12-30T02-53-11Z — done — gemini produced 1947 words at artifacts/audits/Workflows-2026-12-30.md in 1095s
+## 2026-12-30T03:51:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+## 2026-12-30T04:06:22Z — mirror — FAILED — RuntimeError; pending commits retained for next tick

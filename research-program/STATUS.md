@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-30T03:13:01Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-30T04:21:24Z)
 
-Units: 627 — claimed 1, done 603, failed 19, superseded 4
+Units: 627 — done 604, failed 19, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=shed cursor=warn gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -506,7 +506,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-12-28T14-33-29Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 6W/12P/1B/0F of 20 |
 | D-audit-Workflows--2026-12-29T02-35-32Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/6P/1B/0F of 11 |
 | D-audit-Workflows--2026-12-29T14-44-20Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/7P/0B/0F of 11 |
-| D-audit-Workflows--2026-12-30T02-53-11Z | D | D | claimed | codex | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok |  |
+| D-audit-Workflows--2026-12-30T02-53-11Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -641,18 +641,18 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-30T00:07:11Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
-- 2026-12-30T00:22:17Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
-- 2026-12-30T00:37:19Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
-- 2026-12-30T00:52:22Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
-- 2026-12-30T02:53:11Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
-- 2026-12-30T02:53:13Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
-- 2026-12-30T02:53:16Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-30T02:53:16Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — claimed by driver (agent cursor)
 - 2026-12-30T02:57:57Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — done — cursor produced 604 words at artifacts/audits/Counter_Risk-2026-12-30.md in 275s
 - 2026-12-30T02:57:57Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — evidence — 1 of 1 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-30T02-53-13Z
 - 2026-12-30T03:13:01Z — D-audit-Workflows--2026-12-30T02-53-11Z — route — router picked codex from ['codex', 'cursor']
 - 2026-12-30T03:13:01Z — D-audit-Workflows--2026-12-30T02-53-11Z — claimed by driver (agent codex)
+- 2026-12-30T03:14:40Z — D-audit-Workflows--2026-12-30T02-53-11Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2026-12-30T03:30:59Z — D-audit-Workflows--2026-12-30T02-53-11Z — route — router picked cursor from ['cursor']
+- 2026-12-30T03:30:59Z — D-audit-Workflows--2026-12-30T02-53-11Z — claimed by driver (agent cursor)
+- 2026-12-30T03:31:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+- 2026-12-30T03:51:18Z — D-audit-Workflows--2026-12-30T02-53-11Z — done — gemini produced 1947 words at artifacts/audits/Workflows-2026-12-30.md in 1095s
+- 2026-12-30T03:51:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
+- 2026-12-30T04:06:22Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 

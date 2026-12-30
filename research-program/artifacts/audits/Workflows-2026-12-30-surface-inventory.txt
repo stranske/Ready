@@ -1,0 +1,390 @@
+kind	surface	core_function	production_runs_total	last_run
+pycli	.github/scripts/autofix_emit_report.py	8		
+pycli	.github/scripts/consumer_sync/maint90_run_regression.py	4		
+pycli	.github/scripts/decode_raw_input.py	12		
+pycli	.github/scripts/fallback_split.py	12		
+pycli	.github/scripts/gate_summary.py	5		
+pycli	.github/scripts/health_summarize.py	3		
+pycli	.github/scripts/issue_format.py	9		
+pycli	.github/scripts/parse_chatgpt_topics.py	12		
+pycli	.github/scripts/render_cosmetic_summary.py	8		
+pycli	.github/scripts/resolve_alert_issue.py	3		
+pycli	.github/scripts/verifier_correction_profile.py	7		
+pycli	.github/scripts/verifier_verdict_json.py	7		
+pycli	scripts/agent_model_table.py	6		
+pycli	scripts/aggregate_agent_metrics.py	5		
+pycli	scripts/aggregate_metrics.py	5		
+pycli	scripts/aggregate_repo_metrics.py	5		
+pycli	scripts/analyze_api_rate_limits.py	6		
+pycli	scripts/analyze_codex_session.py	6		
+pycli	scripts/audit_belt_ledger_completion.py	6		
+pycli	scripts/auto_type_hygiene.py	8		
+pycli	scripts/bootstrap_consumer_settings.py	11		
+pycli	scripts/build_autofix_pr_comment.py	8		
+pycli	scripts/check_agents_md_freshness.py	3		
+pycli	scripts/check_api_wrapper_guard.py	13		
+pycli	scripts/check_checks_reported.py	5		
+pycli	scripts/check_codex_cli_freshness.py	6		
+pycli	scripts/check_deliberate_break.py	5		
+pycli	scripts/check_docs_drift.py	16		
+pycli	scripts/check_durable_tracker_liveness.py	3		
+pycli	scripts/check_gate_diff_quality.py	5		
+pycli	scripts/check_gate_python_job_timings.py	5		
+pycli	scripts/check_issue_consistency.py	5		
+pycli	scripts/check_lock_release_age.py	15		
+pycli	scripts/check_model_tables.py	7		
+pycli	scripts/check_template_drift.py	4		
+pycli	scripts/check_test_reversal.py	5		
+pycli	scripts/check_unreadable_workflows.py	5		2026-12-30 (added)
+pycli	scripts/ci_cosmetic_repair.py	5		
+pycli	scripts/ci_coverage_delta.py	5		
+pycli	scripts/ci_history.py	5		
+pycli	scripts/ci_metrics.py	5		
+pycli	scripts/ci_time_budget.py	5		
+pycli	scripts/classify_test_failures.py	5		
+pycli	scripts/cleanup_labels.py	11		
+pycli	scripts/closer_core_package.py	20		
+pycli	scripts/closer_runtime.py	20		
+pycli	scripts/codex_auth_alert.py	6		
+pycli	scripts/consumer_sync/campaign_plan_managed_paths.py	4		
+pycli	scripts/consumer_sync/check_consumer_sync_drift.py	4		
+pycli	scripts/consumer_sync/check_template_drift.py	4		
+pycli	scripts/consumer_sync/check_workflow_action_pins.py	4		
+pycli	scripts/consumer_sync/consumer_delivery_digest.py	4		
+pycli	scripts/consumer_sync/dependency_sync_efficiency_metrics.py	4		
+pycli	scripts/consumer_sync/describe_sync_failure.py	4		2026-12-30 (added)
+pycli	scripts/consumer_sync/detect_product_edits.py	4		
+pycli	scripts/consumer_sync/publish_integration_sync.py	4		
+pycli	scripts/consumer_sync/sync_integration_coverage_omit.py	4		
+pycli	scripts/consumer_sync/sync_integration_manifest_subset.py	4		
+pycli	scripts/consumer_sync/validate_sync_target_dispositions.py	4		
+pycli	scripts/consumer_sync/validate_template_completeness.py	4		
+pycli	scripts/consumer_sync/validate_template_sync.py	4		
+pycli	scripts/coverage_history_append.py	5		
+pycli	scripts/create_verifier_labels.py	7		
+pycli	scripts/docs_drift_fix_agent.py	8		
+pycli	scripts/ensure_langsmith_fleet_artifact.py	7		
+pycli	scripts/export_keepalive_durability.py	6		
+pycli	scripts/fix_cosmetic_aggregate.py	5		
+pycli	scripts/fix_numpy_asserts.py	8		
+pycli	scripts/gate_detect_output_diff.py	5		
+pycli	scripts/gate_run_view_evidence.py	5		
+pycli	scripts/gate_runtime_evidence.py	5		
+pycli	scripts/generate_consumer_renovate_ownership.py	6		
+pycli	scripts/generate_residual_trend.py	6		
+pycli	scripts/guard_stable_plan_rotation.py	13		
+pycli	scripts/health85_budget_observations.py	5		
+pycli	scripts/health85_followup.py	5		
+pycli	scripts/interop_self_check.py	10		
+pycli	scripts/interop_status.py	10		
+pycli	scripts/issue_4284_completion.py	12		
+pycli	scripts/issue_dedup_smoke.py	12		
+pycli	scripts/keepalive/runner_workflow_churn.py	6		
+pycli	scripts/keepalive/runner_workflow_evidence.py	6		
+pycli	scripts/keepalive/validate_subscription_analysis_evidence.py	6		
+pycli	scripts/langchain/context_extractor.py	3		
+pycli	scripts/langchain/followup_issue_generator.py	7		
+pycli	scripts/langchain/issue_formatter.py	9		
+pycli	scripts/langchain/issue_optimizer.py	9		
+pycli	scripts/langchain/issue_pr_context.py	3		
+pycli	scripts/langchain/pr_verifier.py	7		
+pycli	scripts/langchain/task_decomposer.py	12		
+pycli	scripts/langchain/task_validator.py	9		
+pycli	scripts/langchain/topic_splitter.py	12		
+pycli	scripts/langchain/verdict_extract.py	7		
+pycli	scripts/langchain/verdict_policy.py	7		
+pycli	scripts/langchain/verifier_shadow.py	7		
+pycli	scripts/langsmith_fleet.py	7		
+pycli	scripts/langsmith_fleet_conformance.py	7		
+pycli	scripts/langsmith_observability_health.py	7		
+pycli	scripts/ledger_migrate_base.py	6		
+pycli	scripts/ledger_validate.py	3		
+pycli	scripts/list_registered_consumer_repos.py	11		
+pycli	scripts/maint52_refresh_keepalive_gates.py	6,15		2026-12-30 (added)
+pycli	scripts/maint52_wave_verify.py	15		2026-12-30 (added)
+pycli	scripts/maint_tool_version_check.py	15		
+pycli	scripts/measure_verifier_runtime.py	7		
+pycli	scripts/metrics_dashboard_generator.py	3		
+pycli	scripts/metrics_retention.py	3		
+pycli	scripts/model_eval/agy_judge_replay.py	7		
+pycli	scripts/model_eval/agy_pilot.py	7		
+pycli	scripts/model_eval/analyze_judge_ensemble.py	7		
+pycli	scripts/model_eval/create_model_eval_snapshot.py	7		
+pycli	scripts/model_eval/plan_model_eval.py	7		
+pycli	scripts/model_eval/prepare_model_promotion.py	7		
+pycli	scripts/model_eval/refresh_model_eval_candidates.py	7		
+pycli	scripts/model_eval/reproduce_muse13_screen.py	7		
+pycli	scripts/model_eval/run_judge_backend_screen.py	7		
+pycli	scripts/model_eval/run_model_eval_api_confirm.py	7		
+pycli	scripts/model_eval/run_model_eval_cli_screen.py	7		
+pycli	scripts/model_eval/run_model_eval_pilot.py	7		
+pycli	scripts/model_profile_trial_contract.py	7		
+pycli	scripts/mypy_autofix.py	5		
+pycli	scripts/mypy_return_autofix.py	5		
+pycli	scripts/orchestrator_skill.py	6		
+pycli	scripts/pair_dev_pin_wave.py	15		
+pycli	scripts/product_user_session.py	14		
+pycli	scripts/prune_agent_stubs.py	6		
+pycli	scripts/push_agent_changes.py	6		
+pycli	scripts/reconcile_issue_4426_coverage.py	5		
+pycli	scripts/reconcile_runner_completion.py	6		
+pycli	scripts/reference_packs.py	6		
+pycli	scripts/repo_review_backlog_scan.py	14		
+pycli	scripts/repo_review_body_writer.py	14		
+pycli	scripts/repo_review_coordinator.py	14		
+pycli	scripts/repo_review_docs_drift_scan.py	14		
+pycli	scripts/repo_review_evaluator.py	14		
+pycli	scripts/repo_review_notify.py	14		
+pycli	scripts/repo_review_queue_builder.py	14		
+pycli	scripts/repo_review_round1_runner.py	6		
+pycli	scripts/repo_review_round1_schema.py	14		
+pycli	scripts/repo_review_round2_runner.py	6		
+pycli	scripts/repo_review_round2_schema.py	14		
+pycli	scripts/repo_review_scorecard.py	13		
+pycli	scripts/repo_review_state.py	14		
+pycli	scripts/reusable_ci_scope.py	5		
+pycli	scripts/run_consumer_repo_tests.py	5		
+pycli	scripts/run_recipe.py	10		
+pycli	scripts/runner_lib/__main__.py	6		
+pycli	scripts/runner_lib/acceptance_gate.py	5		
+pycli	scripts/runner_lib/keepalive_canonical_acceptance.py	5		
+pycli	scripts/scope_consumer_sync_plan.py	4		
+pycli	scripts/select_consumer_sync_phase.py	4		
+pycli	scripts/setup_validation_env.py	5		
+pycli	scripts/stage_agent_changes.py	6		
+pycli	scripts/stage_langsmith_conformance_records.py	7		
+pycli	scripts/state_fingerprint.py	6		
+pycli	scripts/sync_dev_dependencies.py	15		
+pycli	scripts/sync_manifest_compiler.py	4		
+pycli	scripts/sync_pr_named_gate.py	4		
+pycli	scripts/sync_status_file_ignores.py	4		
+pycli	scripts/sync_test_dependencies.py	4		
+pycli	scripts/sync_tool_versions.py	15		
+pycli	scripts/update_autofix_expectations.py	8		
+pycli	scripts/update_versions_from_pypi.py	15		
+pycli	scripts/upload_repo_review_issues.py	14		
+pycli	scripts/user_review_report.py	17		
+pycli	scripts/validate_backplane_registry.py	10		
+pycli	scripts/validate_run_contract.py	10		
+pycli	scripts/validate_workflow_test_batches.py	5		
+pycli	scripts/validate_workflow_yaml.py	5		
+pycli	scripts/verifier/generate_mutation_cases.py	6		
+pycli	scripts/verifier/harvest_verifier_corpus.py	7		
+pycli	scripts/verifier/run_verify_paired.py	7		
+pycli	scripts/verifier/verifier_compare_run_receipt.py	7		
+pycli	scripts/verifier/verifier_semantic_package_recovery.py	7		
+pycli	scripts/verifier/verifier_standards_model.py	7		
+pycli	scripts/verifier/verifier_third_reviewer_readout.py	7		
+pycli	scripts/workflow_concurrency_audit.py	3		
+pycli	scripts/workflow_inventory_audit.py	3		
+pycli	scripts/workflow_pr_context_audit.py	3		
+pycli	scripts/workflow_run_counts.py	3		
+pycli	scripts/workflow_startup_failure_diagnostic.py	3		
+pycli	tools/check_model_pins.py	7		
+pycli	tools/check_model_registry_freshness.py	7		
+pycli	tools/ci_failure_triage.py	5		
+pycli	tools/codex_jsonl_parser.py	6		
+pycli	tools/codex_session_analyzer.py	6		
+pycli	tools/coverage_guard.py	5		
+pycli	tools/coverage_trend.py	5		
+pycli	tools/discover_model_catalog.py	7		
+pycli	tools/enforce_gate_branch_protection.py	5		
+pycli	tools/ensure_workflow_timeout_variables.py	11		
+pycli	tools/evaluate_model_benchmark.py	7		
+pycli	tools/integration_repo.py	4		
+pycli	tools/llm_provider.py	7		
+pycli	tools/post_ci_summary.py	5		
+pycli	tools/resolve_mypy_pin.py	5		
+pycli	tools/test_failure_signature.py	5,8		2026-12-30 (added)
+pycli	tools/verifier_corpus_evidence.py	7		
+pycli	tools/verifier_event_recovery.py	7		
+pycli	tools/verifier_gzip_assets.py	7		
+pycli	tools/verifier_proof_resource_plan.py	7		
+pycli	tools/verifier_shadow_adjudicate.py	7		
+pycli	tools/verifier_shadow_corpus.py	7		
+pycli	tools/verifier_shadow_external.py	7		
+pycli	tools/verifier_shadow_report.py	7		
+surface	.github/actions/agent-event-eligibility/	13		
+surface	.github/actions/agent-reference-packs/	6		
+surface	.github/actions/agent-run-base/	6		
+surface	.github/actions/artifact-cache/	10		
+surface	.github/actions/auth-alert-issue/	6		
+surface	.github/actions/autofix/	8		
+surface	.github/actions/build-pr-comment/	5		
+surface	.github/actions/codex-bootstrap-lite/	6		
+surface	.github/actions/export-load-balancer-tokens/	6		
+surface	.github/actions/generated-delivery-seal/	4		
+surface	.github/actions/maint78-codex-cli/	6		
+surface	.github/actions/path-classifier/	5		
+surface	.github/actions/resolve-default-branch/	5		
+surface	.github/actions/setup-api-client/	6		
+surface	.github/actions/signature-verify/	7		
+surface	.github/actions/trial-codex-cli/	6		
+surface	.github/actions/verifier-codex-cli/	6		
+surface	.github/scripts/autofix_metrics.js	8		
+surface	.github/scripts/bot-comment-dismiss.js	17		
+surface	.github/scripts/bot_comment_auth_coverage.js	5		
+surface	.github/scripts/consumer_sync/lms_guard_stage.js	4		
+surface	.github/scripts/coverage_monitor_summary.js	5		
+surface	.github/scripts/create_signed_sync_commit.js	4		
+surface	.github/scripts/ensure-vendored-npm-lock.js	15		
+surface	.github/scripts/keepalive_authority_state.js	6		
+surface	.github/scripts/keepalive_review_guard.js	6		
+surface	.github/scripts/pr_source_context_coverage.js	5		
+surface	.github/scripts/pr_source_context_report.js	3		
+surface	.github/scripts/prompt_integrity_guard.js	13		
+surface	.github/scripts/selftest-release-scope.js	4		
+surface	.github/scripts/should-post-review.js	6		
+surface	.github/scripts/terminal_disposition_coverage.js	5		
+surface	.github/scripts/weekly_metrics_artifacts.js	3		
+surface	.github/scripts/weekly_metrics_download_manifest.js	3		
+surface	.github/scripts/weekly_metrics_download_pool.js	3		
+surface	app-baseline-kit	18		
+surface	autofix-versions.env	8		
+surface	ci.yml	5		
+surface	notify-workflows.yml	4		
+surface	pyproject.toml	15		
+surface	root|agents-63-issue-intake.yml|Agents 63 Issue Intake|issues,workflow_dispatch,workflow_call	12	4943	2026-12-27T20:27
+surface	root|agents-64-verify-agent-assignment.yml|Agents 64 Verify Agent Assignment|workflow_call,workflow_dispatch	7	2	2026-11-21T02:17
+surface	root|agents-autofix-loop.yml|Agents 67 Autofix Loop|workflow_dispatch,workflow_run	8	16838	2026-12-27T20:39
+surface	root|agents-bot-comment-handler.yml|Agents Bot Comment Handler|pull_request,workflow_run,workflow_dispatch	17	23769	2026-12-27T20:39
+surface	root|agents-debug-issue-event.yml|Agents 65 Debug Issue Event|workflow_dispatch	12	2288	2026-11-19T19:39
+surface	root|agents-dedup.yml|Duplicate Detection|issues	12	886	2026-12-27T20:27
+surface	root|agents-guard-fork-status.yml|Agents Guard Fork Status Publisher|workflow_run,workflow_dispatch	13	13044	2026-12-27T20:40
+surface	root|agents-guard.yml|Health 45 Agents Guard|pull_request,pull_request_target,workflow_run	13	23978	2026-12-27T20:39
+surface	root|agents-issue-format-guard.yml|Agents Issue Format Guard|issues,workflow_dispatch	9	31360	2026-12-27T20:41
+surface	root|agents-issue-optimizer.yml|Agents Issue Optimizer|issues,workflow_dispatch	9	3738	2026-12-27T20:27
+surface	root|agents-keepalive-branch-sync.yml|Keepalive Branch Sync|workflow_dispatch	6	0	
+surface	root|agents-keepalive-dispatch-handler.yml|Keepalive Dispatch Handler|repository_dispatch	6	35	2026-11-05T04:14
+surface	root|agents-keepalive-loop-reporter.yml|Keepalive Loop Reporter|workflow_run,workflow_dispatch	6	17753	2026-12-27T20:39
+surface	root|agents-keepalive-loop.yml|Agents Keepalive Loop|workflow_run,pull_request,workflow_dispatch	6	29687	2026-12-27T20:39
+surface	root|agents-keepalive-sweep.yml|Agents Keepalive Sweep|schedule,workflow_dispatch	6	4465	2026-12-27T20:25
+surface	root|agents-model-profile-trial.yml|Agents Model Profile Trial|workflow_dispatch	6	8	2026-09-04T23:52
+surface	root|agents-moderate-connector.yml|Agents 66 Moderate Connector Comments|issue_comment	6	25126	2026-12-27T20:35
+surface	root|agents-pr-meta-v4.yml|Agents PR meta manager|issue_comment,pull_request,workflow_run,workflow_dispatch	6	40000	2026-12-27T20:39
+surface	root|agents-verifier.yml|Agents Verifier|pull_request_target,workflow_dispatch	7	8205	2026-12-27T20:29
+surface	root|agents-verify-to-issue-v2.yml|Create Issue from Verification (Enhanced)|pull_request_target	7	7718	2026-12-27T20:29
+surface	root|agents-verify-to-new-pr.yml|Create New PR from Verification|workflow_dispatch,pull_request_target	7	7718	2026-12-27T20:29
+surface	root|agents-weekly-metrics.yml|agents-weekly-metrics|schedule,workflow_dispatch	3	41	2026-12-21T06:15
+surface	root|autofix.yml|CI Autofix Loop|workflow_run,pull_request_target	8	23862	2026-12-27T20:39
+surface	root|health-40-repo-selfcheck.yml|Health 40 Repo Selfcheck|schedule,workflow_dispatch	3	44	2026-12-21T06:39
+surface	root|health-40-sweep.yml|Health 40 Sweep|workflow_dispatch,schedule	3	9387	2026-12-27T06:32
+surface	root|health-42-actionlint.yml|Health 42 Actionlint|workflow_call,workflow_dispatch	5	6	2026-12-11T22:21
+surface	root|health-44-gate-branch-protection.yml|Health 44 Gate Branch Protection|workflow_call,workflow_dispatch,pull_request	5	10288	2026-12-27T20:39
+surface	root|health-46-codex-auth-check.yml|Health 46 Codex Auth Check|schedule,workflow_dispatch	6	63	2026-12-27T20:07
+surface	root|health-50-security-scan.yml|Health 50 Security Scan|push,pull_request,schedule	13	13667	2026-12-27T20:39
+surface	root|health-51-zizmor.yml|Health 51 Actions SAST (zizmor)|pull_request,push,schedule,workflow_dispatch	13	4710	2026-12-27T20:24
+surface	root|health-52-semgrep.yml|Health 52 Semgrep Scan|push,pull_request,schedule	13	12577	2026-12-27T20:39
+surface	root|health-53-scorecard.yml|Health 53 Scorecard|schedule,push,branch_protection_rule,workflow_dispatch	11	2770	2026-12-27T20:18
+surface	root|health-67-integration-sync-check.yml|Health 67 Integration Sync Check|workflow_run,pull_request,repository_dispatch,schedule,workflow_dispatch	4	631	2026-12-27T18:51
+surface	root|health-68-consumer-sync-drift.yml|Health 68 Consumer Sync Drift Check|workflow_run,schedule,workflow_dispatch	4	11334	2026-12-27T20:08
+surface	root|health-70-validate-sync-manifest.yml|Health 70 Validate Sync Manifest|pull_request,push	4	7892	2026-12-27T20:24
+surface	root|health-71-sync-health-check.yml|Health 71 Sync Health Check|schedule,workflow_dispatch	4	246	2026-12-27T06:02
+surface	root|health-72-template-sync.yml|Health 72 Template Sync|pull_request,push	4	4172	2026-12-27T20:24
+surface	root|health-73-template-completeness.yml|Health 73 Template Completeness|push,pull_request,workflow_dispatch	4	5783	2026-12-27T20:24
+surface	root|health-74-template-drift.yml|Health 74 Template Drift|push,pull_request	4	7352	2026-12-27T20:39
+surface	root|health-75-api-rate-diagnostic.yml|Health 75 API Rate Diagnostic|schedule,workflow_dispatch	6	5313	2026-12-27T20:07
+surface	root|health-76-codex-cli-freshness.yml|Health 76 Codex CLI Freshness|schedule,workflow_dispatch	6	37	2026-12-21T03:39
+surface	root|health-77-cursor-auth-check.yml|Health 77 Cursor Auth Check|schedule,workflow_dispatch	6	29	2026-12-27T09:18
+surface	root|health-78-backplane-contract.yml|Health 78 Backplane Contract Integrity|pull_request,push,schedule,workflow_dispatch	10	650	2026-12-27T20:28
+surface	root|health-79-muse-auth-check.yml|Health 79 Muse Auth Check|schedule,workflow_dispatch	6	29	2026-12-27T09:47
+surface	root|health-83-dependency-sync-efficiency.yml|Health 83 Dependency Sync Efficiency|schedule,workflow_dispatch	15	100	2026-12-23T17:46
+surface	root|health-84-langsmith-observability.yml|Health 84 LangSmith Observability|schedule,workflow_dispatch	7	138	2026-12-27T10:18
+surface	root|health-85-ci-time-budget.yml|Health 85 CI Time Budget|schedule,workflow_dispatch	5	72	2026-12-27T11:37
+surface	root|health-86-repeated-failure-alert.yml|Health 86 Repeated Failure Alert|workflow_run,workflow_dispatch	3		2026-12-30 (failing on #6527)
+surface	root|health-keepalive-e2e.yml|Keepalive E2E|pull_request	6	1099	2026-12-27T03:52
+surface	root|maint-39-test-llm-providers.yml|Maint 39 Test LLM Providers|workflow_dispatch	7	1	2026-11-25T13:15
+surface	root|maint-45-cosmetic-repair.yml|Maint 45 Cosmetic Repair|workflow_dispatch	8	4	2026-11-26T02:28
+surface	root|maint-46-post-ci.yml|Maint 46 Post CI|workflow_run	5	15867	2026-12-27T20:39
+surface	root|maint-48-docs-drift-audit.yml|Maint 48 Docs Drift Audit|schedule,workflow_dispatch	16	7	2026-12-01T07:16
+surface	root|maint-52-sync-dev-versions.yml|Maint 52 Sync Dev Versions|push,schedule,workflow_dispatch	15	170	2026-12-27T07:59
+surface	root|maint-52-validate-workflows.yml|Maint 52 Validate Workflows|pull_request,push	5	13693	2026-12-27T20:39
+surface	root|maint-60-release.yml|Maint 60 Release|push	19	335	2026-12-27T20:19
+surface	root|maint-61-release-please.yml|Maint 61 Release Please|push	19	2727	2026-12-27T20:18
+surface	root|maint-62-integration-consumer.yml|Maint 62 Integration Consumer|schedule,pull_request,release,workflow_dispatch	4	988	2026-12-27T20:19
+surface	root|maint-66-monthly-audit.yml|Maint 66 Monthly Audit|schedule,workflow_dispatch	3	11	2026-12-01T06:23
+surface	root|maint-68-sync-consumer-repos.yml|Maint 68 Sync Consumer Repos|schedule,workflow_dispatch	4	1726	2026-12-27T19:55
+surface	root|maint-69-sync-integration-repo.yml|Maint 69 Sync Integration Repo|push,schedule,workflow_dispatch	4	275	2026-12-27T18:50
+surface	root|maint-69-sync-labels.yml|Maint 69 Sync Labels|push,schedule,workflow_dispatch	4	49	2026-12-27T04:24
+surface	root|maint-71-auto-fix-integration.yml|Maint 71 Auto-Fix Integration Test Failures|issues,issue_comment,workflow_dispatch	4	26357	2026-12-27T20:35
+surface	root|maint-71-merge-sync-prs.yml|Merge Sync PRs|schedule,repository_dispatch,workflow_dispatch,workflow_call	4	9996	2026-12-27T20:05
+surface	root|maint-72-fix-pr-body-conflicts.yml|Maint 72 Fix PR Body Conflicts|workflow_dispatch,schedule	6	42	2026-12-27T03:07
+surface	root|maint-74-ledger-base-sync.yml|Maint 74 Ledger Base Sync|schedule,workflow_dispatch	3	35	2026-12-21T06:11
+surface	root|maint-77-model-registry-freshness.yml|Maint 77 Model Registry Freshness|schedule,workflow_dispatch,pull_request	7	295	2026-12-21T05:26
+surface	root|maint-78-model-evaluation-pilot.yml|Maint 78 Verifier Model Cost and Quality|workflow_dispatch,push	7	102	2026-12-21T05:37
+surface	root|maint-79-verifier-corpus-harvest.yml|Maint 79 Verifier Corpus Harvest|schedule,workflow_dispatch	7	25	2026-12-21T05:42
+surface	root|maint-80-langsmith-metrics-dashboard.yml|Maint 80 LangSmith Metrics Dashboard|schedule,workflow_dispatch	7	42	2026-12-21T09:05
+surface	root|maint-82-sync-dependency-campaign.yml|Maint 82 Sync/Dependency Campaign|schedule,workflow_dispatch,repository_dispatch	4	22579	2026-12-27T20:41
+surface	root|maint-83-bootstrap-consumer.yml|Maint 83 Bootstrap Consumer|schedule,workflow_dispatch	11	9	2026-12-21T06:32
+surface	root|maint-84-prune-agent-stubs.yml|Maint 84 Prune Agent Stubs|schedule,workflow_dispatch	3	33	2026-12-21T08:12
+surface	root|maint-85-keepalive-durability-export.yml|Maint 85 Keepalive Durability Export|schedule,workflow_dispatch	6	27	2026-12-21T08:36
+surface	root|maint-86-model-promotion-prepare.yml|Maint 86 Model Promotion Prepare|workflow_dispatch	7	1	2026-11-25T22:42
+surface	root|maint-87-docs-drift-fix-agent.yml|Maint 87 Docs Drift Fix Agent|schedule,workflow_dispatch	16	21	2026-12-21T08:10
+surface	root|maint-88-verifier-runtime-comparison.yml|Maint 88 Verifier Runtime Comparison|workflow_dispatch	7	4	2026-11-07T22:43
+surface	root|maint-89-verifier-shadow-report.yml|Maint 89 Verifier Shadow Report|schedule,workflow_dispatch	7	77	2026-12-27T06:29
+surface	root|maint-90-sync-finding-assessment.yml|Maint 90 Sync Finding Assessment|schedule,workflow_dispatch	4	1464	2026-12-27T20:15
+surface	root|maint-91-metrics-retention.yml|Maint 91 Metrics Retention|workflow_dispatch,pull_request	3	6	2026-11-30T09:35
+surface	root|maint-92-sync-action-versions.yml|Maint 92 Sync Action Versions|push,workflow_dispatch	4	121	2026-12-27T18:48
+surface	root|maint-93-sync-pyproject-from-env.yml|Maint 93 Sync Pyproject from Versions Env|workflow_dispatch	4	0	
+surface	root|maint-94-interop-refresh-pins.yml|Maint 94 Interop Refresh Pins|schedule,workflow_dispatch	10	3	2026-12-21T08:34
+surface	root|maint-95-interop-recipes.yml|Maint 95 Interop Recipes|push,pull_request,schedule,workflow_dispatch	10	52	2026-12-27T10:22
+surface	root|maint-auto-lock-deps.yml|Auto-lock dependency PRs|pull_request_target,pull_request	15	828	2026-12-27T20:29
+surface	root|maint-auto-update-pypi-versions.yml|Maint Auto-Update PyPI Versions|schedule,workflow_dispatch	15	122	2026-12-21T03:05
+surface	root|maint-coverage-guard.yml|Maint Coverage Guard|schedule,workflow_dispatch	5	267	2026-12-27T06:47
+surface	root|pr-00-gate-fork-status.yml|Gate Fork Status Publisher|workflow_run	5	40000	2026-12-27T20:41
+surface	root|pr-00-gate.yml|Gate|pull_request,workflow_dispatch	5	15755	2026-12-27T20:39
+surface	root|pr-11-ci-smoke.yml|PR 11 - Minimal invariant CI|push,pull_request,workflow_dispatch	5	13632	2026-12-27T20:39
+surface	root|pr-46-dependency-repair-contract.yml|PR 46 Dependency Repair Contract|workflow_run,schedule,workflow_dispatch	10	20804	2026-12-27T20:39
+surface	root|reusable-10-ci-python.yml|Reusable 10 Python CI|workflow_call,workflow_dispatch	5	5	2026-11-25T08:20
+surface	root|reusable-11-ci-node.yml|Reusable 11 Node CI|workflow_call,workflow_dispatch	5	8	2026-11-26T19:15
+surface	root|reusable-12-ci-docker.yml|Reusable 12 Docker Smoke|workflow_call	5	0	
+surface	root|reusable-13-cross-repo-smoke.yml|Reusable 13 Cross-Repo Smoke|workflow_call	5	0	
+surface	root|reusable-18-autofix.yml|Reusable 18 Autofix|workflow_call	8	0	
+surface	root|reusable-19-dependency-repair-contract.yml|Reusable 19 Dependency Repair Contract|workflow_call	10	0	
+surface	root|reusable-20-pr-meta.yml|Reusable 20 PR Meta|workflow_call	6	0	
+surface	root|reusable-agents-issue-bridge.yml|Reusable Agents Issue Bridge|workflow_call	12	0	
+surface	root|reusable-agents-pr-health.yml|Reusable Agents PR Health|workflow_call	3	0	
+surface	root|reusable-agents-verifier.yml|Reusable Agents Verifier|workflow_call	7	0	
+surface	root|reusable-backplane-conformance.yml|Reusable Backplane Conformance|workflow_call	10	0	
+surface	root|reusable-bot-comment-handler.yml|Reusable Bot Comment Handler|workflow_dispatch,workflow_call	17	1	2026-04-27T03:17
+surface	root|reusable-claude-run.yml|Reusable Claude Run|workflow_call	6	0	
+surface	root|reusable-codex-run.yml|Reusable Codex Run|workflow_call,pull_request	6	289	2026-12-27T09:34
+surface	root|reusable-cursor-run.yml|Reusable Cursor Run|workflow_call	6	0	
+surface	root|reusable-gemini-run.yml|Reusable Gemini Run|workflow_call	6	0	
+surface	root|reusable-model-profile-trial.yml|Reusable Model Profile Trial|workflow_call	6	0	
+surface	root|reusable-muse-run.yml|Reusable Muse Run|workflow_call	6	0	
+surface	root|reusable-pr-context.yml|Reusable PR Context Fetcher|workflow_call	3	0	
+surface	root|selftest-ci.yml|Selftest CI|push,pull_request,workflow_dispatch	5	13650	2026-12-27T20:39
+surface	root|selftest-reusable-ci.yml|"Selftest: Reusables"|schedule,pull_request,workflow_dispatch	5	1688	2026-12-27T06:37
+surface	stranske_pdf_extract	18		
+surface	sync_core	4		
+surface	tests	5		
+surface	tmpl|agents-80-pr-event-hub.yml|Agents PR Event Hub|issue_comment,pull_request,pull_request_target,workflow_run,workflow_dispatch	6		
+surface	tmpl|agents-81-gate-followups.yml|Agents Gate Followups|workflow_run,pull_request_target,workflow_dispatch	5		
+surface	tmpl|agents-dedup.yml|Duplicate Detection|issues	12		
+surface	tmpl|agents-guard-fork-status.yml|Agents Guard Fork Status Publisher|workflow_run	13		
+surface	tmpl|agents-guard.yml|Health 45 Agents Guard|pull_request,pull_request_target,workflow_run	13		
+surface	tmpl|agents-issue-format-guard.yml|Agents Issue Format Guard|issues,workflow_dispatch	9		
+surface	tmpl|agents-issue-intake.yml|Agents Issue Intake|issues,workflow_dispatch	12		
+surface	tmpl|agents-issue-optimizer.yml|Agents Issue Optimizer|issues,workflow_dispatch	9		
+surface	tmpl|agents-keepalive-loop-reporter.yml|Keepalive Loop Reporter|workflow_run,workflow_dispatch	6		
+surface	tmpl|agents-keepalive-sweep.yml|Agents Keepalive Sweep|schedule,workflow_dispatch	6		
+surface	tmpl|agents-pr-health.yml|Agents PR Health|schedule,workflow_dispatch	3		
+surface	tmpl|agents-user-review.yml|Agents User Review|issue_comment	17		
+surface	tmpl|agents-verifier.yml|Agents Verifier|pull_request_target,workflow_dispatch	7		
+surface	tmpl|agents-verify-to-new-pr.yml|Create New PR from Verification|workflow_dispatch,pull_request_target	7		
+surface	tmpl|agents-weekly-metrics.yml|agents-weekly-metrics|schedule,workflow_dispatch	3		
+surface	tmpl|autofix.yml|Autofix|workflow_run,pull_request_target	8		
+surface	tmpl|backplane-conformance.yml|Backplane Conformance|pull_request,schedule,workflow_dispatch	10		
+surface	tmpl|ci.yml|CI|push,workflow_dispatch	5		
+surface	tmpl|cross-repo-smoke.yml|Cross-Repo Smoke|push,pull_request,workflow_dispatch	5		
+surface	tmpl|interop-self-check.yml|Interop self-check|push,pull_request,schedule,workflow_dispatch	10		
+surface	tmpl|list-llm-models.yml|List LLM Models|workflow_dispatch	7		
+surface	tmpl|maint-76-claude-code-review.yml|Claude Code Review (Opt-in)|workflow_dispatch,pull_request	17		
+surface	tmpl|maint-87-docs-drift-fix-agent.yml|Maint 87 Docs Drift Fix Agent|schedule,workflow_dispatch	16		
+surface	tmpl|maint-94-interop-refresh-pins.yml|Maint 94 Interop Refresh Pins|schedule,workflow_dispatch	10		
+surface	tmpl|maint-coverage-guard.yml|Maint Coverage Guard|schedule,workflow_dispatch	5		
+surface	tmpl|pr-00-gate-fork-status.yml|Gate Fork Status Publisher|workflow_run	5		
+surface	tmpl|pr-00-gate.yml|Gate|pull_request,workflow_dispatch	5		
+surface	tmpl|pr-46-dependency-repair-contract.yml|PR 46 Dependency Repair Contract|workflow_run,schedule,workflow_dispatch	10		
+surface	tmpl|reusable-pr-context.yml|Reusable PR Context Fetcher|workflow_call	3		
