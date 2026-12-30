@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-30T16:16:31Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-30T16:31:34Z)
 
 Units: 630 — done 607, failed 19, superseded 4
 Paused: False   Phase stops: []
@@ -661,7 +661,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 - `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (1 d old, expires in 13 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
 - `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (1 d old, expires in 13 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
-- `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (5 d old, expires in 9 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
+- `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (6 d old, expires in 8 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 
 ## Questions
 
