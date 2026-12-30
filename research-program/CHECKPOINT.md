@@ -6448,3 +6448,15 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-29T21:31:31Z — D3-unblock-sweep-2026-12-29T21 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-29T21:31:31Z — D3-unblock-sweep-2026-12-29T21 — claimed by driver (agent cursor)
 ## 2026-12-29T21:42:21Z — D3-unblock-sweep-2026-12-29T21 — done — codex produced 415 words at artifacts/sweeps/D3-unblock-sweep-2026-12-29T21.md in 640s
+## 2026-12-29T23:12:49Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-29T23:28:17Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-29T23:43:19Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-29T23:58:22Z — verify — enqueued D4-verify-merged-2026-12-29T23
+## 2026-12-29T23:58:23Z — D4-verify-merged-2026-12-29T23 — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-29T23:58:23Z — D4-verify-merged-2026-12-29T23 — claimed by driver (agent cursor)
+## 2026-12-29T23:58:23Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-30T00:07:11Z — D4-verify-merged-2026-12-29T23 — done — gemini produced 1598 words at artifacts/verification/D4-verify-merged-2026-12-29T23.md in 520s
+## 2026-12-30T00:07:11Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-30T00:22:17Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-30T00:37:19Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-30T00:52:22Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues

@@ -206,3 +206,10 @@ VERIFIED against #1832; one eligible PR in 36-hour window; PR CI exercised both 
 
 ## 2026-12-25T03:30Z — D4-verify-merged-2026-12-24T23 (Attempt 2)
 Resumed from Attempt 1 ledger (20 VERIFIED) and verified the next 20 oldest unverified issue-linked PRs (17 VERIFIED, 3 PARTIAL: Workflows#6088 repaired by #6110 + AC3 in #6115; Manager-Database#2059 tracked in #2063; Pension-Data#1143 repaired by #1146; 0 NOT IMPLEMENTED, 0 new follow-ups needed, 0 belt-ledger-only defects). ~78 non-chore PRs remain in window starting at Workflows#6122.
+
+## Unit D4-verify-merged-2026-12-29T23 Completed (2026-12-30T00:08Z)
+- Window: >= 2026-12-28T11:58:28Z (36h), 229 merged PRs scanned across 16 repos (excluding Orchestrator); 106 chores skipped; 4 PRs already verified in `D4-verify-merged-2026-12-28T23` (`Workflows#6522`, `#6528`, `#6535`, `#6545`) and 1 `local_request` with unrelated auto-linked `#4684` (`Workflows#6574`) excluded; 20 oldest unverified issue-linked PRs verified.
+- Verdicts: 16 VERIFIED, 4 PARTIAL (`Workflows#6506` repaired by `#6528`/`#6544`; `Workflows#6516` -> `#6435` follow-up `Workflows#6671`; `Workflows#6538` -> open `#6258`; `Workflows#6568` -> `#6432` follow-up `Workflows#6672`), 0 NOT IMPLEMENTED, 0 belt-ledger-only defects (`Workflows#3391` not triggered).
+- Follow-ups filed: 2 (`https://github.com/stranske/Workflows/issues/6671`, `https://github.com/stranske/Workflows/issues/6672`). 90 non-chore PRs remain in window starting at `Workflows#6575` (`2026-12-29T02:38:12Z`).
+- OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-29T23.md
+- Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-29T23.CHECKPOINT.md

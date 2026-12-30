@@ -1,11 +1,11 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-29T22:57:43Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-30T01:07:36Z)
 
-Units: 624 — done 601, failed 19, superseded 4
+Units: 625 — done 602, failed 19, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=shed cursor=warn gemini=ok vibe=shed muse=ok
+Capacity (Orchestrator): codex=shed claude=shed cursor=warn gemini=ok vibe=shed muse=ok
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
-Forward reviews: finished 2, passed 0; top ideas: working 1, in flight 1 (filed 0, being checked 1), dropped 1; next: none due
+Forward reviews: finished 2, passed 0; top ideas: working 2, in flight 0 (filed 0, being checked 0), dropped 1; next: none due
 Claude conservation: off (weekly window available)
 Owner inbox: https://github.com/stranske/Ready/issues/553
 
@@ -627,6 +627,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-26T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-27T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-28T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-29T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
@@ -638,22 +639,22 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-29T17:36:57Z — D-audit-Workflows--2026-12-29T14-44-20Z — fail — offload to codex exited 124; timed out after 2400s
-- 2026-12-29T17:52:01Z — D-audit-Workflows--2026-12-29T14-44-20Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-29T17:52:01Z — D-audit-Workflows--2026-12-29T14-44-20Z — claimed by driver (agent cursor)
-- 2026-12-29T17:54:29Z — D-audit-Workflows--2026-12-29T14-44-20Z — done — cursor produced 760 words at artifacts/audits/Workflows-2026-12-29.md in 142s
-- 2026-12-29T18:09:31Z — forward — queued D6-check-Workflows--2026-12-29T18-09-31Z
-- 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — route — router picked gemini from ['codex', 'cursor', 'gemini']
-- 2026-12-29T18:09:31Z — D6-check-Workflows--2026-12-29T18-09-31Z — claimed by driver (agent gemini)
-- 2026-12-29T18:14:47Z — D6-check-Workflows--2026-12-29T18-09-31Z — done — gemini produced 1045 words at artifacts/forward-checks/Workflows--2026-12-29T18-09-31Z.md in 311s
-- 2026-12-29T21:31:30Z — unblock — enqueued D3-unblock-sweep-2026-12-29T21
-- 2026-12-29T21:31:31Z — D3-unblock-sweep-2026-12-29T21 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-29T21:31:31Z — D3-unblock-sweep-2026-12-29T21 — claimed by driver (agent cursor)
-- 2026-12-29T21:42:21Z — D3-unblock-sweep-2026-12-29T21 — done — codex produced 415 words at artifacts/sweeps/D3-unblock-sweep-2026-12-29T21.md in 640s
+- 2026-12-29T23:12:49Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+- 2026-12-29T23:28:17Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+- 2026-12-29T23:43:19Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+- 2026-12-29T23:58:22Z — verify — enqueued D4-verify-merged-2026-12-29T23
+- 2026-12-29T23:58:23Z — D4-verify-merged-2026-12-29T23 — route — router picked cursor from ['codex', 'cursor']
+- 2026-12-29T23:58:23Z — D4-verify-merged-2026-12-29T23 — claimed by driver (agent cursor)
+- 2026-12-29T23:58:23Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+- 2026-12-30T00:07:11Z — D4-verify-merged-2026-12-29T23 — done — gemini produced 1598 words at artifacts/verification/D4-verify-merged-2026-12-29T23.md in 520s
+- 2026-12-30T00:07:11Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+- 2026-12-30T00:22:17Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+- 2026-12-30T00:37:19Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+- 2026-12-30T00:52:22Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
-- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (0 d old, expires in 14 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
+- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (1 d old, expires in 13 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
 - `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (1 d old, expires in 13 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
 - `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (5 d old, expires in 9 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 
