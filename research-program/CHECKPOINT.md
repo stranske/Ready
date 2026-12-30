@@ -6460,3 +6460,7 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-30T00:22:17Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
 ## 2026-12-30T00:37:19Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
 ## 2026-12-30T00:52:22Z — mirror — deferred — Ready#831 exact-head sync review; publication resumes by 2026-12-30T01:05:21+00:00; local work continues
+## 2026-12-30T02:53:11Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
+## 2026-12-30T02:53:13Z — refill — Counter_Risk: scorecard 2026-12-28: coverage debt 1 (not exercised 1 + unscored 0) not reduced since 2026-12-27 (1) → audit queued
+## 2026-12-30T02:53:16Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-30T02:53:16Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — claimed by driver (agent cursor)
