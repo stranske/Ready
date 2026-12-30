@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-30T13:43:50Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-30T13:46:12Z)
 
-Units: 629 — claimed 1, done 605, failed 19, superseded 4
+Units: 629 — done 606, failed 19, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=warn cursor=warn gemini=ok vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -366,7 +366,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-29T13 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-29T21 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-30T05 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
-| D3-unblock-sweep-2026-12-30T13 | D | D | claimed | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2026-12-30T13 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -643,7 +643,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-30T03:30:59Z — D-audit-Workflows--2026-12-30T02-53-11Z — claimed by driver (agent cursor)
 - 2026-12-30T03:31:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
 - 2026-12-30T03:51:18Z — D-audit-Workflows--2026-12-30T02-53-11Z — done — gemini produced 1947 words at artifacts/audits/Workflows-2026-12-30.md in 1095s
 - 2026-12-30T03:51:19Z — mirror — FAILED — RuntimeError; pending commits retained for next tick
@@ -655,6 +654,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-30T13:43:50Z — unblock — enqueued D3-unblock-sweep-2026-12-30T13
 - 2026-12-30T13:43:50Z — D3-unblock-sweep-2026-12-30T13 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-30T13:43:50Z — D3-unblock-sweep-2026-12-30T13 — claimed by driver (agent cursor)
+- 2026-12-30T13:46:12Z — D3-unblock-sweep-2026-12-30T13 — done — cursor produced 484 words at artifacts/sweeps/D3-unblock-sweep-2026-12-30T13.md in 138s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
