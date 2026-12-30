@@ -8,17 +8,15 @@ attrs==26.1.0
     #   referencing
 black==26.12.0
     # via my-project (pyproject.toml)
-click==8.3.1
+click==8.5.1
     # via black
 colorama==0.4.6 ; sys_platform == 'win32'
-    # via
-    #   click
-    #   pytest
+    # via pytest
 coverage==7.18.1
     # via
     #   my-project (pyproject.toml)
     #   pytest-cov
-iniconfig==2.3.0
+iniconfig==2.3.1
     # via pytest
 jsonschema==4.26.0
     # via my-project (pyproject.toml)
@@ -33,21 +31,21 @@ mypy-extensions==1.2.0
     #   black
     #   librt
     #   mypy
-packaging==25.0
+packaging==26.4
     # via
     #   black
     #   pytest
-pathspec==1.0.4
+pathspec==1.1.1
     # via
     #   black
     #   mypy
-platformdirs==4.9.2
+platformdirs==4.16.0
     # via black
-pluggy==1.6.0
+pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
-pygments==2.19.2
+pygments==2.21.1
     # via pytest
 pytest==9.2.0
     # via
@@ -57,17 +55,17 @@ pytest-cov==7.1.0
     # via my-project (pyproject.toml)
 pytokens==0.4.1
     # via black
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via my-project (pyproject.toml)
 referencing==0.37.0
     # via
     #   jsonschema
     #   jsonschema-specifications
-rpds-py==2026.6.3
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
 ruff==0.17.8
     # via my-project (pyproject.toml)
-typing-extensions==4.15.0
+typing-extensions==4.16.0
     # via mypy
