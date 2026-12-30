@@ -6466,3 +6466,5 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-30T02:53:16Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — claimed by driver (agent cursor)
 ## 2026-12-30T02:57:57Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — done — cursor produced 604 words at artifacts/audits/Counter_Risk-2026-12-30.md in 275s
 ## 2026-12-30T02:57:57Z — D-audit-Counter_Risk--2026-12-30T02-53-13Z — evidence — 1 of 1 filed finding(s) recorded on stranske/counter_risk:d-audit:2026-12-30T02-53-13Z
+## 2026-12-30T03:13:01Z — D-audit-Workflows--2026-12-30T02-53-11Z — route — router picked codex from ['codex', 'cursor']
+## 2026-12-30T03:13:01Z — D-audit-Workflows--2026-12-30T02-53-11Z — claimed by driver (agent codex)
