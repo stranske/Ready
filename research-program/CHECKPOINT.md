@@ -6486,3 +6486,4 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-30T15:04:06Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
 ## 2026-12-30T15:04:11Z — D-audit-Workflows--2026-12-30T15-04-06Z — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-30T15:04:11Z — D-audit-Workflows--2026-12-30T15-04-06Z — claimed by driver (agent cursor)
+## 2026-12-30T15:16:13Z — D-audit-Workflows--2026-12-30T15-04-06Z — done — gemini produced 1760 words at artifacts/audits/Workflows-2026-12-30.md in 716s

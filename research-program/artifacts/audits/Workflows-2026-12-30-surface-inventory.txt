@@ -28,6 +28,7 @@ pycli	scripts/check_codex_cli_freshness.py	6
 pycli	scripts/check_deliberate_break.py	5		
 pycli	scripts/check_docs_drift.py	16		
 pycli	scripts/check_durable_tracker_liveness.py	3		
+pycli	scripts/check_gate_changed_tests_shallow.py	5		2026-12-30T15Z (added)
 pycli	scripts/check_gate_diff_quality.py	5		
 pycli	scripts/check_gate_python_job_timings.py	5		
 pycli	scripts/check_issue_consistency.py	5		
@@ -168,6 +169,7 @@ pycli	scripts/validate_backplane_registry.py	10
 pycli	scripts/validate_run_contract.py	10		
 pycli	scripts/validate_workflow_test_batches.py	5		
 pycli	scripts/validate_workflow_yaml.py	5		
+pycli	scripts/verifier/classify_collector_required_channels.py	7		2026-12-30T15Z (added)
 pycli	scripts/verifier/generate_mutation_cases.py	6		
 pycli	scripts/verifier/harvest_verifier_corpus.py	7		
 pycli	scripts/verifier/run_verify_paired.py	7		
@@ -180,6 +182,7 @@ pycli	scripts/workflow_inventory_audit.py	3
 pycli	scripts/workflow_pr_context_audit.py	3		
 pycli	scripts/workflow_run_counts.py	3		
 pycli	scripts/workflow_startup_failure_diagnostic.py	3		
+pycli	tools/apply_verifier_corpus_registry_promotion.py	7		2026-12-30T15Z (added)
 pycli	tools/check_model_pins.py	7		
 pycli	tools/check_model_registry_freshness.py	7		
 pycli	tools/ci_failure_triage.py	5		
@@ -188,6 +191,7 @@ pycli	tools/codex_session_analyzer.py	6
 pycli	tools/coverage_guard.py	5		
 pycli	tools/coverage_trend.py	5		
 pycli	tools/discover_model_catalog.py	7		
+pycli	tools/dispatch_verifier_corpus_trial.py	7		2026-12-30T15Z (added)
 pycli	tools/enforce_gate_branch_protection.py	5		
 pycli	tools/ensure_workflow_timeout_variables.py	11		
 pycli	tools/evaluate_model_benchmark.py	7		
@@ -197,6 +201,8 @@ pycli	tools/post_ci_summary.py	5
 pycli	tools/resolve_mypy_pin.py	5		
 pycli	tools/test_failure_signature.py	5,8		2026-12-30 (added)
 pycli	tools/verifier_corpus_evidence.py	7		
+pycli	tools/verifier_corpus_fetch_run.py	7		2026-12-30T15Z (added)
+pycli	tools/verifier_corpus_trial_status.py	7		2026-12-30T15Z (added)
 pycli	tools/verifier_event_recovery.py	7		
 pycli	tools/verifier_gzip_assets.py	7		
 pycli	tools/verifier_proof_resource_plan.py	7		
