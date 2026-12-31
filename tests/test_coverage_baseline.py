@@ -112,6 +112,11 @@ PUBLICATION_FILES = {
 }
 
 
+def test_coverage_probe_env_drops_host_pythonpath(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("PYTHONPATH", str(REPO_ROOT))
+    assert "PYTHONPATH" not in _coverage_probe_env()
+
+
 def test_publication_source_and_baseline_notes_agree():
     import shlex
     import tomllib
@@ -184,15 +189,27 @@ def _build_coverage_project(tmp_path: Path) -> Path:
     return tmp_path
 
 
-def _run_coverage_project(project: Path, *pytest_args: str) -> subprocess.CompletedProcess[str]:
+def _coverage_probe_env() -> dict[str, str]:
+    """Environment for isolated coverage probes.
+
+    CI prepends ``PYTHONPATH`` with growth plugins and the checkout root; if a
+    subprocess kept that, publication tests would import production modules
+    outside the copied probe tree and the per-script gate would miss coverage.
+    """
     env = {
         key: value
         for key, value in os.environ.items()
-        if not key.startswith(("COVERAGE_", "COV_CORE_")) and key != "PYTEST_ADDOPTS"
+        if not key.startswith(("COVERAGE_", "COV_CORE_"))
+        and key not in ("PYTEST_ADDOPTS", "PYTHONPATH")
     }
     # These probes rewrite same-size tests within one filesystem timestamp tick.
     # Execute their current source bytes while retaining coverage and --lf data.
     env["PYTHONDONTWRITEBYTECODE"] = "1"
+    return env
+
+
+def _run_coverage_project(project: Path, *pytest_args: str) -> subprocess.CompletedProcess[str]:
+    env = _coverage_probe_env()
     # Exercise only pytest-cov and the copied repository hooks. Unrelated
     # runner plugins can add hooks or startup costs to every isolated probe.
     env["PYTEST_DISABLE_PLUGIN_AUTOLOAD"] = "1"
