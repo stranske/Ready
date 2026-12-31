@@ -11,7 +11,6 @@ import altair as alt
 import httpx
 import pandas as pd
 import streamlit as st
-
 from adapters.base import connect_db, resolve_manager_id_column
 from api.activism import (
     query_active_campaigns,

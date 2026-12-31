@@ -1,7 +1,6 @@
 """Show that an unauthenticated client can attach an exception to a portal draft."""
 
 from fastapi.testclient import TestClient
-
 from travel_plan_permission.http_service import PlannerProposalStore, create_app
 
 

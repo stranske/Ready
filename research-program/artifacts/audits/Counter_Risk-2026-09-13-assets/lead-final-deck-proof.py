@@ -1,11 +1,13 @@
 """Real fixture pipeline, fake PDF transport captures the deck sent for export."""
+import json
+import tempfile
 from pathlib import Path
-import json, tempfile
+
 import pytest
-from pptx import Presentation
 from counter_risk.config import load_config
-from counter_risk.pipeline.run import run_pipeline_with_config
 from counter_risk.outputs.pdf_export import PDFExportGenerator
+from counter_risk.pipeline.run import run_pipeline_with_config
+from pptx import Presentation
 
 art = Path(__file__).parent
 seen = []

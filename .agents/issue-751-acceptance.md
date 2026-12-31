@@ -1,5 +1,17 @@
 # Issue #751 acceptance evidence
 
+## Round 15 — issue #838 (premature close guard)
+
+Machine regression encodes round-13 state: keepalive PR #756 `Python CI / python 3.13` **success** does **not** satisfy issue #751 while closed sync PR #746 Gate remains **fail** and there is no `<!-- sync-core/v1` comment on #746/#747.
+
+```bash
+pytest tests/test_issue_751_acceptance.py -m "not slow" -q --no-cov
+```
+
+Guard implementation: `scripts/issue_751_acceptance.py` (`issue_751_operational_acceptance_met`, `keepalive_ci_substitutes_for_sync_gate`).
+
+---
+
 ## Round 14 (closer continuation) — 2026-12-09T19:55Z
 
 Verified remaining `main`-branch state and open sync-PR state:
@@ -22,7 +34,7 @@ PR #746 **CLOSED** (`closedAt` `2026-12-09T10:19:08Z`, not merged). No open `syn
 ### Task reconciliation (commits `abce0b0e`, this round)
 
 - Added regression coverage tying `ci-python-versions.env` primary pin to `publication-guard.yml` and CI/Gate callers (`tests/test_ci_python_standard.py`, `tests/test_publication_guard_runtime.py`). **Does not** complete T1–T3 or A1/A3 on closed #746.
-- Corrected PR #756 test plan: `gh pr checks 746` remains **fail** (Gate path classification); do not check that box until A1 is met on a live sync delivery PR.
+- Corrected PR #756 test plan: `gh pr checks 746` remains **fail** (Gate path classification); do not check that box until A1 is met on a live sync delivery PR. **#838:** `tests/test_issue_751_acceptance.py` guards against treating keepalive #756 CI as that completion.
 
 ### T3 / A3 — sync-core classification (#746 / #747)
 

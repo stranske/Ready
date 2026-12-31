@@ -1,8 +1,10 @@
+import json
+import shutil
+from datetime import UTC, datetime
 from pathlib import Path
-from datetime import datetime,timezone
-import json,shutil,subprocess
+
 root=Path(__file__).resolve().parents[3];assets=Path(__file__).resolve().parent
-unit='D-audit-Travel-Plan-Permission--2026-09-05T16-11-36Z';sha='3ba14a8541b97338586ab6c253ea30e2aed7b86e';now=datetime.now(timezone.utc).isoformat()
+unit='D-audit-Travel-Plan-Permission--2026-09-05T16-11-36Z';sha='3ba14a8541b97338586ab6c253ea30e2aed7b86e';now=datetime.now(UTC).isoformat()
 audit=Path('[LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits/Travel-Plan-Permission')
 manifest=json.loads((assets/'issue-manifest.json').read_text());panel=json.loads((assets/'report.json').read_text());gate=json.loads((assets/'gate.json').read_text())
 for name in ['correctness.md','breadth.md','issue-manifest.json','format-validation.json','independent-repros.json','citation-verification.json']:

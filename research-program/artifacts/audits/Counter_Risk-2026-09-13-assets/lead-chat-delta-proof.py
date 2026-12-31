@@ -1,10 +1,12 @@
 """Run from clone cwd with PYTHONPATH=src; no network or credentials used."""
+import json
+import tempfile
 from pathlib import Path
 from types import SimpleNamespace
-import json, os, tempfile
-import pytest
-import counter_risk.chat.session as s
+
 import counter_risk.chat.providers.base as b
+import counter_risk.chat.session as s
+import pytest
 from counter_risk.chat.context import RunContext
 
 out=Path(__file__).parent

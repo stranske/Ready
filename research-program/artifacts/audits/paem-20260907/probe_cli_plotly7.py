@@ -1,6 +1,10 @@
-import json,subprocess,os
+import json
+import os
+import subprocess
 from pathlib import Path
+
 import yaml
+
 b=Path('[LOCAL_HOME]/.codex/automations/research-program')
 r=b/'[LOCAL_WORKSPACE]/Portable-Alpha-Extension-Model'
 out=b/'artifacts/audits/paem-20260907/cli-plotly7-proof';out.mkdir(exist_ok=True)

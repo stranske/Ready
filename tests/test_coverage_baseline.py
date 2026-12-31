@@ -112,6 +112,11 @@ PUBLICATION_FILES = {
 }
 
 
+def test_coverage_probe_env_drops_host_pythonpath(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("PYTHONPATH", str(REPO_ROOT))
+    assert "PYTHONPATH" not in _coverage_probe_env()
+
+
 def test_publication_source_and_baseline_notes_agree():
     import shlex
     import tomllib
@@ -184,15 +189,27 @@ def _build_coverage_project(tmp_path: Path) -> Path:
     return tmp_path
 
 
-def _run_coverage_project(project: Path, *pytest_args: str) -> subprocess.CompletedProcess[str]:
+def _coverage_probe_env() -> dict[str, str]:
+    """Environment for isolated coverage probes.
+
+    CI prepends ``PYTHONPATH`` with growth plugins and the checkout root; if a
+    subprocess kept that, publication tests would import production modules
+    outside the copied probe tree and the per-script gate would miss coverage.
+    """
     env = {
         key: value
         for key, value in os.environ.items()
-        if not key.startswith(("COVERAGE_", "COV_CORE_")) and key != "PYTEST_ADDOPTS"
+        if not key.startswith(("COVERAGE_", "COV_CORE_"))
+        and key not in ("PYTEST_ADDOPTS", "PYTHONPATH")
     }
     # These probes rewrite same-size tests within one filesystem timestamp tick.
     # Execute their current source bytes while retaining coverage and --lf data.
     env["PYTHONDONTWRITEBYTECODE"] = "1"
+    return env
+
+
+def _run_coverage_project(project: Path, *pytest_args: str) -> subprocess.CompletedProcess[str]:
+    env = _coverage_probe_env()
     # Exercise only pytest-cov and the copied repository hooks. Unrelated
     # runner plugins can add hooks or startup costs to every isolated probe.
     env["PYTEST_DISABLE_PLUGIN_AUTOLOAD"] = "1"
@@ -281,6 +298,36 @@ def test_coverage_probe_ignores_unrelated_runner_plugins(
     report = json.loads((coverage_project / "coverage.json").read_text())
     assert set(report["files"]) == PUBLICATION_FILES | {"src/my_project/unexecuted.py"}
     _assert_xml_matches_json(coverage_project, report)
+
+
+def test_coverage_probe_subprocess_ignores_host_pythonpath(
+    coverage_project: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """`_run_coverage_project` must not let host PYTHONPATH shadow copied publication code."""
+    shadow_root = tmp_path / "shadow"
+    shadow_script = shadow_root / "scripts/check_publication_safety.py"
+    shadow_script.parent.mkdir(parents=True)
+    shadow_script.write_text("def choose(flag):\n    return -1\n")
+    monkeypatch.setenv(
+        "PYTHONPATH",
+        os.pathsep.join((str(shadow_root), str(REPO_ROOT))),
+    )
+    (coverage_project / "tests/test_pythonpath_probe.py").write_text(
+        "import scripts.check_publication_safety as safety\n"
+        "import scripts.prepare_publication as prepare\n\n"
+        "def test_imported_publication_scripts():\n"
+        "    for mod in (safety, prepare):\n"
+        "        assert mod.choose(True) == 1\n"
+        "        assert mod.choose(False) == 0\n"
+    )
+
+    result = _run_coverage_project(coverage_project, "tests/test_pythonpath_probe.py")
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    report = json.loads((coverage_project / "coverage.json").read_text())
+    summary = report["files"]["scripts/check_publication_safety.py"]["summary"]
+    assert summary["num_statements"] == 4
+    assert summary["covered_lines"] == 4
 
 
 @pytest.mark.parametrize("execution", ["in-process", "subprocess"])
