@@ -52,12 +52,22 @@ addopts = "-v --cov --cov-report=term-missing --cov-report=xml --cov-report=json
 pythonpath = ["src", "."]
 
 [tool.coverage.run]
-include = ["src/**", "scripts/check_publication_safety.py", "scripts/prepare_publication.py"]
+include = [
+    "src/**",
+    "scripts/check_publication_safety.py",
+    "scripts/prepare_publication.py",
+    "scripts/issue_751_acceptance.py",
+]
 branch = true
 patch = ["subprocess"]
 
 [tool.coverage.report]
-include = ["src/**", "scripts/check_publication_safety.py", "scripts/prepare_publication.py"]
+include = [
+    "src/**",
+    "scripts/check_publication_safety.py",
+    "scripts/prepare_publication.py",
+    "scripts/issue_751_acceptance.py",
+]
 exclude_lines = [
     "pragma: no cover",
     "def __repr__",
