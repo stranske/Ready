@@ -2,13 +2,13 @@
 """Proof: manifest config_snapshot paths disagree with input_hashes after NISA generation."""
 from __future__ import annotations
 
-import tempfile
 from datetime import date
 from pathlib import Path
+import tempfile
 
-import counter_risk.pipeline.run as run_module
 from counter_risk.config import WorkflowConfig
 from counter_risk.pipeline.manifest import ManifestBuilder
+import counter_risk.pipeline.run as run_module
 from counter_risk.pipeline.run import _resolve_input_paths, _sha256_file
 
 fixtures = Path("tests/fixtures")

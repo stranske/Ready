@@ -1,10 +1,8 @@
-import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
-
-import yaml
-from counter_risk.compute.limits import check_limits
+import json,yaml
 from counter_risk.limits_config import load_limits_config
+from counter_risk.compute.limits import check_limits
 from counter_risk.pipeline.run import _inject_repo_cash_into_cprs_ch
 from counter_risk.reports.change_attribution import attribute_changes
 
@@ -22,13 +20,8 @@ for values in [[300.],[100.,200.]]:
  current=[{'counterparty':'CIBC','Notional':v} for v in values]
  result=attribute_changes(current,[{'counterparty':'CIBC','Notional':50.}])
  print('ATTRIBUTION',values,'=>',json.dumps([{k:r[k] for k in ['current_notional','prior_notional','notional_change']} for r in result['rows']]))
+from counter_risk.pipeline.run import _write_change_attribution_outputs, _aggregate_cprs_ch_series_totals
 import csv
-
-from counter_risk.pipeline.run import (
- _aggregate_cprs_ch_series_totals,
- _write_change_attribution_outputs,
-)
-
 with TemporaryDirectory(prefix='cr-audit-report-') as d:
  for case,current in [('single',[{'counterparty':'CIBC','Notional':300.,'NotionalChange':50.}]),('split',[{'counterparty':'CIBC','Notional':100.,'NotionalChange':25.},{'counterparty':'CIBC','Notional':200.,'NotionalChange':25.}])]:
   out=Path(d)/case;out.mkdir();warnings=[]

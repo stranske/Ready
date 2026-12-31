@@ -1,5 +1,4 @@
 from pathlib import Path
-
 p=Path(__file__).resolve().parent/'issue-bodies'
 data=[('04-finite-limit','[P1] Reject infinite exposure limits before evaluation',
 '''`src/counter_risk/limits_config.py:23` checks only that the limit is positive. YAML positive infinity therefore passes `load_limits_config`, and `src/counter_risk/compute/limits.py:277` subtracts it and drops the negative result as not breached. The normal pipeline consumes this model at `src/counter_risk/pipeline/run.py:2396`. Lead-seat matched controls loaded real temporary YAML: a 100 exposure against 50 produced one fail-severity breach; the same exposure against YAML infinity was accepted and produced zero. This is an invalid-config acceptance defect; no actual owner policy using infinity was observed. Existing enabled=false already represents a staged limit.''',

@@ -2,13 +2,13 @@
 """Proof: ppt_status=skipped while distribution PPT succeeds -> misleading DQ."""
 from __future__ import annotations
 
-import tempfile
 from datetime import date
 from pathlib import Path
+import tempfile
 
-import counter_risk.pipeline.run as run_module
 from counter_risk.config import WorkflowConfig
 from counter_risk.pipeline.manifest import ManifestBuilder
+import counter_risk.pipeline.run as run_module
 
 fixtures = Path("tests/fixtures")
 run_dir = Path(tempfile.mkdtemp(prefix="wiring-ppt-status-"))

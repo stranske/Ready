@@ -1,10 +1,7 @@
-import json
-import sys
+import sys,json
 from pathlib import Path
-
 sys.path.insert(0,'[LOCAL_HOME]/.codex/orchestrator-mirror')
 import ux_review
-
 p=Path(__file__).resolve().parent
 bundle=json.loads((p/'bundle.json').read_text())
 report=ux_review.review(bundle,evaluators=['codex','cursor','gemini','vibe'],adversary='cursor',timeout=420)
