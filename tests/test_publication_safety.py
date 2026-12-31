@@ -58,6 +58,22 @@ def load_scanner():
                 "AIza",
             )
         ],
+        *[
+            (prefix + "SYNTHETIC_SUFFIX-123_abc", "credential")
+            for prefix in (
+                "gho_",
+                "ghs_",
+                "ghu_",
+                "ghr_",
+                "sk-svcacct-",
+                "xoxb-",
+                "xoxp-",
+                "xoxa-",
+                "xoxr-",
+                "xoxs-",
+            )
+        ],
+        ("AKIAABCDEFGH12345678", "credential"),
         ("-----BEGIN PRIVATE KEY-----", "private-key"),
         ("-----BEGIN ENCRYPTED PRIVATE KEY-----", "private-key"),
         ("-----BEGIN RSA PRIVATE KEY-----", "private-key"),
@@ -77,6 +93,27 @@ def test_each_rule_reports_location_without_content(tmp_path, content, rule):
     assert "files_scanned=1" in result.stdout
     assert content not in result.stdout
     assert "SENSITIVE_SENTINEL" not in result.stdout + result.stderr
+    assert "SYNTHETIC_SUFFIX" not in result.stdout + result.stderr
+    assert "ABCDEFGH12345678" not in result.stdout + result.stderr
+
+
+@pytest.mark.parametrize(
+    "content",
+    [
+        "Docs mention gho_ and AKIA without embedding a token.\n",
+        "gho_short\n",
+        "ghs_tooshort\n",
+        "AKIA\n",
+        "AKIA123\n",
+        "MAKIAABCDEFGH12345678\n",
+        "xoxb-short\n",
+    ],
+)
+def test_bounded_credential_negatives_do_not_flag_prose_or_short_tokens(tmp_path, content):
+    (tmp_path / "report.md").write_text(content)
+    result = run_guard(tmp_path)
+    assert result.returncode == 0
+    assert "credential=0" in result.stdout
 
 
 def test_all_hits_and_rule_totals_are_reported(tmp_path):

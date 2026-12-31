@@ -180,12 +180,43 @@ def test_named_legacy_process_capture_is_wrapped_without_losing_output(tmp_path)
     assert guard.scan(tmp_path) == 0
 
 
-@pytest.mark.parametrize(
-    "prefix", ["sk-ant-", "sk-proj-", "ghp_", "github_pat_", "lsv2_", "crsr_", "AIza"]
+_LEGACY_CREDENTIAL_PREFIXES = (
+    "sk-ant-",
+    "sk-proj-",
+    "ghp_",
+    "github_pat_",
+    "lsv2_",
+    "crsr_",
+    "AIza",
 )
-def test_every_credential_prefix_is_redacted_without_leaving_a_suffix(tmp_path, prefix):
+_BOUNDED_CREDENTIAL_PREFIXES = (
+    "gho_",
+    "ghs_",
+    "ghu_",
+    "ghr_",
+    "sk-svcacct-",
+    "xoxb-",
+    "xoxp-",
+    "xoxa-",
+    "xoxr-",
+    "xoxs-",
+)
+_BOUNDED_CREDENTIAL_SYNTHETIC_SUFFIX = "SYNTHETIC_SUFFIX-123_abc"
+_AWS_ACCESS_KEY_SYNTHETIC = "AKIAABCDEFGH12345678"
+
+
+@pytest.mark.parametrize(
+    "token",
+    [
+        *(prefix + "SYNTHETIC_ONLY" for prefix in _LEGACY_CREDENTIAL_PREFIXES),
+        *(prefix + _BOUNDED_CREDENTIAL_SYNTHETIC_SUFFIX for prefix in _BOUNDED_CREDENTIAL_PREFIXES),
+        _AWS_ACCESS_KEY_SYNTHETIC,
+        _AWS_ACCESS_KEY_SYNTHETIC + "WXYZ",
+    ],
+)
+def test_every_credential_prefix_is_redacted_without_leaving_a_suffix(tmp_path, token):
     path = tmp_path / "evidence.txt"
-    path.write_text(prefix + "SYNTHETIC_ONLY")
+    path.write_text(token)
     prepare.prepare_copy(tmp_path)
     assert path.read_text() == "[REDACTED_CREDENTIAL]"
     assert guard.scan(tmp_path) == 0
@@ -543,12 +574,23 @@ PUBLICATION_ALTERNATIVES = {
         ],
     },
     "credential": {
-        prefix: [
-            (prefix + "SYNTHETIC_SUFFIX-123_abc", "[REDACTED_CREDENTIAL]"),
-            # The existing full-value span permits an empty suffix too.
-            (prefix, "[REDACTED_CREDENTIAL]"),
-        ]
-        for prefix in ("sk-ant-", "sk-proj-", "ghp_", "github_pat_", "lsv2_", "crsr_", "AIza")
+        **{
+            prefix: [
+                (prefix + "SYNTHETIC_SUFFIX-123_abc", "[REDACTED_CREDENTIAL]"),
+                # The existing full-value span permits an empty suffix too.
+                (prefix, "[REDACTED_CREDENTIAL]"),
+            ]
+            for prefix in _LEGACY_CREDENTIAL_PREFIXES
+        },
+        **{
+            prefix: [
+                (prefix + _BOUNDED_CREDENTIAL_SYNTHETIC_SUFFIX, "[REDACTED_CREDENTIAL]"),
+            ]
+            for prefix in _BOUNDED_CREDENTIAL_PREFIXES
+        },
+        "AKIA": [
+            (_AWS_ACCESS_KEY_SYNTHETIC, "[REDACTED_CREDENTIAL]"),
+        ],
     },
     "scratch-path": {
         marker: [(marker + "public-note", "[LOCAL_WORKSPACE]/public-note")]
