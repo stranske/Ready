@@ -1,0 +1,25 @@
+{
+  "repository": "stranske/Workflows",
+  "tip": "239f12428ae542ceb21f6ea02a0c9fba19cf2afd",
+  "candidates": [
+    {
+      "key": "C1",
+      "claim": "Post-merge verifier does not ingest Gate test-quality deliberate-break proof from check_deliberate_break.py.",
+      "citations": [
+        ".github/workflows/pr-00-gate.yml:772",
+        "templates/consumer-repo/.github/scripts/agents_verifier_context.js:1",
+        "scripts/langchain/pr_verifier.py:1"
+      ]
+    },
+    {
+      "key": "C2",
+      "claim": "Gate summary job fails when summarize state is pending after a superseded Python matrix leg was cancelled by cancel-in-progress.",
+      "citations": [
+        ".github/workflows/pr-00-gate.yml:1317",
+        ".github/scripts/gate_summary.py:514",
+        ".github/workflows/pr-00-gate.yml:2022"
+      ]
+    }
+  ],
+  "defects": ["C1", "C2"]
+}

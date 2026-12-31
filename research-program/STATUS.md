@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-31T15:13:33Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-31T15:19:29Z)
 
-Units: 636 — claimed 1, done 612, failed 19, superseded 4
+Units: 636 — done 613, failed 19, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=shed cursor=warn gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -514,7 +514,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-12-30T02-53-11Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
 | D-audit-Workflows--2026-12-30T15-04-06Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
 | D-audit-Workflows--2026-12-31T03-07-10Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/15P/0B/0F of 20 |
-| D-audit-Workflows--2026-12-31T15-13-27Z | D | D | claimed | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok |  |
+| D-audit-Workflows--2026-12-31T15-13-27Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -650,9 +650,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-31T03:17:34Z — D-audit-Workflows--2026-12-31T03-07-10Z — done — gemini produced 1399 words at artifacts/audits/Workflows-2026-12-31.md in 600s
-- 2026-12-31T05:50:09Z — unblock — enqueued D3-unblock-sweep-2026-12-31T05
-- 2026-12-31T05:50:09Z — D3-unblock-sweep-2026-12-31T05 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-31T05:50:09Z — D3-unblock-sweep-2026-12-31T05 — claimed by driver (agent cursor)
 - 2026-12-31T05:52:22Z — D3-unblock-sweep-2026-12-31T05 — done — cursor produced 749 words at artifacts/sweeps/D3-unblock-sweep-2026-12-31T05.md in 125s
 - 2026-12-31T13:55:11Z — unblock — enqueued D3-unblock-sweep-2026-12-31T13
@@ -662,6 +659,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-31T15:13:27Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
 - 2026-12-31T15:13:33Z — D-audit-Workflows--2026-12-31T15-13-27Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-31T15:13:33Z — D-audit-Workflows--2026-12-31T15-13-27Z — claimed by driver (agent cursor)
+- 2026-12-31T15:19:27Z — D-audit-Workflows--2026-12-31T15-13-27Z — done — cursor produced 458 words at artifacts/audits/Workflows-2026-12-31.md in 347s
+- 2026-12-31T15:19:28Z — D-audit-Workflows--2026-12-31T15-13-27Z — refutation posted — stranske/Workflows#6174
+- 2026-12-31T15:19:29Z — D-audit-Workflows--2026-12-31T15-13-27Z — evidence — 2 of 2 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-31T15-13-27Z
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
