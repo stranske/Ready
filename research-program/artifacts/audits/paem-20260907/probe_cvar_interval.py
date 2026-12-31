@@ -1,10 +1,8 @@
 """Synthetic coverage calibration; writes no repository files."""
 import json
 from statistics import NormalDist
-
 import numpy as np
 from pa_core.sim.metrics import cvar_confidence_interval
-
 rng=np.random.default_rng(20260907)
 n=2000
 reps=1000

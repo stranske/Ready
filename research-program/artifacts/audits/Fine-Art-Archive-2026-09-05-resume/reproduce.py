@@ -1,25 +1,21 @@
-import json
-import os
-import sys
-import tempfile
+import os,sys,tempfile,json
 from pathlib import Path
 from unittest.mock import patch
-
 root=Path('[LOCAL_HOME]/.codex/automations/research-program/[LOCAL_WORKSPACE]/Fine-Art-Archive')
 sys.path[:0]=[str(root/'src'),str(root)]
 # Keep any API initialization and rendering inside disposable synthetic storage.
 with tempfile.TemporaryDirectory(prefix='faa-audit-resume-') as tmp:
  for key in ['FAA_WORKS_DIR','FAA_STAGING_DIR','FAA_ART_WORKS_ROOT','FAA_IMAGE_CACHE_DIR','FAA_DATA_DIR']:
   os.environ[key]=tmp
- from fine_art_archive.api import main
+ from fine_art_archive.selection.lenses import allocate,allocate_monthly
+ from fine_art_archive.quality.source_quality import score_for
  from fine_art_archive.crosswalk import to_linked_art
+ from fine_art_archive.provenance import _field_value,completeness_report
  from fine_art_archive.parsers.dimension_utils import parse_dimension_pair
  from fine_art_archive.preference.bradley_terry import next_pair
- from fine_art_archive.provenance import _field_value
- from fine_art_archive.quality.source_quality import score_for
- from fine_art_archive.selection.lenses import allocate, allocate_monthly
+ from fine_art_archive.api import main
+ from scripts import build_manifest,rank_known_works
  from PIL import Image
- from scripts import build_manifest, rank_known_works
  results={}
  def probe(name,fn):
   try: results[name]={'result':repr(fn())}
@@ -46,6 +42,7 @@ with tempfile.TemporaryDirectory(prefix='faa-audit-resume-') as tmp:
   probe('693-zero',lambda:main._serve_resized(imagepath,'sample',0))
   response=main._serve_resized(imagepath,'sample',100000000)
   with Image.open(response.path) as im:results['693-huge-no-upscale']={'size':im.size}
+ from fastapi.testclient import TestClient
  with patch.object(main,'_serve_resized'):
   # OpenAPI is sufficient to verify declared request bounds without touching corpus.
   schema=main.app.openapi()['paths']['/variant_upgrades/{existing_wid}/candidate_image']['get']['parameters']

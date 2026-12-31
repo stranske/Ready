@@ -1,8 +1,5 @@
-import json
-import subprocess
-import time
+import json,subprocess,time
 from pathlib import Path
-
 b=Path(__file__).resolve().parent
 root=Path.cwd()
 for p in json.loads((b/'selection.json').read_text())['selected']:

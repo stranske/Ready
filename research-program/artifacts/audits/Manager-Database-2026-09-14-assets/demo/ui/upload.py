@@ -6,6 +6,7 @@ import sqlite3
 
 import pandas as pd
 import streamlit as st
+
 from adapters.base import connect_db, resolve_manager_id_column
 from embeddings import store_document
 from utils.extract import extract_text

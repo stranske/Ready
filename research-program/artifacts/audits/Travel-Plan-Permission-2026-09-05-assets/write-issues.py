@@ -1,6 +1,5 @@
-import json
 from pathlib import Path
-
+import json
 base=Path(__file__).resolve().parent
 out=base/'issue-bodies';out.mkdir(exist_ok=True)
 head='3ba14a8541b97338586ab6c253ea30e2aed7b86e'

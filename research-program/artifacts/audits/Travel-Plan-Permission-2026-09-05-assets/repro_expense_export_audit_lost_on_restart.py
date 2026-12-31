@@ -1,10 +1,12 @@
 """Show that an expense export audit event is not persisted before a restart."""
 
-from decimal import Decimal
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from decimal import Decimal
 
 from fastapi.testclient import TestClient
+
 from travel_plan_permission.http_service import (
     PlannerProposalStore,
     PortalArtifact,

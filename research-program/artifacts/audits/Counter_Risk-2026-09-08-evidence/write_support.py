@@ -1,5 +1,5 @@
 from pathlib import Path
-
+import json
 p=Path(__file__).resolve().parent; bodies=p/'issue-bodies';bodies.mkdir(exist_ok=True)
 items=[('01-package-payload','[P1] Preserve the complete PyInstaller directory in assembled releases',
 '''`release.spec:40` creates an executable with excluded binaries and `release.spec:66` collects its runtime and data files into a directory. The spec sets `contents_directory="."` at `release.spec:57`. But `src/counter_risk/build/release.py:268` copies only the executable at line 284; `assemble_release` registers only that path at line 374. A lead-seat synthetic COLLECT-tree probe copied the executable but omitted both a companion-library sentinel and config. The installed Python runtime cannot rescue a distributed PyInstaller bootloader missing its bundled libraries. This is a verified assembly omission; a real Windows execution remains a required gate, not a claimed local result.''',

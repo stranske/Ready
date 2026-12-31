@@ -7,11 +7,16 @@ PYTHONPATH=[LOCAL_HOME]/.codex/automations/research-program/[LOCAL_WORKSPACE]/Po
 
 from __future__ import annotations
 
+import numpy as np
 import pandas as pd
+
+from pa_core.agents.registry import build_from_config
 from pa_core.config import ModelConfig, SweepConfig, SweepParameter
 from pa_core.facade import RunOptions, run_single, run_sweep
 from pa_core.fees import FeeSchedule
-from pa_core.sleeve_suggestor import _evaluate_allocation, _StreamCache
+from pa_core.simulations import simulate_agents
+from pa_core.sleeve_suggestor import _StreamCache, _evaluate_allocation
+
 
 INDEX = pd.Series([0.0] * 12, dtype=float)
 

@@ -8,6 +8,7 @@ from contextlib import AsyncExitStack
 from typing import Any, cast
 
 import pytest
+
 from api.chat import app as chat_app
 
 
