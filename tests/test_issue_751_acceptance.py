@@ -86,6 +86,24 @@ def test_pin_conflict_sync_core_comment_does_not_satisfy_a3() -> None:
     )
 
 
+def test_assertionerror_version_mismatch_sync_core_comment_does_not_satisfy_a3() -> None:
+    bad = "<!-- sync-core/v1 classification: 3.15 vs 3.14 AssertionError on sync PR -->"
+    good = "<!-- sync-core/v1 classification: workflows delivery clean -->"
+    assert not has_sync_core_classification_comment((bad,))
+    assert has_sync_core_classification_comment((good,))
+    sync_ok = (mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),)
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=sync_ok,
+        sync_core_comments=(bad,),
+        pin_regression_tests_passed=True,
+    )
+    assert issue_751_operational_acceptance_met(
+        sync_delivery_checks=sync_ok,
+        sync_core_comments=(good,),
+        pin_regression_tests_passed=True,
+    )
+
+
 def test_sync_delivery_checks_generator_not_consumed_twice() -> None:
     def sync_checks():
         yield mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success")
