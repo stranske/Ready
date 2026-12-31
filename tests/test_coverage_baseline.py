@@ -300,6 +300,36 @@ def test_coverage_probe_ignores_unrelated_runner_plugins(
     _assert_xml_matches_json(coverage_project, report)
 
 
+def test_coverage_probe_subprocess_ignores_host_pythonpath(
+    coverage_project: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """`_run_coverage_project` must not let host PYTHONPATH shadow copied publication code."""
+    shadow_root = tmp_path / "shadow"
+    shadow_script = shadow_root / "scripts/check_publication_safety.py"
+    shadow_script.parent.mkdir(parents=True)
+    shadow_script.write_text("def choose(flag):\n    return -1\n")
+    monkeypatch.setenv(
+        "PYTHONPATH",
+        os.pathsep.join((str(shadow_root), str(REPO_ROOT))),
+    )
+    (coverage_project / "tests/test_pythonpath_probe.py").write_text(
+        "import scripts.check_publication_safety as safety\n"
+        "import scripts.prepare_publication as prepare\n\n"
+        "def test_imported_publication_scripts():\n"
+        "    for mod in (safety, prepare):\n"
+        "        assert mod.choose(True) == 1\n"
+        "        assert mod.choose(False) == 0\n"
+    )
+
+    result = _run_coverage_project(coverage_project, "tests/test_pythonpath_probe.py")
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    report = json.loads((coverage_project / "coverage.json").read_text())
+    summary = report["files"]["scripts/check_publication_safety.py"]["summary"]
+    assert summary["num_statements"] == 4
+    assert summary["covered_lines"] == 4
+
+
 @pytest.mark.parametrize("execution", ["in-process", "subprocess"])
 @pytest.mark.parametrize("extension", [".py", ".pyw"])
 @pytest.mark.parametrize(
