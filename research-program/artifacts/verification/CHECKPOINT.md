@@ -213,3 +213,30 @@ Resumed from Attempt 1 ledger (20 VERIFIED) and verified the next 20 oldest unve
 - Follow-ups filed: 2 (`https://github.com/stranske/Workflows/issues/6671`, `https://github.com/stranske/Workflows/issues/6672`). 90 non-chore PRs remain in window starting at `Workflows#6575` (`2026-12-29T02:38:12Z`).
 - OUT: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-29T23.md
 - Checkpoint: [LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-29T23.CHECKPOINT.md
+
+## Unit D4-verify-merged-2026-12-31T00 Completed (2026-12-31T00:11:53Z)
+- **Window**: `2026-12-29T12:11:53Z` to `2026-12-31T00:11:53Z` (prior run `D4-verify-merged-2026-12-29T23` ended `2026-12-29T02:36:35Z`).
+- **Scope/Discovery**: `197` merged PRs across the 16 `SUPPORTED_REPOS` (excluding `stranske/Orchestrator`); skipped `56` chores, `2` no-ref PRs (`Travel-Plan-Permission#1890`, `trip-planner#2203`), and `1` PR-only-reference PR (`Workflows#6606`, `local_request` referencing merged PR `Workflows#6546`). `138` eligible candidates; verified the oldest `20` (`Workflows#6625` at `2026-12-29T12:45:28Z` through `Workflows#6567` at `2026-12-29T19:34:32Z`). `118` remaining after cutoff (`Workflows#6646` [issue-free `local_request`], then `Workflows#6634` -> `#6633` at `2026-12-29T20:18:07Z`).
+- **Results**:
+  - `stranske/Workflows#6625` (issue `#6617`, `0069b176fe48`): **VERIFIED**
+  - `stranske/Workflows#6462` (issue `#6426`, `4ec439e28127`): **PARTIAL** — already repaired on `main` by `stranske/Workflows#6650` (`2026-12-30T01:46:25Z`); no new follow-up needed
+  - `stranske/Workflows#6607` (issue `#6603`, `e89223714e9d`): **VERIFIED**
+  - `stranske/Workflows#6583` (issue `#6425`, `87f3a47713dc`): **VERIFIED**
+  - `stranske/Workflows#6623` (issue `#6622`, `801769c78e59`): **VERIFIED**
+  - `stranske/Workflows#6364` (issue `#6036`, `57e0bc904c83`): **VERIFIED** (repro block re-run on `main`)
+  - `stranske/Workflows#6615` (issue `#6614`, `32db79aaf060`): **PARTIAL** — `test_issue_6614_pre_fix_main_passed_combined_checklist_to_helper` broke Python CI on `main`; already repaired by `stranske/Workflows#6646` (`2026-12-29T20:02:57Z`); no new follow-up needed
+  - `stranske/Workflows#6587` (issue `#6511`, `d63d85381466`): **VERIFIED**
+  - `stranske/Workflows#6629` (issue `#6626`, `b67da2705c5f`): **VERIFIED**
+  - `stranske/Workflows#6628` (issue `#6446`, `e959af743805`): **VERIFIED**
+  - `stranske/Workflows#6627` (issue `#6624`, `7d5b2de40dd5`): **VERIFIED**
+  - `stranske/Workflows#6303` (issue `#6299`, `00f27621c52f`): **PARTIAL** — PR body records break-and-revert proof for only 2 tests (`test_issue_6299_evaluate_load_object_rejects_non_dict_json`, `test_issue_6299_liveness_main_returns_mismatch_when_doc_exceeds_config`) and omits the rest across `test_issue_6299_coverage_gaps.py` and `test_issue_6299_ranked_targets.py` -> filed https://github.com/stranske/Workflows/issues/6762
+  - `stranske/Deliverable-Render#273` (issue `#271`, `12fa3b5f5ec8`): **VERIFIED**
+  - `stranske/Manager-Mosaic#289` (issue `#288`, `ba590fc66a9d`): **VERIFIED**
+  - `stranske/Workflows#6551` (issue `#6547`, `d06c249b760a`): **VERIFIED**
+  - `stranske/Counter_Risk#1392` (issue `#1387`, `9dbf4fc86625`): **VERIFIED**
+  - `stranske/Workflows#6631` (issue `#6588`, `5b380ac2b154`): **VERIFIED**
+  - `stranske/Workflows#6507` (issue `#6503`, `24080ae98c06`): **PARTIAL** — `_classify_reply` ordering bug already repaired by `stranske/Workflows#6656` (`2026-12-29T23:10:54Z`); no new follow-up needed
+  - `stranske/Pension-Data#1202` (issue `#1200`, `db473f33c4c6`): **VERIFIED**
+  - `stranske/Workflows#6567` (issue `#6422`, `0f721d6868b1`): **VERIFIED**
+- **Report**: `[LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-31T00.md`
+- **Unit Checkpoint**: `[LOCAL_HOME]/.codex/automations/research-program/artifacts/verification/D4-verify-merged-2026-12-31T00.CHECKPOINT.md`

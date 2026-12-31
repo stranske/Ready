@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-31T00:11:38Z)
+# Research Program 2026-09 — STATUS (generated 2026-12-31T00:20:06Z)
 
-Units: 632 — claimed 1, done 608, failed 19, superseded 4
+Units: 632 — done 609, failed 19, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=warn claude=warn cursor=warn gemini=ok vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -634,7 +634,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-27T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-28T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-29T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
-| D4-verify-merged-2026-12-31T00 | D | D | claimed | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2026-12-31T00 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
@@ -646,7 +646,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-30T13:46:12Z — D3-unblock-sweep-2026-12-30T13 — done — cursor produced 484 words at artifacts/sweeps/D3-unblock-sweep-2026-12-30T13.md in 138s
 - 2026-12-30T15:04:06Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
 - 2026-12-30T15:04:11Z — D-audit-Workflows--2026-12-30T15-04-06Z — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-30T15:04:11Z — D-audit-Workflows--2026-12-30T15-04-06Z — claimed by driver (agent cursor)
@@ -658,10 +657,11 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2026-12-31T00:11:38Z — verify — enqueued D4-verify-merged-2026-12-31T00
 - 2026-12-31T00:11:38Z — D4-verify-merged-2026-12-31T00 — route — router picked cursor from ['codex', 'cursor']
 - 2026-12-31T00:11:38Z — D4-verify-merged-2026-12-31T00 — claimed by driver (agent cursor)
+- 2026-12-31T00:20:05Z — D4-verify-merged-2026-12-31T00 — done — gemini produced 1704 words at artifacts/verification/D4-verify-merged-2026-12-31T00.md in 502s
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
-- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (1 d old, expires in 13 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
+- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (2 d old, expires in 12 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
 - `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (2 d old, expires in 12 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
 - `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (6 d old, expires in 8 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 
