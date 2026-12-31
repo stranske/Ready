@@ -4,7 +4,6 @@ import os
 from decimal import Decimal
 
 from fastapi.testclient import TestClient
-
 from travel_plan_permission.http_service import PlannerProposalStore, create_app
 from travel_plan_permission.models import ExceptionRequest, ExceptionStatus, ExceptionType
 from travel_plan_permission.planner_auth import Permission, mint_bootstrap_token

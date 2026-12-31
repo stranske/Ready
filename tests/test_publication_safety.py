@@ -1690,6 +1690,68 @@ def test_docx_metadata_and_rels_attributes_are_decoded(tmp_path, member, value, 
     assert path.read_bytes() == original
 
 
+@pytest.mark.parametrize("hexadecimal", [False, True])
+@pytest.mark.parametrize(
+    ("value", "rule"),
+    [
+        ("/Users/SYNTHETIC/report", "home-path"),
+        ("ghp_SYNTHETIC", "credential"),
+        ("Public tooltip", None),
+    ],
+)
+@pytest.mark.parametrize(
+    "namespace",
+    [
+        "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+        "http://purl.oclc.org/ooxml/wordprocessingml/main",
+    ],
+)
+def test_word_hyperlink_tooltip_decoding(tmp_path, namespace, value, rule, hexadecimal):
+    import zipfile
+
+    scanner = load_scanner()
+    prepare = importlib.import_module("scripts.prepare_publication")
+    path = tmp_path / "report.docx"
+    encoded = "".join(f"&#x{ord(char):x};" if hexadecimal else f"&#{ord(char)};" for char in value)
+    xml_text = (
+        f'<w:document xmlns:w="{namespace}"><w:body><w:p>'
+        f'<w:hyperlink w:tooltip="{encoded}">'
+        "<w:r><w:t>Public label</w:t></w:r>"
+        "</w:hyperlink></w:p></w:body></w:document>"
+    )
+    xml = xml_text.encode("utf-8")
+    assert not any(pattern.search(xml) for pattern in scanner.RULES.values())
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("word/document.xml", xml)
+    original = path.read_bytes()
+    assert not any(pattern.search(original) for pattern in scanner.RULES.values())
+
+    def assert_scan_output(result):
+        unsafe = rule is not None
+        assert result.returncode == int(unsafe)
+        assert "errors=0" in result.stdout
+        if unsafe:
+            assert f"report.docx:1: {rule} (1 hit(s))" in result.stdout
+            assert f"{rule}=1" in result.stdout
+        else:
+            assert "credential=0" in result.stdout
+            assert "home-path=0" in result.stdout
+        assert value not in result.stdout + result.stderr
+        assert "SYNTHETIC" not in result.stdout + result.stderr
+        assert "word/document.xml" not in result.stdout + result.stderr
+        assert not result.stderr
+
+    assert_scan_output(run_guard(tmp_path))
+    assert path.read_bytes() == original
+
+    staging = tmp_path.parent / "staging"
+    shutil.copytree(tmp_path, staging)
+    prepare.prepare_copy(staging)
+    assert (staging / "report.docx").read_bytes() == original
+    assert path.read_bytes() == original
+    assert_scan_output(run_guard(staging))
+
+
 def test_docx_custom_xml_attributes_are_scanned_independently(tmp_path):
     import zipfile
 

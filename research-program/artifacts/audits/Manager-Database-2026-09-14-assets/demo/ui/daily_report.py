@@ -6,7 +6,6 @@ import time
 
 import pandas as pd
 import streamlit as st
-
 from adapters.base import connect_db
 from api.signals import query_contrarian_signals, query_crowded_trades
 

@@ -260,7 +260,7 @@ def main() -> None:
             print(msg[:1200])
             continue
         apply(repo, num, body)
-        print(f"  -> applied and removed agents:auto-pilot-pause")
+        print("  -> applied and removed agents:auto-pilot-pause")
     Path("[LOCAL_HOME]/.codex/automations/research-program/artifacts/sweeps/_d3_pass2_repair_results.json").write_text(
         json.dumps([{"repo": r, "num": n, "ok": o, "msg": m} for r, n, o, m in results], indent=2)
     )

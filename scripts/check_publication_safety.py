@@ -227,6 +227,10 @@ def package_text_lines(
                 for text in package_xml_text(document):
                     lines.extend(text.encode("utf-8").splitlines())
                 continue
+            for element in document.iter():
+                for attribute in element.attrib.values():
+                    if attribute:
+                        lines.append(attribute.encode("utf-8"))
             # Join visible runs in both WordprocessingML and DrawingML dialects.
             for namespace in (
                 WORD_NS,
