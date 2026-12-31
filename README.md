@@ -39,6 +39,17 @@ files scanned, unallowed hits for every rule (including zeros), allowed hits,
 and errors. This mechanical check does not establish that proprietary content is
 safe to publish.
 
+The shared credential vocabulary also covers GitHub OAuth and app token families
+(`gho_`, `ghs_`, `ghu_`, `ghr_`), Anthropic service-account keys
+(`sk-svcacct-`), common Slack bot and app prefixes (`xoxb-`, `xoxp-`, `xoxa-`,
+`xoxr-`, `xoxs-`), and AWS access key IDs (`AKIA` plus sixteen uppercase
+alphanumerics). Those families use length-bounded scanner expressions and
+matching full-value redaction so bare mentions such as `gho_` or `AKIA` in prose
+do not match. A follow-up scan of the tracked `research-program/` tree with the
+expanded patterns reported
+`files_scanned=3706 home-path=0 credential=0 private-key=0 scratch-path=0
+internal-host=0 allowed_hits=11 errors=0`.
+
 For an intentional example, manage the policy in the upstream engine that
 publishes `research-program/.publication-allow`; do not hand-edit that generated
 mirror, because the next refresh overwrites it. Alternatively, keep reviewed
