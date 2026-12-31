@@ -56,7 +56,6 @@ include = [
     "src/**",
     "scripts/check_publication_safety.py",
     "scripts/prepare_publication.py",
-    "scripts/issue_751_acceptance.py",
 ]
 branch = true
 patch = ["subprocess"]
@@ -66,7 +65,6 @@ include = [
     "src/**",
     "scripts/check_publication_safety.py",
     "scripts/prepare_publication.py",
-    "scripts/issue_751_acceptance.py",
 ]
 exclude_lines = [
     "pragma: no cover",

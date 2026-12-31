@@ -74,6 +74,56 @@ def test_sync_core_marker_detection() -> None:
     assert has_sync_core_classification_comment(("<!-- sync-core/v1 classification -->",))
 
 
+def test_pin_conflict_sync_core_comment_does_not_satisfy_a3() -> None:
+    bad = (
+        "<!-- sync-core/v1 round=3 classification: pin-conflict, " "3.15 vs 3.14 AssertionError -->"
+    )
+    assert not has_sync_core_classification_comment((bad,))
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=(mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),),
+        sync_core_comments=(bad,),
+        pin_regression_tests_passed=True,
+    )
+
+
+def test_sync_delivery_checks_generator_not_consumed_twice() -> None:
+    def sync_checks():
+        yield mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success")
+
+    assert issue_751_operational_acceptance_met(
+        sync_delivery_checks=sync_checks(),
+        keepalive_checks=(),
+        sync_core_comments=(f"{mod.SYNC_CORE_MARKER} classification: ok",),
+        pin_regression_tests_passed=True,
+    )
+
+
+def test_failed_pin_regression_rejects_even_with_green_sync_pr() -> None:
+    sync_ok = (mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),)
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=sync_ok,
+        sync_core_comments=(f"{mod.SYNC_CORE_MARKER} ok",),
+        pin_regression_tests_passed=False,
+    )
+
+
+def test_missing_sync_core_comment_rejects_even_with_green_sync_pr() -> None:
+    sync_ok = (mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),)
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=sync_ok,
+        sync_core_comments=(),
+        pin_regression_tests_passed=True,
+    )
+
+
+def test_failed_sync_ci_rejects_without_keepalive_substitute() -> None:
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
+        sync_core_comments=(f"{mod.SYNC_CORE_MARKER} ok",),
+        pin_regression_tests_passed=True,
+    )
+
+
 @pytest.mark.parametrize(
     "pin_ok", [False, True], ids=["pin_regression_fails", "pin_regression_passes"]
 )

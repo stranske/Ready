@@ -33,7 +33,17 @@ def sync_delivery_python_ci_success(checks: Iterable[PrCheckSummary]) -> bool:
 
 
 def has_sync_core_classification_comment(comments: Iterable[str]) -> bool:
-    return any(SYNC_CORE_MARKER in comment for comment in comments)
+    """True for a sync-core marker comment that satisfies issue #751 A3."""
+    for comment in comments:
+        if SYNC_CORE_MARKER not in comment:
+            continue
+        lowered = comment.lower()
+        if "pin-conflict" in lowered:
+            continue
+        if "assertionerror" in lowered and "3.15" in comment and "3.14" in comment:
+            continue
+        return True
+    return False
 
 
 def keepalive_ci_substitutes_for_sync_gate(
@@ -58,13 +68,14 @@ def issue_751_operational_acceptance_met(
     Pin regression on ``main`` (merged #756) does not substitute for sync PR #746 gate
     success or a sync-core classification comment on #746/#747.
     """
+    sync_checks = tuple(sync_delivery_checks)
     if keepalive_checks is not None and keepalive_ci_substitutes_for_sync_gate(
-        sync_delivery_checks, keepalive_checks
+        sync_checks, keepalive_checks
     ):
         return False
     if not pin_regression_tests_passed:
         return False
-    if not sync_delivery_python_ci_success(sync_delivery_checks):
+    if not sync_delivery_python_ci_success(sync_checks):
         return False
     return has_sync_core_classification_comment(sync_core_comments)
 
