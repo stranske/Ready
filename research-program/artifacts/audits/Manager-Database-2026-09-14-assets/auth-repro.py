@@ -1,6 +1,10 @@
-import os,json,importlib.metadata
+import importlib.metadata
+import json
+import os
 from pathlib import Path
+
 from streamlit.testing.v1 import AppTest
+
 os.environ.pop('DB_URL',None);os.environ.pop('DATABASE_URL',None)
 os.environ['UI_USERNAME']='audit';os.environ['UI_PASSWORD']='synthetic-audit-password'
 os.environ['USE_SIMPLE_EMBED']='1'

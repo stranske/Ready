@@ -1,10 +1,13 @@
+import json
+import os
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-import json,os,sys
+
 from counter_risk.build import release
-from counter_risk.runtime_paths import resolve_runtime_path
 from counter_risk.chat import session
+from counter_risk.runtime_paths import resolve_runtime_path
 
 with TemporaryDirectory(prefix='counter-risk-audit-') as d:
  root=Path(d)/'source';out=Path(d)/'release';root.mkdir();(root/'release.spec').write_text('# synthetic existing spec')

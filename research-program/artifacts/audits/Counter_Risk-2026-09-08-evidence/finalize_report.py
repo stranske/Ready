@@ -1,6 +1,9 @@
+import datetime
+import json
+import shutil
 from pathlib import Path
-import json,datetime,shutil
-b=Path.cwd();e=b/'artifacts/audits/Counter_Risk-2026-09-08-evidence';out=b/'artifacts/audits/Counter_Risk-2026-09-08.md';a=Path('[LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits');d=a/'Counter_Risk';u='D-audit-Counter_Risk--2026-09-08T17-11-36Z';now=datetime.datetime.now(datetime.timezone.utc).isoformat();sha=(e/'head.txt').read_text().strip()
+
+b=Path.cwd();e=b/'artifacts/audits/Counter_Risk-2026-09-08-evidence';out=b/'artifacts/audits/Counter_Risk-2026-09-08.md';a=Path('[LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits');d=a/'Counter_Risk';u='D-audit-Counter_Risk--2026-09-08T17-11-36Z';now=datetime.datetime.now(datetime.UTC).isoformat();sha=(e/'head.txt').read_text().strip()
 labels={x['name'] for x in json.loads((e/'labels.txt').read_text())};print('Applicable labels:',sorted(labels&{'bug','documentation','priority:high','priority:normal','codex','codex-automation'}))
 (e/'WINDOWS_TEST_BRIEF.md').write_text('''# Windows operator verification handoff
 

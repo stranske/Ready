@@ -7,7 +7,6 @@ from pathlib import Path
 from typing import Any
 
 import streamlit as st
-
 from ui import daily_report, dashboard, search, upload
 
 OFFLINE_PAGE_TITLES = ["Dashboard", "Daily Report", "Search", "Upload"]

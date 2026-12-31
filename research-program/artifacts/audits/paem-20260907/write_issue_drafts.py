@@ -1,5 +1,6 @@
-from pathlib import Path
 import json
+from pathlib import Path
+
 out=Path(__file__).resolve().parent; bodies=out/'issue-bodies';bodies.mkdir(exist_ok=True)
 items=[
 ('01','P1','Recompile derived agents for sweep and allocation overrides','engine',

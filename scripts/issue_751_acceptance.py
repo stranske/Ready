@@ -69,7 +69,9 @@ def issue_751_operational_acceptance_met(
     return has_sync_core_classification_comment(sync_core_comments)
 
 
-def acceptance_evidence_documents_incomplete_sync_gate(path: Path = ACCEPTANCE_EVIDENCE_PATH) -> bool:
+def acceptance_evidence_documents_incomplete_sync_gate(
+    path: Path = ACCEPTANCE_EVIDENCE_PATH,
+) -> bool:
     """Round-13 evidence: regression tests do not complete sync delivery acceptance on closed #746."""
     text = path.read_text(encoding="utf-8")
     needles = (

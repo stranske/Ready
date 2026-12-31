@@ -1,6 +1,5 @@
 import pandas as pd
 import pytest
-
 from pa_core.config import ModelConfig
 from pa_core.sleeve_suggestor import (
     _select_frontier_indices,

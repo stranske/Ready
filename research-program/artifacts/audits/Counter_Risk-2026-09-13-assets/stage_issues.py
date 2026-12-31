@@ -1,6 +1,7 @@
+import json
+from datetime import UTC, datetime
 from pathlib import Path
-from datetime import datetime,timezone
-import json,subprocess
+
 b=Path('[LOCAL_HOME]/.codex/automations/research-program'); repo=b/'[LOCAL_WORKSPACE]/Counter_Risk'; art=b/'artifacts/audits/Counter_Risk-2026-09-13-assets'; bodies=art/'issue-bodies';bodies.mkdir(exist_ok=True)
 # Each entry is a verified work order, never posted by this executor.
 entries=[
@@ -59,7 +60,7 @@ for num,priority,title,src,line,test,name,why,scope,task,testtask,expected,notes
  (bodies/f'{num}.md').write_text(body)
  metadata=[{'id':e[0],'priority':e[1],'title':e[2],'body':str(bodies/f'{e[0]}.md')} for e in entries]
  (art/'staged-issues.json').write_text(json.dumps(metadata,indent=2))
-now=datetime.now(timezone.utc).isoformat(); unit='D-audit-Counter_Risk--2026-09-13T18-41-41Z'
+now=datetime.now(UTC).isoformat(); unit='D-audit-Counter_Risk--2026-09-13T18-41-41Z'
 for p in [b/'artifacts/audits/CHECKPOINT.md',b/f'artifacts/audits/{unit}.CHECKPOINT.md']:
  with p.open('a') as f:f.write(f'\n## {now} {unit} Phase 2 complete\nEight dimensions considered. Two scoped offloads yielded8 candidates plus lead chat transport defect; operator fixture/GUI/chat tests145 passed. Function-only UX panel4 evaluators plus Cursor critic; browser/Windows coverage blocked. Corrected numerical Top5 arithmetic.\n')
 print('staged',len(entries))
