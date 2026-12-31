@@ -6495,3 +6495,6 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-31T00:11:38Z — D4-verify-merged-2026-12-31T00 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-31T00:11:38Z — D4-verify-merged-2026-12-31T00 — claimed by driver (agent cursor)
 ## 2026-12-31T00:20:05Z — D4-verify-merged-2026-12-31T00 — done — gemini produced 1704 words at artifacts/verification/D4-verify-merged-2026-12-31T00.md in 502s
+## 2026-12-31T03:07:10Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
+## 2026-12-31T03:07:18Z — D-audit-Workflows--2026-12-31T03-07-10Z — route — router picked cursor from ['codex', 'cursor']
+## 2026-12-31T03:07:18Z — D-audit-Workflows--2026-12-31T03-07-10Z — claimed by driver (agent cursor)
