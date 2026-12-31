@@ -211,6 +211,7 @@ _AWS_ACCESS_KEY_SYNTHETIC = "AKIAABCDEFGH12345678"
         *(prefix + "SYNTHETIC_ONLY" for prefix in _LEGACY_CREDENTIAL_PREFIXES),
         *(prefix + _BOUNDED_CREDENTIAL_SYNTHETIC_SUFFIX for prefix in _BOUNDED_CREDENTIAL_PREFIXES),
         _AWS_ACCESS_KEY_SYNTHETIC,
+        _AWS_ACCESS_KEY_SYNTHETIC + "WXYZ",
     ],
 )
 def test_every_credential_prefix_is_redacted_without_leaving_a_suffix(tmp_path, token):

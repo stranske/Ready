@@ -66,7 +66,7 @@ _SLACK_XOX = "|".join(
     rf"{re.escape(prefix)}[A-Za-z0-9_-]{{10,}}"
     for prefix in ("xoxb-", "xoxp-", "xoxa-", "xoxr-", "xoxs-")
 )
-_AWS_ACCESS_KEY_ID = r"AKIA[A-Z0-9]{16}"
+_AWS_ACCESS_KEY_ID = r"(?<![A-Z0-9])AKIA[A-Z0-9]{16,}(?![A-Z0-9])"
 CREDENTIAL_SCANNER = (
     f"(?:{LEGACY_CREDENTIALS}|{_GH_USER_TOKEN}|{_SK_SVCACCT}|{_SLACK_XOX}|{_AWS_ACCESS_KEY_ID})"
 )

@@ -105,6 +105,7 @@ def test_each_rule_reports_location_without_content(tmp_path, content, rule):
         "ghs_tooshort\n",
         "AKIA\n",
         "AKIA123\n",
+        "MAKIAABCDEFGH12345678\n",
         "xoxb-short\n",
     ],
 )
