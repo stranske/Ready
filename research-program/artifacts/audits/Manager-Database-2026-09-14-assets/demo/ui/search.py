@@ -6,7 +6,6 @@ from collections import Counter
 from html import escape
 
 import streamlit as st
-
 from adapters.base import connect_db
 from api.search import SearchResult, universal_search
 

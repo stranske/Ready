@@ -1,7 +1,11 @@
-import sys,pytest
+import sys
 from pathlib import Path
+
+import pytest
+
 root=Path.cwd();sys.path.insert(0,str(root/'src'))
 import deliverable_render.html as html
+
 original=html._CSS
 try:
  html._CSS += '</style><link rel="stylesheet" href="https://example.invalid/break.css"><style>'

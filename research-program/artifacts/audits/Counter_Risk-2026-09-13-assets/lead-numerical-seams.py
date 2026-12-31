@@ -1,13 +1,23 @@
-from pathlib import Path
+import json
+import math
+import os
+import tempfile
 from datetime import datetime
-import tempfile,json,math,os
+from pathlib import Path
+
+from counter_risk.compute.limits import check_limits, find_missing_limit_entities
+from counter_risk.compute.rollups import compute_concentration_metrics
+from counter_risk.config import load_config
+from counter_risk.parsers.exposure_maturity_schedule import parse_exposure_maturity_schedule
+from counter_risk.pipeline.run import (
+ _build_concentration_exposure_rows,
+ _build_limit_exposure_rows,
+ _resolve_input_paths,
+ _resolve_screenshot_input_mapping,
+)
 from openpyxl import Workbook
 from PIL import Image
-from counter_risk.compute.rollups import compute_concentration_metrics
-from counter_risk.compute.limits import check_limits,find_missing_limit_entities
-from counter_risk.pipeline.run import _build_concentration_exposure_rows,_build_limit_exposure_rows,_resolve_input_paths,_resolve_screenshot_input_mapping
-from counter_risk.parsers.exposure_maturity_schedule import parse_exposure_maturity_schedule
-from counter_risk.config import load_config
+
 art=Path(__file__).resolve().parent
 os.chdir(art.parents[2]/'[LOCAL_WORKSPACE]/Counter_Risk')
 split=[{'counterparty':'Alpha','Notional':60},{'counterparty':'Alpha','Notional':60}]+[{'counterparty':f'Beta-{i}','Notional':10} for i in range(10)]

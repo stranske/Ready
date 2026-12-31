@@ -1,9 +1,12 @@
+import json
+import shutil
+import subprocess
+from datetime import UTC, datetime
 from pathlib import Path
-from datetime import datetime,timezone
-import json,subprocess,shutil
+
 base=Path('[LOCAL_HOME]/.codex/automations/research-program');out=base/'artifacts/audits/Fine-Art-Archive-2026-09-05-resume'
 canonical=Path('[LOCAL_HOME]/Library/CloudStorage/Dropbox/Learning/Code/Audits/Fine-Art-Archive')
-now=datetime.now(timezone.utc).isoformat();unit='D-audit-Fine-Art-Archive--2026-09-05T04-00-31Z'
+now=datetime.now(UTC).isoformat();unit='D-audit-Fine-Art-Archive--2026-09-05T04-00-31Z'
 root=base/'[LOCAL_WORKSPACE]/Fine-Art-Archive'
 validation=[]
 for f in sorted((out/'corrected-issue-bodies').glob('*.md')):

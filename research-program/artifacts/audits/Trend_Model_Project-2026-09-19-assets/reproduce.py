@@ -1,9 +1,10 @@
-from copy import deepcopy
-from pathlib import Path
 import json
 import math
-import yaml
+from copy import deepcopy
+from pathlib import Path
+
 import pandas as pd
+import yaml
 from trend_analysis.config import load_config
 from trend_analysis.config.model import CostModelSettings, RiskSettings
 from trend_analysis.metrics.turnover import linear_turnover_cost

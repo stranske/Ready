@@ -2,12 +2,12 @@
 """Proof: export_pdf=True is silently ignored when enable_distribution_output=False."""
 from __future__ import annotations
 
+import tempfile
 from datetime import date
 from pathlib import Path
-import tempfile
 
-from counter_risk.config import WorkflowConfig
 import counter_risk.pipeline.run as run_module
+from counter_risk.config import WorkflowConfig
 
 fixtures = Path("tests/fixtures")
 run_dir = Path(tempfile.mkdtemp(prefix="wiring-export-pdf-"))

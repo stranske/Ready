@@ -3,7 +3,6 @@
 from decimal import Decimal
 
 from fastapi.testclient import TestClient
-
 from travel_plan_permission.http_service import (
     PlannerProposalStore,
     PortalArtifact,
