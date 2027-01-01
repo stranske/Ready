@@ -323,3 +323,19 @@ Read 7 issues, 6 PRs, 5 runs; frozen 0; stale agent PRs 1; agent-ready 5. See un
 - Inv-Man-Intake
 - Pension-Data
 See D3-unblock-sweep-2026-12-29T21.CHECKPOINT.md and OUT for evidence and limitations.
+## Workflows
+- Collected 2027-01-01T16:14:48.068826+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Workflows.json
+## Travel-Plan-Permission
+- Collected 2027-01-01T16:14:51.676648+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Travel-Plan-Permission.json
+## Trend_Model_Project
+- Collected 2027-01-01T16:14:53.824865+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Trend_Model_Project.json
+## Portable-Alpha-Extension-Model
+- Collected 2027-01-01T16:14:55.539555+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Portable-Alpha-Extension-Model.json
+## Counter_Risk
+- Collected 2027-01-01T16:14:56.788330+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Counter_Risk.json
+## Manager-Database
+- Collected 2027-01-01T16:14:57.653094+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Manager-Database.json
+## Inv-Man-Intake
+- Collected 2027-01-01T16:14:59.353635+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Inv-Man-Intake.json
+## Pension-Data
+- Collected 2027-01-01T16:15:00.422394+00:00; evidence: [LOCAL_HOME]/.codex/automations/research-program/unitdirs/D3-unblock-sweep-2027-01-01T16/Pension-Data.json
