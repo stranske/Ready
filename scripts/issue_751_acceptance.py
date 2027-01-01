@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
@@ -29,7 +30,7 @@ def _normalize_conclusion(value: str) -> str:
 
 def sync_delivery_python_ci_success(checks: Iterable[PrCheckSummary], *, head_sha: str) -> bool:
     """Check the named job against the independently resolved head of PR #746."""
-    if not head_sha:
+    if not head_sha or re.fullmatch(r"[0-9a-fA-F]{40}", head_sha) is None:
         return False
     for check in checks:
         if (

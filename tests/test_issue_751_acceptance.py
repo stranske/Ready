@@ -81,6 +81,20 @@ def test_issue_751_rejects_checks_without_matching_provenance(
     )
 
 
+@pytest.mark.parametrize(
+    "unresolved_head",
+    [ROUND_13_SYNC_DELIVERY_HEAD_SHA[:7], "x" * 40],
+    ids=["abbreviated-sha", "non-hex-sha"],
+)
+def test_issue_751_requires_a_full_resolved_sync_head(unresolved_head: str) -> None:
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=(replace(GREEN_SYNC_CHECK, head_sha=unresolved_head),),
+        sync_delivery_head_sha=unresolved_head,
+        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+        pin_regression_tests_passed=True,
+    )
+
+
 def test_issue_751_met_requires_sync_gate_and_sync_core_comment() -> None:
     assert issue_751_operational_acceptance_met(
         sync_delivery_checks=(*ROUND_13_SYNC_DELIVERY_CHECKS, GREEN_SYNC_CHECK),
