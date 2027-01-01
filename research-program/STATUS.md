@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2027-01-01T17:52:40Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-01T19:24:23Z)
 
 Units: 640 — done 615, failed 19, queued 2, superseded 4
 Paused: False   Phase stops: []
@@ -654,11 +654,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2027-01-01T00:49:14Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
-- 2027-01-01T01:04:32Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
-- 2027-01-01T01:20:47Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
-- 2027-01-01T01:35:52Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
-- 2027-01-01T16:11:28Z — unblock — enqueued D3-unblock-sweep-2027-01-01T16
 - 2027-01-01T16:11:32Z — refill — Workflows: scorecard 2026-12-31: 1 broken / 0 fabricated → audit queued
 - 2027-01-01T16:11:53Z — D3-unblock-sweep-2027-01-01T16 — route — router picked codex from ['codex', 'cursor']
 - 2027-01-01T16:11:53Z — D3-unblock-sweep-2027-01-01T16 — claimed by driver (agent codex)
@@ -666,11 +661,16 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — route — router picked codex from ['codex', 'cursor']
 - 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — claimed by driver (agent codex)
 - 2027-01-01T16:35:55Z — D-audit-Workflows--2027-01-01T16-11-32Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2027-01-01T18:08:03Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
+- 2027-01-01T18:23:16Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
+- 2027-01-01T18:38:27Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
+- 2027-01-01T18:53:31Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
+- 2027-01-01T19:08:37Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
 - `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (3 d old, expires in 11 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
-- `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (3 d old, expires in 11 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
+- `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (4 d old, expires in 10 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
 - `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (8 d old, expires in 6 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 
 ## Questions
