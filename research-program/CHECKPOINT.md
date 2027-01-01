@@ -6536,3 +6536,4 @@ remote: - Required status check "Gate / gate" is
 ## 2027-01-01T16:17:01Z — D3-unblock-sweep-2027-01-01T16 — done — codex produced 645 words at artifacts/sweeps/D3-unblock-sweep-2027-01-01T16.md in 282s
 ## 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — route — router picked codex from ['codex', 'cursor']
 ## 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — claimed by driver (agent codex)
+## 2027-01-01T16:35:55Z — D-audit-Workflows--2027-01-01T16-11-32Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE

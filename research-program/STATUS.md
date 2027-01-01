@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2027-01-01T16:32:20Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-01T16:51:34Z)
 
-Units: 640 — claimed 1, done 615, failed 19, queued 1, superseded 4
+Units: 640 — done 615, failed 19, queued 2, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=ok claude=warn cursor=shed gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -517,7 +517,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-12-30T15-04-06Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
 | D-audit-Workflows--2026-12-31T03-07-10Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/15P/0B/0F of 20 |
 | D-audit-Workflows--2026-12-31T15-13-27Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
-| D-audit-Workflows--2027-01-01T16-11-32Z | D | D | claimed | codex | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-31: 1 brok |  |
+| D-audit-Workflows--2027-01-01T16-11-32Z | D | D | queued | codex |  | Audit stranske/Workflows and file issues (scorecard 2026-12-31: 1 brok |  |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -654,7 +654,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2027-01-01T00:34:11Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
 - 2027-01-01T00:49:14Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
 - 2027-01-01T01:04:32Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
 - 2027-01-01T01:20:47Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
@@ -666,6 +665,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2027-01-01T16:17:01Z — D3-unblock-sweep-2027-01-01T16 — done — codex produced 645 words at artifacts/sweeps/D3-unblock-sweep-2027-01-01T16.md in 282s
 - 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — route — router picked codex from ['codex', 'cursor']
 - 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — claimed by driver (agent codex)
+- 2027-01-01T16:35:55Z — D-audit-Workflows--2027-01-01T16-11-32Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
