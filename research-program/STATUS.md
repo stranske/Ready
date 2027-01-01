@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2027-01-01T01:51:01Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-01T16:11:54Z)
 
-Units: 638 — done 614, failed 19, queued 1, superseded 4
+Units: 640 — claimed 1, done 614, failed 19, queued 2, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=ok claude=shed cursor=shed gemini=shed vibe=shed muse=shed
+Capacity (Orchestrator): codex=ok claude=warn cursor=ok gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 2, passed 0; top ideas: working 2, in flight 0 (filed 0, being checked 0), dropped 1; next: none due
@@ -371,6 +371,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-31T05 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-31T13 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-31T22 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2027-01-01T16 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -516,6 +517,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D-audit-Workflows--2026-12-30T15-04-06Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
 | D-audit-Workflows--2026-12-31T03-07-10Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 4W/15P/0B/0F of 20 |
 | D-audit-Workflows--2026-12-31T15-13-27Z | D | D | done | cursor | driver | Audit stranske/Workflows and file issues (scorecard 2026-12-27: 1 brok | 5W/13P/1B/0F of 20 |
+| D-audit-Workflows--2027-01-01T16-11-32Z | D | D | queued | claude |  | Audit stranske/Workflows and file issues (scorecard 2026-12-31: 1 brok |  |
 | D-audit-learning-management-system--2026-09-05T04-00-30Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 2 <= |  |
 | D-audit-learning-management-system--2026-09-06T16-33-31Z | D | D | done | codex | driver | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
 | D-audit-learning-management-system--2026-09-08T05-06-08Z | D | D | done | codex | codex | Audit stranske/learning-management-system and file issues (supply 1 <= |  |
@@ -652,10 +654,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-31T23:43:02Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
-- 2026-12-31T23:58:06Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
-- 2027-01-01T00:13:07Z — verify — enqueued D4-verify-merged-2027-01-01T00
-- 2027-01-01T00:13:09Z — D4-verify-merged-2027-01-01T00 — route — router picked codex from ['codex', 'cursor']
 - 2027-01-01T00:13:09Z — D4-verify-merged-2027-01-01T00 — claimed by driver (agent codex)
 - 2027-01-01T00:13:09Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
 - 2027-01-01T00:19:08Z — D4-verify-merged-2027-01-01T00 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
@@ -664,6 +662,10 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2027-01-01T01:04:32Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
 - 2027-01-01T01:20:47Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
 - 2027-01-01T01:35:52Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2027-01-01T16:11:28Z — unblock — enqueued D3-unblock-sweep-2027-01-01T16
+- 2027-01-01T16:11:32Z — refill — Workflows: scorecard 2026-12-31: 1 broken / 0 fabricated → audit queued
+- 2027-01-01T16:11:53Z — D3-unblock-sweep-2027-01-01T16 — route — router picked codex from ['codex', 'cursor']
+- 2027-01-01T16:11:53Z — D3-unblock-sweep-2027-01-01T16 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
