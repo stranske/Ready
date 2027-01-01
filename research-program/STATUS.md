@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2026-12-31T23:27:55Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-01T01:51:01Z)
 
-Units: 637 — done 614, failed 19, superseded 4
+Units: 638 — done 614, failed 19, queued 1, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=warn claude=shed cursor=warn gemini=shed vibe=shed muse=shed
+Capacity (Orchestrator): codex=ok claude=shed cursor=shed gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 2, passed 0; top ideas: working 2, in flight 0 (filed 0, being checked 0), dropped 1; next: none due
@@ -640,6 +640,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D4-verify-merged-2026-12-28T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-29T23 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
 | D4-verify-merged-2026-12-31T00 | D | D | done | cursor | driver | Verify merged PRs against their issues' acceptance criteria |  |
+| D4-verify-merged-2027-01-01T00 | D | D | queued | codex |  | Verify merged PRs against their issues' acceptance criteria |  |
 | D5-forward-Orchestrator--2026-12-25T02-24-17Z | D | D | done | codex | driver | Forward review of stranske/Orchestrator: what it should do next, tried |  |
 | D6-check-Orchestrator--2026-12-27T11-02-53Z | D | D | done | codex | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
 | D6-check-Orchestrator--2026-12-27T23-25-42Z | D | D | done | gemini | driver | Use what stranske/Orchestrator/issues/2081 added to Orchestrator and s |  |
@@ -651,22 +652,22 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2026-12-31T13:55:13Z — D3-unblock-sweep-2026-12-31T13 — claimed by driver (agent cursor)
-- 2026-12-31T13:56:54Z — D3-unblock-sweep-2026-12-31T13 — done — cursor produced 703 words at artifacts/sweeps/D3-unblock-sweep-2026-12-31T13.md in 96s
-- 2026-12-31T15:13:27Z — refill — Workflows: scorecard 2026-12-27: 1 broken / 0 fabricated → audit queued
-- 2026-12-31T15:13:33Z — D-audit-Workflows--2026-12-31T15-13-27Z — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-31T15:13:33Z — D-audit-Workflows--2026-12-31T15-13-27Z — claimed by driver (agent cursor)
-- 2026-12-31T15:19:27Z — D-audit-Workflows--2026-12-31T15-13-27Z — done — cursor produced 458 words at artifacts/audits/Workflows-2026-12-31.md in 347s
-- 2026-12-31T15:19:28Z — D-audit-Workflows--2026-12-31T15-13-27Z — refutation posted — stranske/Workflows#6174
-- 2026-12-31T15:19:29Z — D-audit-Workflows--2026-12-31T15-13-27Z — evidence — 2 of 2 filed finding(s) recorded on stranske/workflows:d-audit:2026-12-31T15-13-27Z
-- 2026-12-31T22:09:37Z — unblock — enqueued D3-unblock-sweep-2026-12-31T22
-- 2026-12-31T22:09:39Z — D3-unblock-sweep-2026-12-31T22 — route — router picked cursor from ['codex', 'cursor']
-- 2026-12-31T22:09:39Z — D3-unblock-sweep-2026-12-31T22 — claimed by driver (agent cursor)
-- 2026-12-31T22:11:47Z — D3-unblock-sweep-2026-12-31T22 — done — cursor produced 760 words at artifacts/sweeps/D3-unblock-sweep-2026-12-31T22.md in 121s
+- 2026-12-31T23:43:02Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2026-12-31T23:58:06Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2027-01-01T00:13:07Z — verify — enqueued D4-verify-merged-2027-01-01T00
+- 2027-01-01T00:13:09Z — D4-verify-merged-2027-01-01T00 — route — router picked codex from ['codex', 'cursor']
+- 2027-01-01T00:13:09Z — D4-verify-merged-2027-01-01T00 — claimed by driver (agent codex)
+- 2027-01-01T00:13:09Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2027-01-01T00:19:08Z — D4-verify-merged-2027-01-01T00 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+- 2027-01-01T00:34:11Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2027-01-01T00:49:14Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2027-01-01T01:04:32Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2027-01-01T01:20:47Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+- 2027-01-01T01:35:52Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
-- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (2 d old, expires in 12 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
+- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (3 d old, expires in 11 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
 - `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (3 d old, expires in 11 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
 - `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (7 d old, expires in 7 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 

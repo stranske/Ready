@@ -6517,3 +6517,15 @@ remote: - Required status check "Gate / gate" is
 ## 2026-12-31T22:09:39Z — D3-unblock-sweep-2026-12-31T22 — route — router picked cursor from ['codex', 'cursor']
 ## 2026-12-31T22:09:39Z — D3-unblock-sweep-2026-12-31T22 — claimed by driver (agent cursor)
 ## 2026-12-31T22:11:47Z — D3-unblock-sweep-2026-12-31T22 — done — cursor produced 760 words at artifacts/sweeps/D3-unblock-sweep-2026-12-31T22.md in 121s
+## 2026-12-31T23:43:02Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+## 2026-12-31T23:58:06Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+## 2027-01-01T00:13:07Z — verify — enqueued D4-verify-merged-2027-01-01T00
+## 2027-01-01T00:13:09Z — D4-verify-merged-2027-01-01T00 — route — router picked codex from ['codex', 'cursor']
+## 2027-01-01T00:13:09Z — D4-verify-merged-2027-01-01T00 — claimed by driver (agent codex)
+## 2027-01-01T00:13:09Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+## 2027-01-01T00:19:08Z — D4-verify-merged-2027-01-01T00 — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
+## 2027-01-01T00:34:11Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+## 2027-01-01T00:49:14Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+## 2027-01-01T01:04:32Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+## 2027-01-01T01:20:47Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
+## 2027-01-01T01:35:52Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T01:40:15+00:00; local work continues
