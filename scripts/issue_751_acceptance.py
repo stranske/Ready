@@ -19,15 +19,24 @@ ACCEPTANCE_EVIDENCE_PATH = REPO_ROOT / ".agents" / "issue-751-acceptance.md"
 class PrCheckSummary:
     name: str
     conclusion: str
+    pr_number: int
+    head_sha: str | None
 
 
 def _normalize_conclusion(value: str) -> str:
     return value.strip().lower()
 
 
-def sync_delivery_python_ci_success(checks: Iterable[PrCheckSummary]) -> bool:
+def sync_delivery_python_ci_success(checks: Iterable[PrCheckSummary], *, head_sha: str) -> bool:
+    """Check the named job against the independently resolved head of PR #746."""
+    if not head_sha:
+        return False
     for check in checks:
-        if check.name == NAMED_PYTHON_CI_CHECK:
+        if (
+            check.pr_number == SYNC_DELIVERY_PR
+            and check.head_sha == head_sha
+            and check.name == NAMED_PYTHON_CI_CHECK
+        ):
             return _normalize_conclusion(check.conclusion) == "success"
     return False
 
@@ -49,16 +58,24 @@ def has_sync_core_classification_comment(comments: Iterable[str]) -> bool:
 def keepalive_ci_substitutes_for_sync_gate(
     sync_delivery_checks: Iterable[PrCheckSummary],
     keepalive_checks: Iterable[PrCheckSummary],
+    *,
+    sync_delivery_head_sha: str,
 ) -> bool:
-    """True when keepalive Python CI is green while the named sync delivery gate is not."""
-    keepalive_ok = sync_delivery_python_ci_success(keepalive_checks)
-    sync_ok = sync_delivery_python_ci_success(sync_delivery_checks)
+    """Flag recorded keepalive success while the sync delivery gate remains unmet."""
+    keepalive_ok = any(
+        check.pr_number == KEEPALIVE_EVIDENCE_PR
+        and check.name == NAMED_PYTHON_CI_CHECK
+        and _normalize_conclusion(check.conclusion) == "success"
+        for check in keepalive_checks
+    )
+    sync_ok = sync_delivery_python_ci_success(sync_delivery_checks, head_sha=sync_delivery_head_sha)
     return keepalive_ok and not sync_ok
 
 
 def issue_751_operational_acceptance_met(
     *,
     sync_delivery_checks: Iterable[PrCheckSummary],
+    sync_delivery_head_sha: str,
     sync_core_comments: Iterable[str],
     pin_regression_tests_passed: bool,
     keepalive_checks: Iterable[PrCheckSummary] | None = None,
@@ -70,12 +87,12 @@ def issue_751_operational_acceptance_met(
     """
     sync_checks = tuple(sync_delivery_checks)
     if keepalive_checks is not None and keepalive_ci_substitutes_for_sync_gate(
-        sync_checks, keepalive_checks
+        sync_checks, keepalive_checks, sync_delivery_head_sha=sync_delivery_head_sha
     ):
         return False
     if not pin_regression_tests_passed:
         return False
-    if not sync_delivery_python_ci_success(sync_checks):
+    if not sync_delivery_python_ci_success(sync_checks, head_sha=sync_delivery_head_sha):
         return False
     return has_sync_core_classification_comment(sync_core_comments)
 
@@ -94,13 +111,19 @@ def acceptance_evidence_documents_incomplete_sync_gate(
 
 
 # Recorded stranske/Ready#746 / #756 check snapshots (issue #751 round 13, PR #756 merge).
+ROUND_13_SYNC_DELIVERY_HEAD_SHA = "886aa3ef7564ab9eacf9c1ffca46427eb069bca4"
 ROUND_13_SYNC_DELIVERY_CHECKS = (
-    PrCheckSummary("Gate / gate", "fail"),
-    PrCheckSummary("classify changed paths", "fail"),
-    PrCheckSummary("generated delivery seal", "fail"),
+    PrCheckSummary("Gate / gate", "fail", SYNC_DELIVERY_PR, ROUND_13_SYNC_DELIVERY_HEAD_SHA),
+    PrCheckSummary(
+        "classify changed paths", "fail", SYNC_DELIVERY_PR, ROUND_13_SYNC_DELIVERY_HEAD_SHA
+    ),
+    PrCheckSummary(
+        "generated delivery seal", "fail", SYNC_DELIVERY_PR, ROUND_13_SYNC_DELIVERY_HEAD_SHA
+    ),
 )
 
+# The recorded keepalive result gives the run and PR number without the head SHA.
 ROUND_13_KEEPALIVE_CHECKS = (
-    PrCheckSummary("Gate / gate", "success"),
-    PrCheckSummary(NAMED_PYTHON_CI_CHECK, "success"),
+    PrCheckSummary("Gate / gate", "success", KEEPALIVE_EVIDENCE_PR, None),
+    PrCheckSummary(NAMED_PYTHON_CI_CHECK, "success", KEEPALIVE_EVIDENCE_PR, None),
 )

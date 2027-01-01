@@ -2,12 +2,19 @@
 
 from __future__ import annotations
 
-import importlib
+from collections.abc import Iterator
+from dataclasses import replace
 
 import pytest
 from scripts.issue_751_acceptance import (
+    KEEPALIVE_EVIDENCE_PR,
+    NAMED_PYTHON_CI_CHECK,
     ROUND_13_KEEPALIVE_CHECKS,
     ROUND_13_SYNC_DELIVERY_CHECKS,
+    ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+    SYNC_CORE_MARKER,
+    SYNC_DELIVERY_PR,
+    PrCheckSummary,
     acceptance_evidence_documents_incomplete_sync_gate,
     has_sync_core_classification_comment,
     issue_751_operational_acceptance_met,
@@ -15,34 +22,70 @@ from scripts.issue_751_acceptance import (
     sync_delivery_python_ci_success,
 )
 
-mod = importlib.import_module("scripts.issue_751_acceptance")
+GREEN_SYNC_CHECK = PrCheckSummary(
+    NAMED_PYTHON_CI_CHECK, "success", SYNC_DELIVERY_PR, ROUND_13_SYNC_DELIVERY_HEAD_SHA
+)
 
 
 def test_round_13_sync_delivery_gate_still_unmet() -> None:
-    assert not sync_delivery_python_ci_success(ROUND_13_SYNC_DELIVERY_CHECKS)
-    assert sync_delivery_python_ci_success(ROUND_13_KEEPALIVE_CHECKS)
+    assert not sync_delivery_python_ci_success(
+        ROUND_13_SYNC_DELIVERY_CHECKS, head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA
+    )
+    assert not sync_delivery_python_ci_success(
+        ROUND_13_KEEPALIVE_CHECKS, head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA
+    )
     assert keepalive_ci_substitutes_for_sync_gate(
-        ROUND_13_SYNC_DELIVERY_CHECKS, ROUND_13_KEEPALIVE_CHECKS
+        ROUND_13_SYNC_DELIVERY_CHECKS,
+        ROUND_13_KEEPALIVE_CHECKS,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
     )
 
 
 def test_issue_751_not_met_when_only_keepalive_pr_is_green() -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
         sync_core_comments=(),
         pin_regression_tests_passed=True,
     )
 
 
-def test_issue_751_met_requires_sync_gate_and_sync_core_comment() -> None:
-    sync_ok = (
-        *ROUND_13_SYNC_DELIVERY_CHECKS,
-        mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),
+def test_issue_751_rejects_keepalive_checks_supplied_as_sync_delivery_checks() -> None:
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=ROUND_13_KEEPALIVE_CHECKS,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
+        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+        pin_regression_tests_passed=True,
     )
+
+
+@pytest.mark.parametrize(
+    "unbound_check",
+    [
+        replace(GREEN_SYNC_CHECK, pr_number=KEEPALIVE_EVIDENCE_PR),
+        replace(GREEN_SYNC_CHECK, head_sha="b" * 40),
+        replace(GREEN_SYNC_CHECK, head_sha=None),
+    ],
+    ids=["wrong-pr-on-same-head", "wrong-head-on-same-pr", "missing-head"],
+)
+def test_issue_751_rejects_checks_without_matching_provenance(
+    unbound_check: PrCheckSummary,
+) -> None:
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=(unbound_check,),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+        pin_regression_tests_passed=True,
+    )
+
+
+def test_issue_751_met_requires_sync_gate_and_sync_core_comment() -> None:
     assert issue_751_operational_acceptance_met(
-        sync_delivery_checks=sync_ok,
-        sync_core_comments=(f"{mod.SYNC_CORE_MARKER} ok",),
+        sync_delivery_checks=(*ROUND_13_SYNC_DELIVERY_CHECKS, GREEN_SYNC_CHECK),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        sync_core_comments=(f"{SYNC_CORE_MARKER} ok",),
         pin_regression_tests_passed=True,
     )
 
@@ -55,13 +98,17 @@ def test_naive_keepalive_only_policy_would_prematurely_close_issue_751() -> None
     """Deliberate-break target: ignoring sync PR #746 and trusting keepalive #756 CI alone."""
 
     def naive_acceptance_only_keepalive(
-        keepalive_checks: tuple[mod.PrCheckSummary, ...],
+        keepalive_checks: tuple[PrCheckSummary, ...],
     ) -> bool:
-        return sync_delivery_python_ci_success(keepalive_checks)
+        return any(
+            check.name == NAMED_PYTHON_CI_CHECK and check.conclusion == "success"
+            for check in keepalive_checks
+        )
 
     assert naive_acceptance_only_keepalive(ROUND_13_KEEPALIVE_CHECKS)
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
         sync_core_comments=(),
         pin_regression_tests_passed=True,
@@ -80,7 +127,8 @@ def test_pin_conflict_sync_core_comment_does_not_satisfy_a3() -> None:
     )
     assert not has_sync_core_classification_comment((bad,))
     assert not issue_751_operational_acceptance_met(
-        sync_delivery_checks=(mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),),
+        sync_delivery_checks=(GREEN_SYNC_CHECK,),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         sync_core_comments=(bad,),
         pin_regression_tests_passed=True,
     )
@@ -91,44 +139,46 @@ def test_assertionerror_version_mismatch_sync_core_comment_does_not_satisfy_a3()
     good = "<!-- sync-core/v1 classification: workflows delivery clean -->"
     assert not has_sync_core_classification_comment((bad,))
     assert has_sync_core_classification_comment((good,))
-    sync_ok = (mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),)
     assert not issue_751_operational_acceptance_met(
-        sync_delivery_checks=sync_ok,
+        sync_delivery_checks=(GREEN_SYNC_CHECK,),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         sync_core_comments=(bad,),
         pin_regression_tests_passed=True,
     )
     assert issue_751_operational_acceptance_met(
-        sync_delivery_checks=sync_ok,
+        sync_delivery_checks=(GREEN_SYNC_CHECK,),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         sync_core_comments=(good,),
         pin_regression_tests_passed=True,
     )
 
 
 def test_sync_delivery_checks_generator_not_consumed_twice() -> None:
-    def sync_checks():
-        yield mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success")
+    def sync_checks() -> Iterator[PrCheckSummary]:
+        yield GREEN_SYNC_CHECK
 
     assert issue_751_operational_acceptance_met(
         sync_delivery_checks=sync_checks(),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=(),
-        sync_core_comments=(f"{mod.SYNC_CORE_MARKER} classification: ok",),
+        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
         pin_regression_tests_passed=True,
     )
 
 
 def test_failed_pin_regression_rejects_even_with_green_sync_pr() -> None:
-    sync_ok = (mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),)
     assert not issue_751_operational_acceptance_met(
-        sync_delivery_checks=sync_ok,
-        sync_core_comments=(f"{mod.SYNC_CORE_MARKER} ok",),
+        sync_delivery_checks=(GREEN_SYNC_CHECK,),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        sync_core_comments=(f"{SYNC_CORE_MARKER} ok",),
         pin_regression_tests_passed=False,
     )
 
 
 def test_missing_sync_core_comment_rejects_even_with_green_sync_pr() -> None:
-    sync_ok = (mod.PrCheckSummary(mod.NAMED_PYTHON_CI_CHECK, "success"),)
     assert not issue_751_operational_acceptance_met(
-        sync_delivery_checks=sync_ok,
+        sync_delivery_checks=(GREEN_SYNC_CHECK,),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         sync_core_comments=(),
         pin_regression_tests_passed=True,
     )
@@ -137,7 +187,8 @@ def test_missing_sync_core_comment_rejects_even_with_green_sync_pr() -> None:
 def test_failed_sync_ci_rejects_without_keepalive_substitute() -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
-        sync_core_comments=(f"{mod.SYNC_CORE_MARKER} ok",),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        sync_core_comments=(f"{SYNC_CORE_MARKER} ok",),
         pin_regression_tests_passed=True,
     )
 
@@ -148,6 +199,7 @@ def test_failed_sync_ci_rejects_without_keepalive_substitute() -> None:
 def test_pin_regression_alone_does_not_close_issue_751(pin_ok: bool) -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
         sync_core_comments=(),
         pin_regression_tests_passed=pin_ok,
