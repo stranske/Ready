@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2027-01-02T00:05:01Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-02T00:22:46Z)
 
-Units: 640 — done 615, failed 19, queued 2, superseded 4
+Units: 641 — claimed 1, done 615, failed 19, queued 2, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=shed cursor=shed gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -372,6 +372,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-31T13 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2026-12-31T22 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2027-01-01T16 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2027-01-02T00 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -654,9 +655,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2027-01-01T16:11:32Z — refill — Workflows: scorecard 2026-12-31: 1 broken / 0 fabricated → audit queued
-- 2027-01-01T16:11:53Z — D3-unblock-sweep-2027-01-01T16 — route — router picked codex from ['codex', 'cursor']
-- 2027-01-01T16:11:53Z — D3-unblock-sweep-2027-01-01T16 — claimed by driver (agent codex)
 - 2027-01-01T16:17:01Z — D3-unblock-sweep-2027-01-01T16 — done — codex produced 645 words at artifacts/sweeps/D3-unblock-sweep-2027-01-01T16.md in 282s
 - 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — route — router picked codex from ['codex', 'cursor']
 - 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — claimed by driver (agent codex)
@@ -666,10 +664,13 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2027-01-01T18:38:27Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 - 2027-01-01T18:53:31Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 - 2027-01-01T19:08:37Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
+- 2027-01-02T00:21:23Z — unblock — enqueued D3-unblock-sweep-2027-01-02T00
+- 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — route — router picked codex from ['codex', 'cursor']
+- 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
-- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (3 d old, expires in 11 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
+- `artifacts/proposals/D6-check-Workflows--2026-12-29T12-09-24Z.patch` (4 d old, expires in 10 d): # Why: Workflows #6458 how_to_check says "Fewer than 3 waves: not decided, read again after the third."
 - `artifacts/proposals/D6-check-Orchestrator--2026-12-29T06-04-21Z.patch` (4 d old, expires in 10 d): # Why: D6-check ideas whose how_to_check specifies an observational sample/window minimum
 - `artifacts/proposals/D5-forward-Orchestrator--2026-12-25T02-24-17Z.patch` (8 d old, expires in 6 d): Why: forward.py:top_for runs issue_format.py with cwd=[LOCAL_WORKSPACE]/Workflows even when validating an issue filed for another r
 

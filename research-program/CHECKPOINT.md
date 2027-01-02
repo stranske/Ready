@@ -6542,3 +6542,6 @@ remote: - Required status check "Gate / gate" is
 ## 2027-01-01T18:38:27Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 ## 2027-01-01T18:53:31Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 ## 2027-01-01T19:08:37Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
+## 2027-01-02T00:21:23Z — unblock — enqueued D3-unblock-sweep-2027-01-02T00
+## 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — route — router picked codex from ['codex', 'cursor']
+## 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — claimed by driver (agent codex)
