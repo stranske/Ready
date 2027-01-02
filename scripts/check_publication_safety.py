@@ -132,6 +132,38 @@ PACKAGE_TEXT_UNITS = {
     "{http://purl.oclc.org/ooxml/drawingml/main}p",
 }
 
+WORD_NAMESPACES = (WORD_NS, "{http://purl.oclc.org/ooxml/wordprocessingml/main}")
+DRAWING_NAMESPACES = (
+    "{http://schemas.openxmlformats.org/drawingml/2006/main}",
+    "{http://purl.oclc.org/ooxml/drawingml/main}",
+)
+MATH_NAMESPACES = (
+    "{http://schemas.openxmlformats.org/officeDocument/2006/math}",
+    "{http://purl.oclc.org/ooxml/officeDocument/math}",
+)
+DOCX_PARAGRAPHS = {namespace + "p" for namespace in WORD_NAMESPACES + DRAWING_NAMESPACES}
+# Word also allows equations directly in the body, outside any paragraph.
+DOCX_EQUATIONS = {
+    namespace + name for namespace in MATH_NAMESPACES for name in ("oMathPara", "oMath")
+}
+DOCX_TEXT = {
+    namespace + name for namespace in WORD_NAMESPACES for name in ("t", "instrText", "delText")
+} | {namespace + "t" for namespace in DRAWING_NAMESPACES + MATH_NAMESPACES}
+DOCX_SEPARATORS = {
+    **{namespace + name: "\t" for namespace in WORD_NAMESPACES for name in ("tab", "ptab")},
+    **{namespace + name: "\n" for namespace in WORD_NAMESPACES for name in ("br", "cr")},
+    **{namespace + "br": "\n" for namespace in DRAWING_NAMESPACES},
+}
+# Tab stop definitions reuse the w:tab element name but display nothing.
+DOCX_TAB_STOPS = {namespace + "tabs" for namespace in WORD_NAMESPACES}
+# Children of these equation structures are laid out on different lines or in
+# different cells. Other structures, including scripts, read as adjacent text.
+MATH_STACKED = {
+    namespace + name
+    for namespace in MATH_NAMESPACES
+    for name in ("oMathPara", "f", "eqArr", "mr", "limLow", "limUpp")
+}
+
 
 class _PackageTreeBuilder(ET.TreeBuilder):
     def doctype(self, name, pubid, system):
@@ -161,6 +193,47 @@ def package_xml_text(document: ET.Element):
             pending.append((node, True))
             pending.extend((child, False) for child in reversed(node))
     yield "".join(buffer)
+
+
+def docx_paragraph_lines(document: ET.Element) -> list[bytes]:
+    """Join each paragraph's runs and equations, keeping displayed tabs and breaks.
+
+    A text box can contain paragraphs inside another paragraph. Visit each run
+    once and assign it to its nearest paragraph, avoiding cross-paragraph joins
+    and repeated descendant scans.
+    """
+    lines: list[bytes] = []
+    paragraphs: list[list[str]] = []
+    # A string entry is a separator to emit between stacked equation parts.
+    pending: list[tuple[ET.Element | str, bool]] = [(document, False)]
+    while pending:
+        node, closing = pending.pop()
+        if isinstance(node, str):
+            if paragraphs:
+                paragraphs[-1].append(node)
+            continue
+        if closing:
+            text = "".join(paragraphs.pop())
+            if text.strip():
+                lines.append(text.encode("utf-8"))
+            continue
+        if node.tag in DOCX_TAB_STOPS:
+            continue
+        if node.tag in DOCX_PARAGRAPHS or (not paragraphs and node.tag in DOCX_EQUATIONS):
+            paragraphs.append([])
+            pending.append((node, True))
+        elif paragraphs and node.tag in DOCX_TEXT:
+            paragraphs[-1].append(node.text or "")
+        elif paragraphs and node.tag in DOCX_SEPARATORS:
+            paragraphs[-1].append(DOCX_SEPARATORS[node.tag])
+        stacked = node.tag in MATH_STACKED
+        if stacked:
+            pending.append(("\n", False))
+        for child in reversed(node):
+            pending.append((child, False))
+            if stacked:
+                pending.append(("\n", False))
+    return lines
 
 
 def package_text_lines(
@@ -231,35 +304,7 @@ def package_text_lines(
                 for attribute in element.attrib.values():
                     if attribute:
                         lines.append(attribute.encode("utf-8"))
-            # Join visible runs in both WordprocessingML and DrawingML dialects.
-            for namespace in (
-                WORD_NS,
-                "{http://purl.oclc.org/ooxml/wordprocessingml/main}",
-                "{http://schemas.openxmlformats.org/drawingml/2006/main}",
-                "{http://purl.oclc.org/ooxml/drawingml/main}",
-            ):
-                # A text box can contain paragraphs inside another paragraph.
-                # Visit each run once and assign it to its nearest paragraph,
-                # avoiding cross-paragraph joins and repeated descendant scans.
-                paragraphs: list[list[str]] = []
-                pending = [(document, False)]
-                while pending:
-                    node, closing = pending.pop()
-                    if closing:
-                        text = "".join(paragraphs.pop())
-                        if text:
-                            lines.append(text.encode("utf-8"))
-                        continue
-                    if node.tag == namespace + "p":
-                        paragraphs.append([])
-                        pending.append((node, True))
-                    elif (
-                        node.tag
-                        in (namespace + "t", namespace + "instrText", namespace + "delText")
-                        and paragraphs
-                    ):
-                        paragraphs[-1].append(node.text or "")
-                    pending.extend((child, False) for child in reversed(node))
+            lines.extend(docx_paragraph_lines(document))
     return lines
 
 

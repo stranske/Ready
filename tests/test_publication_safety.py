@@ -1941,6 +1941,97 @@ def test_docx_text_box_paragraphs_are_scanned_independently(
     assert path.read_bytes() == original
 
 
+W_TRANSITIONAL = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+W_STRICT = "http://purl.oclc.org/ooxml/wordprocessingml/main"
+M_TRANSITIONAL = "http://schemas.openxmlformats.org/officeDocument/2006/math"
+M_STRICT = "http://purl.oclc.org/ooxml/officeDocument/math"
+
+
+def assert_docx_body_credentials(root, body, hits, *, word=W_TRANSITIONAL, math=M_TRANSITIONAL):
+    """Run the guard on one DOCX body whose marker, if any, is split across elements."""
+    import zipfile
+
+    path = root / "report.docx"
+    xml = (
+        f'<w:document xmlns:w="{word}" xmlns:m="{math}" '
+        'xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">'
+        f"<w:body>{body}</w:body></w:document>"
+    )
+    assert not any(pattern.search(xml.encode()) for pattern in load_scanner().RULES.values())
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("word/document.xml", xml)
+
+    result = run_guard(root)
+
+    assert f"credential={hits}" in result.stdout
+    assert "errors=0" in result.stdout
+    assert result.returncode == int(bool(hits))
+    assert "SYNTHETIC" not in result.stdout + result.stderr
+    assert not result.stderr
+
+
+@pytest.mark.parametrize(("word", "math"), [(W_TRANSITIONAL, M_TRANSITIONAL), (W_STRICT, M_STRICT)])
+@pytest.mark.parametrize(
+    "template",
+    [
+        "<w:p><m:oMath>{}{}</m:oMath></w:p>",
+        "<w:p><m:oMathPara><m:oMath>{}{}</m:oMath></m:oMathPara></w:p>",
+        # Equations directly in the body have no enclosing paragraph.
+        "<m:oMathPara><m:oMath>{}{}</m:oMath></m:oMathPara>",
+        "<m:oMath>{}{}</m:oMath>",
+        # Word text and an inline equation are displayed side by side.
+        "<w:p><w:r><w:t>gh</w:t></w:r><m:oMath><m:r><m:t>p_SYNTHETIC</m:t></m:r></m:oMath></w:p>",
+        # An equation in a drawing nested in a paragraph counts once.
+        "<w:p><w:r><a:p><m:oMath>{}{}</m:oMath></a:p></w:r></w:p>",
+        "<w:p><m:oMath><m:f><m:num>{}{}</m:num><m:den><m:r><m:t>2</m:t></m:r></m:den></m:f></m:oMath></w:p>",
+    ],
+)
+def test_docx_equation_runs_are_scanned(tmp_path, template, word, math):
+    body = template.format("<m:r><m:t>gh</m:t></m:r>", "<m:r><m:t>p_SYNTHETIC</m:t></m:r>")
+    assert_docx_body_credentials(tmp_path, body, 1, word=word, math=math)
+
+
+@pytest.mark.parametrize(
+    "template",
+    [
+        "<w:p><m:oMath><m:f><m:num>{}</m:num><m:den>{}</m:den></m:f></m:oMath></w:p>",
+        "<w:p><m:oMath>{}<m:f><m:num/><m:den/></m:f>{}</m:oMath></w:p>",
+        "<w:p><m:oMath><m:eqArr><m:e>{}</m:e><m:e>{}</m:e></m:eqArr></m:oMath></w:p>",
+        "<w:p><m:oMath><m:m><m:mr><m:e>{}</m:e><m:e>{}</m:e></m:mr></m:m></m:oMath></w:p>",
+        "<w:p><m:oMathPara><m:oMath>{}</m:oMath><m:oMath>{}</m:oMath></m:oMathPara></w:p>",
+        "<m:oMath>{}</m:oMath><m:oMath>{}</m:oMath>",
+    ],
+)
+def test_docx_stacked_equation_parts_are_not_joined(tmp_path, template):
+    body = template.format("<m:r><m:t>gh</m:t></m:r>", "<m:r><m:t>p_SYNTHETIC</m:t></m:r>")
+    assert_docx_body_credentials(tmp_path, body, 0)
+
+
+@pytest.mark.parametrize("word", [W_TRANSITIONAL, W_STRICT])
+@pytest.mark.parametrize(
+    "separator", ["<w:tab/>", "<w:ptab/>", "<w:br/>", '<w:br w:type="page"/>', "<w:cr/>"]
+)
+def test_docx_tabs_and_breaks_separate_text(tmp_path, separator, word):
+    body = f"<w:p><w:r><w:t>gh</w:t>{separator}<w:t>p_SYNTHETIC</w:t></w:r></w:p>"
+    assert_docx_body_credentials(tmp_path, body, 0, word=word)
+
+
+def test_docx_drawing_line_break_separates_text(tmp_path):
+    body = "<a:p><a:r><a:t>gh</a:t></a:r><a:br/><a:r><a:t>p_SYNTHETIC</a:t></a:r></a:p>"
+    assert_docx_body_credentials(tmp_path, body, 0)
+
+
+def test_docx_separators_and_tab_stops_do_not_hide_split_markers(tmp_path):
+    scanner = load_scanner()
+    body = (
+        '<w:p><w:pPr><w:tabs><w:tab w:val="left" w:pos="720"/></w:tabs></w:pPr>'
+        "<w:r><w:t>Key</w:t><w:tab/><w:t>gh</w:t></w:r><w:r><w:t>p_SYNTHETIC</w:t></w:r></w:p>"
+    )
+    assert_docx_body_credentials(tmp_path, body, 1)
+    lines = scanner.docx_text_lines((tmp_path / "report.docx").read_bytes())
+    assert b"Key\tghp_SYNTHETIC" in lines
+
+
 def test_compressed_docx_contiguous_marker_counts_once(tmp_path):
     """Joined w:t text must not also re-count the same marker from raw XML lines."""
     path = tmp_path / "report.docx"
