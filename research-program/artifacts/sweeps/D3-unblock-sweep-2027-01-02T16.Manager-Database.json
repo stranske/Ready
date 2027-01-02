@@ -1,0 +1,160 @@
+{
+  "repo": "Manager-Database",
+  "checked_at": "2027-01-02T16:41:59.636223+00:00",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACUHujJQ",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACg4nSog",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACg4nStQ",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACtIW31A",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        }
+      ],
+      "number": 2121,
+      "title": "Run short-interest ingestion locally and reject rows that cannot be tied to the held issuer",
+      "updatedAt": "2027-01-02T01:44:54Z",
+      "url": "https://github.com/stranske/Manager-Database/issues/2121"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACxDIKDg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1164,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-02T13:41:37Z",
+      "url": "https://github.com/stranske/Manager-Database/issues/1164"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACxDIKDg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 927,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:23:07Z",
+      "url": "https://github.com/stranske/Manager-Database/issues/927"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2121 -->\n\n### Source Issue #2121: Run short-interest ingestion locally and reject rows that cannot be tied to the held issuer\n\nBase: main\nHead: cursor/issue-2121\n\nSource: https://github.com/stranske/Manager-Database/issues/2121\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n`README.md:48-49` and `docs/conviction_cross_reference_design.md:159-172` leave the short-interest source and cadence open, but the signals API already exposes short interest (`api/signals.py:362-389`). No production code calls `ingest_short_interest_for_manager` (`etl/short_interest_flow.py:125`). The default request ignores the ticker (`adapters/short_interest.py:145-155`), normalization fills a missing ticker (`adapters/short_interest.py:77-79`), and ingest fills a missing CUSIP (`etl/short_interest_flow.py:118-120`). This can store another issuer\u2019s row under a held CUSIP, which annotation prefers (`etl/short_interest_flow.py:155-158`).\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [#2123](https://github.com/stranske/Manager-Database/issues/2123)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Add a `__main__` command in `etl/short_interest_flow.py` with `--manager-id`, `--as-of`, and `--file`, using `resolve_held_issuers` from `etl/insider_flow.py`.\n- [x] Update `adapters/short_interest.py` to distinguish source-supplied tickers and CUSIPs from defaults.\n- [x] Fix `ingest_short_interest_for_issuers` (`etl/short_interest_flow.py:94`) to reject unidentified, different-symbol, and conflicting-CUSIP rows before filling a missing CUSIP, including in multi-issuer fetch responses.\n- [x] Update `etl/short_interest_flow.py` to report inserted rows, rejected rows, unmatched issuers, and fetch failures separately, preserving the result keys `inserted`, `rejected`, `unmatched_issuers`, `errors`, and `issuer_count`.\n- [x] Add a mixed-payload test and an offline CLI-to-signals-API test in `tests/test_short_interest_flow.py`.\n- [x] Update `docs/conviction_cross_reference_design.md` with the command and fixture format, leaving provider and cadence open.\n- [x] Fix the five unresolved review findings on the existing branch of `stranske/Manager-Database` PR #2123 in `etl/short_interest_flow.py`, `adapters/short_interest.py`, or `tests/test_short_interest_flow.py`. Read unresolved threads with `gh api graphql` (`reviewThreads` where `isResolved` is false), reply to each with its fix, resolve the threads, and push to the same branch.\n- [ ] Update the PR #2123 branch to remove `agents/cursor-2121.md`.\n- [x] Test regression coverage by temporarily bypassing the identity check in `_issuer_matches` (`etl/short_interest_flow.py`), running `pytest -q tests/test_short_interest_flow.py -k mixed_payload`, then restoring the check exactly and running `pytest -q tests/test_short_interest_flow.py`. Report both outputs without committing the bypass.\n- [ ] Finish the remaining work: Continue the existing branch of stranske/Manager-Database PR #2123. Do not open a new PR or rewrite the finished work. 1. Check out the branch with `gh pr checkout 2123`. List the review threads with `gh api graphql -f query='{repository(owner:\"stranske\",name:\"Manager-Database\"){pullRequest(number:2123){reviewThreads(first:50){nodes{id isResolved isOutdated path line comments(first:20){nodes{author{login} body}}}}}}}'`. Read each of the 5 active threads against the current code. 2. For each thread, if the problem still exists, make the smallest fix in the file it names (expected: etl/short_interest_flow.py, adapters/short_interest.py, tests/test_short_interest_flow.py or docs/conviction_cross_reference_design.md) and add a regression test for any behaviour change. If the current code already handles it, identify the commit and the function or test that does. 3. In etl/short_interest_flow.py, check ingest_short_interest_for_issuers: normalization now runs in _ingest_observations, outside the try block around fetch_short_interest_payload. If a fetcher can return a non-mapping row, make it count as rejected instead of aborting the other issuers, and add a test. If _default_fetcher in adapters/short_interest.py already filters such rows, leave the code unchanged and say so in the PR comment. 4. Prove the identity check. Temporarily make _issuer_matches in etl/short_interest_flow.py return True as its first statement, then run `pytest -q tests/test_short test_mixed_payload_only_stores_verified_issuer fails while the identity check is bypassed; after restoration, pytest -q tests/test_short_interest_flow.py passes.\n- [ ] All five review threads on PR #2123 have fix replies and are resolved, and agents/cursor-2121.md is absent from the pushed branch.\n- [ ] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: Offline `python -m etl.short_interest_flow` command with --manager-id, --as-of and --file; Strict ticker/CUSIP matching that no longer assigns the requested ticker to unidentified rows; Separate rejected, unmatched_issuers and errors reporting, with inserted counting only new rows; Idempotent upserts and the CUSIP-safe annotation fallback; Documentation of the command and file format in docs/conviction_cross_reference_design.md; Mixed-payload, CUSIP-only and offline signals API tests in tests/test_short_interest_flow.py. Remove everything else that is unfinished or broken. The finished ingestion work appears correct and worth keeping, and the known remainder is small enough to complete on this branch.\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 5 active non-outdated review thread(s) remain. The merge check said: 5 active non-outdated review thread(s) remain The last judge of this PR said: The finished ingestion work appears correct and worth keeping, and the known remainder is small enough to complete on this branch.\n- [ ] Clear what keeps this pull request from merging: checks success, merge refused: 5 active non-outdated review thread(s) remain. If the branch still holds work that is unfinished or broken, take that out and keep the finished part\n- [ ] For every open review remark: fix it in the code, push, reply with the commit, then resolve it. Never resolve a remark without a pushed fix. If a remark is wrong, reply why and leave it open\n- [ ] If the branch is behind main or conflicts with it, merge main into it (never rebase) and keep both sides' changes\n- [ ] Make every check of this pull request green on the new head\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 5 active non-outdated review thread(s) remain. The merge check said: 5 active non-outdated review thread(s) remain The last judge of this PR said: The finished ingestion work appears correct and worth keeping, and the known remainder is small enough to complete on this branch. An earlier agent already tried and did not clear it: look at this branch's last commits first.\n\n#### Acceptance criteria\n- [ ] A named offline test in `tests/test_short_interest_flow.py` runs the documented command and reads the issuer, observation date, and percentage through the signals API; missing metrics remain null.\n- [ ] A payload containing a match, a different symbol without a CUSIP, an unidentified row, and a conflicting CUSIP stores only the match.\n- [ ] Results report unmatched issuers and fetch failures separately, preserve zero values, leave conviction scores unchanged, and add no duplicates on a second run.\n- [ ] `test_mixed_payload_only_stores_verified_issuer` fails while the identity check is bypassed; after restoration, `pytest -q tests/test_short_interest_flow.py` passes.\n- [ ] All five review threads on PR #2123 have fix replies and are resolved, and `agents/cursor-2121.md` is absent from the pushed branch.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\n`README.md:48-49` and `docs/conviction_cross_reference_design.md:159-172` stage short interest, leaving source and cadence to the owner, yet the signals API already shows it (`api/signals.py:362-389`). This is a current gap with latent misattribution. No production code calls `ingest_short_interest_for_manager` (`etl/short_interest_flow.py:125`). The default request ignores the ticker (`adapters/short_interest.py:145-155`), normalization supplies a missing ticker (lines 77-79), and ingest fills a missing CUSIP (`etl/short_interest_flow.py:118-120`). Another issuer's row can therefore be stored under a held CUSIP, which annotation prefers (lines 155-158).\n\n## Scope\n\n- A local command taking an explicit holdings as-of date and an operator-supplied file.\n- Source-identity checks on both the file and fetch paths before any enrichment or write.\n\n## Non-Goals\n\n- Do not select a data vendor or require credentials or network in tests.\n- Do not schedule the feed or add options data.\n- Do not change conviction scoring.\n- A command that stores unidentified rows, or an uncalled validator, does not count as done.\n\n## Tasks\n\n- [x] In `etl/short_interest_flow.py`, add a `__main__` command with `--manager-id`, `--as-of` and `--file` that resolves issuers through `resolve_held_issuers` in `etl/insider_flow.py`.\n- [x] In `adapters/short_interest.py`, keep the source's own ticker and CUSIP distinguishable from defaults so identity can be checked.\n- [x] In `ingest_short_interest_for_issuers` (`etl/short_interest_flow.py:94`), reject unidentified, different-symbol and conflicting-CUSIP rows before adding a missing CUSIP, including multi-issuer fetch responses.\n- [x] In `etl/short_interest_flow.py`, report inserted, rejected, unmatched issuers and failed fetches separately.\n- [x] Add a mixed-payload case and an offline command run through the signals API to `tests/test_short_interest_flow.py`.\n- [x] Document the command and fixture format in `docs/conviction_cross_reference_design.md`, leaving provider and cadence open.\n\n## Acceptance Criteria\n\n- [ ] A named offline test in `tests/test_short_interest_flow.py` runs the documented command and reads issuer, observation date and percentage through the signals API; missing metrics stay null.\n- [ ] From a payload with a match, a different symbol without CUSIP, an unidentified row and a conflicting CUSIP, only the match is stored.\n- [ ] Unmatched issuers and fetch failures are reported, zero values are preserved, conviction scores are unchanged, and a second run adds no duplicate.\n- [ ] Deliberate break: remove the identity check; the mixed-payload test must fail. Revert, then `pytest -q tests/test_short_interest_flow.py` passes.\n\n## Implementation Notes\n\n- `adapters/short_interest.py` (lines 73-111, 145-174)\n- `etl/short_interest_flow.py` (lines 60-171)\n- `etl/insider_flow.py` (lines 112-148)\n- `api/signals.py` (lines 327-389)\n- `tests/test_short_interest_flow.py` (annotation precedence at line 130)\n- `docs/conviction_cross_reference_design.md`\n- `README.md`\n\n<!-- repo-review-item: stranske/Manager-Database#8729c0f37c89 -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Cursor.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2121 -->\n> **Source:** Issue #2121\n\nCloses #2121\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO4LcjM8AAAACTb-Fgg",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACTcLHBw",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACZZhTfw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAACtIW31A",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        },
+        {
+          "id": "LA_kwDOO4LcjM8AAAADMb39Kw",
+          "name": "agents:tried-codex",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 2123,
+      "title": "Cursor bootstrap for #2121",
+      "updatedAt": "2027-01-02T16:28:04Z",
+      "url": "https://github.com/stranske/Manager-Database/pull/2123"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:28:06Z",
+      "databaseId": 53324717483,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/53324717483",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:28:05Z",
+      "databaseId": 53324714978,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/53324714978",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:27:12Z",
+      "databaseId": 53324613252,
+      "name": "keepalive-dispatch/v2 ordinary pr=2123",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/53324613252",
+      "workflowName": "Agents Gate Followups"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:27:10Z",
+      "databaseId": 53324609876,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/53324609876",
+      "workflowName": "Keepalive Loop Reporter"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:26:55Z",
+      "databaseId": 53324579449,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Manager-Database/actions/runs/53324579449",
+      "workflowName": "Agents Keepalive Sweep"
+    }
+  ],
+  "frozen": [],
+  "silent": [],
+  "stalled": [],
+  "ready_count": 1,
+  "priority_count": 1
+}

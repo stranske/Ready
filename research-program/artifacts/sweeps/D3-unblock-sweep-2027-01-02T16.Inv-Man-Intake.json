@@ -1,0 +1,280 @@
+{
+  "repo": "Inv-Man-Intake",
+  "checked_at": "2027-01-02T16:42:01.753780+00:00",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1297,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1253 @ cd5c887",
+      "updatedAt": "2027-01-02T03:26:13Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1297"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1288,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1276 @ 159869e",
+      "updatedAt": "2027-01-01T23:18:44Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1288"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQTw",
+          "name": "priority:low",
+          "description": "Low-priority weekly repo-review work",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nRKQ",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        }
+      ],
+      "number": 1264,
+      "title": "Correct the scoring-weights runbook to the eight launch asset classes",
+      "updatedAt": "2027-01-02T01:03:18Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1264"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACrdqaLg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 559,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-02T13:20:27Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/559"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACrdqaLg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 330,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:07:51Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/330"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1297 -->\n\n### Source Issue #1297: Adversarial review follow-up: stranske/Inv-Man-Intake#1253 @ cd5c887\n\nBase: main\nHead: claude/issue-1297\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1297\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1253 at head `cd5c8878700605e73544cedc46fd1010522a4bf9` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): The PDF fallback uses a byte-pattern scan as visible text (src/inv_man_intake/extraction/service.py:265, src/inv_man_intake/extraction/providers/pdf_primary.py:89). In packet intake without Doc-Lineage, adding an unrendered `% (ddq)` comment inside a page stream changed classification from unknown to DDQ with identical visible text. The same fallback missed a visible \u201cDue Diligence Questionnaire\u201d title in a compressed stream. Both results reproduced at the reviewed commit and origin/main.\n\n### Further finding of the same reading\n\n- **high**: PPTX classification includes text from hidden slides (src/inv_man_intake/extraction/providers/pptx_primary.py:290, src/inv_man_intake/v1_smoke.py:1903). Changing only the title on a slide marked `show=\"0\"` flipped packet classification from unknown to DDQ on both revisions. The headless classifier consumes the same unfiltered slide lines and uses the result to select a threshold profile. [Open XML slide visibility](https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.presentation.slide?view=openxml-3.0.1)\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Inv-Man-Intake#1253](https://github.com/stranske/Inv-Man-Intake/issues/1253)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `src/inv_man_intake/extraction/service.py:265`, `src/inv_man_intake/extraction/providers/pdf_primary.py:89` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/extraction/service.py:265`, `src/inv_man_intake/extraction/providers/pdf_primary.py:89`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/inv_man_intake/extraction/providers/pptx_primary.py:290`, `src/inv_man_intake/v1_smoke.py:1903` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/extraction/providers/pptx_primary.py:290`, `src/inv_man_intake/v1_smoke.py:1903`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:5cda48acbf3931021625226b9bed9407f69f2e4c85307ec12efcee41fc7236ce -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1253 at head `cd5c8878700605e73544cedc46fd1010522a4bf9` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): The PDF fallback uses a byte-pattern scan as visible text (src/inv_man_intake/extraction/service.py:265, src/inv_man_intake/extraction/providers/pdf_primary.py:89). In packet intake without Doc-Lineage, adding an unrendered `% (ddq)` comment inside a page stream changed classification from unknown to DDQ with identical visible text. The same fallback missed a visible \u201cDue Diligence Questionnaire\u201d title in a compressed stream. Both results reproduced at the reviewed commit and origin/main.\n\n### Further finding of the same reading\n\n- **high**: PPTX classification includes text from hidden slides (src/inv_man_intake/extraction/providers/pptx_primary.py:290, src/inv_man_intake/v1_smoke.py:1903). Changing only the title on a slide marked `show=\"0\"` flipped packet classification from unknown to DDQ on both revisions. The headless classifier consumes the same unfiltered slide lines and uses the result to select a threshold profile. [Open XML slide visibility](https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.presentation.slide?view=openxml-3.0.1)\n\n1 further finding from the same reading was omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Inv-Man-Intake#1253 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] Reproduce the finding in `src/inv_man_intake/extraction/service.py:265`, `src/inv_man_intake/extraction/providers/pdf_primary.py:89` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/extraction/service.py:265`, `src/inv_man_intake/extraction/providers/pdf_primary.py:89`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/inv_man_intake/extraction/providers/pptx_primary.py:290`, `src/inv_man_intake/v1_smoke.py:1903` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/extraction/providers/pptx_primary.py:290`, `src/inv_man_intake/v1_smoke.py:1903`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Claude.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1297 -->\n> **Source:** Issue #1297\n\nCloses #1297\n\n<!-- pr-preamble:end -->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACvmrJWg",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        }
+      ],
+      "number": 1298,
+      "title": "Claude bootstrap for #1297",
+      "updatedAt": "2027-01-02T16:27:53Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1298"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1264 -->\n\n### Source Issue #1264: Correct the scoring-weights runbook to the eight launch asset classes\n\nBase: main\nHead: claude/issue-1264\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1264\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe plan fixes the v1 asset-class keys (`docs/INV_MAN_INTAKE_PLAN_V1.md:53-67`), and `LAUNCH_ASSET_CLASSES` in `src/inv_man_intake/scoring/weights.py:20-29` ships eight: `equity_market_neutral`, `quant`, `multi_strat`, `credit_long_short`, `macro`, `trend_following`, `credit_relative_value`, `activist`. The runbook an operator follows to tune weights, `docs/runbooks/scoring_weights.md`, requires files for `equity`, `credit`, `macro`, `multi_strategy` and `real_assets` and gives rationales for them. Only `macro` matches by name. An operator following it would look for files that do not exist and skip classes that drive scores.\n\n#### Tasks\n- [x] Replace the \"All launch classes must have files\" line in `docs/runbooks/scoring_weights.md` with the eight keys from `src/inv_man_intake/scoring/weights.py`.\n- [x] Rewrite the \"Default rationale (v1)\" section of `docs/runbooks/scoring_weights.md` with one entry per class, each derived from its TOML file in `config/scoring_weights/`, such as `config/scoring_weights/activist.toml`.\n- [x] Add a drift assertion to `tests/scoring/test_weights_config.py` that parses the runbook's class list and compares it with `LAUNCH_ASSET_CLASSES`.\n- [x] Cross-check the key and alias wording against `docs/INV_MAN_INTAKE_PLAN_V1.md` so `multi_strategy` appears only as an alias of `multi_strat`.\n\n#### Acceptance criteria\n- [x] The new assertion in `tests/scoring/test_weights_config.py` fails against the current runbook and passes after the edit.\n- [x] Each of the eight classes has a rationale that agrees with the relative weights in its TOML file.\n- [x] `git diff --stat` shows no file changed under `config/scoring_weights/`.\n- [x] The scoring-weights configuration and runbook consistency tests pass under `pytest -q tests/scoring/test_weights_config.py --no-cov`.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\nThe plan fixes the v1 asset-class keys (`docs/INV_MAN_INTAKE_PLAN_V1.md:53-67`), and `LAUNCH_ASSET_CLASSES` in `src/inv_man_intake/scoring/weights.py:20-29` ships eight: `equity_market_neutral`, `quant`, `multi_strat`, `credit_long_short`, `macro`, `trend_following`, `credit_relative_value`, `activist`. The runbook an operator follows to tune weights, `docs/runbooks/scoring_weights.md`, requires files for `equity`, `credit`, `macro`, `multi_strategy` and `real_assets` and gives rationales for them. Only `macro` matches by name. An operator following it would look for files that do not exist and skip classes that drive scores.\n\n## Scope\n\n- Rewrite the required class list and default rationales in the runbook from the shipped TOML files.\n- Add a drift test tying the runbook list to `LAUNCH_ASSET_CLASSES`.\n\n## Non-Goals\n\n- Do not retune any weight.\n- Do not add, rename or remove files in `config/scoring_weights/`.\n- Do not change the alias table in `weights.py`.\n- Do not add a `real_assets` class.\n\n## Tasks\n\n- [x] Replace the \"All launch classes must have files\" line in `docs/runbooks/scoring_weights.md` with the eight keys from `src/inv_man_intake/scoring/weights.py`.\n- [x] Rewrite the \"Default rationale (v1)\" section of `docs/runbooks/scoring_weights.md` with one entry per class, each derived from its TOML file in `config/scoring_weights/`, such as `config/scoring_weights/activist.toml`.\n- [x] Add a drift assertion to `tests/scoring/test_weights_config.py` that parses the runbook's class list and compares it with `LAUNCH_ASSET_CLASSES`.\n- [x] Cross-check the key and alias wording against `docs/INV_MAN_INTAKE_PLAN_V1.md` so `multi_strategy` appears only as an alias of `multi_strat`.\n\n## Acceptance Criteria\n\n- [x] The new assertion in `tests/scoring/test_weights_config.py` fails against the current runbook and passes after the edit.\n- [x] Each of the eight classes has a rationale that agrees with the relative weights in its TOML file.\n- [x] `git diff --stat` shows no file changed under `config/scoring_weights/`.\n- [x] The scoring-weights configuration and runbook consistency tests pass under `pytest -q tests/scoring/test_weights_config.py --no-cov`.\n\n## Implementation Notes\n\n- `docs/runbooks/scoring_weights.md` \u2014 the stale list and rationales.\n- `src/inv_man_intake/scoring/weights.py:20-40` \u2014 canonical keys and aliases.\n- `config/scoring_weights/equity_market_neutral.toml`\n- `config/scoring_weights/multi_strat.toml`\n- `config/scoring_weights/credit_long_short.toml`\n- `config/scoring_weights/trend_following.toml`\n- `config/scoring_weights/CHANGELOG.md`\n- `tests/scoring/test_weights_config.py`\n- `docs/INV_MAN_INTAKE_PLAN_V1.md`\n\n<!-- repo-review-item: stranske/Inv-Man-Intake#30813b040bd5 -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Claude.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1264 -->\n> **Source:** Issue #1264\n\nCloses #1264\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAAC9dEwYA",
+          "name": "agent:muse",
+          "description": "Assign to Muse agent (muse CLI)",
+          "color": "f66a0a"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAAC_QxhFg",
+          "name": "agents:tried-cursor",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAADMhxf7Q",
+          "name": "agents:tried-codex",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAADMmLUcQ",
+          "name": "agents:tried-gemini",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 1295,
+      "title": "Claude bootstrap for #1264",
+      "updatedAt": "2027-01-02T16:28:36Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1295"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1288 -->\n\n### Source Issue #1288: Adversarial review follow-up: stranske/Inv-Man-Intake#1276 @ 159869e\n\nBase: main\nHead: claude/issue-1288\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1288\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1276 at head `159869ee201cd5cfa403d9f5866601bbb7c32b5a` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): Concurrent claims silently erase successful review actions. At src/inv_man_intake/cli/queue.py:209 and src/inv_man_intake/cli/queue.py:219, each claim reads a snapshot and rewrites the full review queue without checking whether another command changed it. In a deterministic in-memory test, two analysts claimed different items and both received exit code 0, but the final queue retained only one owner and one claim event. Confirmed on origin/main.\n\n### Further finding of the same reading\n\n- **high**: A failed save can destroy previously recorded review history. At src/inv_man_intake/workflow_validation.py:312, the writer truncates the existing review file before writing the replacement. A simulated short write followed by ENOSPC left the prior valid review unreadable. Confirmed on origin/main.\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Inv-Man-Intake#1276](https://github.com/stranske/Inv-Man-Intake/issues/1276)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `src/inv_man_intake/cli/queue.py:209` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/cli/queue.py:209`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/inv_man_intake/workflow_validation.py:312` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/workflow_validation.py:312`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:abca7da8c79bb8a7ae70647570533adfe3b097e61f8eaea270436f0fd6e4c31c -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1276 at head `159869ee201cd5cfa403d9f5866601bbb7c32b5a` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): Concurrent claims silently erase successful review actions. At src/inv_man_intake/cli/queue.py:209 and src/inv_man_intake/cli/queue.py:219, each claim reads a snapshot and rewrites the full review queue without checking whether another command changed it. In a deterministic in-memory test, two analysts claimed different items and both received exit code 0, but the final queue retained only one owner and one claim event. Confirmed on origin/main.\n\n### Further finding of the same reading\n\n- **high**: A failed save can destroy previously recorded review history. At src/inv_man_intake/workflow_validation.py:312, the writer truncates the existing review file before writing the replacement. A simulated short write followed by ENOSPC left the prior valid review unreadable. Confirmed on origin/main.\n\n1 further finding from the same reading was omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Inv-Man-Intake#1276 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] Reproduce the finding in `src/inv_man_intake/cli/queue.py:209` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/cli/queue.py:209`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/inv_man_intake/workflow_validation.py:312` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/workflow_validation.py:312`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Claude.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1288 -->\n> **Source:** Issue #1288\n\nCloses #1288\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFog",
+          "name": "automerge",
+          "description": "Eligible for auto-merge when checks pass",
+          "color": "0052cc"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACvmrJWg",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        }
+      ],
+      "number": 1293,
+      "title": "Claude bootstrap for #1288",
+      "updatedAt": "2027-01-02T16:28:10Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1293"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:28:38Z",
+      "databaseId": 53324779656,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53324779656",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:28:37Z",
+      "databaseId": 53324776440,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53324776440",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:28:13Z",
+      "databaseId": 53324730461,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53324730461",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:28:12Z",
+      "databaseId": 53324728722,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53324728722",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:27:55Z",
+      "databaseId": 53324695990,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53324695990",
+      "workflowName": "Agents User Review"
+    }
+  ],
+  "frozen": [],
+  "silent": [],
+  "stalled": [],
+  "ready_count": 3,
+  "priority_count": 3
+}

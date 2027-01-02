@@ -1,0 +1,1915 @@
+{
+  "repo": "Workflows",
+  "checked_at": "2027-01-02T16:41:49.225034+00:00",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7rdA",
+          "name": "ci-failure",
+          "description": "CI failure investigation",
+          "color": "BFDADC"
+        }
+      ],
+      "number": 7073,
+      "title": "gate failure: github scripts tests (failure), summary (failure)",
+      "updatedAt": "2027-01-02T15:58:15Z",
+      "url": "https://github.com/stranske/Workflows/issues/7073"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 7067,
+      "title": "Adversarial review follow-up: stranske/Workflows#6757 @ 13fa251",
+      "updatedAt": "2027-01-02T15:32:34Z",
+      "url": "https://github.com/stranske/Workflows/issues/7067"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 7066,
+      "title": "Adversarial review follow-up: stranske/Workflows#6751 @ 6069778",
+      "updatedAt": "2027-01-02T15:32:31Z",
+      "url": "https://github.com/stranske/Workflows/issues/7066"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 7065,
+      "title": "Adversarial review follow-up: stranske/Workflows#6742 @ 8f4313d",
+      "updatedAt": "2027-01-02T15:32:28Z",
+      "url": "https://github.com/stranske/Workflows/issues/7065"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUhUbLw",
+          "name": "agents:auto-pilot-pause",
+          "description": "Pause auto-pilot at current step",
+          "color": "FEF2C0"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACjHYOtg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        }
+      ],
+      "number": 7063,
+      "title": "[backlog] Collect named gate results for Workflows PR #6986",
+      "updatedAt": "2027-01-02T12:18:08Z",
+      "url": "https://github.com/stranske/Workflows/issues/7063"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACjHYOtg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        }
+      ],
+      "number": 7060,
+      "title": "Adversarial review follow-up: stranske/Workflows#7053 @ 3956b2a",
+      "updatedAt": "2027-01-02T11:30:08Z",
+      "url": "https://github.com/stranske/Workflows/issues/7060"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACjHYOtg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        }
+      ],
+      "number": 7058,
+      "title": "Adversarial review follow-up: stranske/Workflows#7039 @ 2935ef6",
+      "updatedAt": "2027-01-02T10:30:24Z",
+      "url": "https://github.com/stranske/Workflows/issues/7058"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 7052,
+      "title": "[backlog] Collect the recorded Maint 68 disposition for trip-planner\u2019s ledger validator",
+      "updatedAt": "2027-01-02T07:10:12Z",
+      "url": "https://github.com/stranske/Workflows/issues/7052"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6998,
+      "title": "[P2] The automatic merge step in the receivers can merge a pull request whose Gate never reported",
+      "updatedAt": "2027-01-02T07:01:27Z",
+      "url": "https://github.com/stranske/Workflows/issues/6998"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7o8Q",
+          "name": "status:in-progress",
+          "description": "Agent work in progress",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6994,
+      "title": "Adversarial review follow-up: stranske/Workflows#6598 @ f697c35",
+      "updatedAt": "2027-01-01T20:46:50Z",
+      "url": "https://github.com/stranske/Workflows/issues/6994"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6981,
+      "title": "Delivery review findings on `.github/scripts/github-api-with-retry.js`",
+      "updatedAt": "2027-01-01T18:56:36Z",
+      "url": "https://github.com/stranske/Workflows/issues/6981"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6980,
+      "title": "Delivery review findings on `.github/scripts/gate-fork-status-publication.js`",
+      "updatedAt": "2027-01-01T18:56:31Z",
+      "url": "https://github.com/stranske/Workflows/issues/6980"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6979,
+      "title": "Delivery review findings on `.github/scripts/keepalive_loop.js`",
+      "updatedAt": "2027-01-01T18:56:23Z",
+      "url": "https://github.com/stranske/Workflows/issues/6979"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6978,
+      "title": "Delivery review findings on `.github/scripts/failed_job_lines.js`",
+      "updatedAt": "2027-01-01T18:56:20Z",
+      "url": "https://github.com/stranske/Workflows/issues/6978"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6977,
+      "title": "Delivery review findings on `tools/post_ci_summary.py`",
+      "updatedAt": "2027-01-01T18:56:13Z",
+      "url": "https://github.com/stranske/Workflows/issues/6977"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6976,
+      "title": "Delivery review findings on `docs/contracts/dictionary/terms.json`",
+      "updatedAt": "2027-01-01T18:56:08Z",
+      "url": "https://github.com/stranske/Workflows/issues/6976"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6975,
+      "title": "Delivery review findings on `.github/workflows/agents-user-review.yml`",
+      "updatedAt": "2027-01-01T18:55:58Z",
+      "url": "https://github.com/stranske/Workflows/issues/6975"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6974,
+      "title": "Delivery review findings on `.github/workflows/agents-gate-pending.yml`",
+      "updatedAt": "2027-01-01T18:55:48Z",
+      "url": "https://github.com/stranske/Workflows/issues/6974"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6973,
+      "title": "Delivery review findings on `.github/workflows/agents-81-gate-followups.yml`",
+      "updatedAt": "2027-01-01T18:55:34Z",
+      "url": "https://github.com/stranske/Workflows/issues/6973"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6972,
+      "title": "Delivery review findings on `.github/scripts/maint-post-ci.js`",
+      "updatedAt": "2027-01-01T18:55:21Z",
+      "url": "https://github.com/stranske/Workflows/issues/6972"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6971,
+      "title": "Delivery review findings on `.github/scripts/agents_verifier_context.js`",
+      "updatedAt": "2027-01-01T18:54:13Z",
+      "url": "https://github.com/stranske/Workflows/issues/6971"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6970,
+      "title": "Delivery review findings on `.github/workflows/pr-00-gate.yml`",
+      "updatedAt": "2027-01-01T18:54:10Z",
+      "url": "https://github.com/stranske/Workflows/issues/6970"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUIQFjg",
+          "name": "sync",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        }
+      ],
+      "number": 6967,
+      "title": "Sync review finding on `.github/workflows/pr-00-gate.yml`: When scripts/check_deliberate_break.py is absent, the deliberately sup",
+      "updatedAt": "2027-01-02T02:17:41Z",
+      "url": "https://github.com/stranske/Workflows/issues/6967"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6954,
+      "title": "Adversarial review follow-up: stranske/Workflows#6952 @ 79f3197",
+      "updatedAt": "2027-01-01T22:31:23Z",
+      "url": "https://github.com/stranske/Workflows/issues/6954"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6946,
+      "title": "[backlog] Record live Maint 68 proof for trip-planner tools/resolve_mypy_pin.py and the #6878 closure",
+      "updatedAt": "2027-01-01T11:12:05Z",
+      "url": "https://github.com/stranske/Workflows/issues/6946"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6945,
+      "title": "Carry product edit upstream: tools/resolve_mypy_pin.py",
+      "updatedAt": "2027-01-02T02:38:50Z",
+      "url": "https://github.com/stranske/Workflows/issues/6945"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6941,
+      "title": "Carry product edit upstream: scripts/check_deliberate_break.py",
+      "updatedAt": "2027-01-01T20:47:56Z",
+      "url": "https://github.com/stranske/Workflows/issues/6941"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7o8Q",
+          "name": "status:in-progress",
+          "description": "Agent work in progress",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAADDJmzqw",
+          "name": "experiment:reserved",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 6940,
+      "title": "Carry product edit upstream: config/model_selection_policy.json",
+      "updatedAt": "2027-01-02T00:50:50Z",
+      "url": "https://github.com/stranske/Workflows/issues/6940"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6933,
+      "title": "Adversarial review follow-up: stranske/Workflows#6462 @ 855b9f7",
+      "updatedAt": "2027-01-01T20:16:13Z",
+      "url": "https://github.com/stranske/Workflows/issues/6933"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        }
+      ],
+      "number": 6919,
+      "title": "Follow-up #6694: complete evidence-gated Maint 89 adjudication",
+      "updatedAt": "2027-01-02T00:45:32Z",
+      "url": "https://github.com/stranske/Workflows/issues/6919"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUhUbLw",
+          "name": "agents:auto-pilot-pause",
+          "description": "Pause auto-pilot at current step",
+          "color": "FEF2C0"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6905,
+      "title": "Carry product edit upstream: config/model_selection_policy.json",
+      "updatedAt": "2027-01-01T07:05:04Z",
+      "url": "https://github.com/stranske/Workflows/issues/6905"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACjHYOtg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        }
+      ],
+      "number": 6902,
+      "title": "Adversarial review follow-up: stranske/Workflows#6748 @ 403c7fb",
+      "updatedAt": "2027-01-02T07:00:06Z",
+      "url": "https://github.com/stranske/Workflows/issues/6902"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACnTu-xQ",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        }
+      ],
+      "number": 6874,
+      "title": "Carry product edit upstream: scripts/check_deliberate_break.py",
+      "updatedAt": "2027-01-02T14:30:03Z",
+      "url": "https://github.com/stranske/Workflows/issues/6874"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAClStxcQ",
+          "name": "priority:low",
+          "description": "Low-priority weekly repo-review work",
+          "color": "0e8a16"
+        }
+      ],
+      "number": 6852,
+      "title": "[backlog] Collect same-head Guard evidence after post-#6659 agents-guard sync on two receivers",
+      "updatedAt": "2026-12-31T21:58:15Z",
+      "url": "https://github.com/stranske/Workflows/issues/6852"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAClStxcQ",
+          "name": "priority:low",
+          "description": "Low-priority weekly repo-review work",
+          "color": "0e8a16"
+        }
+      ],
+      "number": 6728,
+      "title": "[backlog] Collect post-rollout formatter-first evidence across first 10 lint-only red Gate runs",
+      "updatedAt": "2026-12-30T12:40:47Z",
+      "url": "https://github.com/stranske/Workflows/issues/6728"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAClStxcQ",
+          "name": "priority:low",
+          "description": "Low-priority weekly repo-review work",
+          "color": "0e8a16"
+        }
+      ],
+      "number": 6696,
+      "title": "[backlog] Verify post-merge Codex autofix failure-identification rate across next 10 Codex repair runs (#6476)",
+      "updatedAt": "2027-01-02T03:44:01Z",
+      "url": "https://github.com/stranske/Workflows/issues/6696"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUfQy_w",
+          "name": "priority:high",
+          "description": "High-priority weekly repo-review work",
+          "color": "b60205"
+        }
+      ],
+      "number": 6674,
+      "title": "[backlog] Collect post-merge evidence across 20 Cursor rounds for pre-push PR lookup rate limits",
+      "updatedAt": "2026-12-30T08:38:16Z",
+      "url": "https://github.com/stranske/Workflows/issues/6674"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6663,
+      "title": "Carry product edit upstream: scripts/sync_dev_dependencies.py",
+      "updatedAt": "2026-12-31T05:59:24Z",
+      "url": "https://github.com/stranske/Workflows/issues/6663"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6662,
+      "title": "Carry product edit upstream: config/model_registry.json",
+      "updatedAt": "2026-12-31T23:47:39Z",
+      "url": "https://github.com/stranske/Workflows/issues/6662"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6391,
+      "title": "[backlog] Complete hosted runner and churn evidence for Workflows #6318",
+      "updatedAt": "2026-12-27T19:43:47Z",
+      "url": "https://github.com/stranske/Workflows/issues/6391"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUfQy_w",
+          "name": "priority:high",
+          "description": "High-priority weekly repo-review work",
+          "color": "b60205"
+        }
+      ],
+      "number": 6356,
+      "title": "[backlog] Collect #6135 AC4: zero open Renovate guard fresh-eval after template rollout",
+      "updatedAt": "2026-12-27T12:12:05Z",
+      "url": "https://github.com/stranske/Workflows/issues/6356"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        }
+      ],
+      "number": 6342,
+      "title": "[backlog] Evidence: five sync-core rounds do not falsely reopen Workflows#4427",
+      "updatedAt": "2026-12-27T09:18:39Z",
+      "url": "https://github.com/stranske/Workflows/issues/6342"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAADJzGvLQ",
+          "name": "priority:medium",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 6276,
+      "title": "[backlog] #6135 AC4: Renovate fresh-eval-required count after template sync",
+      "updatedAt": "2027-01-02T14:12:19Z",
+      "url": "https://github.com/stranske/Workflows/issues/6276"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUfQy_w",
+          "name": "priority:high",
+          "description": "High-priority weekly repo-review work",
+          "color": "b60205"
+        }
+      ],
+      "number": 6264,
+      "title": "[backlog] #6138 post-merge: observe 20 workflow-file refused hosted runs",
+      "updatedAt": "2026-12-27T07:04:45Z",
+      "url": "https://github.com/stranske/Workflows/issues/6264"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nhQ",
+          "name": "automation",
+          "description": "Automation and workflow automation",
+          "color": "205d64"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACVO1uJQ",
+          "name": "consumer-sync",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 6261,
+      "title": "\ud83d\udd04 Consumer repo drift detected",
+      "updatedAt": "2027-01-02T06:25:17Z",
+      "url": "https://github.com/stranske/Workflows/issues/6261"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUeB6Qw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6258,
+      "title": "[backlog] Collect pilot evidence for lock refresh age limit (#6136 criteria 3-4)",
+      "updatedAt": "2026-12-28T08:01:06Z",
+      "url": "https://github.com/stranske/Workflows/issues/6258"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACgwNMFA",
+          "name": "campaign:sync-dependabot",
+          "description": "Sync/dependency campaign queue",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACgwNMHg",
+          "name": "campaign:active",
+          "description": "Active campaign controller issue",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 3926,
+      "title": "Sync/Dependency campaign queue",
+      "updatedAt": "2027-01-02T16:41:30Z",
+      "url": "https://github.com/stranske/Workflows/issues/3926"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nhQ",
+          "name": "automation",
+          "description": "Automation and workflow automation",
+          "color": "205d64"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7oUA",
+          "name": "workflows",
+          "description": "Workflow-related changes",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 3249,
+      "title": "Health 68 comparison liveness tracker",
+      "updatedAt": "2026-08-25T02:27:05Z",
+      "url": "https://github.com/stranske/Workflows/issues/3249"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7rqA",
+          "name": "health:repo",
+          "description": "Repository health",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 3218,
+      "title": "[health] repository self-check",
+      "updatedAt": "2026-12-28T06:43:45Z",
+      "url": "https://github.com/stranske/Workflows/issues/3218"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUphthw",
+          "name": "metrics",
+          "description": "Metrics collection and observability",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 3123,
+      "title": "\ud83d\udd2d LangSmith Observability Health",
+      "updatedAt": "2027-01-02T10:18:30Z",
+      "url": "https://github.com/stranske/Workflows/issues/3123"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 2905,
+      "title": "LLM model registry needs evidence review",
+      "updatedAt": "2026-12-28T05:29:09Z",
+      "url": "https://github.com/stranske/Workflows/issues/2905"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7oDQ",
+          "name": "dependencies",
+          "description": "Dependency updates",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7oUA",
+          "name": "workflows",
+          "description": "Workflow-related changes",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACVO1uJQ",
+          "name": "consumer-sync",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 2897,
+      "title": "Dependency/sync maintenance-efficiency advisory report",
+      "updatedAt": "2026-12-23T18:05:15Z",
+      "url": "https://github.com/stranske/Workflows/issues/2897"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUphthw",
+          "name": "metrics",
+          "description": "Metrics collection and observability",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 2415,
+      "title": "\ud83d\udcca LangSmith Trace Coverage Dashboard",
+      "updatedAt": "2026-12-28T09:07:54Z",
+      "url": "https://github.com/stranske/Workflows/issues/2415"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7oDQ",
+          "name": "dependencies",
+          "description": "Dependency updates",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUq4Z_A",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        }
+      ],
+      "number": 2390,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-02T16:39:09Z",
+      "url": "https://github.com/stranske/Workflows/issues/2390"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAAChPq07A",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 2211,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-21T06:16:26Z",
+      "url": "https://github.com/stranske/Workflows/issues/2211"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:7067 -->\n\n### Source Issue #7067: Adversarial review follow-up: stranske/Workflows#6757 @ 13fa251\n\nTracks #7067\n\nHead: codex/issue-7067\n\nOpened by opener-core so codex engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:7067 -->\n> **Source:** Issue #7067\n\nCloses #7067\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#6757 at head `13fa251f3ed099c1331e7da94b437106b60ceea4` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): Monthly extension work can still enter the ordinary upload queue without --extend-pick. scripts/repo_review_round2_runner.py:1755 requires an exact ordered list match, so adding one regression task defeats detection even when the merge retains every extension task. I reproduced this with a reworded title and required change. Synthesis preserved the work as scope=fix at scripts/repo_review_round2_runner.py:1684, and the production queue builder and uploader accepted it under ordinary approval. The same path remains on origin/main.\n\n### Further finding of the same reading\n\n- **medium**: An unrelated fix merge is silently discarded when its acceptance checklist matches a monthly extension's checklist and differs from the base fix's checklist. I reproduced this with a schema-valid extension and generic regression criteria. scripts/repo_review_round2_runner.py:1755 treats the shared checklist as proof of a copy, and scripts/repo_review_round2_runner.py:1855 restores the original fix. Both checks remain on origin/main.\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6757](https://github.com/stranske/Workflows/issues/6757)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `scripts/repo_review_round2_runner.py:1755` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/repo_review_round2_runner.py:1755`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `scripts/repo_review_round2_runner.py:1755` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/repo_review_round2_runner.py:1755`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\nDeterministic gates: 2/4 passed\nCriterion 1: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 1: PASS \u2014 `node --test` (exit 0)\nCriterion 2: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 2: PASS \u2014 `node --test` (exit 0)\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7072,
+      "title": "Codex bootstrap for #7067",
+      "updatedAt": "2027-01-02T16:31:39Z",
+      "url": "https://github.com/stranske/Workflows/pull/7072"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:7066 -->\n\n### Source Issue #7066: Adversarial review follow-up: stranske/Workflows#6751 @ 6069778\n\nTracks #7066\n\nHead: codex/issue-7066\n\nOpened by opener-core so codex engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:7066 -->\n> **Source:** Issue #7066\n\nCloses #7066\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#6751 at head `60697783ead2fa74c530d98c2f87bd62fc52b17d` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.98): scripts/check_durable_tracker_liveness.py:782-802 treats the PAT account\u2019s identity and the issue\u2019s editable title and body as proof that Health 71 created it. A manually filed issue from the same account can pass every check, including the numeric creator ID check. If the referenced workflow is missing, Health 71 then closes the unrelated issue with OWNER_PR_PAT at scripts/check_durable_tracker_liveness.py:1618. A dry run reproduced the closure decision in both the reviewed commit and origin/main.\n\n### Further finding of the same reading\n\n- **medium**: scripts/check_durable_tracker_liveness.py:799-800 and :1401-1407 discard a genuine Health 71 alert after a title edit even when its creator and workflow marker still match. That removes the alert from both deduplication and the daily opening count. A dry run on both revisions selected a duplicate while the original alert was still open and had already exhausted the configured daily budget.\n\n0 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6751](https://github.com/stranske/Workflows/issues/6751)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `scripts/check_durable_tracker_liveness.py` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/check_durable_tracker_liveness.py`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `scripts/check_durable_tracker_liveness.py` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/check_durable_tracker_liveness.py`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\nDeterministic gates: 2/4 passed\nCriterion 1: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 1: PASS \u2014 `node --test` (exit 0)\nCriterion 2: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 2: PASS \u2014 `node --test` (exit 0)\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7071,
+      "title": "Codex bootstrap for #7066",
+      "updatedAt": "2027-01-02T16:35:32Z",
+      "url": "https://github.com/stranske/Workflows/pull/7071"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:7065 -->\n\n### Source Issue #7065: Adversarial review follow-up: stranske/Workflows#6742 @ 8f4313d\n\nTracks #7065\n\nHead: codex/issue-7065\n\nOpened by opener-core so codex engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:7065 -->\n> **Source:** Issue #7065\n\nCloses #7065\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#6742 at head `8f4313d463d7f1f52f307b8a9d2710a81e93c1a8` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): scripts/ci_time_budget.py:1159 lets a single transient HTTP 503 from an incremental checkpoint abort the entire fleet run. The exception skips the final publish at scripts/ci_time_budget.py:1174 and all issue reconciliation. Every summary collected since the last successful checkpoint is lost from the durable report. Reproduced on the reviewed commit and origin/main.\n\n### Further finding of the same reading\n\n- **medium**: scripts/ci_time_budget.py:283 checks the deadline only before entering the request retry loop. The retry at scripts/ci_time_budget.py:334 can launch another Actions request after the deadline with the full default timeout. Reproduced on both revisions.\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6742](https://github.com/stranske/Workflows/issues/6742)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Reproduce the finding in `scripts/ci_time_budget.py:1159` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `scripts/ci_time_budget.py:1159`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `scripts/ci_time_budget.py:283` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `scripts/ci_time_budget.py:283`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7070,
+      "title": "Codex bootstrap for #7065",
+      "updatedAt": "2027-01-02T16:36:24Z",
+      "url": "https://github.com/stranske/Workflows/pull/7070"
+    },
+    {
+      "body": "<!-- closer-core/v1 repair-of=stranske/Workflows#6995@7021 -->\nRefs #6995\n<!-- workflow-source:local_request -->\n\n## Acceptance Criteria\n\n- [x] Run the automated #6719 report gate from a fresh checkout and retain an explicit Python 3.14 live comparison with strict report validation.\n- [x] Record a behavior-specific failing-before and passing-after pytest run for both #6995 findings.\n\nThe automated checkbox runs the existing temporary-report round-trip. It checks shared test selection, revision and suite binding, and recalculation of the verdict. The issue and PR text still require fresh live Python 3.14 coverage for both resolved revisions and verification of the resulting report.\n\nThe provisioned `closer-r1/issue-6995` started at current `main` (`7fc3f1d75720c705d8206c47288df2ecd8b5b05c`). It was the only local `closer*/issue-6995` branch and had no additional commits. There was no prior local work to merge or discard. The repair was rebased onto `3970bf8ddf2e461f2e38ed65701fabbf11f1c7ea` after main advanced during validation. The acceptance and measurement files were identical across the rebase. This repair retains #7021's revision resolution, shared marker selection, and verdict calculation.\n\n## Failing before and passing after\n\n```sh\npython -m pytest tests/scripts/test_issue_6719_acceptance_gates.py::test_resolve_acceptance_markdown_replaces_the_snapshot_gate tests/scripts/test_gate_coverage_target_summary.py::test_compare_revisions_uses_final_gate_selection_for_both_worktrees\n```\n\n| Run | Pytest output |\n| --- | --- |\n| Current main with the updated test | `1 failed, 1 passed`. The extracted command still selected `test_live_revision_gate_reports`, which needs a root report. |\n| Restore the pre-#7021 acceptance patch predicate only | `1 failed, 1 passed`. `assert \"test_recorded_origin_main_python314_gate_target_counts\" not in resolved` failed because the snapshot command survived. |\n| Restore each revision's own marker expression only | `1 failed, 1 passed`. `assert calls == [...]` failed at baseline index 0 with `not slow` instead of `not slow and not requires_network`. The CLI and shared registry stayed in place for this check. |\n| Restore both fixes, then run in a fresh clone at `b55aa1d7e` | `2 passed in 0.69s`. |\n\n## Focused verification\n\n```sh\npython -m pytest tests/scripts/test_gate_coverage_target_summary.py::test_compare_revisions_uses_final_gate_selection_for_both_worktrees -m \"not slow\"\npython -m pytest tests/scripts/test_issue_6719_acceptance_gates.py tests/scripts/test_gate_coverage_target_summary.py -m \"not slow\"\n```\n\n- The first command was extracted from the canonical acceptance text and returned `1 passed in 1.12s` in the fresh clone. The root report was absent before and after.\n- The focused suite returned `30 passed, 1 deselected in 4.97s`.\n- The explicit `-m slow -s` verifier returned the expected missing-report assertion in the fresh clone. The message prints the Python 3.14 generation command.\n\n```sh\nfiles=(scripts/gate_coverage_target_comparison_acceptance.py tests/scripts/test_issue_6719_acceptance_gates.py)\npython -m black --check --line-length 100 \"${files[@]}\"\npython -m black --check --line-length 100 --exclude '(\\.venv|\\.workflows-lib|node_modules)' \"${files[@]}\"\npython -m ruff check \"${files[@]}\"\npython -m ruff check --output-format github --extend-exclude .workflows-lib \"${files[@]}\"\npython -m mypy --config-file pyproject.toml --exclude .workflows-lib \"${files[@]}\"\npython -m mypy --config-file pyproject.toml --exclude .workflows-lib scripts/metrics\ngit diff --check\n```\n\nBlack reported two files unchanged on both checks. Ruff passed. Mypy reported no issues in the two changed files or the five files in Gate's configured metrics scope. Workflow YAML falls outside the two-file diff.\n\n## Python 3.14 live comparison\n\n```sh\npython3.14 -m scripts.gate_coverage_target_summary compare-revisions --final origin/main --write-report gate-coverage-report.json\npython -m pytest tests/scripts/test_gate_coverage_target_summary.py::test_live_revision_gate_reports -m slow -s\n```\n\nThe January 2 attempt used Python 3.14.3, baseline `cb2fb37f8f903393372d8c0da979982a3d8e336f`, and final `7fc3f1d75720c705d8206c47288df2ecd8b5b05c` (the resolved `origin/main` when measurement started).\n\nBaseline pytest exited 1 with `108 failed, 18268 passed, 38 skipped in 536.51s`. The first failure shown was the native SDK capacity test for Anthropic, where the installed SDK passed an `httpx2.URL` to code expecting an `httpx.URL`. Baseline process-cleanup tests also failed with `PermissionError: [Errno 1] Operation not permitted: 'ps'`. The comparison stopped before final measurement and produced no revision-bound report. Running the explicit verifier then returned the expected missing-report assertion. The live reduction and verdict remain unknown. A valid verdict requires a successful run of both commands on a runner that can complete the unchanged historical Gate tests.\n\n## Original #7021 merge run\n\nThe Selftest CI run below evaluated `7fc3f1d75720c705d8206c47288df2ecd8b5b05c`. These are the first failing commands in its four failed jobs. [Selftest CI run 53308004594](https://github.com/stranske/Workflows/actions/runs/53308004594)\n\n| Job | First failing command and observed error |\n| --- | --- |\n| JavaScript Tests | `setsid node --test --test-timeout=60000 .github/scripts/__tests__/*.test.js` returned 1. The failing test was `the deliberate-break artifact is required only where the Gate uploads it` in `agents-verifier-context.test.js` (`true !== false`). [Job log](https://github.com/stranske/Workflows/actions/runs/53308004594/job/165088609281) |\n| canonical Python suite / python 3.13 | `pytest -p ci_test_growth \"${args[@]}\"` returned 1. The first failing nested gate was `python -m pytest -q tests/workflows/test_verifier_gate_deliberate_break_evidence.py::test_gate_deliberate_break_artifact_is_mandatory_when_criterion_present` (`cache.has is not a function`). [Job log](https://github.com/stranske/Workflows/actions/runs/53308004594/job/165088763166) |\n| canonical Python suite / python 3.14 | `pytest -p ci_test_growth \"${args[@]}\"` returned 1 with the same first failing nested gate and `cache.has is not a function`. [Job log](https://github.com/stranske/Workflows/actions/runs/53308004594/job/165088763190) |\n| Python Tests | `test \"$CANONICAL\" = success` returned 1 because `CANONICAL=failure`. This was the aggregate job for the two canonical Python failures. [Job log](https://github.com/stranske/Workflows/actions/runs/53308004594/job/165094598353) |\n\nThe verifier artifact failures are outside the #6995 acceptance-command repair.\n",
+      "isDraft": false,
+      "labels": [],
+      "number": 7068,
+      "title": "fix: finish stranske/Workflows#6995 (closer repair)",
+      "updatedAt": "2027-01-02T15:34:44Z",
+      "url": "https://github.com/stranske/Workflows/pull/7068"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:7063 -->\n\n### Source Issue #7063: [backlog] Collect named gate results for Workflows PR #6986\n\nTracks #7063\n\nHead: claude/issue-7063\n\nOpened by opener-core so claude engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:7063 -->\n> **Source:** Issue #7063\n\nCloses #7063\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nWorkflows PR #6986, merged on 2027-01-02 at 11:08:58 UTC, addressed source issue #6965 by enforcing dictionary-defined sign and entity-type constraints for all five allocation snapshot terms. It added coverage in the canonical validator, synced CLI, and interop self-check, and updated `tracked-variable-v1.md`. The verifier reported successful merge-commit CI and a deliberate-break run with 15 failures that passed after restoration. The outstanding deliverable is a passing record on the merge SHA for each of the two literal gate commands below. The recorded Python invocation timed out with exit 124, and the supplied evidence does not establish either literal gate's exit status on that SHA.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6965](https://github.com/stranske/Workflows/issues/6965)\n- [#6986](https://github.com/stranske/Workflows/issues/6986)\n- [#6965](https://github.com/stranske/Workflows/issues/6965)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Use `gh pr view 6986 --repo stranske/Workflows --json state,mergedAt,mergeCommit` to resolve the merge SHA, then verify its relationship to current `main` with `git merge-base --is-ancestor`.\n- [x] Use `gh run list --repo stranske/Workflows --commit <merge-sha>` and `gh run view --repo stranske/Workflows <run-id> --log` to inspect Actions evidence. Use `gh pr checks 6986 --repo stranske/Workflows` to locate related check records, then verify their revision before relying on them. Inspect linked artifacts, PR comments, and available local transcripts for the two literal commands and their exit statuses.\n- [x] For each gate lacking a passing record, run `node --test .github/scripts/__tests__/*.test.js` or `python3 -m pytest -q tests/`, as applicable, from a checkout verified with `git rev-parse HEAD` to match the merge SHA. Use the repository-selected Python environment or the shared Codex Python runtime for the literal `python3` invocation. Record the full SHA, command, and exit status in the transcript.\n\n#### Acceptance criteria\n- [x] Provide a retrievable log citation or execution transcript tying `node --test .github/scripts/__tests__/*.test.js` and exit status 0 to the full PR #6986 merge SHA.\n- [ ] Provide a retrievable log citation or execution transcript tying `python3 -m pytest -q tests/` and exit status 0 to the full PR #6986 merge SHA.\n\nDeterministic gates: 1/2 passed\nCriterion 1: PASS \u2014 `node --test .github/scripts/__tests__/*.test.js` (exit 0)\nCriterion 2: FAIL \u2014 `python3 -m pytest -q tests/` (exit 124)\n\n<!-- auto-status-summary:end -->\n\n## Gate Evidence Summary (PR #6986 @ `bb14a58d255fd400cc1a7d0bd9dd4f8445e33663`)\n\nFull record committed in `agents/claude-7063.md`. PR #6986's implementation is preserved unchanged.\n\n### Merge Commit & Ancestry\n- `gh pr view 6986 --repo stranske/Workflows --json state,mergedAt,mergeCommit`: `state=MERGED`, `mergedAt=2027-01-02T11:08:58Z`, `mergeCommit.oid=bb14a58d255fd400cc1a7d0bd9dd4f8445e33663` (pre-merge PR head: `7c34ec6c6f478df3f7fc920b0db6d69854741100`).\n- `git merge-base --is-ancestor bb14a58d255fd400cc1a7d0bd9dd4f8445e33663 origin/main` exited `0` (`origin/main` is `2caee41a0d0f6cbc749ca6e4369c7118ba8f302f`, 1 commit ahead).\n\n### Actions / Check Audit\n- `Selftest CI` (`push`, [run 53288914568](https://github.com/stranske/Workflows/actions/runs/53288914568)) passed on `bb14a58d255fd400cc1a7d0bd9dd4f8445e33663`, but ran non-literal commands (`setsid node --test --test-timeout=60000 .github/scripts/__tests__/*.test.js`; pytest with `-n 4` and `-m \"not quarantine and not slow and not requires_network\"`, 50,375 passed / 36 skipped on Python 3.14 and 50,370 passed / 41 skipped on Python 3.13).\n- `Gate` ([run 53269814710](https://github.com/stranske/Workflows/actions/runs/53269814710)) ran on pre-merge head `7c34ec6c6f478df3f7fc920b0db6d69854741100`, not the merge SHA.\n- `Agents Verifier` ([run 53291672209](https://github.com/stranske/Workflows/actions/runs/53291672209), job [165038211893](https://github.com/stranske/Workflows/actions/runs/53291672209/job/165038211893)) checked out immutable merge commit `bb14a58d255fd400cc1a7d0bd9dd4f8445e33663` and uploaded artifact `verifier-closure-results-53291672209` (ID `18463403807`, `closure-results.json`).\n\n### Literal Gate Results on `bb14a58d255fd400cc1a7d0bd9dd4f8445e33663`\n1. **`node --test .github/scripts/__tests__/*.test.js` \u2014 PASS (exit 0)**\n   - Citation: [Agents Verifier run 53291672209 / job 165038211893](https://github.com/stranske/Workflows/actions/runs/53291672209/job/165038211893), artifact `verifier-closure-results-53291672209` (ID `18463403807`, `closure-results.json`, `\"head_sha\": \"bb14a58d255fd400cc1a7d0bd9dd4f8445e33663\"`).\n   - Output summary: `exit_code: 0` (`tests 4965`, `suites 41`, `pass 4962`, `fail 0`, `cancelled 0`, `skipped 3`, `todo 0`, `duration_ms 78157.661572`).\n2. **`python3 -m pytest -q tests/` \u2014 FAIL (exit 1; criterion left open)**\n   - Prior artifact `verifier-closure-results-53291672209` exited `124` (`Gate timed out.` at `[ 59%]`).\n   - Direct execution from detached worktree verified with `git rev-parse HEAD` == `bb14a58d255fd400cc1a7d0bd9dd4f8445e33663` using `/opt/hostedtoolcache/Python/3.14.11/x64/bin/python3` (`Python 3.14.11`):\n     ```text\n     UTC_START=2027-01-02T12:37:44Z\n     GIT_HEAD=bb14a58d255fd400cc1a7d0bd9dd4f8445e33663\n     PYTHON=/opt/hostedtoolcache/Python/3.14.11/x64/bin/python3 (Python 3.14.11)\n     COMMAND=python3 -m pytest -q tests/\n     FAILED tests/test_consumer_sync_ruff_naming.py::test_live_cr1309_named_gate_matches_acceptance_state - RuntimeError: GitHub API error 404: {'message': 'Not Found', 'documentation_url': 'https://docs.github.com/rest/pulls/pulls#get-a-pull-request', 'status': '404'}\n     FAILED tests/test_consumer_sync_ruff_naming.py::test_live_cr1309_sync_core_clearance_matches_named_gate - RuntimeError: GitHub API error 404: {'message': 'Not Found', 'documentation_url': 'https://docs.github.com/rest/pulls/pulls#get-a-pull-request', 'status': '404'}\n     FAILED tests/workflows/test_gate_pending_status.py::test_live_fleet_gate_workflows_publish_report_gate_commit_status - AssertionError: fleet Gate workflows without 'Report Gate commit status': ['stranske/Counter_Risk (unreadable: gh: Not Found (HTTP 404))']\n     3 failed, 50373 passed, 37 skipped, 5 subtests passed in 1185.20s (0:19:45)\n     EXIT_STATUS=1\n     UTC_END=2027-01-02T12:57:37Z\n     ```\n   - All 3 failures are pre-existing `@pytest.mark.slow` / `@pytest.mark.requires_network` live GitHub API tests targeting private repo `stranske/Counter_Risk` (HTTP 404 under the runner's repo-scoped token). All 50,373 other tests passed, including the PR #6986 contract and interop suites (`456 passed in 19.67s`).\n   - Because the literal unfiltered `python3 -m pytest -q tests/` command exited `1` (not `0`) in this environment, the second acceptance criterion remains unchecked (`- [ ]`).",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACpW2b2g",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7064,
+      "title": "Claude bootstrap for #7063",
+      "updatedAt": "2027-01-02T16:36:50Z",
+      "url": "https://github.com/stranske/Workflows/pull/7064"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:7060 -->\n\n### Source Issue #7060: Adversarial review follow-up: stranske/Workflows#7053 @ 3956b2a\n\nTracks #7060\n\nHead: claude/issue-7060\n\nOpened by opener-core so claude engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:7060 -->\n> **Source:** Issue #7060\n\nCloses #7060\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#7053 at head `3956b2a8674db1d32b8649f6ca86c1ef1a5d5a78` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): A four-space-indented Markdown code example containing `## Example text` under `## Acceptance Criteria` is misread as a section heading at .github/scripts/keepalive_loop.js:1875 and clears acceptance protection at .github/scripts/keepalive_loop.js:1678. An unrelated task completion then checks an unverified child criterion at .github/scripts/keepalive_loop.js:1744. I reproduced this through autoReconcileTasks on the reviewed commit and origin/main. The reviewed commit's parent preserved the child checkbox.\n\n### Further finding of the same reading\n\n- **high**: The full-body update at .github/scripts/keepalive_loop.js:7622 can silently erase an edit made after the final read at .github/scripts/keepalive_loop.js:7539. Reproduced on both revisions with a maintainer criterion added between the read and the write. Rate-limit retries widen that window by resending the same body after backoff at .github/scripts/github-rate-limited-wrapper.js:70 and .github/scripts/github-api-with-retry.js:627.\n\n3 further findings from the same reading were omitted from this issue.\n\n<!-- orchestrator:lane-brief -->\nScope check (Orchestrator triage)\nThe triage role, reading this issue against the open backlog, judged it `needs_scope`: The Markdown finding gives a concrete acceptance check: an indented pseudo-heading must leave the child criterion unchecked after unrelated task completion. Clarify whether this issue also covers concurrent body edits and, if so, define what the updater must preserve or do when a conflict occurs, including during retries.\nSettle that point before you change code. Say in the PR body how you read it and why, keep the change inside the issue's Tasks, and if the issue cannot be done as written, say what is missing in the PR body instead of guessing.\n<!-- /orchestrator:lane-brief -->\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#7053](https://github.com/stranske/Workflows/issues/7053)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `.github/scripts/keepalive_loop.js:1875` against current main (a failing test, or a cited code path).\n- [x] Fix it in `.github/scripts/keepalive_loop.js:1875`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `.github/scripts/keepalive_loop.js:7622`, `.github/scripts/github-rate-limited-wrapper.js:70`, `.github/scripts/github-api-with-retry.js` against current main (a failing test, or a cited code path).\n- [x] Fix it in `.github/scripts/keepalive_loop.js:7622`, `.github/scripts/github-rate-limited-wrapper.js:70`, `.github/scripts/github-api-with-retry.js`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\nDeterministic gates: 2/4 passed\nCriterion 1: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 1: PASS \u2014 `node --test` (exit 0)\nCriterion 2: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 2: PASS \u2014 `node --test` (exit 0)\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACpW2b2g",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7062,
+      "title": "Claude bootstrap for #7060",
+      "updatedAt": "2027-01-02T16:41:21Z",
+      "url": "https://github.com/stranske/Workflows/pull/7062"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:7058 -->\n\n### Source Issue #7058: Adversarial review follow-up: stranske/Workflows#7039 @ 2935ef6\n\nTracks #7058\n\nHead: claude/issue-7058\n\nOpened by opener-core so claude engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:7058 -->\n> **Source:** Issue #7058\n\nCloses #7058\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#7039 at head `2935ef6b676169aacdade176f84d5d42d395ccfd` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.98): Repository discovery can still starve the same repos every day. scripts/ci_time_budget.py:1207 and scripts/ci_time_budget.py:1181 list every Gate window in alphabetical order under the shared read budget before the fair ordering at scripts/ci_time_budget.py:1226 takes effect. If an early repo exhausts the deadline or quota while paging, later repos cannot list their windows, and the next invocation starts discovery in the same order. Reproduced on origin/main across two invocations with a simulated deadline.\n\n### Further finding of the same reading\n\n- **medium**: scripts/ci_time_budget.py:1237 publishes an unknown observation for a repo whose window was already listed and whose eligible runs were all cached when an earlier repo uses up the read time. Reproduced on origin/main with one eligible run, zero pending reads, and a null p50. This also breaks the consecutive healthy-day streak.\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#7039](https://github.com/stranske/Workflows/issues/7039)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `scripts/ci_time_budget.py:1207` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/ci_time_budget.py:1207`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `scripts/ci_time_budget.py:1237` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/ci_time_budget.py:1237`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACpW2b2g",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7059,
+      "title": "Claude bootstrap for #7058",
+      "updatedAt": "2027-01-02T16:28:32Z",
+      "url": "https://github.com/stranske/Workflows/pull/7059"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:6902 -->\n\n### Source Issue #6902: Adversarial review follow-up: stranske/Workflows#6748 @ 403c7fb\n\nTracks #6902\n\nHead: claude/issue-6902\n\nOpened by opener-core so claude engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6902 -->\n> **Source:** Issue #6902\n\nCloses #6902\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#6748 at head `403c7fb8c03915ea6444154ee3fc6615d67400fa` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.97): A later edit from the same consumer can erase the patch that justified an earlier destructive replacement. scripts/consumer_sync/detect_product_edits.py:1127 drops the previous entry whenever that consumer has a current edit, and line 1084 rewrites the issue with the new patch. The acknowledgement stores only a digest at line 596. An in-memory run confirmed that the original patch disappears from the issue body and the issue is then scheduled for closure when the newer edit clears, even though the original patch was never carried upstream.\n\n### Further finding of the same reading\n\n- **high**: Absolute import discovery can miss the dependency that Python actually loads. scripts/consumer_sync/detect_product_edits.py:228 treats an intermediate package initializer as a complete match and lines 258\u2013262 stop searching. For a script launched as a module from the repository root, an incidental scripts/pkg/__init__.py can therefore hide the real root-level pkg/helper.py. An in-memory check confirmed that both import pkg.helper and from pkg import helper omit the real helper, leaving it eligible for replacement while its caller is held.\n\n3 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6748](https://github.com/stranske/Workflows/issues/6748)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `scripts/consumer_sync/detect_product_edits.py:1127` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/consumer_sync/detect_product_edits.py:1127`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `scripts/consumer_sync/detect_product_edits.py:228`, `scripts/pkg/__init__.py` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/consumer_sync/detect_product_edits.py:228`, `scripts/pkg/__init__.py`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\nDeterministic gates: 2/4 passed\nCriterion 1: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 1: PASS \u2014 `node --test` (exit 0)\nCriterion 2: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 2: PASS \u2014 `node --test` (exit 0)\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACpW2b2g",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7051,
+      "title": "Claude bootstrap for #6902",
+      "updatedAt": "2027-01-02T16:41:47Z",
+      "url": "https://github.com/stranske/Workflows/pull/7051"
+    },
+    {
+      "body": "<!-- meta:issue:6998 -->\nRefs #6998\n\nThe receivers' automatic merge step could merge a pull request whose Gate never reported. `checkStateFailure` now reads the newest `Gate / gate` status on the exact head and refuses the merge unless it is `success`. All three calls in the merge step use this function, so the initial, final and merge-boundary checks all enforce it.\n\n- **Refusal text:** `Gate / gate has not reported on this head.` or `Gate / gate is <state>, not success.` The Gate check runs first, so a pending or failed Gate is named instead of the generic \"Required status checks have not all succeeded.\"\n- **More than 30 statuses:** the step reads every page of the status history, newest first. The combined status returns only its first 30 contexts.\n- **Forks:** a fork head without the status is refused, as requested in the issue comment. In a receiver without `pr-00-gate-fork-status.yml`, such a pull request has to be merged by hand or by the local closer.\n- **What clears a refusal:** the Gate's own status. Its completion also starts this workflow again. I checked the default branch of each receiver that carries this merge step, and every `pr-00-gate.yml` there contains the `Gate / gate` context.\n\nThe `automerge` entry in both label docs states the new rule. Other merge refusals and `agents-gate-pending.yml` are unchanged.\n\n## Tests\n\nThe new tests run the shipped scan and the shipped `checkStateFailure` from the template, with only the GitHub responses supplied.\n\n- `node --test .github/scripts/__tests__/guarded-merge-tasks.test.js`: 106 passed\n- **Deliberate break:** with the new condition removed, 7 tests failed, including `guarded merge refuses a head without a Gate verdict`. With it restored, 106 passed.\n- `python -m pytest tests/workflows/test_workflow_naming.py tests/workflows/test_workflow_agents_consolidation.py tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py tests/docs/test_labels_template_sync.py`: 94 passed\n- `black --check --line-length 100 .`, `ruff check .`, `scripts/check_api_wrapper_guard.py --base-ref main`, and `actionlint` on the changed template: clean\n- **Outside this change:** `actionlint` over `.github/workflows` reports `create-github-app-token` input errors with my local actionlint version. They are in files this pull request does not touch.\n\nRe-run on 2027-01-02 at the unchanged head `b5d0a1cd5`: 106 node tests and 94 pytest tests passed; the deliberate break again failed 7 tests and restoring it returned 106 passed. `actionlint` on the template and the API wrapper guard were clean.\n\nNo live receiver run has exercised this yet; it takes effect after the next sync.\n\n## Follow-up, not in this pull request\n\nAfter the first completed consumer sync that includes this merge, read back `.github/workflows/agents-81-gate-followups.yml` on one receiver's default branch and record the source merge SHA and the receiver's workflow blob SHA. #6998 stays open for this.\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6998 -->\n> **Source:** Issue #6998\n\nRefs #6998\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe automatic merge step can merge a PR before its Gate runs. `checkStateFailure` in `templates/consumer-repo/.github/workflows/agents-81-gate-followups.yml:3958-4001` accepts a combined status of `pending` with `total_count` 0 and does not check `Gate / gate`. The calls at lines 4112, 4135, and 4293 add no Gate check. Between lines 3600 and 4420, Gate appears only in a source label at line 4340.\n\nTen receivers lack a required check on `main` (#6573). Reviews of stranske/Manager-Database#2128 and stranske/Manager-Diagnostics#49 found the gap. No such merge by this step is known; Renovate made one on 28 December (#6573).\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Manager-Database#2128](https://github.com/stranske/Manager-Database/issues/2128)\n- [stranske/Manager-Diagnostics#49](https://github.com/stranske/Manager-Diagnostics/issues/49)\n- [#6573](https://github.com/stranske/Workflows/issues/6573)\n- [#6621](https://github.com/stranske/Workflows/issues/6621)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Update `checkStateFailure` in `templates/consumer-repo/.github/workflows/agents-81-gate-followups.yml` to refuse the merge unless the newest `Gate / gate` status on the exact head is `success`. On refusal, report the state found or that Gate has not reported.\n- [ ] Update status retrieval in `checkStateFailure` to find the newest `Gate / gate` entry even when the head has more than 30 statuses.\n- [ ] Add tests next to `.github/scripts/__tests__/guarded-merge-tasks.test.js` for missing, pending, failed, and successful Gate statuses.\n\n#### Acceptance criteria\n- [ ] Run `guarded merge refuses a head without a Gate verdict`. The test passes only if the real workflow function refuses a head with only successful check runs and no `Gate / gate` status, and reports that Gate has not reported.\n- [ ] Run `guarded merge accepts a head with a successful Gate verdict`. The test passes only if the Gate check does not block a merge when the newest `Gate / gate` status on the exact head is `success`.\n- [ ] The tests for pending and failed `Gate / gate` statuses verify that the workflow refuses the merge and reports the state found.\n- [ ] With more than 30 statuses on the exact head, `checkStateFailure` uses the newest `Gate / gate` entry to decide whether Gate blocks the merge.\n- [ ] `guarded merge refuses a head without a Gate verdict` fails when the new condition is temporarily removed and passes after it is restored.\n\n<!-- auto-status-summary:end -->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACjHYOtg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAADBuNj1g",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 7025,
+      "title": "fix(guarded-merge): refuse a head without a successful Gate verdict",
+      "updatedAt": "2027-01-02T07:01:26Z",
+      "url": "https://github.com/stranske/Workflows/pull/7025"
+    },
+    {
+      "body": "Closes #6954\n\n## Cross-repo order\n\n1. **Workflows first.** Merge and seal the exact Workflows main commit containing this PR. Maint 68/71 use that immutable `source_commit` and its full-scope consumer-sync plan ID. The paired payload is `pr-00-gate-fork-status.yml` (Git blob `8cafd69a194d915f3409259a8b1aad5694a7a9d6`), `agents-gate-pending.yml` (`be5f0fa38a7e6ebe59bf2be74567cbbeabafb306`), and `gate-fork-status-publication.js` (`a2450333198ed5e59282b8b30f1179a64cb7bac0`). The merge SHA and plan ID are assigned after this PR merges.\n2. **Portable-Alpha-Extension-Model in the canary cohort.** Consume that exact source plan through Maint 68/71. Upgrade its publisher to the shared non-cancelling queue and its placeholder to the default-branch guard. Require the configured canaries (including Travel-Plan-Permission and trip-planner) to be green on the exact plan. Validate an ordinary same-repository Gate completion with the installed pair before promoting.\n3. **Manager-Database and Manager-Diagnostics after canary green.** Promote the same source commit and plan ID. Manager-Database installs the publisher beside its custom Gate. Manager-Diagnostics replaces the fork-only publisher with the same-repository completion handler. Both receive the guarded placeholder. Manager-Database's live Gate run [53202731344](https://github.com/stranske/Manager-Database/actions/runs/53202731344) exposed the canonical Gate path and a completed `gate-summary` job. The exact sealed plan and green canary evidence are still pending.\n\n## Local acceptance\n\n**Outcome, checked 2027-01-01:** zero receivers selected for the placeholder without its overwrite-managed publisher.\n`python -m pytest -q tests/workflows/test_gate_pending_status.py::test_sync_delivers_the_publisher_with_the_placeholder`\n\nStop after two failed repair attempts or at 16:10 CST on 2027-01-01.\n\nOn main `50dfc4e78aecfddb0b9b85db40a23e31a4d7c0ab`, the compiled delivery plan selected the placeholder for 16 receivers without an overwrite-managed publisher. Manager-Database was excluded outright. The installed Portable-Alpha-Extension-Model publisher lacked `queue: max`, and the installed Manager-Diagnostics publisher skipped ordinary same-repository completions. A placeholder written after the Gate verdict could leave those heads pending.\n\nThe manifest now manages the publisher wherever it ships the placeholder. A scoped sync of the placeholder also selects the publisher and its helper. The Renovate ownership preset was regenerated from the manifest.\n\nThe release-branch case is already handled in the Workflows source. The existing placeholder job and publisher both limit publication to the default branch. The installed consumer copies still need the rollout above. [Evidence on #6954](https://github.com/stranske/Workflows/issues/6954#issuecomment-8291722742)\n\n### Verification\n\nThe deliberate-break run used the current-main manifest with the new tests. `test_sync_delivers_the_publisher_with_the_placeholder` failed with 16 unpaired receivers, and `test_placeholder_source_delta_selects_the_publisher_and_its_helper` failed with zero dependency targets. Both passed when the manifest fix was applied. The two release-branch tests passed in both runs.\n\nCommands use the local `/opt/anaconda3/bin/python3` runtime for `python`.\n\n```sh\npython -m pytest -q tests/workflows/test_gate_pending_status.py::test_sync_delivers_the_publisher_with_the_placeholder tests/workflows/test_gate_pending_status.py::test_placeholder_source_delta_selects_the_publisher_and_its_helper tests/workflows/test_gate_pending_status.py::test_the_placeholder_runs_only_for_pull_requests_to_the_default_branch tests/workflows/test_gate_fork_status_publication.py::test_fork_gate_status_rejects_non_default_base_branch\npython -m pytest -q -o addopts='' tests/workflows/test_gate_pending_status.py -k 'not live_fleet'\npython -m pytest -q -o addopts='' tests/workflows/test_gate_fork_status_publication.py tests/scripts/test_generate_consumer_renovate_ownership.py\nblack --check --line-length 100 --exclude '(\\.venv|\\.workflows-lib|node_modules)' tests/workflows/test_gate_pending_status.py\nruff check --output-format github --extend-exclude .workflows-lib tests/workflows/test_gate_pending_status.py\nmypy --config-file pyproject.toml --exclude .workflows-lib scripts/metrics\nyq eval '.' .github/sync-manifest.yml\npython scripts/sync_manifest_compiler.py --manifest .github/sync-manifest.yml --output-json /tmp/workflows-6954-consumer-sync-plan.json\npython scripts/consumer_sync/validate_template_completeness.py --workflows-dir .github/workflows --template-dir templates/consumer-repo/.github/workflows --manifest .github/sync-manifest.yml --source sync-manifest --strict\npython scripts/generate_consumer_renovate_ownership.py --check\npython scripts/check_api_wrapper_guard.py --base-ref main\n```\n\nThe baseline pytest command also used `-o addopts=''`. The fixed runs reported 4 passed, 17 passed with the fleet network test deselected, and 79 passed, respectively. The pre-push checks above passed. PyYAML parsed the manifest and `actionlint -oneline` passed on both delivered workflows with the repository's ignore settings. The local actionlint version was 1.7.12.\n\nHosted execution of the installed pair is a post-merge canary check. A stranded pending status on a receiver still running the old payload can be cleared by rerunning its Gate.\n\n### Round 2 documentation verification\n\nUpdated the workflow catalog and operator guide to match the overwrite-managed publisher and the pending sealed-plan rollout. The compiled plan showed zero receivers with an unpaired placeholder, including Manager-Database in publisher delivery.\n\n```sh\n/opt/anaconda3/bin/python3 -m pytest -q -o addopts='' tests/workflows/test_gate_pending_status.py::test_sync_delivers_the_publisher_with_the_placeholder tests/workflows/test_gate_pending_status.py::test_placeholder_source_delta_selects_the_publisher_and_its_helper tests/workflows/test_gate_pending_status.py::test_the_placeholder_runs_only_for_pull_requests_to_the_default_branch tests/workflows/test_gate_fork_status_publication.py::test_fork_gate_status_rejects_non_default_base_branch tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py\ngit diff --check\n```\n\nAll 20 tests passed. In an isolated checkout of main `50dfc4e78` with the two new sync tests copied in, rerunning those two node IDs from the command above failed as expected with 16 unpaired receivers and zero dependency targets. The documentation diff passed the whitespace check. This round changed only Markdown, outside the scope of Python and workflow lint, format, and type checks.\n\n### Round 4 receiver documentation\n\nThe consumer `AGENTS.md`, `CLAUDE.md` and `WORKFLOW_USER_GUIDE.md` templates and `docs/ops/CONSUMER_REPO_MAINTENANCE.md` now match the managed publisher policy. Markdown only, so the deliberate-break result above is unchanged.\n\n```sh\npython -m pytest -q -o addopts='' -n 4 tests/docs tests/workflows/test_gate_pending_status.py tests/workflows/test_gate_fork_status_publication.py tests/workflows/test_no_draft_pr_creation.py tests/workflows/test_python_matrix_contract.py tests/scripts/test_check_template_drift.py tests/scripts/test_validate_template_completeness.py -k 'not live_fleet'\npython scripts/generate_consumer_renovate_ownership.py --check\ngit diff --check\n```\n\n373 tests passed; the other two checks were clean.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6954 -->\n> **Source:** Issue #6954\n\nCloses #6954\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#6952 at head `79f3197a9222b4abc5a3c0564646d731c695ef67` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): Normal sync ships the placeholder without the publisher revision it depends on. .github/sync-manifest.yml:59\u201367 makes the publisher create-only except in Template and excludes Manager-Database, while line 94 distributes the placeholder without either restriction. The installed Manager-Diagnostics publisher skips ordinary same-repository Gate completions, and the installed Portable-Alpha-Extension-Model publisher lacks queue: max. The placeholder can still overwrite a finished Gate verdict with pending and leave no publisher to restore it. I verified the installed workflow definitions and reproduced the overwrite with the actual placeholder script.\n\n### Further finding of the same reading\n\n- **medium**: .github/scripts/gate-fork-status-publication.js:135\u2013137 rejects PRs targeting a non-default branch. The placeholder has no matching base-branch restriction at templates/consumer-repo/.github/workflows/agents-gate-pending.yml:30\u201331, so even consumers with both updated workflows can strand a completed Gate verdict behind pending on a release-branch PR.\n\n2 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6952](https://github.com/stranske/Workflows/issues/6952)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `.github/sync-manifest.yml:59` against current main (a failing test, or a cited code path).\n- [x] Fix it in `.github/sync-manifest.yml:59`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `.github/scripts/gate-fork-status-publication.js:135`, `templates/consumer-repo/.github/workflows/agents-gate-pending.yml:30` against current main (a failing test, or a cited code path).\n- [x] Fix it in `.github/scripts/gate-fork-status-publication.js:135`, `templates/consumer-repo/.github/workflows/agents-gate-pending.yml:30`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\nDeterministic gates: 2/4 passed\nCriterion 1: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 1: PASS \u2014 `node --test` (exit 0)\nCriterion 2: FAIL \u2014 `python -m pytest` (exit 124)\nCriterion 2: PASS \u2014 `node --test` (exit 0)\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7011,
+      "title": "Deliver the Gate verdict publisher with the pending placeholder",
+      "updatedAt": "2027-01-02T16:28:06Z",
+      "url": "https://github.com/stranske/Workflows/pull/7011"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:related-issue:6945 -->\n\n### Source Issue #6945: Carry product edit upstream: tools/resolve_mypy_pin.py\n\nTracks #6945\n\nHead: codex/issue-6945\n\nOpened by opener-core so codex engages (invite-mode intake).\n\n<!-- handoff-6945:start -->\n## Cross-repo order\n\n1. **Source first: `stranske/Workflows`.** The canonical file is `tools/resolve_mypy_pin.py`, blob `3843312fd75ca99f9ef29e02694f30cc81508142` on `main`. This PR does not change it.\n2. **Product: `stranske/trip-planner`.** It consumes that file through Maint 68. Its default branch already holds the same blob `3843312fd75ca99f9ef29e02694f30cc81508142` (synced in `33bd230a6b516b8de9f2f8c965be47a7c04af4c4`, after the recorded product commit `6d32002a94ff38a69daf886abf801b77ee42a7dd`).\n3. **After this merges:** trip-planner has nothing to change. The next Maint 68 run that checks this file in trip-planner and finds no edit will close the source issue.\n\n## Disposition and verified results\n\n**Superseded (product-only).** Workflows meets the intent of the product edit (no inline `# noqa: SIM108`) with `output_version = mypy_version or (matrix_version or \"3.14\")`. The product's `if`/`else` form is not adopted because it fails the lint rule.\n\n| Check (ruff 0.17.8, the repo pin) | Output |\n| --- | --- |\n| `ruff check --select SIM108 tools/resolve_mypy_pin.py` on the Workflows version | `All checks passed!` (exit 0) |\n| Same rule and config on trip-planner's file at `6d32002a` (no suppression) | `SIM108 Use binary operator ...`, `Found 1 error.` (exit 1) |\n\n| Resolver input (`python tools/resolve_mypy_pin.py`, `GITHUB_OUTPUT` unset) | Output |\n| --- | --- |\n| `[tool.mypy] python_version = \"3.11\"`, `MATRIX_PYTHON_VERSION=3.13` | `python-version=3.11` |\n| `[tool.mypy]` without `python_version`, `MATRIX_PYTHON_VERSION=3.13` | `python-version=3.13` |\n| `[tool.mypy]` without `python_version`, no matrix version | `python-version=3.14` |\n\n## What changed for Maint 68\n\nMaint 68 kept a replaced entry forever, so it could never close the source issue even though trip-planner is clean. It now drops a replaced entry only when both hold:\n\n- an owner, member or collaborator comment on the issue records that exact source, product and diff as `superseded`;\n- this run checked that product and found no edit.\n\nWithout a disposition, or when the product was not checked, the hold stays. Maint 68 also now reads comments on issues whose entry is already `replaced`; it skipped them before, so it would not have seen the disposition. The disposition for #6945 is recorded as a comment on that issue.\n\n**Pass condition:** #6945 is closed by a Maint 68 run after this merges (`gh issue view 6945 --json state,comments`). Planning against the live issue, with a simulated clean check of trip-planner, returns `close: [#6945]`; with trip-planner unchecked it returns no close.\n\n**Merge handoff:** Keep the source issue open through merge. Use a merge title and message without issue-closing directives. The first completed non-dry-run Maint 68 sync after merge that checks trip-planner supplies the reconciliation artifact and closure evidence. The live check remains pending until that run completes.\n\n### Tests\n\n- `python -m pytest -q tests/scripts/test_detect_product_edits.py tests/tools/test_resolve_mypy_pin.py`: 89 + 9 passed (run as two parallel parts)\n- `ruff check .` (0.17.8), `black --check --line-length 100` on the changed Python files (26.12.0): clean. `mypy` on the module: clean, using local 2.4.1 because the pinned 2.5.0 would not start here.\n- Deliberate breaks, each in a scratch copy: ignoring dispositions fails `disposed-clean-check`; ignoring the checked condition fails `disposed-not-checked`; treating every replacement as disposed fails 6 tests, including `no-disposition`.\n<!-- handoff-6945:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nConsumer template sync detected a replacement in `stranske/trip-planner` at product commit `6d32002a94ff38a69daf886abf801b77ee42a7dd`. The reported difference removes `# noqa: SIM108` from the `if mypy_version:` line in `tools/resolve_mypy_pin.py`. Resolve whether the removal belongs in the Workflows source so sync can stop holding or merging the product edit.\n\n<!-- orchestrator:lane-brief -->\nThis change depends on, or must be followed by, work in trip-planner. Before you change code, write a short 'Cross-repo order' section in the PR body: which repo lands first, the exact version, commit or artifact the other side pins or consumes, and what the other repo must change after this merges (cross_repo_lane.py's barrier rule: source sealed before canary, canary green before the rest). Change only this repository; never open branches, issues or PRs elsewhere. If the other side is not ready, say what is missing instead of working around it.\n<!-- /orchestrator:lane-brief -->\n\n#### Tasks\n- [ ] Inspect `tools/resolve_mypy_pin.py` on current Workflows main and verify whether the reported `# noqa: SIM108` is still present and needed under the repository's Ruff configuration.\n- [ ] If the suppression is unnecessary, remove it from `tools/resolve_mypy_pin.py`. If Workflows still needs it, document the product-only disposition with the lint result and identify how Maint 68 will return `stranske/trip-planner` to the Workflows version. Inspect the existing sync handling before choosing that path.\n- [ ] Run `ruff check --select SIM108 tools/resolve_mypy_pin.py` through the repository's configured Ruff environment and exercise the resolver with inputs that cover a configured mypy version and the primary Python matrix fallback.\n\n#### Acceptance criteria\n- [ ] `ruff check --select SIM108 tools/resolve_mypy_pin.py` exits successfully on the final Workflows version. The handoff records the result for the candidate without the suppression and the resulting upstream or product-only disposition.\n- [ ] Resolver checks show that a configured mypy version takes precedence and that the primary Python matrix version is emitted when mypy has no configured version. The handoff includes the commands and observed outputs.\n- [ ] The handoff identifies the canonical Workflows file and the verified Maint 68 sync path for reconciling `stranske/trip-planner`. Maint 68 rechecks the file on every sync and closes this issue once every listed product holds a Workflows version again.\n\n<!-- auto-status-summary:end -->\n\n<!-- pr-preamble:start -->\n<!-- meta:related-issue:6945 -->\n> **Source:** Issue #6945\n\nRelated to #6945\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACnTu-xQ",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAC97hc5w",
+          "name": "agents:tried-codex",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 7005,
+      "title": "Codex bootstrap for #6945",
+      "updatedAt": "2027-01-02T16:28:39Z",
+      "url": "https://github.com/stranske/Workflows/pull/7005"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:6941 -->\n\n### Source Issue #6941: Carry product edit upstream: scripts/check_deliberate_break.py\n\nTracks #6941\n\nHead: codex/issue-6941\n\nOpened by opener-core so codex engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6941 -->\n> **Source:** Issue #6941\n\nCloses #6941\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n`stranske/Workflows#6941` tracks three product edits to the shared `scripts/check_deliberate_break.py`. The Deliverable-Render edit detects assertions moved out of existing tests into a newly added deliberate-break test, including when Git aligns the diff in a way that hides the move. Portable-Alpha-Extension-Model adds acceptance-criteria parsing for a full pytest node ID and its documented `ignore extras` break target. `trip-planner` carries two local cleanups.\n\n<!-- orchestrator:lane-brief -->\nScope check (Orchestrator triage)\nThe triage role, reading this issue against the open backlog, judged it `needs_scope`: The visible diff shows the start of one of three variants. Supply the full hunks and the intended accepted and rejected assertion-edit cases before changing the shared checker.\nSettle that point before you change code. Say in the PR body how you read it and why, keep the change inside the issue's Tasks, and if the issue cannot be done as written, say what is missing in the PR body instead of guessing.\n<!-- /orchestrator:lane-brief -->\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6941](https://github.com/stranske/Workflows/issues/6941)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] In `scripts/check_deliberate_break.py`, compare assertion multisets per existing test between the Git merge base and HEAD. Use AST keys for `assert` expressions and calls recognized by `_is_assertion_check`, and retain base line numbers for diagnostics. Traverse control-flow blocks and skip nested synchronous and asynchronous function definitions. Exclude asserts with no `ast.Name`, single syntactic self-comparisons using `==`, `is`, `<=`, or `>=`, and negations of single syntactic self-comparisons using `!=`, `is not`, `<`, or `>`.\n- [ ] In the removal check that accepts `deliberate_test_name`, run AST relocation detection whenever `_test_function_added` identifies a new deliberate-break test, including when `_assertion_diff_lines` yields no removals. Strip any parameter suffix beginning with `[` for function lookup. Report lost checks whose AST keys occur in the new test when the source test gained fewer non-trivial check occurrences than it lost. For a removed line also present in the new test's direct body, permit the existing exemption only when every mapped source occurrence belongs to a test that exists in both revisions and retained or replaced its non-trivial checks. Keep the existing exclusions for removals outside a test or inside a nested definition. Cap diagnostic lines at 240 characters and avoid appending an AST diagnostic already reported.\n- [x] In `_extract_fallback_test_name` and the acceptance-criteria fallback parser in `scripts/check_deliberate_break.py`, accept a case-insensitive `named test:` label followed by a backticked `path.py::test_name` and use the full node ID in `DeliberateBreakSpec` and `_pytest_command`. Extract a standalone backticked `test_...` name from that label when the test file is supplied separately. Preserve the existing fallback forms and the requirement to resolve a test file, a test name, and a break file.\n- [ ] In `_infer_break_file`, recognize the `ignore extras` wording case-insensitively and resolve it to a backticked `pa_core/config.py` explicitly cited in the markdown, with an optional `:line` suffix. Preserve generic inference for other wording and when that path is absent from the markdown.\n- [x] In the GitHub output writer in `scripts/check_deliberate_break.py`, use `writelines` while preserving the append behavior, UTF-8 encoding, and newline-terminated `key=value` records. Reconcile the removal check's `pr_body` `ARG001` suppression with the current lint configuration and retain the argument for existing callers.\n\n#### Acceptance criteria\n- [ ] `python -m pytest -q -k 'deliberate_break'` collects and passes the checker regression cases. The cases exercise a newly added deliberate-break test inserted above the source test, including a Git diff with no parsed assertion removal, and verify that the checker reports the relocated base assertion once. They also verify that moving two checks and adding one still reports a relocation, that retaining or replacing every lost check permits the exemption, and that nested-function assertions and trivial asserts cannot count as replacements. Include an assertion call recognized by `_is_assertion_check` and a parameterized deliberate-break test name.\n- [ ] The checker regression cases verify that both the full-node-ID form and the separate test-file/name form produce the expected pytest node ID, an explicit `pa_core/config.py:42` citation with `ignore extras` resolves to `pa_core/config.py`, and `ignore extras` alone does not infer that path. At least one existing fallback form still resolves to its prior test and break file.\n- [ ] The output-writer cases verify that existing output is preserved, fields are appended in order as newline-terminated `key=value` records, and an unset output path produces no write. The repository's configured lint check passes for `scripts/check_deliberate_break.py`.\n\n<!-- auto-status-summary:end -->\n\n<!-- closer-7004:start -->\n## Closer continuation\n**What blocked the previous attempt:** the checker edits changed bytes bound by `docs/evidence/issue-3743/shebang-rejection/matched-comparison/`, and that receipt was never regenerated, so the same four `test_shebang_rejection_matched_comparison.py` tests failed on every Python version; the branch also conflicted with main after #6196.\n\n**Merge with main:** kept this branch's labeled-test parser, which already handles the node-ID forms #6196 added, and carried over #6196's rejection of blank test names. The root and template checkers are byte-identical.\n\n**Receipt:** `matched-comparison/` was regenerated by `compare_matched.py` in a disposable clone of the merge commit: 432 baseline and 440 candidate nodes, all passing, 8 added, 0 removed, 0 coverage regressions. The pinned counts in the comparison test were updated to match. Historical receipts are unchanged.\n\n**Commands run** (Python 3.14.3, pytest 9.2.0):\n- `python -m pytest -q -n 4 tests/scripts/test_shebang_rejection_matched_comparison.py`: 40 passed\n- `python -m pytest -q -n 4 -k 'deliberate_break'`: 534 passed\n- `ruff check --extend-exclude .workflows-lib` on both checker copies: passed\n- `black --check` on changed Python files and `mypy` on the root checker: passed\n\n**Deliberate break:** each change was made in a separate disposable clone, in both checker copies.\n- Making `_check_relocations` return nothing: 7 relocation tests failed, 318 passed.\n- Restoring the `fallback_name is None` guard: `test_whitespace_only_fallback_test_name_yields_no_spec` failed for root and template, 31 passed.\n\n**Scope reading:** the supplied relocation diff starts mid-function, so the accepted and rejected cases follow the issue's Tasks and Acceptance Criteria.\n<!-- closer-7004:end -->\n\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACnTu-xQ",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAAC97hc5w",
+          "name": "agents:tried-codex",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 7004,
+      "title": "Codex bootstrap for #6941",
+      "updatedAt": "2027-01-02T16:28:40Z",
+      "url": "https://github.com/stranske/Workflows/pull/7004"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:6933 -->\n\n### Source Issue #6933: Adversarial review follow-up: stranske/Workflows#6462 @ 855b9f7\n\nTracks #6933\n\nHead: codex/issue-6933\n\nOpened by opener-core so codex engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6933 -->\n> **Source:** Issue #6933\n\nCloses #6933\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Workflows#6462 at head `855b9f7f4c71c6c9496bb2e44a75a99e47334666` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): .github/scripts/gate-fork-status-publication.js:149 and :318 suppress publication by run URL and state. Reruns share the same URL, so when attempt 2 reaches the same verdict as attempt 1 but misses its status write, the publisher keeps attempt 1's status and emits no receipt for attempt 2. A read-only reproduction against the worktree returned success with zero writes.\n\n### Further finding of the same reading\n\n- **high**: scripts/check_checks_reported.py:1768 only looks up deferred publisher receipts for fork PRs. A same-repository status written after the Gate run falls outside the original reporting step's time window at :1265, so the audit cannot authenticate the new recovery path even when publication succeeds.\n\n3 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Workflows#6462](https://github.com/stranske/Workflows/issues/6462)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Reproduce the finding in `.github/scripts/gate-fork-status-publication.js:149` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `.github/scripts/gate-fork-status-publication.js:149`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `scripts/check_checks_reported.py:1768` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/check_checks_reported.py:1768`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 7001,
+      "title": "Codex bootstrap for #6933",
+      "updatedAt": "2027-01-02T16:28:29Z",
+      "url": "https://github.com/stranske/Workflows/pull/7001"
+    },
+    {
+      "body": "Refs #6967\n\n## Summary\n\n- Require a nonempty verdict before uploading the deliberate-break artifact in the root Gate and the consumer Gate template selected by the sync manifest.\n- Exercise each workflow's upload condition for empty, `SKIPPED`, `PASS`, and `FAIL_BROKEN` verdicts.\n\n## Validation\n\n- `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py` passed all 8 cases. Restoring the old conditions in an isolated copy produced 2 assertion failures: the empty verdict triggered an upload in both workflows. The restored fix passed all 8 cases again on the pushed commit.\n- `node --test .github/scripts/__tests__/*.test.js` completed with 4,935 passes, 3 skips, and zero failures.\n- Black, Ruff, and mypy passed on the changed Python test. PyYAML, `yq eval '.'`, and the CI-pinned Actionlint 1.7.3 with the repository allowlist passed on both workflow files. Local Actionlint 1.7.12 reported `app-id`/`client-id` diagnostics on untouched token steps. Black exited successfully with a local interpreter/target-version warning.\n- The exact `python3 -m pytest -q tests/` command has not been run; see the salvage section for the hosted CI results.\n\n### Keepalive round 2 validation for `6f2ec60b64c9`\n\n- `/opt/anaconda3/bin/python3 scripts/check_gate_diff_quality.py --base da1a84531 --head HEAD` reproduced the CI failure before the test edit and passed with the explicit upload and skip assertions. The checker also passed with the committed SHA as `--head`.\n- `/opt/anaconda3/bin/python3 scripts/check_gate_changed_tests_shallow.py --base da1a84531 --head HEAD --pytest-markers 'not quarantine and not slow and not requires_network'` passed all 8 cases in a depth-1 checkout of the committed head.\n- Deliberate break and restore: in an isolated copy, `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py` passed all 8 cases. Copying the two Gate workflows from base `da1a84531` made `test_gate_skips_artifact_without_verdict[empty-root]` and `[empty-consumer]` fail because the upload condition returned true. Restoring the fixed workflows passed all 8 again.\n- `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py tests/workflows/test_workflow_naming.py tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py` passed all 40 cases.\n- `node --test .github/scripts/__tests__/*.test.js` passed 4,935 tests with 3 skips and zero failures. Full Python acceptance is pending hosted CI.\n- On the changed Python test, Black (`--check --line-length 100`), Ruff (`check`), and mypy passed. Both Gate YAML files passed PyYAML, `yq eval '.'`, and the CI-pinned Actionlint 1.7.3 with the repository allowlist. `scripts/gate_detect_output_diff.py` found no changes from the detect-job output baseline.\n\n### Merge validation for `c6c9ed6f9`\n\n- Both Gate workflows retain main's PR-controlled report description and the nonempty-verdict upload guard.\n- `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py tests/workflows/test_workflow_naming.py tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py` printed `40 passed in 3.38s`.\n- Deliberate break in an isolated copy using main's upload condition: `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py` printed `2 failed, 6 passed`. The empty-verdict cases for root and consumer evaluated the upload condition as true. Restoring the guard produced `8 passed`.\n- `node --test .github/scripts/__tests__/*.test.js` printed 4,944 passed, 3 skipped, and 0 failed.\n- On the PR's Python test, `black --check --line-length 100`, `ruff check`, `ruff check --output-format github`, and `mypy --config-file pyproject.toml --exclude .workflows-lib` passed. Black emitted a warning about the local interpreter being older than the configured target. Both Gate YAML files passed PyYAML `safe_load`, `yq eval '.'`, and Actionlint 1.7.3 with `.github/actionlint-allowlist.txt`.\n- `scripts/check_gate_diff_quality.py --base origin/main --head HEAD` passed. `scripts/check_gate_changed_tests_shallow.py --base origin/main --head HEAD --pytest-markers 'not quarantine and not slow and not requires_network'` printed `8 passed`. `scripts/gate_detect_output_diff.py --candidate .github/workflows/pr-00-gate.yml --baseline tests/fixtures/pr-00-gate-known-green-host-detect.yml` reported matching output sets and no invalid references.\n\n### Salvage scope for `c6c9ed6f9`\n\n- The diff against main is only the two upload guards and their eight-case test, so no code was removed and no new commit was needed. The issue stays open for the remaining Python evidence.\n- Re-run locally on this head: `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py tests/workflows/test_workflow_naming.py tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py` printed `40 passed`. Black, Ruff and mypy passed on the test file; `yq eval .` passed on both workflows.\n- Deliberate break in an isolated copy, using main's two workflows: `2 failed, 6 passed` (`empty-root`, `empty-consumer`). Restoring the guards: `8 passed`.\n- Hosted Python results from [Gate run 53210261023](https://github.com/stranske/Workflows/actions/runs/53210261023), checkout `c1e07f245387783975a33ea036f6eca11ed4e439` (merge of `c6c9ed6f95164106fad921940206eca4ae9c4116` into `50dfc4e78aecfddb0b9b85db40a23e31a4d7c0ab`), all three jobs successful:\n  - Python 3.13: `19779 passed, 41 skipped in 615.86s`\n  - Python 3.14: `19784 passed, 36 skipped in 687.29s`\n  - Python 3.15: `19784 passed, 36 skipped in 393.38s`\n- That is not the exact named command. CI selects `-m \"not quarantine and not slow and not requires_network\"` and ignores three `tests/scripts/pr_verifier/` files: `test_pr_verifier_delivery_destinations.py`, `test_pr_verifier_prompt_coverage.py` and `test_pr_verifier_body_overall_integration.py`.\n\n<!-- pr-preamble:start -->\n<!-- meta:related-issue:6967 -->\n> **Source:** Issue #6967\n\nRefs #6967\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n_Scope section missing from source issue._\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Template#1179](https://github.com/stranske/Template/issues/1179)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Fix the finding at its source in `stranske/Workflows`: `.github/workflows/pr-00-gate.yml` (the consumer PR stranske/Template#1179 is generated from it by `.github/workflows/maint-68-sync-consumer-repos.yml` and must not be edited by hand).\n- [x] Add or extend a test beside `.github/workflows/pr-00-gate.yml` that fails on the behaviour the reviewer describes and passes after the fix.\n\n#### Acceptance criteria\n- [ ] Named gate: `node --test .github/scripts/__tests__/*.test.js` for a JavaScript source, `python3 -m pytest -q tests/` for a Python source, run on the source fix; both must pass.\n- [ ] Deliberate-break \u2192 revert: re-introduce the reported behaviour \u2192 confirm the named test FAILS \u2192 revert.\n\n<!-- auto-status-summary:end -->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAADBuNj1g",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 6987,
+      "title": "Skip Gate artifact uploads without a deliberate-break verdict",
+      "updatedAt": "2027-01-02T02:17:49Z",
+      "url": "https://github.com/stranske/Workflows/pull/6987"
+    },
+    {
+      "body": "Closes #6877\n\n## Summary\n\n- Classified Maint 68 upstream drift on `templates/consumer-repo/.github/workflows/agents-guard.yml` as **product-only stale pins** (consumers hold older `actions/create-github-app-token` and `setup-api-client` SHAs than the Workflows template).\n- Added a **Product-edit upstream decisions** entry in `docs/ops/CONSUMER_REPO_MAINTENANCE.md` for #6877; template pins are unchanged on `main`.\n\n## Scope check (how this was read)\n\nOrchestrator triage flagged `needs_scope` because the issue snapshot could be read as \u201ccarry consumer pins upstream.\u201d The refined issue body and Tasks instead say the three upstream diffs are **downgrades** only (`f418cff\u2026` / `b6480b8\u2026` vs template `acaece7\u2026` / `dff9aaf\u2026`) with `#3185` inputs already aligned. **Intended shared pins** (verify via grep on the template, not by minting in a consumer from this PR):\n\n| Action | Fleet pin (keep) |\n|--------|------------------|\n| `actions/create-github-app-token` | `acaece7d8da19e4b5d04e168913c70a76932682e` |\n| `stranske/Workflows/.github/actions/setup-api-client` | `dff9aaf44b5578eb72fa972412cc0e2e3e3b6d92` |\n\nT1: all three `<details>` diffs change only those `uses:` lines and retain existing `#3185` comments. T2: template already matches those pins; no yaml edit. T3: documented decision forbidding product SHA downgrades.\n\n## Cross-repo order\n\n1. **Land first \u2014 stranske/Workflows @ `main` after this PR merges.** Artifact: unchanged `templates/consumer-repo/.github/workflows/agents-guard.yml` bytes with the pins above plus the #6877 product-only decision in `docs/ops/CONSUMER_REPO_MAINTENANCE.md`.\n2. **Canary then fleet \u2014 Maint 68** on Workflows `main` (standard canary roster) must publish green sync PRs before broad promotion.\n3. **After canary green \u2014 each consumer** accepts the sync PR replacing `.github/workflows/agents-guard.yml` with the Workflows template copy (pins forward, not backward). Repos: **stranske/Travel-Plan-Permission**, **stranske/Portable-Alpha-Extension-Model**, **stranske/trip-planner**. No consumer PR is opened from this Workflows change; nothing is missing on the Workflows side for that handoff.\n\nClosing #6877 on GitHub does not by itself clear Maint 68 `product_edits`; consumers must absorb the template on sync (noted in the issue).\n\n## Test plan\n\n```sh\n/opt/anaconda3/bin/python3 -m pytest -q tests/scripts/test_detect_product_edits.py\n# 53 passed in ~18s\n\nrg -n 'f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc|b6480b8b191f7443c0c69765e50c1f8873734eb7' \\\n  templates/consumer-repo/.github/workflows/agents-guard.yml\n# no matches (exit 1)\n\nrg -n 'acaece7d8da19e4b5d04e168913c70a76932682e' \\\n  templates/consumer-repo/.github/workflows/agents-guard.yml\n# line 132\n```\n\nPre-push CI-style lint (no Python/YAML edits in this PR): `ruff check .` \u2014 All checks passed; `black --check --line-length 100 .` \u2014 1100 files unchanged.\n\n\nMade with [Grok Build](https://cursor.com)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6877 -->\n> **Source:** Issue #6877\n\nCloses #6877\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nMaint 68 reported product-edit drift on `templates/consumer-repo/.github/workflows/agents-guard.yml` for stranske/Portable-Alpha-Extension-Model, stranske/Travel-Plan-Permission, and stranske/trip-planner (issue #6877; marker `product-edit-upstream:v1`). Verified template pins today at `templates/consumer-repo/.github/workflows/agents-guard.yml:396` (`actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e`) and `:467` / `:564` (`setup-api-client@9c19f13a13c404f4f9e181aeb0fcbced3136cc97`). All three attached upstream diffs only swap those action pins to **older** SHAs (`f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc`, `b6480b8b191f7443c0c69765e50c1f8873734eb7`); the named-secrets `#3185` inputs are already present on both sides. This is consumer lag, not a Workflows source defect.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [#6877](https://github.com/stranske/Workflows/issues/6877)\n- [#3185](https://github.com/stranske/Workflows/issues/3185)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Read the three `<details>` upstream diffs in #6877 and confirm every hunk is limited to `actions/create-github-app-token` and `stranske/Workflows/.github/actions/setup-api-client` `uses:` pin lines (plus existing `#3185` comments).\n- [ ] In `templates/consumer-repo/.github/workflows/agents-guard.yml`, verify the `Mint GitHub App Token` step keeps `actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e` and that both `Setup API client (Workflows fallback)` steps keep the same `setup-api-client@` pin as on current `main` (grep; change only if `main` already moved pins forward for an unrelated bump).\n- [ ] Add a short **Product-edit upstream decisions** entry under `docs/ops/CONSUMER_REPO_MAINTENANCE.md` (new subsection) stating that #6877 is **product-only stale pins**, listing the three consumer repos and forbidding template downgrades to the product SHAs above.\n\n#### Acceptance criteria\n- [ ] `/opt/anaconda3/bin/python3 -m pytest -q tests/scripts/test_detect_product_edits.py` exits 0.\n- [ ] `rg -n 'f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc|b6480b8b191f7443c0c69765e50c1f8873734eb7' templates/consumer-repo/.github/workflows/agents-guard.yml` prints no matches.\n- [ ] `rg -n 'acaece7d8da19e4b5d04e168913c70a76932682e' templates/consumer-repo/.github/workflows/agents-guard.yml` prints at least one match.\n- [ ] `docs/ops/CONSUMER_REPO_MAINTENANCE.md` contains the #6877 product-only decision text naming all three consumer repos.\n\n**Head SHA:** f077973a388a42ebfb5206334407e31359d9c95c\n**Latest Runs:** \u2705 success \u2014 Gate\n**Required:** gate: \u2705 success\n\n| Workflow / Job | Result | Logs |\n|----------------|--------|------|\n| Auto-lock dependency PRs | \u23ed\ufe0f skipped | [View run](https://github.com/stranske/Workflows/actions/runs/53003423501) |\n| Gate | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423771) |\n| Health 44 Gate Branch Protection | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423562) |\n| Health 45 Agents Guard | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423493) |\n| Health 50 Security Scan | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423701) |\n| Health 52 Semgrep Scan | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423578) |\n| Maint 52 Validate Workflows | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423556) |\n| PR 11 - Minimal invariant CI | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423664) |\n| Selftest CI | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423703) |\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACnTu-xQ",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAADBuNj1g",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 6884,
+      "title": "docs(ops): record #6877 product-only agents-guard pin drift",
+      "updatedAt": "2026-12-31T17:01:44Z",
+      "url": "https://github.com/stranske/Workflows/pull/6884"
+    },
+    {
+      "body": "### Keepalive: ON\n<!-- meta:issue:6874 -->\n\n### Source Issue #6874: Carry product edit upstream: scripts/check_deliberate_break.py\n\nTracks #6874\n\nHead: cursor/issue-6874\n\nOpened by opener-core so cursor engages (invite-mode intake).\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6874 -->\n> **Source:** Issue #6874\n\nCloses #6874\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe consumer template sync found product edits to `scripts/check_deliberate_break.py` that Workflows does not carry. Carry them into the Workflows source (or decide they are product-only) so the next copy stops holding or merging them.\n\nMaint 68 re-checks this file on every sync and closes this issue once every product below holds a Workflows version again.\n\n| Product | File | Action | Last product commit |\n| --- | --- | --- | --- |\n| stranske/Portable-Alpha-Extension-Model | `scripts/check_deliberate_break.py` | replaced | `d7c27780cf7bf35fe64694c424c272665733802b` |\n| stranske/trip-planner | `scripts/check_deliberate_break.py` | replaced | `6d32002a94ff38a69daf886abf801b77ee42a7dd` |\n\n<details><summary>stranske/Portable-Alpha-Extension-Model: upstream diff</summary>\n\n```diff\n--- a/scripts/check_deliberate_break.py (Workflows)\n+++ b/scripts/check_deliberate_break.py (product)\n@@ -162,6 +162,14 @@\n def _extract_fallback_test_name(named_line: str) -> str | None:\n     \"\"\"Extract a pytest test name from acceptance-criteria prose.\"\"\"\n\n#### Tasks\n+ [ ] named_test_id = re.search(r\"\\bnamed test:\\s*`([^`]+)`\", named_line, re.IGNORECASE)\n+ [ ] if named_test_id:\n+ [ ] token = named_test_id.group(1).strip()\n+ [ ] if \"::\" in token:\n+ [ ] return token.rsplit(\"::\", 1)[-1]\n+ [ ] if token.startswith(\"test_\"):\n+ [ ] return token\n\n#### Acceptance criteria\n- [ ] test_file_match = re.search(r\"`([^`]*(?:test|tests)[^`]*\\.py)`\", named_line)\n- [ ] test_name = _extract_fallback_test_name(named_line)\n+ [ ] test_file: str | None = None\n+ [ ] test_name: str | None = None\n+ [ ] named_node = re.search(\n+ [ ] r\"\\bnamed test:\\s*`([^`]*\\.py::test_[^`]+)`\",\n+ [ ] named_line,\n+ [ ] re.IGNORECASE,\n+ [ ] )\n+ [ ] if named_node:\n+ [ ] test_file, test_name = named_node.group(1).split(\"::\", 1)\n+ [ ] else:\n+ [ ] test_file_match = re.search(r\"`([^`]*(?:test|tests)[^`]*\\.py)`\", named_line)\n+ [ ] test_name = _extract_fallback_test_name(named_line)\n+ [ ] if test_file_match:\n+ [ ] test_file = test_file_match.group(1)\n\n## Scope\n\nFinish this pull request as its tasks say.\n\n## Tasks\n\n- [ ] Merge the current main into this branch (`git fetch origin main`, then `git merge origin/main`; use the base branch that `gh pr view 6882 --json baseRefName` names if it is another one) and resolve every conflict so that both sides' changes are kept\n- [ ] Make the checks of this pull request green on the merged head\n\n## Acceptance Criteria\n\n- [ ] Every required check passes on the head that carries the tasks above.\n\n## Scope\n\nFinish this pull request as its tasks say.\n\n## Tasks\n\n- [ ] Finish the remaining work: An earlier agent already tried. Its merge is missing, or it left checks red: look at this branch's last commits first, then finish the job.\n- [ ] Merge the current main into this branch (`git fetch origin main`, then `git merge origin/main`; use the base branch that `gh pr view 6882 --json baseRefName` names if it is another one) and resolve every conflict so that both sides' changes are kept\n- [ ] Make the checks of this pull request green on the merged head\n\n## Acceptance Criteria\n\n- [ ] Every required check passes on the head that carries the tasks above.\n\n## Scope\n\nFinish this pull request as its tasks say.\n\n## Tasks\n\n- [ ] Finish the remaining work: An earlier agent already tried. Its merge is missing, or it left checks red: look at this branch's last commits first, then finish the job.\n- [ ] Merge the current main into this branch (`git fetch origin main`, then `git merge origin/main`; use the base branch that `gh pr view 6882 --json baseRefName` names if it is another one) and resolve every conflict so that both sides' changes are kept\n- [ ] Make the checks of this pull request green on the merged head\n\n## Acceptance Criteria\n\n- [ ] Every required check passes on the head that carries the tasks above.\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7nOA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7npw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACjHYOtg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACrPDqhw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 6882,
+      "title": "Cursor bootstrap for #6874",
+      "updatedAt": "2027-01-02T16:28:20Z",
+      "url": "https://github.com/stranske/Workflows/pull/6882"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:41:32Z",
+      "databaseId": 53326372783,
+      "name": "Agents Issue Format Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Workflows/actions/runs/53326372783",
+      "workflowName": "Agents Issue Format Guard"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:41:24Z",
+      "databaseId": 53326355879,
+      "name": "Maint 71 Auto-Fix Integration Test Failures",
+      "status": "completed",
+      "url": "https://github.com/stranske/Workflows/actions/runs/53326355879",
+      "workflowName": "Maint 71 Auto-Fix Integration Test Failures"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T16:41:24Z",
+      "databaseId": 53326355891,
+      "name": "Agents PR meta manager",
+      "status": "in_progress",
+      "url": "https://github.com/stranske/Workflows/actions/runs/53326355891",
+      "workflowName": "Agents PR meta manager"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:41:24Z",
+      "databaseId": 53326355905,
+      "name": "Agents 66 Moderate Connector Comments",
+      "status": "completed",
+      "url": "https://github.com/stranske/Workflows/actions/runs/53326355905",
+      "workflowName": "Agents 66 Moderate Connector Comments"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T16:41:21Z",
+      "databaseId": 53326350865,
+      "name": "keepalive-dispatch/v2 ordinary pr=7051",
+      "status": "in_progress",
+      "url": "https://github.com/stranske/Workflows/actions/runs/53326350865",
+      "workflowName": "Agents Keepalive Loop"
+    }
+  ],
+  "frozen": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACUhUbLw",
+          "name": "agents:auto-pilot-pause",
+          "description": "Pause auto-pilot at current step",
+          "color": "FEF2C0"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACjHYOtg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        }
+      ],
+      "number": 7063,
+      "title": "[backlog] Collect named gate results for Workflows PR #6986",
+      "updatedAt": "2027-01-02T12:18:08Z",
+      "url": "https://github.com/stranske/Workflows/issues/7063"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7qQA",
+          "name": "agents:paused",
+          "description": "Pause keepalive for this PR",
+          "color": "c2e0c6"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACUhUbLw",
+          "name": "agents:auto-pilot-pause",
+          "description": "Pause auto-pilot at current step",
+          "color": "FEF2C0"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAACg4KJaA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6905,
+      "title": "Carry product edit upstream: config/model_selection_policy.json",
+      "updatedAt": "2027-01-01T07:05:04Z",
+      "url": "https://github.com/stranske/Workflows/issues/6905"
+    }
+  ],
+  "silent": [],
+  "stalled": [
+    {
+      "body": "Refs #6967\n\n## Summary\n\n- Require a nonempty verdict before uploading the deliberate-break artifact in the root Gate and the consumer Gate template selected by the sync manifest.\n- Exercise each workflow's upload condition for empty, `SKIPPED`, `PASS`, and `FAIL_BROKEN` verdicts.\n\n## Validation\n\n- `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py` passed all 8 cases. Restoring the old conditions in an isolated copy produced 2 assertion failures: the empty verdict triggered an upload in both workflows. The restored fix passed all 8 cases again on the pushed commit.\n- `node --test .github/scripts/__tests__/*.test.js` completed with 4,935 passes, 3 skips, and zero failures.\n- Black, Ruff, and mypy passed on the changed Python test. PyYAML, `yq eval '.'`, and the CI-pinned Actionlint 1.7.3 with the repository allowlist passed on both workflow files. Local Actionlint 1.7.12 reported `app-id`/`client-id` diagnostics on untouched token steps. Black exited successfully with a local interpreter/target-version warning.\n- The exact `python3 -m pytest -q tests/` command has not been run; see the salvage section for the hosted CI results.\n\n### Keepalive round 2 validation for `6f2ec60b64c9`\n\n- `/opt/anaconda3/bin/python3 scripts/check_gate_diff_quality.py --base da1a84531 --head HEAD` reproduced the CI failure before the test edit and passed with the explicit upload and skip assertions. The checker also passed with the committed SHA as `--head`.\n- `/opt/anaconda3/bin/python3 scripts/check_gate_changed_tests_shallow.py --base da1a84531 --head HEAD --pytest-markers 'not quarantine and not slow and not requires_network'` passed all 8 cases in a depth-1 checkout of the committed head.\n- Deliberate break and restore: in an isolated copy, `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py` passed all 8 cases. Copying the two Gate workflows from base `da1a84531` made `test_gate_skips_artifact_without_verdict[empty-root]` and `[empty-consumer]` fail because the upload condition returned true. Restoring the fixed workflows passed all 8 again.\n- `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py tests/workflows/test_workflow_naming.py tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py` passed all 40 cases.\n- `node --test .github/scripts/__tests__/*.test.js` passed 4,935 tests with 3 skips and zero failures. Full Python acceptance is pending hosted CI.\n- On the changed Python test, Black (`--check --line-length 100`), Ruff (`check`), and mypy passed. Both Gate YAML files passed PyYAML, `yq eval '.'`, and the CI-pinned Actionlint 1.7.3 with the repository allowlist. `scripts/gate_detect_output_diff.py` found no changes from the detect-job output baseline.\n\n### Merge validation for `c6c9ed6f9`\n\n- Both Gate workflows retain main's PR-controlled report description and the nonempty-verdict upload guard.\n- `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py tests/workflows/test_workflow_naming.py tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py` printed `40 passed in 3.38s`.\n- Deliberate break in an isolated copy using main's upload condition: `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py` printed `2 failed, 6 passed`. The empty-verdict cases for root and consumer evaluated the upload condition as true. Restoring the guard produced `8 passed`.\n- `node --test .github/scripts/__tests__/*.test.js` printed 4,944 passed, 3 skipped, and 0 failed.\n- On the PR's Python test, `black --check --line-length 100`, `ruff check`, `ruff check --output-format github`, and `mypy --config-file pyproject.toml --exclude .workflows-lib` passed. Black emitted a warning about the local interpreter being older than the configured target. Both Gate YAML files passed PyYAML `safe_load`, `yq eval '.'`, and Actionlint 1.7.3 with `.github/actionlint-allowlist.txt`.\n- `scripts/check_gate_diff_quality.py --base origin/main --head HEAD` passed. `scripts/check_gate_changed_tests_shallow.py --base origin/main --head HEAD --pytest-markers 'not quarantine and not slow and not requires_network'` printed `8 passed`. `scripts/gate_detect_output_diff.py --candidate .github/workflows/pr-00-gate.yml --baseline tests/fixtures/pr-00-gate-known-green-host-detect.yml` reported matching output sets and no invalid references.\n\n### Salvage scope for `c6c9ed6f9`\n\n- The diff against main is only the two upload guards and their eight-case test, so no code was removed and no new commit was needed. The issue stays open for the remaining Python evidence.\n- Re-run locally on this head: `/opt/anaconda3/bin/python3 -m pytest -q tests/workflows/test_gate_deliberate_break_artifact.py tests/workflows/test_workflow_naming.py tests/docs/test_workflow_source_docs.py tests/docs/test_workflow_catalog_consumer_defaults.py` printed `40 passed`. Black, Ruff and mypy passed on the test file; `yq eval .` passed on both workflows.\n- Deliberate break in an isolated copy, using main's two workflows: `2 failed, 6 passed` (`empty-root`, `empty-consumer`). Restoring the guards: `8 passed`.\n- Hosted Python results from [Gate run 53210261023](https://github.com/stranske/Workflows/actions/runs/53210261023), checkout `c1e07f245387783975a33ea036f6eca11ed4e439` (merge of `c6c9ed6f95164106fad921940206eca4ae9c4116` into `50dfc4e78aecfddb0b9b85db40a23e31a4d7c0ab`), all three jobs successful:\n  - Python 3.13: `19779 passed, 41 skipped in 615.86s`\n  - Python 3.14: `19784 passed, 36 skipped in 687.29s`\n  - Python 3.15: `19784 passed, 36 skipped in 393.38s`\n- That is not the exact named command. CI selects `-m \"not quarantine and not slow and not requires_network\"` and ignores three `tests/scripts/pr_verifier/` files: `test_pr_verifier_delivery_destinations.py`, `test_pr_verifier_prompt_coverage.py` and `test_pr_verifier_body_overall_integration.py`.\n\n<!-- pr-preamble:start -->\n<!-- meta:related-issue:6967 -->\n> **Source:** Issue #6967\n\nRefs #6967\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n_Scope section missing from source issue._\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Template#1179](https://github.com/stranske/Template/issues/1179)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Fix the finding at its source in `stranske/Workflows`: `.github/workflows/pr-00-gate.yml` (the consumer PR stranske/Template#1179 is generated from it by `.github/workflows/maint-68-sync-consumer-repos.yml` and must not be edited by hand).\n- [x] Add or extend a test beside `.github/workflows/pr-00-gate.yml` that fails on the behaviour the reviewer describes and passes after the fix.\n\n#### Acceptance criteria\n- [ ] Named gate: `node --test .github/scripts/__tests__/*.test.js` for a JavaScript source, `python3 -m pytest -q tests/` for a Python source, run on the source fix; both must pass.\n- [ ] Deliberate-break \u2192 revert: re-introduce the reported behaviour \u2192 confirm the named test FAILS \u2192 revert.\n\n<!-- auto-status-summary:end -->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACSq7hKA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAADBuNj1g",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 6987,
+      "title": "Skip Gate artifact uploads without a deliberate-break verdict",
+      "updatedAt": "2027-01-02T02:17:49Z",
+      "url": "https://github.com/stranske/Workflows/pull/6987"
+    },
+    {
+      "body": "Closes #6877\n\n## Summary\n\n- Classified Maint 68 upstream drift on `templates/consumer-repo/.github/workflows/agents-guard.yml` as **product-only stale pins** (consumers hold older `actions/create-github-app-token` and `setup-api-client` SHAs than the Workflows template).\n- Added a **Product-edit upstream decisions** entry in `docs/ops/CONSUMER_REPO_MAINTENANCE.md` for #6877; template pins are unchanged on `main`.\n\n## Scope check (how this was read)\n\nOrchestrator triage flagged `needs_scope` because the issue snapshot could be read as \u201ccarry consumer pins upstream.\u201d The refined issue body and Tasks instead say the three upstream diffs are **downgrades** only (`f418cff\u2026` / `b6480b8\u2026` vs template `acaece7\u2026` / `dff9aaf\u2026`) with `#3185` inputs already aligned. **Intended shared pins** (verify via grep on the template, not by minting in a consumer from this PR):\n\n| Action | Fleet pin (keep) |\n|--------|------------------|\n| `actions/create-github-app-token` | `acaece7d8da19e4b5d04e168913c70a76932682e` |\n| `stranske/Workflows/.github/actions/setup-api-client` | `dff9aaf44b5578eb72fa972412cc0e2e3e3b6d92` |\n\nT1: all three `<details>` diffs change only those `uses:` lines and retain existing `#3185` comments. T2: template already matches those pins; no yaml edit. T3: documented decision forbidding product SHA downgrades.\n\n## Cross-repo order\n\n1. **Land first \u2014 stranske/Workflows @ `main` after this PR merges.** Artifact: unchanged `templates/consumer-repo/.github/workflows/agents-guard.yml` bytes with the pins above plus the #6877 product-only decision in `docs/ops/CONSUMER_REPO_MAINTENANCE.md`.\n2. **Canary then fleet \u2014 Maint 68** on Workflows `main` (standard canary roster) must publish green sync PRs before broad promotion.\n3. **After canary green \u2014 each consumer** accepts the sync PR replacing `.github/workflows/agents-guard.yml` with the Workflows template copy (pins forward, not backward). Repos: **stranske/Travel-Plan-Permission**, **stranske/Portable-Alpha-Extension-Model**, **stranske/trip-planner**. No consumer PR is opened from this Workflows change; nothing is missing on the Workflows side for that handoff.\n\nClosing #6877 on GitHub does not by itself clear Maint 68 `product_edits`; consumers must absorb the template on sync (noted in the issue).\n\n## Test plan\n\n```sh\n/opt/anaconda3/bin/python3 -m pytest -q tests/scripts/test_detect_product_edits.py\n# 53 passed in ~18s\n\nrg -n 'f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc|b6480b8b191f7443c0c69765e50c1f8873734eb7' \\\n  templates/consumer-repo/.github/workflows/agents-guard.yml\n# no matches (exit 1)\n\nrg -n 'acaece7d8da19e4b5d04e168913c70a76932682e' \\\n  templates/consumer-repo/.github/workflows/agents-guard.yml\n# line 132\n```\n\nPre-push CI-style lint (no Python/YAML edits in this PR): `ruff check .` \u2014 All checks passed; `black --check --line-length 100 .` \u2014 1100 files unchanged.\n\n\nMade with [Grok Build](https://cursor.com)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6877 -->\n> **Source:** Issue #6877\n\nCloses #6877\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nMaint 68 reported product-edit drift on `templates/consumer-repo/.github/workflows/agents-guard.yml` for stranske/Portable-Alpha-Extension-Model, stranske/Travel-Plan-Permission, and stranske/trip-planner (issue #6877; marker `product-edit-upstream:v1`). Verified template pins today at `templates/consumer-repo/.github/workflows/agents-guard.yml:396` (`actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e`) and `:467` / `:564` (`setup-api-client@9c19f13a13c404f4f9e181aeb0fcbced3136cc97`). All three attached upstream diffs only swap those action pins to **older** SHAs (`f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc`, `b6480b8b191f7443c0c69765e50c1f8873734eb7`); the named-secrets `#3185` inputs are already present on both sides. This is consumer lag, not a Workflows source defect.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [#6877](https://github.com/stranske/Workflows/issues/6877)\n- [#3185](https://github.com/stranske/Workflows/issues/3185)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Read the three `<details>` upstream diffs in #6877 and confirm every hunk is limited to `actions/create-github-app-token` and `stranske/Workflows/.github/actions/setup-api-client` `uses:` pin lines (plus existing `#3185` comments).\n- [ ] In `templates/consumer-repo/.github/workflows/agents-guard.yml`, verify the `Mint GitHub App Token` step keeps `actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e` and that both `Setup API client (Workflows fallback)` steps keep the same `setup-api-client@` pin as on current `main` (grep; change only if `main` already moved pins forward for an unrelated bump).\n- [ ] Add a short **Product-edit upstream decisions** entry under `docs/ops/CONSUMER_REPO_MAINTENANCE.md` (new subsection) stating that #6877 is **product-only stale pins**, listing the three consumer repos and forbidding template downgrades to the product SHAs above.\n\n#### Acceptance criteria\n- [ ] `/opt/anaconda3/bin/python3 -m pytest -q tests/scripts/test_detect_product_edits.py` exits 0.\n- [ ] `rg -n 'f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc|b6480b8b191f7443c0c69765e50c1f8873734eb7' templates/consumer-repo/.github/workflows/agents-guard.yml` prints no matches.\n- [ ] `rg -n 'acaece7d8da19e4b5d04e168913c70a76932682e' templates/consumer-repo/.github/workflows/agents-guard.yml` prints at least one match.\n- [ ] `docs/ops/CONSUMER_REPO_MAINTENANCE.md` contains the #6877 product-only decision text naming all three consumer repos.\n\n**Head SHA:** f077973a388a42ebfb5206334407e31359d9c95c\n**Latest Runs:** \u2705 success \u2014 Gate\n**Required:** gate: \u2705 success\n\n| Workflow / Job | Result | Logs |\n|----------------|--------|------|\n| Auto-lock dependency PRs | \u23ed\ufe0f skipped | [View run](https://github.com/stranske/Workflows/actions/runs/53003423501) |\n| Gate | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423771) |\n| Health 44 Gate Branch Protection | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423562) |\n| Health 45 Agents Guard | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423493) |\n| Health 50 Security Scan | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423701) |\n| Health 52 Semgrep Scan | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423578) |\n| Maint 52 Validate Workflows | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423556) |\n| PR 11 - Minimal invariant CI | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423664) |\n| Selftest CI | \u2705 success | [View run](https://github.com/stranske/Workflows/actions/runs/53003423703) |\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOQprj9M8AAAACnTu-xQ",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        },
+        {
+          "id": "LA_kwDOQprj9M8AAAADBuNj1g",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 6884,
+      "title": "docs(ops): record #6877 product-only agents-guard pin drift",
+      "updatedAt": "2026-12-31T17:01:44Z",
+      "url": "https://github.com/stranske/Workflows/pull/6884"
+    }
+  ],
+  "ready_count": 28,
+  "priority_count": 41
+}

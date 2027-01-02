@@ -1,0 +1,290 @@
+{
+  "repo": "Portable-Alpha-Extension-Model",
+  "checked_at": "2027-01-02T16:41:55.780308+00:00",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzRQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KA2g",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KBCg",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        }
+      ],
+      "number": 2734,
+      "title": "Show the configured LLM destination and data-use conditions before dashboard requests",
+      "updatedAt": "2027-01-02T13:32:09Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2734"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KA2g",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KBCg",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        }
+      ],
+      "number": 2733,
+      "title": "Honor LANGSMITH_PROJECT when creating dashboard trace contexts",
+      "updatedAt": "2027-01-02T15:32:30Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2733"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzRQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KA2g",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 2725,
+      "title": "Adversarial review follow-up: stranske/Portable-Alpha-Extension-Model#2695 @ 2c426d5",
+      "updatedAt": "2027-01-01T20:22:17Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2725"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACrdsv3g",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1958,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-02T15:19:05Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/1958"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACrdsv3g",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1707,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:12:44Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/1707"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2734 -->\n\n### Source Issue #2734: Show the configured LLM destination and data-use conditions before dashboard requests\n\nBase: main\nHead: codex/issue-2734\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2734\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n`docs/llm_features.md:15-19` and `pa_core/tool_descriptor.py:35-43` declare the LLM zone `gated-no-train`: disabled for proprietary data unless an authorized no-train endpoint with redaction is configured, and the descriptor enforces nothing. Explain, Compare and Config Chat resolve ambient environment settings and can call a provider directly. An operator can send run data without seeing the destination, the tracing state or these conditions.\n\n#### Tasks\n- [x] Build display metadata in `dashboard/components/llm_settings.py` from the same settings `resolve_llm_provider_config` uses, stripping URL user info, path, query and fragment, with no client construction or environment change.\n- [x] Determine tracing state read-only, without calling `maybe_enable_langsmith_tracing` in `pa_core/llm/tracing.py`, which mutates the environment.\n- [x] Render the notice in `dashboard/components/explain_results.py` before the `Explain Results` button.\n- [x] Render it in `dashboard/components/comparison_llm.py` before `Compare Runs` and in `dashboard/pages/3_Scenario_Wizard.py` before Config Chat submission.\n- [x] Add network-disabled cases to `tests/test_dashboard_llm_settings.py` and the three panel test files for environment defaults and widget overrides.\n- [x] Describe the operator's data-handling obligation in `docs/llm_features.md`.\n\n#### Acceptance criteria\n- [ ] In all three panels the notice appears before any recording-client invocation, including with an ambient key.\n- [ ] Switching provider or changing an Azure or custom endpoint updates it.\n- [ ] Synthetic key, user-info, path and query markers never appear in the notice.\n- [ ] Showing it sends no request and changes no tracing environment variable; missing-key paths and the offline Wizard fallback still work.\n- [ ] `pytest tests/test_dashboard_llm_settings.py tests/test_dashboard_explain_results.py tests/test_dashboard_comparison_llm.py tests/test_wizard_config_chat_flow.py` passes.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\n`docs/llm_features.md:15-19` and `pa_core/tool_descriptor.py:35-43` declare the LLM zone `gated-no-train`: disabled for proprietary data unless an authorized no-train endpoint with redaction is configured, and the descriptor enforces nothing. Explain, Compare and Config Chat resolve ambient environment settings and can call a provider directly. An operator can send run data without seeing the destination, the tracing state or these conditions.\n\n## Scope\n\n- Add one shared pre-request notice in `dashboard/components/llm_settings.py`.\n- Render it in the Explain, Compare and Config Chat panels before their submit controls.\n- Show provider, sanitized endpoint origin or a provider-default label, tracing state, and the no-train and redaction conditions.\n\n## Non-Goals\n\n- Do not add a mandatory session acknowledgement.\n- Do not claim an endpoint is compliant or implement payload redaction.\n- Do not change CLI behavior.\n\n## Tasks\n\n- [x] Build display metadata in `dashboard/components/llm_settings.py` from the same settings `resolve_llm_provider_config` uses, stripping URL user info, path, query and fragment, with no client construction or environment change.\n- [x] Determine tracing state read-only, without calling `maybe_enable_langsmith_tracing` in `pa_core/llm/tracing.py`, which mutates the environment.\n- [x] Render the notice in `dashboard/components/explain_results.py` before the `Explain Results` button.\n- [x] Render it in `dashboard/components/comparison_llm.py` before `Compare Runs` and in `dashboard/pages/3_Scenario_Wizard.py` before Config Chat submission.\n- [x] Add network-disabled cases to `tests/test_dashboard_llm_settings.py` and the three panel test files for environment defaults and widget overrides.\n- [x] Describe the operator's data-handling obligation in `docs/llm_features.md`.\n\n## Acceptance Criteria\n\n- [ ] In all three panels the notice appears before any recording-client invocation, including with an ambient key.\n- [ ] Switching provider or changing an Azure or custom endpoint updates it.\n- [ ] Synthetic key, user-info, path and query markers never appear in the notice.\n- [ ] Showing it sends no request and changes no tracing environment variable; missing-key paths and the offline Wizard fallback still work.\n- [ ] `pytest tests/test_dashboard_llm_settings.py tests/test_dashboard_explain_results.py tests/test_dashboard_comparison_llm.py tests/test_wizard_config_chat_flow.py` passes.\n\n## Implementation Notes\n\n- `dashboard/components/llm_settings.py`\n- `dashboard/components/explain_results.py`\n- `dashboard/components/comparison_llm.py`\n- `dashboard/pages/3_Scenario_Wizard.py`\n- `pa_core/llm/tracing.py:21-42`\n- `pa_core/tool_descriptor.py`\n- `docs/llm_features.md`\n- `docs/pa_core_facade.md:59-65`\n- `tests/test_dashboard_llm_settings.py`\n\n<!-- repo-review-item: stranske/Portable-Alpha-Extension-Model#1a96b3f06077 -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2734 -->\n> **Source:** Issue #2734\n\nCloses #2734\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzRQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACZZhVKw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 2735,
+      "title": "Codex bootstrap for #2734",
+      "updatedAt": "2027-01-02T16:35:03Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2735"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2729 -->\n\n### Source Issue #2729: Resolve Python 3.14 Wizard socket-guard failures in Gate\n\nBase: main\nHead: muse/issue-2729\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2729\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe failing assertions concern outbound connections during Wizard tests. They need a separate diagnosis if they recur after refreshing Gate.\nSource issue #2724; merged PR #2726 delivered: Open PR #2726 implements both fixes. The checker requires a usable PyPI timestamp for each changed pin and uses the later of that timestamp and the recorded uv.lock upload time when both are present.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Portable-Alpha-Extension-Model#2724](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2724)\n- [#2724](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2724)\n- [#2726](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2726)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Run `tests/test_wizard_config_chat_flow.py` on current `main` under the Python 3.14 Gate configuration.\n- [ ] If `tests/test_wizard_config_chat_flow.py` passes in isolation, run the full Gate pytest invocation to reproduce the failure. If it recurs, identify the test ordering or shared state that triggers `socket_connect_guard`.\n- [ ] If the failure recurs, use `tests/test_wizard_config_chat_flow.py` to trace the `socket_connect_guard` failure and fix the outbound call or fixture isolation responsible. Preserve the zero-connection assertions.\n\n#### Acceptance criteria\n- [ ] Under Python 3.14 with the socket guards enabled, `python -m pytest -q tests/test_wizard_config_chat_flow.py` exits with status 0 and the zero-connection assertions remain in place.\n- [ ] The full Python 3.14 Gate job passes.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- closer-core/v1 followup-of=stranske/Portable-Alpha-Extension-Model#2724@2726 -->\n<!-- closer-core/v1 chain-depth=1 route=followup -->\n## Why\nThe failing assertions concern outbound connections during Wizard tests. They need a separate diagnosis if they recur after refreshing Gate.\nSource issue #2724; merged PR #2726 delivered: Open PR #2726 implements both fixes. The checker requires a usable PyPI timestamp for each changed pin and uses the later of that timestamp and the recorded uv.lock upload time when both are present.\n\n## Scope\n- Run tests/test_wizard_config_chat_flow.py on current main under the Python 3.14 Gate configuration. If the isolated module passes, reproduce the failure with the full Gate pytest invocation and identify the test ordering or shared state that triggers socket_connect_guard.\n- If reproduced, fix the outbound call or fixture isolation exposed by socket_connect_guard in the Wizard tests and preserve the zero-connection assertions.\n\n## Non-Goals\n- Do not redo work that PR #2726 already delivered.\n\n## Tasks\n- [ ] Run `tests/test_wizard_config_chat_flow.py` on current `main` under the Python 3.14 Gate configuration.\n- [ ] If `tests/test_wizard_config_chat_flow.py` passes in isolation, run the full Gate pytest invocation to reproduce the failure. If it recurs, identify the test ordering or shared state that triggers `socket_connect_guard`.\n- [ ] If the failure recurs, use `tests/test_wizard_config_chat_flow.py` to trace the `socket_connect_guard` failure and fix the outbound call or fixture isolation responsible. Preserve the zero-connection assertions.\n\n## Acceptance Criteria\n- [ ] Under Python 3.14 with the socket guards enabled, `python -m pytest -q tests/test_wizard_config_chat_flow.py` exits with status 0 and the zero-connection assertions remain in place.\n- [ ] The full Python 3.14 Gate job passes.\n\n## Implementation Notes\nVerifier report (excerpt):\n\n```\n(no verifier report was posted)\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Muse.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2729 -->\n> **Source:** Issue #2729\n\nCloses #2729\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACZZhVfQ",
+          "name": "agent:rate-limited",
+          "description": "Agent paused due to API rate limits",
+          "color": "d93f0b"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAAC9dE2mQ",
+          "name": "agent:muse",
+          "description": "Assign to Muse agent (muse CLI)",
+          "color": "f66a0a"
+        }
+      ],
+      "number": 2730,
+      "title": "Muse bootstrap for #2729",
+      "updatedAt": "2027-01-02T16:30:50Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2730"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2725 -->\n\n### Source Issue #2725: Adversarial review follow-up: stranske/Portable-Alpha-Extension-Model#2695 @ 2c426d5\n\nBase: main\nHead: codex/issue-2725\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2725\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Portable-Alpha-Extension-Model#2695 at head `2c426d57a6d6035db0660de8aedc03bfdd246995` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): pa_core/llm/compare_runs.py:389 matches raw sweep values within a numeric tolerance even when the model interprets them as materially different inputs. The share normalizer converts 2.0 to 0.02 and leaves 1.9999999999 unchanged (pa_core/share_utils.py:23). In two real SweepRunner runs, compare_runs paired those theta_extpa points, returned success, and compared tracking error of 1.103% against 1.922%. The matching parameter point was absent from the prior run.\n\n### Further finding of the same reading\n\n- **high**: pa_core/llm/compare_runs.py:434 ignores the effective CLI sweep mode stored in cli_args.mode. With a YAML config declaring returns and a CLI override of --mode alpha_shares, comparing a real alpha-shares sweep to itself was withheld because the matcher demanded return and volatility columns that the sweep never produces.\n\n3 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Portable-Alpha-Extension-Model#2695](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2695)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23` against current main (a failing test, or a cited code path).\n- [x] Fix it in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `pa_core/llm/compare_runs.py:434` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `pa_core/llm/compare_runs.py:434`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:665f3ae7af23efa94bbe96dacab54350224f68c39ede6e29b14de270fadc386e -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Portable-Alpha-Extension-Model#2695 at head `2c426d57a6d6035db0660de8aedc03bfdd246995` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): pa_core/llm/compare_runs.py:389 matches raw sweep values within a numeric tolerance even when the model interprets them as materially different inputs. The share normalizer converts 2.0 to 0.02 and leaves 1.9999999999 unchanged (pa_core/share_utils.py:23). In two real SweepRunner runs, compare_runs paired those theta_extpa points, returned success, and compared tracking error of 1.103% against 1.922%. The matching parameter point was absent from the prior run.\n\n### Further finding of the same reading\n\n- **high**: pa_core/llm/compare_runs.py:434 ignores the effective CLI sweep mode stored in cli_args.mode. With a YAML config declaring returns and a CLI override of --mode alpha_shares, comparing a real alpha-shares sweep to itself was withheld because the matcher demanded return and volatility columns that the sweep never produces.\n\n3 further findings from the same reading were omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Portable-Alpha-Extension-Model#2695 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] Reproduce the finding in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23` against current main (a failing test, or a cited code path).\n- [x] Fix it in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `pa_core/llm/compare_runs.py:434` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `pa_core/llm/compare_runs.py:434`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2725 -->\n> **Source:** Issue #2725\n\nCloses #2725\n\n<!-- pr-preamble:end -->\n\n### Sweep matching continuation\n\nA sole exact raw point wins among effective matches in comparison, cache selection, and run diff. Duplicate raw points and effective ties without a sole exact point stay ambiguous. The CLI regression assertions are preserved.\n\n#### Deliberate-break evidence\n\nRan the repaired tests on pre-fix PR base `26bef613` in an isolated checkout:\n\n```sh\npython -m pytest -q --tb=short 'tests/test_llm_compare_runs.py::test_compare_runs_matches_real_sweeps_by_effective_share[different-effective-shares]' 'tests/test_llm_compare_runs.py::test_compare_runs_uses_effective_cli_sweep_axes[compare-override-run-to-itself]'\n```\n\n- `different-effective-shares` failed at `assert payload.status == \"withheld\"`. The old matcher returned `success` for raw shares `2.0` and `1.9999999999`.\n- `compare-override-run-to-itself` failed at `assert payload.status == \"success\"`. It returned `withheld` for `Run3` because it demanded `mu_E, mu_H, sigma_E, sigma_H` in both alpha-share summaries.\n- Both tests passed with the repair at `fbbff3ac`. Pytest reported `2 passed, 1 warning in 2.01s`.\n- The four exact-preference cases also failed against the previous PR head `3cd2b0ea`. The real sweep comparison was withheld, cache selection had no prior label, the ambiguity helper flagged a unique raw match, and the run diff produced no rows.\n\n#### Repaired head checks\n\n```sh\npython -m pytest -q tests/test_llm_compare_runs.py tests/test_reporting_run_diff.py\npython -m ruff check --output-format github --extend-exclude .workflows-lib pa_core/reporting/sweep_parameter_match.py tests/test_llm_compare_runs.py tests/test_reporting_run_diff.py\npython -m black --check --line-length 100 --exclude '(\\.venv|\\.workflows-lib|node_modules)' pa_core/reporting/sweep_parameter_match.py tests/test_llm_compare_runs.py tests/test_reporting_run_diff.py\npython -m mypy --config-file pyproject.toml --exclude '\\.workflows-lib' pa_core/reporting/sweep_parameter_match.py tests/test_llm_compare_runs.py tests/test_reporting_run_diff.py\n```\n\nPytest reported `147 passed, 15 warnings in 9.18s`. Ruff exited cleanly, Black left three files unchanged, and mypy found no issues in three source files. Local commands used `/opt/anaconda3/bin/python3`.\n\n\nThe original effective-share test and the CLI and missing-axis regression tests match incoming head `3cd2b0ea` exactly. `test_compare_runs_matches_each_raw_share_point_in_self_comparison` covers both raw points in a separate real-sweep test. The two revised ambiguity fixtures exercise unique exact preference, genuine duplicates, and unresolved normalized ties as requested.\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACZZhVKw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACvmrWRQ",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        }
+      ],
+      "number": 2727,
+      "title": "Codex bootstrap for #2725",
+      "updatedAt": "2027-01-02T16:28:55Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2727"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2665 -->\n\n### Source Issue #2665: [P2] Stress Lab constraint sidebar ignores session sleeve_max_* from Scenario Wizard\n\nBase: main\nHead: cursor/issue-2665\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2665\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nAfter a Scenario Wizard run, Stress Lab reads the in-session config via `current_scenario_config` (`dashboard/pages/6_Stress_Lab.py:72-74`, `dashboard/utils.py:95-98`) and seeds simulation counts, horizon, capital, `theta_extpa`, and `active_share` from `session_cfg`, but **constraint breach limits** stay hard-coded at sidebar defaults (`max_te=0.02`, `max_breach=0.5`, `max_cvar=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151`). Wizard step 5 persists `sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`, and `sleeve_max_shortfall` on `ModelConfig` (`dashboard/pages/3_Scenario_Wizard.py:1310-1350`, `pa_core/config.py:506-521`). This is a **current break**: an analyst who tightens breach tolerances in Scenario Wizard still sees Stress Lab breach tables evaluated against `0.02` / `0.5` / `0.05` unless they re-enter all three limits manually.\n\n#### Tasks\n- [x] In `dashboard/pages/6_Stress_Lab.py:147-151` (`main`), seed the `st.sidebar.number_input` `value=` defaults for `max_te`, `max_breach`, and `max_cvar` from `session_cfg.sleeve_max_te`, `session_cfg.sleeve_max_breach`, and `session_cfg.sleeve_max_cvar` when `session_cfg` is set and the attribute is not `None`, falling back to `0.02`, `0.5`, and `0.05` (mirroring wizard defaults at `dashboard/pages/3_Scenario_Wizard.py:1310-1338`).\n- [x] In `dashboard/pages/6_Stress_Lab.py` (`main`), keep both `build_constraint_report` call sites (`base_constraints` and `stress_constraints`) wired to `max_te=float(max_te)`, `max_breach=float(max_breach)`, and `max_cvar=float(max_cvar)` so displayed breach tables and `build_stress_workbook` reflect the seeded (or user-adjusted) session limits.\n- [x] In `tests/test_stress_lab.py`, add `test_stress_lab_seeds_constraint_limits_from_session_config` building a `ModelConfig` with distinct `sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` (plus a `None` or `0.0` check), driving Stress Lab `main()` with a recording Streamlit stub, and asserting both the `value=` passed to `st.sidebar.number_input` and the `max_te`, `max_breach`, `max_cvar` kwargs passed to `build_constraint_report` match the session config.\n\n#### Acceptance criteria\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` -> the named test passes, verifying `ModelConfig.sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` seed the Stress Lab sidebar `number_input` defaults and propagate to `build_constraint_report` (while `None` falls back to `0.02`, `0.5`, and `0.05` and `0.0` is preserved).\n- [ ] Deliberate-break gate: temporarily restore hard-coded `value=0.02`, `value=0.5`, and `value=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151` -> `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` fails -> revert the break and re-run to confirm pass.\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py` -> all tests in `tests/test_stress_lab.py` pass, including `test_stress_lab_main_parses_uploaded_csv_and_shows_constraint_deltas` with its minimal `_SessionCfg` double.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\nAfter a Scenario Wizard run, Stress Lab reads the in-session config via `current_scenario_config` (`dashboard/pages/6_Stress_Lab.py:72-74`, `dashboard/utils.py:95-98`) and seeds simulation counts, horizon, capital, `theta_extpa`, and `active_share` from `session_cfg`, but **constraint breach limits** stay hard-coded at sidebar defaults (`max_te=0.02`, `max_breach=0.5`, `max_cvar=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151`). Wizard step 5 persists `sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`, and `sleeve_max_shortfall` on `ModelConfig` (`dashboard/pages/3_Scenario_Wizard.py:1310-1350`, `pa_core/config.py:506-521`). This is a **current break**: an analyst who tightens breach tolerances in Scenario Wizard still sees Stress Lab breach tables evaluated against `0.02` / `0.5` / `0.05` unless they re-enter all three limits manually.\n\n## Scope\n\nSeed the three Stress Lab sidebar constraint inputs (`max_te`, `max_breach`, `max_cvar`) in `dashboard/pages/6_Stress_Lab.py` from `session_cfg` (`sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`), ensure those values flow into `build_constraint_report`, and add regression test coverage in `tests/test_stress_lab.py`.\n\n## Non-Goals\n\n- Do not change Monte Carlo simulation math in `pa_core/`.\n- Do not rework Scenario Wizard constraint UI or persistence in `dashboard/pages/3_Scenario_Wizard.py`.\n- Do not add `sleeve_max_shortfall` support to `pa_core/reporting/constraints.py` (`build_constraint_report`) or add a fourth sidebar limit input in `dashboard/pages/6_Stress_Lab.py`.\n- Scaffold-only or partial completion does NOT count as done: seeding only a subset of `max_te` / `max_breach` / `max_cvar`, omitting `None` / `0.0` handling (or breaking `_SessionCfg` in `tests/test_stress_lab.py`), or adding a test that fails to assert both the seeded `st.sidebar.number_input` `value` arguments and the `build_constraint_report` keyword arguments leaves this issue incomplete.\n\n## Tasks\n\n- [ ] In `dashboard/pages/6_Stress_Lab.py:147-151` (`main`), seed the `st.sidebar.number_input` `value=` defaults for `max_te`, `max_breach`, and `max_cvar` from `session_cfg.sleeve_max_te`, `session_cfg.sleeve_max_breach`, and `session_cfg.sleeve_max_cvar` when `session_cfg` is set and the attribute is not `None`, falling back to `0.02`, `0.5`, and `0.05` (mirroring wizard defaults at `dashboard/pages/3_Scenario_Wizard.py:1310-1338`).\n- [ ] In `dashboard/pages/6_Stress_Lab.py` (`main`), keep both `build_constraint_report` call sites (`base_constraints` and `stress_constraints`) wired to `max_te=float(max_te)`, `max_breach=float(max_breach)`, and `max_cvar=float(max_cvar)` so displayed breach tables and `build_stress_workbook` reflect the seeded (or user-adjusted) session limits.\n- [ ] In `tests/test_stress_lab.py`, add `test_stress_lab_seeds_constraint_limits_from_session_config` building a `ModelConfig` with distinct `sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` (plus a `None` or `0.0` check), driving Stress Lab `main()` with a recording Streamlit stub, and asserting both the `value=` passed to `st.sidebar.number_input` and the `max_te`, `max_breach`, `max_cvar` kwargs passed to `build_constraint_report` match the session config.\n\n## Acceptance Criteria\n\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` -> the named test passes, verifying `ModelConfig.sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` seed the Stress Lab sidebar `number_input` defaults and propagate to `build_constraint_report` (while `None` falls back to `0.02`, `0.5`, and `0.05` and `0.0` is preserved).\n- [ ] Deliberate-break gate: temporarily restore hard-coded `value=0.02`, `value=0.5`, and `value=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151` -> `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` fails -> revert the break and re-run to confirm pass.\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py` -> all tests in `tests/test_stress_lab.py` pass, including `test_stress_lab_main_parses_uploaded_csv_and_shows_constraint_deltas` with its minimal `_SessionCfg` double.\n\n## Implementation Notes\n\n- Use `getattr(session_cfg, \"sleeve_max_...\", None)` when `session_cfg is not None` and check `is None` (not truthiness `or`) so both `0.0` (valid per `tests/test_wizard_config_wiring.py:523`) and minimal test doubles like `_SessionCfg` in `tests/test_stress_lab.py:424-429` (which omit `sleeve_max_*`) work without `AttributeError`.\n- `_StressLabStreamlit.number_input` in `tests/test_stress_lab.py:293-294` currently returns `value` without recording `(label, value)`; record sidebar `number_input` calls in the new test's stub so seeded defaults are asserted directly.\n- `build_constraint_report` in `pa_core/reporting/constraints.py:38-46` already accepts `max_te`, `max_breach`, and `max_cvar` (and does not accept `sleeve_max_shortfall`).\n\n<details><summary>Original Issue</summary>\n\n~~~~text\n## Why (verified evidence)\n\nAfter a Scenario Wizard run, Stress Lab reads the in-session config via `current_scenario_config` (`dashboard/pages/6_Stress_Lab.py:72-74`, `dashboard/utils.py:95-98`) and seeds capital and simulation counts from it, but **constraint breach limits** stay hard-coded at sidebar defaults (`max_te=0.02`, `max_breach=0.5`, `max_cvar=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151`). Wizard step 5 persists `sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`, and `sleeve_max_shortfall` on the `ModelConfig` (`dashboard/pages/3_Scenario_Wizard.py:1310-1350`), so an analyst who tightens breach tolerance in the wizard still sees Stress Lab breach tables evaluated against generic defaults unless they re-enter limits manually.\n\n## Tasks\n\n- [ ] `dashboard/pages/6_Stress_Lab.py:147-151`: seed sidebar `max_te`, `max_breach`, and `max_cvar` from `session_cfg.sleeve_max_*` when `session_cfg` is set (mirror wizard defaults at `dashboard/pages/3_Scenario_Wizard.py:1310-1338`).\n- [ ] Pass the selected limits into the constraint report builder call site in Stress Lab `main()` (same module) so displayed breach tables match session config.\n\n## Acceptance Criteria\n\n- Named test: `tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` builds a `ModelConfig` with distinct `sleeve_max_te` / `sleeve_max_breach` / `sleeve_max_cvar`, drives Stress Lab `main()` with that session config stubbed, and asserts sidebar seed values match the session config.\n- Deliberate-break \u2192 revert: hard-code sidebar defaults again \u2192 named test FAILS \u2192 revert.\n\n## Non-Goals\n\n- Do not change Monte Carlo simulation math in `pa_core/`.\n- Do not rework wizard constraint UX.\n\n_Surfaced by Track D audit 2026-12-25; verified by line reads on tip 5297463._\n~~~~\n</details>\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Cursor.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2665 -->\n> **Source:** Issue #2665\n\nCloses #2665\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACZZhVKw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACvmrWRQ",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        }
+      ],
+      "number": 2667,
+      "title": "Cursor bootstrap for #2665",
+      "updatedAt": "2027-01-02T16:28:56Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2667"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:35:05Z",
+      "databaseId": 53325586922,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53325586922",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:34:50Z",
+      "databaseId": 53325554132,
+      "name": "Agents PR Event Hub",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53325554132",
+      "workflowName": "Agents PR Event Hub"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:34:49Z",
+      "databaseId": 53325553784,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53325553784",
+      "workflowName": "Agents User Review"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:34:27Z",
+      "databaseId": 53325508028,
+      "name": "Autofix",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53325508028",
+      "workflowName": "Autofix"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T16:34:27Z",
+      "databaseId": 53325508044,
+      "name": "keepalive-gate/v1 run=53324791846 attempt=1 pr=2735",
+      "status": "in_progress",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53325508044",
+      "workflowName": "Agents Gate Followups"
+    }
+  ],
+  "frozen": [],
+  "silent": [],
+  "stalled": [],
+  "ready_count": 3,
+  "priority_count": 3
+}

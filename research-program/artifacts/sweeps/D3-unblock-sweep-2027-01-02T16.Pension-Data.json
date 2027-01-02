@@ -1,0 +1,303 @@
+{
+  "repo": "Pension-Data",
+  "checked_at": "2027-01-02T16:42:03.762253+00:00",
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxCWg",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACjGMOgQ",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1269,
+      "title": "Adversarial review follow-up: stranske/Pension-Data#1268 @ b2987e3",
+      "updatedAt": "2027-01-02T15:17:36Z",
+      "url": "https://github.com/stranske/Pension-Data/issues/1269"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACg4J_7w",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACjGMOgQ",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1249,
+      "title": "Component coverage counts extracted cash-flow, risk and consultant rows as 'not_disclosed'",
+      "updatedAt": "2027-01-01T23:29:37Z",
+      "url": "https://github.com/stranske/Pension-Data/issues/1249"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACg4J_7w",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACjGMOgQ",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1246,
+      "title": "Retain review evidence for incomplete one-PDF parses while blocking publication",
+      "updatedAt": "2027-01-01T18:01:27Z",
+      "url": "https://github.com/stranske/Pension-Data/issues/1246"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuwwSg",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACjGMOgQ",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1243,
+      "title": "Adversarial review follow-up: stranske/Pension-Data#1162 @ 894834e",
+      "updatedAt": "2027-01-01T17:29:11Z",
+      "url": "https://github.com/stranske/Pension-Data/issues/1243"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACrdxv_w",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 542,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-02T16:33:35Z",
+      "url": "https://github.com/stranske/Pension-Data/issues/542"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACrdxv_w",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 343,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:22:36Z",
+      "url": "https://github.com/stranske/Pension-Data/issues/343"
+    }
+  ],
+  "prs": [
+    {
+      "body": "Closes #1249\n\nExtracted cash-flow, risk and consultant rows now count in component coverage. Before this change, a disclosed net cash flow was reported as `plan_financial_flow: not_disclosed`, count 0. It is now `present`, count 1.\n\n## Round 4 (8937db1): the four open CodeRabbit threads\n**What blocked the previous attempt:** no failing check. Four CodeRabbit threads were opened after its last code commit and were never answered.\n\n**Outcome this delivers:** both coverage builders now give the same, correct status for withheld, unreadable and cited-but-unnamed rows. The evidence is fixture tests, not a production run.\n\n- **Non-disclosure needs a marker.** Evidence references alone no longer count as one. A cited engagement with no consultant name keeps its references and reports `not_extracted`.\n- **Risk cells.** A cell reading \"Not disclosed\" is carried into `risk_exposure_rows` as a marked row with its text and evidence, and reports `not_disclosed`. \"Not disclosed (see Note 7)\" is no longer read as 7. An unreadable cell still reports `not_extracted`.\n- **Evidence count.** `evidence_reference` now includes references supplied only by disclosed domain rows, without duplicates. Orchestration also passes attribution rows, so the two builders count the same references.\n- **Fees.** `0.45% (timing undisclosed)` keeps its value and emits no `non_disclosure` warning.\n- **Mixed exposure.** A test now pins one allocation plus one position as two rows in both builders. The code already did this.\n\nThe risk marker is built in `document_orchestration.py`, not `risk_disclosures.py`, because the recovery scope for this round excludes the latter.\n\n**Tests**\n- `tests/ops/test_one_pdf_pilot.py tests/coverage/test_component_completeness.py tests/extract`: 272 passed, run as two parallel parts (110 + 162).\n- `tests/ops/test_document_orchestration.py`: 119 passed.\n- Black 26.12.0 and Ruff 0.17.8 pass on the changed files; `mypy src` 2.5.0 is clean.\n- Deliberate break in a scratch copy: with `plan_financial_flow_rows` removed from the pilot call, `test_pilot_component_coverage_counts_disclosed_domain_rows_and_survives_replay` fails with `assert 'not_extracted' == 'present'`. Restored, it passes.\n\n**Test-generation gate**\n- Whole files against `origin/main`: FAIL on `no_hollow_nodes` only. It grades every existing test too (259 nodes, 62 discriminate).\n- Per new test against `origin/main`: 7 of 8 PASS. The eighth, the fee test, has one hollow case (`[rate]`), because `main` never had that bug; an earlier commit in this PR introduced it.\n- That test against `d8ee03c`, the code before this fix: PASS, 2 of 2 cases discriminate.\n\n**Found, not fixed (predates this PR):** `normalize_rate_to_ratio(0.45)` returns 0.45, so a 0.45% fee is normalized as 45%. The reported value is correct.\n\n## What changed\n- **Pilot:** passes the flow, risk and consultant rows into `build_schema_component_datasets`. A skipped replay restores all six row files; previously only cash flow was restored.\n- **Orchestration:** passes the same rows into both builders.\n- **Counting:** both builders share one set of rules, in the new `extract/common/component_disclosure.py`. Placeholder rows that extractors emit when they find nothing are not counted. Dataclass and serialized dictionary rows are both accepted.\n- **New status `not_extracted`:** used when nothing was extracted and the document carried no marker. `not_disclosed` now requires a marker found in the document. The validator applies the same constraints to both: zero count, no evidence refs, null confidence.\n\n## Review fixes (30c53aa)\n- **Investment exposure:** both builders count allocation rows plus disclosed positions, so they no longer contradict each other. This raises the pilot's count for documents that have positions.\n- **Fees:** a fee line whose value cannot be read gets a new warning code, `unreadable_fee_value`, and reports `not_extracted`. Before, it was labelled as a non-disclosure.\n- **Cash flow:** a line reading \"Not disclosed\" now reports `not_disclosed`. \"Not disclosed (see Note 7)\" is no longer read as $7 million, or as a 7% fee rate.\n\n## Please note\n- **Not fixed:** a fee rate cell reading \"see Note 7\" is still parsed as 7%. This fault predates the PR.\n- **Exported data changes.** Coverage datasets and reports can now contain `not_extracted`, and `status_counts` has a fourth key. I found no reader in this repo that depends on the old set.\n- **Manager positions in the pilot** are now counted from the persisted relationship rows. The tasks do not list this, but otherwise extracted managers would have been labelled `not_extracted`.\n- **Cash flow in orchestration** is reported under a new `additional_component_coverage` key. It is not one of the 19 core components, and adding it there would have changed the promotion gate.\n- **Known limit, lifecycle:** `manager_lifecycle_event` stays uncounted in the pilot. Those rows are inferred with no prior period to compare, so counting them would overstate disclosure.\n- One existing assertion in `test_persistence_pipeline.py` expected the old mislabel (`not_disclosed` with no flow rows) and now expects `not_extracted`.\n- One assertion added in this PR's first commit, in `test_component_datasets_report_document_non_disclosure_markers`, gained `investment_exposure` in 30c53aa. A withheld position is a document marker, and the two builders disagreed on it. With the old behaviour put back, `test_both_builders_agree_on_investment_exposure` fails (`not_disclosed` against `not_extracted`).\n\n## Tests\n**Round 3 (no code change, still 30c53aa):** acceptance command rerun in two parallel parts, 267 passed (108 + 159); `tests/ops/test_document_orchestration.py` 95 passed. Ruff, Black and `mypy src` are clean. The deliberate break was repeated in a scratch copy and failed as expected.\n\n**On 30c53aa:** the acceptance command below gives 267 passed. The rest of `tests/ops`, `tests/coverage` and `tests/golden` gives 290 passed, 1 skipped. Black 26.12.0, Ruff 0.17.8 and `mypy src` are clean. 13 of the 22 new test cases failed before the fix. The deliberate break was repeated: the disclosed-flow test fails without the flow rows.\n\n**First round (0f84d07):**\n\n`python -m pytest -q tests/ops/test_one_pdf_pilot.py tests/coverage/test_component_completeness.py tests/extract`: all passed, run locally as two parallel parts (96 + 171). The orchestration, coverage-gate, `test_issue_1044_lane_b` and golden tests also passed (184 passed, 1 skipped).\n\nBlack and Ruff pass on the changed files. `mypy src` is clean with the `langchain` extra installed.\n\n**Deliberate break:** removing `plan_financial_flow_rows=...` from the pilot call makes `test_pilot_component_coverage_counts_disclosed_domain_rows_and_survives_replay` fail with `assert 'not_extracted' == 'present'`. Restored, it passes.\n\n## Test-generation acceptance gate\n**As specified (existing tests plus new ones): FAIL on `no_hollow_nodes` only.** Every other check passed: covered lines +6 (1436 to 1442), and all 5 reliability runs passed. Nodes graded: 196, of which 12 discriminate and 184 are hollow.\n\nNone of the 184 is a new test. The gate grades every candidate node, and existing tests are expected to pass on the old code. Any change that adds tests to existing files will hit this.\n\n**Re-run per test with the gate's own `--test-path` option, gate unmodified: PASS for all 11 new or changed tests** (12 nodes, 12 discriminate, 0 hollow, covered lines +6).\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1249 -->\n> **Source:** Issue #1249\n\nCloses #1249\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nCoverage output is the analyst's completeness signal (`docs/Planning/PENSION_DATA_PLAN.md` section 10). `build_schema_component_datasets` in `src/pension_data/extract/persistence.py:809` accepts flow, risk, consultant and position rows, but `src/pension_data/ops/one_pdf_pilot.py:564` passes only core, relationship and warning rows. A zero count then becomes `not_disclosed` with the note \"explicit non-disclosure marker\". This is from code reading, not yet reproduced: the probe fixtures disclosed no flow or risk values. The orchestration path (`build_component_datasets`, called at `src/pension_data/ops/document_orchestration.py:1385`) likewise receives no extracted flow or consultant rows.\n\n#### Tasks\n- [x] In `src/pension_data/ops/one_pdf_pilot.py`, pass the orchestration artifacts' `financial_flow_rows`, `risk_exposure_rows` and consultant row lists into `build_schema_component_datasets`, including on a skipped replay.\n- [x] Extend `build_component_datasets` in `src/pension_data/coverage/component_completeness.py` to accept those rows and pass them from `src/pension_data/ops/document_orchestration.py`.\n- [x] In `src/pension_data/extract/persistence.py`, count only rows with disclosed values; accept the serialized dictionary rows or convert them, and keep type checks passing.\n- [x] Mark an unextracted domain with a distinct status or note in both builders; a new status also needs `validate_component_coverage` in `src/pension_data/coverage/component_completeness.py` updated.\n- [x] Add disclosed-cash-flow and unparsed-domain cases to `tests/ops/test_one_pdf_pilot.py` and `tests/coverage/test_component_completeness.py`.\n\n#### Acceptance criteria\n- [x] A test in `tests/ops/test_one_pdf_pilot.py` with a disclosed net cash flow shows `plan_financial_flow` as present with `row_count` above 0.\n- [x] A test shows an unparsed domain is not labelled as explicit non-disclosure.\n- [x] `python -m pytest -q tests/ops/test_one_pdf_pilot.py tests/coverage/test_component_completeness.py tests/extract` passes.\n- [x] Deliberate break: stop passing flow rows from the pilot; the disclosed-flow test fails. Revert, and it passes.\n\n<!-- auto-status-summary:end -->\n\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxCZg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAADBuNlHA",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 1256,
+      "title": "fix: count extracted cash-flow, risk and consultant rows in component coverage",
+      "updatedAt": "2027-01-02T02:28:50Z",
+      "url": "https://github.com/stranske/Pension-Data/pull/1256"
+    },
+    {
+      "body": "Closes #1246\n\n## What changes\n\nWhen a one-PDF parse locates required funded metrics but no parser stage is complete, the pilot still fails with the same required-metrics error. It now first saves a review record and appends its path to the message:\n\n`<output-root>/one_pdf_pilot_review/<run-id>/review_record-<pdf sha256 prefix>.json`\n\nThe record holds the source identity, unverified candidate values with page references, warnings, and review rows from `validate_parser_outputs`. It sits outside `one_pdf_pilot/` and has no `run_manifest.json`. If no stage locates a required metric, nothing is written.\n\nA run ID that would place the record outside `one_pdf_pilot_review/` (`..` or an absolute path) is rejected before anything is written. The error still lists the missing metrics.\n\nThe extractor's own `missing_metric` diagnostics are not passed to the validator, because its completeness check already reports them and each missing metric would be queued twice.\n\n## The OKFPRS report named in the issue does not take this path\n\nI ran the committed OKFPRS PDF through the CLI on this branch and on the base commit. That PDF has a manager table, so the pilot skips the required-metrics error, and both versions behave the same:\n\n- `parser_result.json` **is** written, with the three missing metrics and the source table rows, and the run manifest says `ledger_status: failed`.\n- The CLI then exits 1 in the later backplane step: `no grounded excerpt for metric 'market_value' at evidence ref 'p.85#table'`.\n\nSo this PR covers incomplete parses without a manager table, which is the path the tasks name. It produces no review record for OKFPRS. Changing the manager-table path or the backplane error would be separate work.\n\n## Verification\n\nPython 3.14, with the CI-pinned black 26.12.0, ruff 0.17.8 and mypy 2.5.0:\n\n- `python -m pytest -q -n 4 tests/ops/test_one_pdf_pilot.py tests/api/test_artifact_data.py tests/web/test_build_workspace_bundle.py`: 237 passed (latest round ran the three files as parallel commands: 98 + 106 + 33)\n- `ruff check .` and `mypy src`: clean. `black --check` on the two changed Python files: clean\n- Deliberate break: with the record write removed, both new tests fail (`2 failed, 1 passed` in the incomplete/missing-metrics selection). With it in place, they pass.\n- Deliberate break for the run ID guard: with the check disabled, both cases of `test_incomplete_attempt_rejects_run_id_outside_review_root` fail. Restored, they pass.\n\nThe new tests cover the CLI exit code and message, the record contents for a blank participant count (the page-number footer `12` is not taken as a count), unchanged API query results after an incomplete attempt, and refusal of the review directory by the bundle builder and quant producer.\n\n### Evidence from every attempted stage, and rows with no readable year column\n\nVerified on `ba93e43f701917474b1aeea16427a17cdd68ad63` with Python 3.12.2. Of the two reviewer inputs (lost year headers; table and prose stages each missing a different metric), 2 of 2 now exit 1 with a usable review record and no other file under the output root.\n\n- The record covers every attempted stage. Each candidate names its stage, and `stages` holds each stage's diagnostics and ambiguous row text.\n- `missing_metric_evidence` marks each missing metric `candidate_in_other_stage`, `ambiguous_without_value` or `not_found_in_any_stage`, with page references.\n- Values that differ between stages are all kept and queued as `stage_value_conflict`.\n- Stage selection, completeness and the publication gate are unchanged. The new `PDFParserResult.stage_evidence` field is empty when a stage is complete.\n- A metric found only by another stage can have two queue rows: the blocking one and the candidate's own confidence row.\n\nCommands:\n\n- `python -m pytest -q tests/ops/test_one_pdf_pilot.py -k 'incomplete or required_metrics'`: 9 passed\n- `python -m pytest -q -n 4 tests/ops/test_one_pdf_pilot.py tests/api/test_artifact_data.py tests/web/test_build_workspace_bundle.py`: 241 passed\n- `ruff check .`, `black --check .` and `mypy src`: clean\n- `python -m pytest -q -n 4 tests/quality/test_parser_output_validation.py tests/parser/test_pdf_pipeline.py`: 248 passed, 13 skipped, 1 failed. The failure, `test_issue_1200_same_row_mixed_font_baseline_offset_preserves_participant_count[False]`, also fails locally on the previous head `d107883` and is outside this change.\n\nDeliberate breaks, each in a separate copy; the same tests pass on the unmodified commit:\n\n- Keep only the selected stage's evidence: 3 failed (both new tests, all cases).\n- Write the record only when a value was found: the lost-year-header test fails.\n- Ignore the supplied plan and period in the validator: the lost-year-header test fails.\n\n### Review-record persistence failure\n\nVerified on head `92c437feaeea320135090dea68fb36632a22f625` with Python 3.14.3.\n\n- `python -m pytest -q tests/ops/test_one_pdf_pilot.py::test_incomplete_parse_reports_review_record_save_failure` before the fix reported 1 failed in 0.50s. The injected `PermissionError` reached stderr, but the `Missing metrics: participant_count.` assertion failed.\n- `python -m pytest -q tests/ops/test_one_pdf_pilot.py tests/api/test_artifact_data.py tests/web/test_build_workspace_bundle.py` with the fix reported 238 passed in 20.00s. The regression verifies exit 1, the missing metric and save error, absence of a saved-path claim, and absence of a completed run tree.\n- `ruff check --output-format github --extend-exclude .workflows-lib src/pension_data/ops/one_pdf_pilot.py tests/ops/test_one_pdf_pilot.py` exited 0. Black reported both changed files would be left unchanged. Mypy reported success on the changed source file.\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n\n### Merge verification on `ca0c185`\n\nMerged `main` at `ed815aa`. Parser validation retains the pilot's missing-metric evidence and main's source-based review row IDs. The pilot's lost-year-header regression verifies the source excerpts and page references added to the warnings by #1264.\n\nPython 3.14.3 with the CI-pinned Ruff, Black, mypy, and pytest versions.\n\n```sh\npython -m pytest -q tests/ops/test_one_pdf_pilot.py tests/api/test_artifact_data.py tests/web/test_build_workspace_bundle.py\npython -m pytest -q tests/ops/test_one_pdf_pilot.py tests/api/test_artifact_data.py tests/web/test_build_workspace_bundle.py tests/quality/test_parser_output_validation.py tests/ops/test_document_orchestration.py tests/parser/test_table_row_period_selection.py\npython -m pytest -q tests/ops/test_one_pdf_pilot.py::test_incomplete_parse_exits_nonzero_and_retains_review_record\npython -m ruff check --output-format github --extend-exclude .workflows-lib src/pension_data/ops/one_pdf_pilot.py src/pension_data/parser/pdf_pipeline.py src/pension_data/quality/parser_output_validation.py tests/ops/test_one_pdf_pilot.py\npython -m black --check --line-length 100 --exclude '(\\.venv|\\.workflows-lib|node_modules)' src/pension_data/ops/one_pdf_pilot.py src/pension_data/parser/pdf_pipeline.py src/pension_data/quality/parser_output_validation.py tests/ops/test_one_pdf_pilot.py\npython -m mypy --config-file pyproject.toml --exclude .workflows-lib src\n```\n\nThe acceptance command reported **247 passed**. The expanded focused run reported **561 passed, 37 skipped**. Ruff exited zero, Black left all four files unchanged, and mypy reported no issues in 185 source files.\n\nDeliberate break in a temporary copy bypassed the review-record write. The named regression reported **1 failed** at the single-record assertion (`expected 1, got 0`). Restoring the committed files gave **1 passed**.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1246 -->\n> **Source:** Issue #1246\n\nCloses #1246\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n`docs/Planning/PENSION_DATA_PLAN.md:149-160` says never drop partial records silently and retain parse artifacts and warnings. The parser returns its best partial result (`src/pension_data/parser/pdf_pipeline.py:2045-2070`), but `src/pension_data/ops/one_pdf_pilot.py:465-471` raises before `parser_result.json` is written. This is a current break: the OKFPRS report returned four candidate metrics and three missing fields, and a reviewer can inspect none of them.\n\n#### Tasks\n- [x] In `src/pension_data/ops/one_pdf_pilot.py`, write the review record under a separate review directory before raising, only when `parser_result.raw` holds recognizable facts.\n- [x] Build the missing-metric rows with `validate_parser_outputs` from `src/pension_data/quality/parser_output_validation.py`, which already blocks publication on a missing required metric.\n- [x] Add a regression to `tests/ops/test_one_pdf_pilot.py` using the blank participant count case from `tests/parser/test_pdf_pipeline.py:1851`, beside `test_one_pdf_pilot_fails_when_required_metrics_are_missing`.\n- [x] In the same test file, run a complete run and an incomplete attempt under one output root and query through `src/pension_data/api/artifact_data.py`.\n- [x] Assert `scripts/web/build_workspace_bundle.py` and `src/pension_data/quant/workspace_producer.py` refuse the review directory.\n- [x] Document where the record is and how to read it in `docs/runbooks/one-pdf-pilot.md`.\n\n#### Acceptance criteria\n- [x] `python -m pytest -q tests/ops/test_one_pdf_pilot.py tests/api/test_artifact_data.py tests/web/test_build_workspace_bundle.py` passes.\n- [x] A PDF missing only `participant_count` exits nonzero and names a review record with the found values, page references and a `participant_count` review entry; no count is invented.\n- [x] A complete run returns identical facts after an incomplete attempt, which creates no completed manifest or promoted rows.\n- [x] The no-label PDF still raises the required-metrics error, and complete pilot outputs are unchanged.\n- [x] Deliberate break: remove the record write; the new test fails. Revert, and it passes.\n\n<!-- auto-status-summary:end -->\n\n\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxCZg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAADBuNlHA",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 1253,
+      "title": "Retain review evidence for incomplete one-PDF parses while blocking publication",
+      "updatedAt": "2027-01-02T15:07:38Z",
+      "url": "https://github.com/stranske/Pension-Data/pull/1253"
+    },
+    {
+      "body": "Closes #1243\n\n## Summary\n- Skip all-blank metric schedule rows (`ADC rate | | ` or label-only `ADC rate`) without clearing active FY column headers.\n- Treat parenthetical value annotations such as `77.0% (restated)` as valid table value cells so multi-year `Funded ratio` rows stay on `table_lookup`.\n\n## Test plan\n- [x] `python -m pytest tests/parser/test_table_row_period_selection.py::test_all_blank_metric_row_keeps_year_headers_for_funded_ratio tests/parser/test_table_row_period_selection.py::test_parenthetical_value_annotation_keeps_multi_year_funded_ratio`\n- [x] Deliberate break: reverted `pdf_pipeline.py` to `main` and re-ran the tests above \u2192 **4 failed** (wrong FY2024 funded ratio / dropped table row); restored fix \u2192 **4 passed**.\n\n## Pre-push checks (changed files)\n- `ruff check src/pension_data/parser/pdf_pipeline.py tests/parser/test_table_row_period_selection.py`\n- `black --check --line-length 100` on the same paths\n- `mypy src/pension_data/parser/pdf_pipeline.py`\n\nMade with [Grok Build](https://cursor.com)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1243 -->\n> **Source:** Issue #1243\n\nCloses #1243\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe advisory review panel (reviewer: codex) marked merged PR stranske/Pension-Data#1162 BLOCKED at head `894834efee44828cbd5f5d688f7865bc92e9191a`. The merge proceeded; the findings were claims to verify, not confirmed defects.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Pension-Data#1162](https://github.com/stranske/Pension-Data/issues/1162)\n- [#1247](https://github.com/stranske/Pension-Data/issues/1247)\n- [#1162](https://github.com/stranske/Pension-Data/issues/1162)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Update `src/pension_data/parser/pdf_pipeline.py` on the existing PR #1247 branch to consume one symbolic footnote marker per outer regex repetition. Split the original line at the first colon before collapsing whitespace, validate only right-hand fragments, and allow detached magnitude, percent, and currency suffixes when the joined value matches the existing grammar.\n- [ ] Add cases to `tests/parser/test_table_row_period_selection.py` for bounded repeated-asterisk rejection and acceptance of `$500 million`, detached percent and currency symbols, and `Funded ratio (FY2024): 81.0%`.\n- [ ] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: In src/pension_data/parser/pdf_pipeline.py `_extract_table_rows`, keep the new branch that skips all-blank metric rows without clearing `active_year_headers`, and the `metric_label_without_values` check that keeps headers after a label-only line.; In tests/parser/test_table_row_period_selection.py, keep `_issue_1243_schedule_lines` and `test_all_blank_metric_row_keeps_year_headers_for_funded_ratio`, and record that the test fails on `df095de` and passes on the reduced branch.; Restore the original `_TABLE_VALUE_CELL_PATTERN` suffix group and colon branches from main. Remove `_TABLE_VALUE_SUFFIX_FRAGMENT_PATTERN`, `_colon_row_blocked_by_column_split`, the other four added tests, and the unused `time` and `_TABLE_VALUE_CELL_PATTERN` test imports.; Run `python -m pytest tests/parser/test_table_row_period_selection.py`. Then answer each of the three active review threads: cite the removal and the follow-up issue where the code is gone, or fix it with a reproduction where it concerns kept code. Resolve them and recheck the merge guard.. Remove everything else that is unfinished or broken. The blank-row header retention and its test can merge alone, while the coupled annotation and colon-row changes need a corrected design in their own issue.\n- [ ] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: In `_extract_table_rows` in src/pension_data/parser/pdf_pipeline.py, keep the branch that skips all-blank metric rows without clearing `active_year_headers`, and the `metric_label_without_values` check for label-only lines.; In tests/parser/test_table_row_period_selection.py, keep `_issue_1243_schedule_lines` and `test_all_blank_metric_row_keeps_year_headers_for_funded_ratio`. Revert the regex suffix change, `_TABLE_VALUE_SUFFIX_FRAGMENT_PATTERN`, `_colon_row_blocked_by_column_split` and its call sites, the other four new tests, and the unused `time` and `_TABLE_VALUE_CELL_PATTERN` imports. Then run `python -m pytest tests/parser/test_table_row_period_selection.py`, address each of the three review threads (resolving those whose code was removed with a pointer to the follow-up), and recheck merge_guard.. Remove everything else that is unfinished or broken. The blank-row header fix can merge alone once the coupled annotation and colon-row changes are removed from the branch.\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 3 active non-outdated review thread(s) remain. The merge check said: 3 active non-outdated review thread(s) remain The last judge of this PR said: The blank-row header fix can merge alone once the coupled annotation and colon-row changes are removed from the branch.\n- [ ] Clear what keeps this pull request from merging: checks success, merge refused: 3 active non-outdated review thread(s) remain. If the branch still holds work that is unfinished or broken, take that out and keep the finished part\n- [ ] For every open review remark: fix it in the code, push, reply with the commit, then resolve it. Never resolve a remark without a pushed fix. If a remark is wrong, reply why and leave it open\n- [ ] If the branch is behind main or conflicts with it, merge main into it (never rebase) and keep both sides' changes\n- [ ] Make every check of this pull request green on the new head\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 3 active non-outdated review thread(s) remain. The merge check said: 3 active non-outdated review thread(s) remain The last judge of this PR said: The blank-row header fix can merge alone once the coupled annotation and colon-row changes are removed from the branch. An earlier agent already tried and did not clear it: look at this branch's last commits first.\n\n#### Acceptance criteria\n- [ ] Each new regression fails on `df095de` and passes with the repair. Run `python -m pytest tests/parser/test_table_row_period_selection.py` with the repository-selected Python.\n- [ ] The bounded case rejects malformed repeated footnote markers; colon rows accept supported detached suffixes and double spacing in labels, while split prose and detached `(audited)` remain rejected.\n- [ ] The three active PR #1247 review threads are resolved with changes and reproductions, and the merge guard has been rechecked.\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxCZg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxC_Q",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxDrw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAADBuNlHA",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 1247,
+      "title": "fix(parser): adversarial follow-up for blank rows and value annotations (#1243)",
+      "updatedAt": "2027-01-01T09:43:05Z",
+      "url": "https://github.com/stranske/Pension-Data/pull/1247"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:33:38Z",
+      "databaseId": 53325406635,
+      "name": "Agents Issue Format Guard",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/53325406635",
+      "workflowName": "Agents Issue Format Guard"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:23:47Z",
+      "databaseId": 53324201684,
+      "name": "keepalive-dispatch/v2 ordinary pr=1247",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/53324201684",
+      "workflowName": "Agents Gate Followups"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:23:45Z",
+      "databaseId": 53324199037,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/53324199037",
+      "workflowName": "Keepalive Loop Reporter"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T16:23:34Z",
+      "databaseId": 53324176643,
+      "name": "Agents Keepalive Sweep",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/53324176643",
+      "workflowName": "Agents Keepalive Sweep"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T16:22:26Z",
+      "databaseId": 53324040598,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Pension-Data/actions/runs/53324040598",
+      "workflowName": "Keepalive Loop Reporter"
+    }
+  ],
+  "frozen": [],
+  "silent": [],
+  "stalled": [
+    {
+      "body": "Closes #1249\n\nExtracted cash-flow, risk and consultant rows now count in component coverage. Before this change, a disclosed net cash flow was reported as `plan_financial_flow: not_disclosed`, count 0. It is now `present`, count 1.\n\n## Round 4 (8937db1): the four open CodeRabbit threads\n**What blocked the previous attempt:** no failing check. Four CodeRabbit threads were opened after its last code commit and were never answered.\n\n**Outcome this delivers:** both coverage builders now give the same, correct status for withheld, unreadable and cited-but-unnamed rows. The evidence is fixture tests, not a production run.\n\n- **Non-disclosure needs a marker.** Evidence references alone no longer count as one. A cited engagement with no consultant name keeps its references and reports `not_extracted`.\n- **Risk cells.** A cell reading \"Not disclosed\" is carried into `risk_exposure_rows` as a marked row with its text and evidence, and reports `not_disclosed`. \"Not disclosed (see Note 7)\" is no longer read as 7. An unreadable cell still reports `not_extracted`.\n- **Evidence count.** `evidence_reference` now includes references supplied only by disclosed domain rows, without duplicates. Orchestration also passes attribution rows, so the two builders count the same references.\n- **Fees.** `0.45% (timing undisclosed)` keeps its value and emits no `non_disclosure` warning.\n- **Mixed exposure.** A test now pins one allocation plus one position as two rows in both builders. The code already did this.\n\nThe risk marker is built in `document_orchestration.py`, not `risk_disclosures.py`, because the recovery scope for this round excludes the latter.\n\n**Tests**\n- `tests/ops/test_one_pdf_pilot.py tests/coverage/test_component_completeness.py tests/extract`: 272 passed, run as two parallel parts (110 + 162).\n- `tests/ops/test_document_orchestration.py`: 119 passed.\n- Black 26.12.0 and Ruff 0.17.8 pass on the changed files; `mypy src` 2.5.0 is clean.\n- Deliberate break in a scratch copy: with `plan_financial_flow_rows` removed from the pilot call, `test_pilot_component_coverage_counts_disclosed_domain_rows_and_survives_replay` fails with `assert 'not_extracted' == 'present'`. Restored, it passes.\n\n**Test-generation gate**\n- Whole files against `origin/main`: FAIL on `no_hollow_nodes` only. It grades every existing test too (259 nodes, 62 discriminate).\n- Per new test against `origin/main`: 7 of 8 PASS. The eighth, the fee test, has one hollow case (`[rate]`), because `main` never had that bug; an earlier commit in this PR introduced it.\n- That test against `d8ee03c`, the code before this fix: PASS, 2 of 2 cases discriminate.\n\n**Found, not fixed (predates this PR):** `normalize_rate_to_ratio(0.45)` returns 0.45, so a 0.45% fee is normalized as 45%. The reported value is correct.\n\n## What changed\n- **Pilot:** passes the flow, risk and consultant rows into `build_schema_component_datasets`. A skipped replay restores all six row files; previously only cash flow was restored.\n- **Orchestration:** passes the same rows into both builders.\n- **Counting:** both builders share one set of rules, in the new `extract/common/component_disclosure.py`. Placeholder rows that extractors emit when they find nothing are not counted. Dataclass and serialized dictionary rows are both accepted.\n- **New status `not_extracted`:** used when nothing was extracted and the document carried no marker. `not_disclosed` now requires a marker found in the document. The validator applies the same constraints to both: zero count, no evidence refs, null confidence.\n\n## Review fixes (30c53aa)\n- **Investment exposure:** both builders count allocation rows plus disclosed positions, so they no longer contradict each other. This raises the pilot's count for documents that have positions.\n- **Fees:** a fee line whose value cannot be read gets a new warning code, `unreadable_fee_value`, and reports `not_extracted`. Before, it was labelled as a non-disclosure.\n- **Cash flow:** a line reading \"Not disclosed\" now reports `not_disclosed`. \"Not disclosed (see Note 7)\" is no longer read as $7 million, or as a 7% fee rate.\n\n## Please note\n- **Not fixed:** a fee rate cell reading \"see Note 7\" is still parsed as 7%. This fault predates the PR.\n- **Exported data changes.** Coverage datasets and reports can now contain `not_extracted`, and `status_counts` has a fourth key. I found no reader in this repo that depends on the old set.\n- **Manager positions in the pilot** are now counted from the persisted relationship rows. The tasks do not list this, but otherwise extracted managers would have been labelled `not_extracted`.\n- **Cash flow in orchestration** is reported under a new `additional_component_coverage` key. It is not one of the 19 core components, and adding it there would have changed the promotion gate.\n- **Known limit, lifecycle:** `manager_lifecycle_event` stays uncounted in the pilot. Those rows are inferred with no prior period to compare, so counting them would overstate disclosure.\n- One existing assertion in `test_persistence_pipeline.py` expected the old mislabel (`not_disclosed` with no flow rows) and now expects `not_extracted`.\n- One assertion added in this PR's first commit, in `test_component_datasets_report_document_non_disclosure_markers`, gained `investment_exposure` in 30c53aa. A withheld position is a document marker, and the two builders disagreed on it. With the old behaviour put back, `test_both_builders_agree_on_investment_exposure` fails (`not_disclosed` against `not_extracted`).\n\n## Tests\n**Round 3 (no code change, still 30c53aa):** acceptance command rerun in two parallel parts, 267 passed (108 + 159); `tests/ops/test_document_orchestration.py` 95 passed. Ruff, Black and `mypy src` are clean. The deliberate break was repeated in a scratch copy and failed as expected.\n\n**On 30c53aa:** the acceptance command below gives 267 passed. The rest of `tests/ops`, `tests/coverage` and `tests/golden` gives 290 passed, 1 skipped. Black 26.12.0, Ruff 0.17.8 and `mypy src` are clean. 13 of the 22 new test cases failed before the fix. The deliberate break was repeated: the disclosed-flow test fails without the flow rows.\n\n**First round (0f84d07):**\n\n`python -m pytest -q tests/ops/test_one_pdf_pilot.py tests/coverage/test_component_completeness.py tests/extract`: all passed, run locally as two parallel parts (96 + 171). The orchestration, coverage-gate, `test_issue_1044_lane_b` and golden tests also passed (184 passed, 1 skipped).\n\nBlack and Ruff pass on the changed files. `mypy src` is clean with the `langchain` extra installed.\n\n**Deliberate break:** removing `plan_financial_flow_rows=...` from the pilot call makes `test_pilot_component_coverage_counts_disclosed_domain_rows_and_survives_replay` fail with `assert 'not_extracted' == 'present'`. Restored, it passes.\n\n## Test-generation acceptance gate\n**As specified (existing tests plus new ones): FAIL on `no_hollow_nodes` only.** Every other check passed: covered lines +6 (1436 to 1442), and all 5 reliability runs passed. Nodes graded: 196, of which 12 discriminate and 184 are hollow.\n\nNone of the 184 is a new test. The gate grades every candidate node, and existing tests are expected to pass on the old code. Any change that adds tests to existing files will hit this.\n\n**Re-run per test with the gate's own `--test-path` option, gate unmodified: PASS for all 11 new or changed tests** (12 nodes, 12 discriminate, 0 hollow, covered lines +6).\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1249 -->\n> **Source:** Issue #1249\n\nCloses #1249\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nCoverage output is the analyst's completeness signal (`docs/Planning/PENSION_DATA_PLAN.md` section 10). `build_schema_component_datasets` in `src/pension_data/extract/persistence.py:809` accepts flow, risk, consultant and position rows, but `src/pension_data/ops/one_pdf_pilot.py:564` passes only core, relationship and warning rows. A zero count then becomes `not_disclosed` with the note \"explicit non-disclosure marker\". This is from code reading, not yet reproduced: the probe fixtures disclosed no flow or risk values. The orchestration path (`build_component_datasets`, called at `src/pension_data/ops/document_orchestration.py:1385`) likewise receives no extracted flow or consultant rows.\n\n#### Tasks\n- [x] In `src/pension_data/ops/one_pdf_pilot.py`, pass the orchestration artifacts' `financial_flow_rows`, `risk_exposure_rows` and consultant row lists into `build_schema_component_datasets`, including on a skipped replay.\n- [x] Extend `build_component_datasets` in `src/pension_data/coverage/component_completeness.py` to accept those rows and pass them from `src/pension_data/ops/document_orchestration.py`.\n- [x] In `src/pension_data/extract/persistence.py`, count only rows with disclosed values; accept the serialized dictionary rows or convert them, and keep type checks passing.\n- [x] Mark an unextracted domain with a distinct status or note in both builders; a new status also needs `validate_component_coverage` in `src/pension_data/coverage/component_completeness.py` updated.\n- [x] Add disclosed-cash-flow and unparsed-domain cases to `tests/ops/test_one_pdf_pilot.py` and `tests/coverage/test_component_completeness.py`.\n\n#### Acceptance criteria\n- [x] A test in `tests/ops/test_one_pdf_pilot.py` with a disclosed net cash flow shows `plan_financial_flow` as present with `row_count` above 0.\n- [x] A test shows an unparsed domain is not labelled as explicit non-disclosure.\n- [x] `python -m pytest -q tests/ops/test_one_pdf_pilot.py tests/coverage/test_component_completeness.py tests/extract` passes.\n- [x] Deliberate break: stop passing flow rows from the pilot; the disclosed-flow test fails. Revert, and it passes.\n\n<!-- auto-status-summary:end -->\n\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxCZg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAADBuNlHA",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 1256,
+      "title": "fix: count extracted cash-flow, risk and consultant rows in component coverage",
+      "updatedAt": "2027-01-02T02:28:50Z",
+      "url": "https://github.com/stranske/Pension-Data/pull/1256"
+    },
+    {
+      "body": "Closes #1243\n\n## Summary\n- Skip all-blank metric schedule rows (`ADC rate | | ` or label-only `ADC rate`) without clearing active FY column headers.\n- Treat parenthetical value annotations such as `77.0% (restated)` as valid table value cells so multi-year `Funded ratio` rows stay on `table_lookup`.\n\n## Test plan\n- [x] `python -m pytest tests/parser/test_table_row_period_selection.py::test_all_blank_metric_row_keeps_year_headers_for_funded_ratio tests/parser/test_table_row_period_selection.py::test_parenthetical_value_annotation_keeps_multi_year_funded_ratio`\n- [x] Deliberate break: reverted `pdf_pipeline.py` to `main` and re-ran the tests above \u2192 **4 failed** (wrong FY2024 funded ratio / dropped table row); restored fix \u2192 **4 passed**.\n\n## Pre-push checks (changed files)\n- `ruff check src/pension_data/parser/pdf_pipeline.py tests/parser/test_table_row_period_selection.py`\n- `black --check --line-length 100` on the same paths\n- `mypy src/pension_data/parser/pdf_pipeline.py`\n\nMade with [Grok Build](https://cursor.com)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1243 -->\n> **Source:** Issue #1243\n\nCloses #1243\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe advisory review panel (reviewer: codex) marked merged PR stranske/Pension-Data#1162 BLOCKED at head `894834efee44828cbd5f5d688f7865bc92e9191a`. The merge proceeded; the findings were claims to verify, not confirmed defects.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Pension-Data#1162](https://github.com/stranske/Pension-Data/issues/1162)\n- [#1247](https://github.com/stranske/Pension-Data/issues/1247)\n- [#1162](https://github.com/stranske/Pension-Data/issues/1162)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Update `src/pension_data/parser/pdf_pipeline.py` on the existing PR #1247 branch to consume one symbolic footnote marker per outer regex repetition. Split the original line at the first colon before collapsing whitespace, validate only right-hand fragments, and allow detached magnitude, percent, and currency suffixes when the joined value matches the existing grammar.\n- [ ] Add cases to `tests/parser/test_table_row_period_selection.py` for bounded repeated-asterisk rejection and acceptance of `$500 million`, detached percent and currency symbols, and `Funded ratio (FY2024): 81.0%`.\n- [ ] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: In src/pension_data/parser/pdf_pipeline.py `_extract_table_rows`, keep the new branch that skips all-blank metric rows without clearing `active_year_headers`, and the `metric_label_without_values` check that keeps headers after a label-only line.; In tests/parser/test_table_row_period_selection.py, keep `_issue_1243_schedule_lines` and `test_all_blank_metric_row_keeps_year_headers_for_funded_ratio`, and record that the test fails on `df095de` and passes on the reduced branch.; Restore the original `_TABLE_VALUE_CELL_PATTERN` suffix group and colon branches from main. Remove `_TABLE_VALUE_SUFFIX_FRAGMENT_PATTERN`, `_colon_row_blocked_by_column_split`, the other four added tests, and the unused `time` and `_TABLE_VALUE_CELL_PATTERN` test imports.; Run `python -m pytest tests/parser/test_table_row_period_selection.py`. Then answer each of the three active review threads: cite the removal and the follow-up issue where the code is gone, or fix it with a reproduction where it concerns kept code. Resolve them and recheck the merge guard.. Remove everything else that is unfinished or broken. The blank-row header retention and its test can merge alone, while the coupled annotation and colon-row changes need a corrected design in their own issue.\n- [ ] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: In `_extract_table_rows` in src/pension_data/parser/pdf_pipeline.py, keep the branch that skips all-blank metric rows without clearing `active_year_headers`, and the `metric_label_without_values` check for label-only lines.; In tests/parser/test_table_row_period_selection.py, keep `_issue_1243_schedule_lines` and `test_all_blank_metric_row_keeps_year_headers_for_funded_ratio`. Revert the regex suffix change, `_TABLE_VALUE_SUFFIX_FRAGMENT_PATTERN`, `_colon_row_blocked_by_column_split` and its call sites, the other four new tests, and the unused `time` and `_TABLE_VALUE_CELL_PATTERN` imports. Then run `python -m pytest tests/parser/test_table_row_period_selection.py`, address each of the three review threads (resolving those whose code was removed with a pointer to the follow-up), and recheck merge_guard.. Remove everything else that is unfinished or broken. The blank-row header fix can merge alone once the coupled annotation and colon-row changes are removed from the branch.\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 3 active non-outdated review thread(s) remain. The merge check said: 3 active non-outdated review thread(s) remain The last judge of this PR said: The blank-row header fix can merge alone once the coupled annotation and colon-row changes are removed from the branch.\n- [ ] Clear what keeps this pull request from merging: checks success, merge refused: 3 active non-outdated review thread(s) remain. If the branch still holds work that is unfinished or broken, take that out and keep the finished part\n- [ ] For every open review remark: fix it in the code, push, reply with the commit, then resolve it. Never resolve a remark without a pushed fix. If a remark is wrong, reply why and leave it open\n- [ ] If the branch is behind main or conflicts with it, merge main into it (never rebase) and keep both sides' changes\n- [ ] Make every check of this pull request green on the new head\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 3 active non-outdated review thread(s) remain. The merge check said: 3 active non-outdated review thread(s) remain The last judge of this PR said: The blank-row header fix can merge alone once the coupled annotation and colon-row changes are removed from the branch. An earlier agent already tried and did not clear it: look at this branch's last commits first.\n\n#### Acceptance criteria\n- [ ] Each new regression fails on `df095de` and passes with the repair. Run `python -m pytest tests/parser/test_table_row_period_selection.py` with the repository-selected Python.\n- [ ] The bounded case rejects malformed repeated footnote markers; colon rows accept supported detached suffixes and double spacing in labels, while split prose and detached `(audited)` remain rejected.\n- [ ] The three active PR #1247 review threads are resolved with changes and reproductions, and the merge guard has been rechecked.\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxCZg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxC_Q",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAACZuxDrw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDORbgH9M8AAAADBuNlHA",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 1247,
+      "title": "fix(parser): adversarial follow-up for blank rows and value annotations (#1243)",
+      "updatedAt": "2027-01-01T09:43:05Z",
+      "url": "https://github.com/stranske/Pension-Data/pull/1247"
+    }
+  ],
+  "ready_count": 4,
+  "priority_count": 4
+}
