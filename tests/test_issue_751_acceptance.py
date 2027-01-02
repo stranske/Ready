@@ -135,6 +135,21 @@ def test_issue_751_uses_current_sync_check_among_same_named_runs(
     )
 
 
+def test_issue_751_requires_current_python_ci_when_other_checks_are_green() -> None:
+    checks = (
+        replace(GREEN_SYNC_CHECK, name="Gate / gate"),
+        replace(GREEN_SYNC_CHECK, head_sha="b" * 40),
+        replace(GREEN_SYNC_CHECK, pr_number=KEEPALIVE_EVIDENCE_PR),
+    )
+
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=checks,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        sync_core_comments=SYNC_COMMENTS,
+        pin_regression_tests_passed=True,
+    )
+
+
 @pytest.mark.parametrize(
     ("first_conclusion", "second_conclusion", "expected"),
     [("success", "skipped", False), ("skipped", "success", False), ("success", "success", True)],
