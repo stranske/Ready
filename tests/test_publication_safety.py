@@ -2032,6 +2032,59 @@ def test_docx_separators_and_tab_stops_do_not_hide_split_markers(tmp_path):
     assert b"Key\tghp_SYNTHETIC" in lines
 
 
+@pytest.mark.parametrize("word", [W_TRANSITIONAL, W_STRICT])
+@pytest.mark.parametrize("separator", ["<w:tab/>", "<w:br/>"])
+@pytest.mark.parametrize("change", ["del", "moveFrom", "ins", "moveTo"])
+def test_docx_tracked_separators_do_not_hide_markers(tmp_path, change, separator, word):
+    """The marker is contiguous once the change is accepted (or rejected)."""
+    body = (
+        f'<w:p><w:r><w:t>gh</w:t></w:r><w:{change} w:id="1" w:author="reviewer">'
+        f"<w:r>{separator}</w:r></w:{change}><w:r><w:t>p_SYNTHETIC</w:t></w:r></w:p>"
+    )
+    assert_docx_body_credentials(tmp_path, body, 1, word=word)
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        # Kept text completes a marker whose other half is tracked as deleted.
+        "<w:p><w:r><w:t>gh</w:t></w:r>"
+        "<w:del><w:r><w:delText>p_SYNTHETIC</w:delText></w:r></w:del></w:p>",
+        # Inserted and later deleted text is in neither the accepted nor rejected view.
+        "<w:p><w:ins><w:del><w:r><w:delText>gh</w:delText></w:r>"
+        "<w:r><w:delText>p_SYNTHETIC</w:delText></w:r></w:del></w:ins></w:p>",
+        # A marker outside the change is present in every view but counts once.
+        "<w:p><w:del><w:r><w:tab/></w:r></w:del>"
+        "<w:r><w:t>gh</w:t></w:r><w:r><w:t>p_SYNTHETIC</w:t></w:r></w:p>",
+    ],
+)
+def test_docx_tracked_text_is_still_scanned_once(tmp_path, body):
+    assert_docx_body_credentials(tmp_path, body, 1)
+
+
+@pytest.mark.parametrize("math", [M_TRANSITIONAL, M_STRICT])
+@pytest.mark.parametrize(
+    ("kind", "hits"), [("lin", 1), ("skw", 1), ("bar", 0), ("noBar", 0), (None, 0)]
+)
+def test_docx_fraction_is_scanned_as_displayed(tmp_path, kind, hits, math):
+    import zipfile
+
+    layout = f'<m:fPr><m:type m:val="{kind}"/></m:fPr>' if kind else ""
+    xml = (
+        f'<w:document xmlns:w="{W_TRANSITIONAL}" xmlns:m="{math}"><w:body><w:p><m:oMath><m:f>'
+        f"{layout}<m:num><m:r><m:t>clones</m:t></m:r></m:num>"
+        "<m:den><m:r><m:t>project</m:t></m:r></m:den></m:f></m:oMath></w:p></w:body></w:document>"
+    )
+    with zipfile.ZipFile(tmp_path / "report.docx", "w") as archive:
+        archive.writestr("word/document.xml", xml)
+
+    result = run_guard(tmp_path)
+
+    assert f"scratch-path={hits}" in result.stdout
+    assert "errors=0" in result.stdout
+    assert result.returncode == hits
+
+
 def test_compressed_docx_contiguous_marker_counts_once(tmp_path):
     """Joined w:t text must not also re-count the same marker from raw XML lines."""
     path = tmp_path / "report.docx"
