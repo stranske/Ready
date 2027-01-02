@@ -179,6 +179,33 @@ def test_issue_751_rejects_conflicting_sync_checks_on_the_same_head(
     )
 
 
+@pytest.mark.parametrize("uppercase_head", [False, True], ids=["check", "resolved-head"])
+def test_issue_751_accepts_matching_shas_with_different_case(uppercase_head: bool) -> None:
+    lower = ROUND_13_SYNC_DELIVERY_HEAD_SHA
+    upper = lower.upper()
+    resolved_head, check_head = (upper, lower) if uppercase_head else (lower, upper)
+
+    assert issue_751_operational_acceptance_met(
+        sync_delivery_checks=(replace(GREEN_SYNC_CHECK, head_sha=check_head),),
+        sync_delivery_head_sha=resolved_head,
+        sync_core_comments=SYNC_COMMENTS,
+        pin_regression_tests_passed=True,
+    )
+
+
+def test_issue_751_rejects_conflicting_checks_for_same_sha_with_different_case() -> None:
+    conflicting_check = replace(
+        GREEN_SYNC_CHECK, head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA.upper(), conclusion="skipped"
+    )
+
+    assert not issue_751_operational_acceptance_met(
+        sync_delivery_checks=(GREEN_SYNC_CHECK, conflicting_check),
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        sync_core_comments=SYNC_COMMENTS,
+        pin_regression_tests_passed=True,
+    )
+
+
 @pytest.mark.parametrize(
     "unresolved_head",
     [ROUND_13_SYNC_DELIVERY_HEAD_SHA[:7], "x" * 40],

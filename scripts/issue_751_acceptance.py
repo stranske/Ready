@@ -33,11 +33,13 @@ def sync_delivery_python_ci_success(checks: Iterable[PrCheckSummary], *, head_sh
     """Require unambiguous success for the named job on the resolved head of PR #746."""
     if not head_sha or re.fullmatch(r"[0-9a-fA-F]{40}", head_sha) is None:
         return False
+    resolved_head = head_sha.lower()
     found = False
     for check in checks:
         if (
             check.pr_number == SYNC_DELIVERY_PR
-            and check.head_sha == head_sha
+            and check.head_sha is not None
+            and check.head_sha.lower() == resolved_head
             and check.name == NAMED_PYTHON_CI_CHECK
         ):
             if _normalize_conclusion(check.conclusion) != "success":
