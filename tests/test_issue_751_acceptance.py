@@ -159,11 +159,17 @@ def test_issue_751_requires_current_python_ci_when_other_checks_are_green() -> N
 
 @pytest.mark.parametrize(
     ("first_conclusion", "second_conclusion", "expected"),
-    [("success", "skipped", False), ("skipped", "success", False), ("success", "success", True)],
-    ids=["success-first", "skipped-first", "repeated-success"],
+    [
+        ("success", "skipped", False),
+        ("skipped", "success", False),
+        ("success", None, False),
+        (None, "success", False),
+        ("success", "success", True),
+    ],
+    ids=["success-first", "skipped-first", "pending-last", "pending-first", "repeated-success"],
 )
 def test_issue_751_rejects_conflicting_sync_checks_on_the_same_head(
-    first_conclusion: str, second_conclusion: str, expected: bool
+    first_conclusion: str | None, second_conclusion: str | None, expected: bool
 ) -> None:
     assert (
         issue_751_operational_acceptance_met(

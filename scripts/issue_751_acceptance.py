@@ -20,13 +20,13 @@ ACCEPTANCE_EVIDENCE_PATH = REPO_ROOT / ".agents" / "issue-751-acceptance.md"
 @dataclass(frozen=True)
 class PrCheckSummary:
     name: str
-    conclusion: str
+    conclusion: str | None
     pr_number: int
     head_sha: str | None
 
 
-def _normalize_conclusion(value: str) -> str:
-    return value.strip().lower()
+def _normalize_conclusion(value: str | None) -> str | None:
+    return value.strip().lower() if value is not None else None
 
 
 def sync_delivery_python_ci_success(checks: Iterable[PrCheckSummary], *, head_sha: str) -> bool:
