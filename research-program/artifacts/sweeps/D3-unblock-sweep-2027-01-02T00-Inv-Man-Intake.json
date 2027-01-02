@@ -1,0 +1,440 @@
+{
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1288,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1276 @ 159869e",
+      "updatedAt": "2027-01-01T23:18:44Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1288"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1287,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1261 @ 34cc413",
+      "updatedAt": "2027-01-01T23:01:26Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1287"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1285,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1274 @ a6cd8d8",
+      "updatedAt": "2027-01-01T23:00:09Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1285"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuwyEw",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEEA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nRKQ",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        }
+      ],
+      "number": 1284,
+      "title": "Preserve both management-fee tiers in the packet profile summary",
+      "updatedAt": "2027-01-01T21:38:39Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1284"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEEA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1282,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1195 @ ef3695b",
+      "updatedAt": "2027-01-01T21:06:46Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1282"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1281,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1254 @ f3d03b5",
+      "updatedAt": "2027-01-01T23:50:45Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1281"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEEA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQrA",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1280,
+      "title": "Adversarial review follow-up: stranske/Inv-Man-Intake#1204 @ 2a96b7b",
+      "updatedAt": "2027-01-01T20:09:28Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1280"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nQTw",
+          "name": "priority:low",
+          "description": "Low-priority weekly repo-review work",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACg4nRKQ",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        }
+      ],
+      "number": 1264,
+      "title": "Correct the scoring-weights runbook to the eight launch asset classes",
+      "updatedAt": "2026-12-31T17:22:31Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/1264"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACrdqaLg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 559,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-01T23:18:21Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/559"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACrdqaLg",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 330,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:07:51Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/issues/330"
+    }
+  ],
+  "prs": [
+    {
+      "body": "Closes #1281\n\nBoth findings reproduce on current main and are fixed. Distinct registered firms and funds now always get distinct refs, and a later registration cannot take a ref that is already owned.\n\n## Findings reproduced\n\n- **Shared refs.** Registering explicit IDs equal to the refs published for `firm_\u00e9mile` / `fund_\u00e9mile` gave both pairs the same manager and fund refs. The allocator returned a qualified key without checking whether it was taken.\n- **Taken refs.** After `firm_mile` / `fund_mile`, registering `Mile` (or `manager:mile` / `fund:mile`) took `manager:mile` and `fund:mile`, and moved the original to qualified refs on replay. Keys were assigned to explicit canonical IDs first and then in native-ID order, not in registration order.\n\n## How I settled the scope question\n\nThe triage note asked how a conflicting explicit ID should be handled and whether existing aliases need repair.\n\n- **The first registration owns the ref.** A conflicting later ID, including an explicit canonical one, is accepted and gets a digest-qualified ref (`manager:mile.u_<digest>`). I did not reject it, because qualifying is already how this allocator handles collisions and rejection would block an intake.\n- **Registration order is SQLite insertion order (`rowid`).** `created_at` holds the bundle's `received_at`, which can be backdated.\n- **Exception: registry-anchored IDs.** Two spellings of the same explicit LEI, CIK or CRD ID still share one ref, because a registry ID names one legal entity.\n- **No exported files are rewritten.** In a registry that already contains a collision, the earliest entity gets its original ref back on the next run. The later entity's ref changes to a qualified one on replay. Runs already exported with a shared or taken ref stay ambiguous until they are re-run.\n\n## Changes\n\n- `src/inv_man_intake/emit/identity_map.py`: assigns keys in registration order and never returns a used key.\n- `src/inv_man_intake/data/repository.py`: `list_firms` / `list_funds` accept `by_registration=True`. The default order is unchanged. The issue does not name this file, but the order is only available here.\n- `src/inv_man_intake/emit/identity_refs.py`: the historical alias reader accepts an optional `resolver`. Without one it returns the original owner's refs, as before. **It cannot identify a later colliding ID without the registry**, and `validate_evidence` has no registry, so it still calls the reader without one. That caller only checks the format.\n- `src/inv_man_intake/run.py`: no change needed. It builds refs from the whole registry and then writes one-row maps, so uniqueness has to come from the allocator. The end-to-end test covers this path.\n- `tests/intake/test_identity_resolution.py`: regression tests, including runs and replays through `run_pipeline`.\n\nInteroperability: changes `identity_refs`, fact `entity_ref` and `identity-map/v1` values, only for IDs that collide. No schema change.\n\n## Verification\n\nPython 3.13, with the `dev` and `extraction-doc-lineage` extras, so the end-to-end tests run instead of skipping.\n\n| Command | Result |\n| --- | --- |\n| `python -m pytest --no-cov tests/intake/test_identity_resolution.py`, new tests on the old source | 7 failed, 23 passed |\n| `python -m pytest --no-cov tests/intake/test_identity_resolution.py tests/data/test_repository_core.py`, with the fix | 46 passed |\n| `python -m pytest --no-cov tests/cli/test_ingest_entrypoint.py -k \"identity or unicode\"` | 4 passed |\n| `ruff check .` (0.17.8), `black --check .` (26.12.0), `mypy src` (2.5.0) | clean |\n\nThe old-source run is the deliberate break. One of its 7 failures (`newcomer1`, `mile`) is only the missing `resolver` argument; the other 6 are ref collisions or takeovers. The full suite was not run locally.\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1281 -->\n> **Source:** Issue #1281\n\nCloses #1281\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1254 at head `f3d03b54782e63dfd3b6061de373aa391fbf8d5f` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): Distinct managers and funds can still publish identical refs. The qualifier allocator returns a suffix even when an explicit canonical ID has already reserved it (src/inv_man_intake/emit/identity_map.py:148). I registered a second manager and fund using the canonical refs emitted for \u00c9mile. Both native pairs then resolved to the same manager and fund refs, and all four per-run maps passed validation because each contains only one row (src/inv_man_intake/run.py:369). Downstream joins can silently combine the two funds' fees and returns.\n\n### Further finding of the same reading\n\n- **high**: A later registration can take ownership of previously published refs. Registering explicit IDs `Mile` after `firm_mile` and `fund_mile` gave the newcomers `manager:mile` and `fund:mile` and moved the original entities to qualified refs on replay (src/inv_man_intake/emit/identity_map.py:39, src/inv_man_intake/emit/identity_map.py:141). The historical alias reader also resolved the original native pair to the newcomers' refs (src/inv_man_intake/emit/identity_refs.py:43).\n\n2 further findings from the same reading were omitted from this issue.\n\n<!-- orchestrator:lane-brief -->\nScope check (Orchestrator triage)\nThe triage role, reading this issue against the open backlog, judged it `needs_scope`: The reported reference collisions threaten downstream joins. Specify how a conflicting explicit ID should be handled and whether existing ambiguous aliases must be repaired, while preserving published ownership.\nSettle that point before you change code. Say in the PR body how you read it and why, keep the change inside the issue's Tasks, and if the issue cannot be done as written, say what is missing in the PR body instead of guessing.\n<!-- /orchestrator:lane-brief -->\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Inv-Man-Intake#1254](https://github.com/stranske/Inv-Man-Intake/issues/1254)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Reproduce the finding in `src/inv_man_intake/emit/identity_map.py:148`, `src/inv_man_intake/run.py:369` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/emit/identity_map.py:148`, `src/inv_man_intake/run.py:369`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `src/inv_man_intake/emit/identity_map.py:39`, `src/inv_man_intake/emit/identity_refs.py:43` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/emit/identity_map.py:39`, `src/inv_man_intake/emit/identity_refs.py:43`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAADBuNk8w",
+          "name": "agents:local-loop",
+          "description": "Local keepalive loop owns this PR (Orchestrator local_loop.py); never add agents:keepalive",
+          "color": "0E8A16"
+        }
+      ],
+      "number": 1294,
+      "title": "Keep manager and fund refs unique and owned by first registration",
+      "updatedAt": "2027-01-02T00:10:18Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1294"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1288 -->\n\n### Source Issue #1288: Adversarial review follow-up: stranske/Inv-Man-Intake#1276 @ 159869e\n\nBase: main\nHead: claude/issue-1288\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1288\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1276 at head `159869ee201cd5cfa403d9f5866601bbb7c32b5a` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): Concurrent claims silently erase successful review actions. At src/inv_man_intake/cli/queue.py:209 and src/inv_man_intake/cli/queue.py:219, each claim reads a snapshot and rewrites the full review queue without checking whether another command changed it. In a deterministic in-memory test, two analysts claimed different items and both received exit code 0, but the final queue retained only one owner and one claim event. Confirmed on origin/main.\n\n### Further finding of the same reading\n\n- **high**: A failed save can destroy previously recorded review history. At src/inv_man_intake/workflow_validation.py:312, the writer truncates the existing review file before writing the replacement. A simulated short write followed by ENOSPC left the prior valid review unreadable. Confirmed on origin/main.\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Inv-Man-Intake#1276](https://github.com/stranske/Inv-Man-Intake/issues/1276)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Reproduce the finding in `src/inv_man_intake/cli/queue.py:209` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/cli/queue.py:209`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `src/inv_man_intake/workflow_validation.py:312` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/workflow_validation.py:312`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:abca7da8c79bb8a7ae70647570533adfe3b097e61f8eaea270436f0fd6e4c31c -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1276 at head `159869ee201cd5cfa403d9f5866601bbb7c32b5a` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): Concurrent claims silently erase successful review actions. At src/inv_man_intake/cli/queue.py:209 and src/inv_man_intake/cli/queue.py:219, each claim reads a snapshot and rewrites the full review queue without checking whether another command changed it. In a deterministic in-memory test, two analysts claimed different items and both received exit code 0, but the final queue retained only one owner and one claim event. Confirmed on origin/main.\n\n### Further finding of the same reading\n\n- **high**: A failed save can destroy previously recorded review history. At src/inv_man_intake/workflow_validation.py:312, the writer truncates the existing review file before writing the replacement. A simulated short write followed by ENOSPC left the prior valid review unreadable. Confirmed on origin/main.\n\n1 further finding from the same reading was omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Inv-Man-Intake#1276 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [ ] Reproduce the finding in `src/inv_man_intake/cli/queue.py:209` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/cli/queue.py:209`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `src/inv_man_intake/workflow_validation.py:312` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/workflow_validation.py:312`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Claude.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1288 -->\n> **Source:** Issue #1288\n\nCloses #1288\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxELg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        }
+      ],
+      "number": 1293,
+      "title": "Claude bootstrap for #1288",
+      "updatedAt": "2027-01-02T00:17:19Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1293"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1285 -->\n\n### Source Issue #1285: Adversarial review follow-up: stranske/Inv-Man-Intake#1274 @ a6cd8d8\n\nBase: main\nHead: claude/issue-1285\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1285\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1274 at head `a6cd8d8eaa484b228d999f8bb9ea2250492a133e` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): A valid management-fee tier is silently dropped when its excerpt exceeds 2,000 characters. The standalone emitter truncates the excerpt at src/inv_man_intake/emit/evidence_objects.py:126, but the fee join compares it with the full snippet and skips the fact on a miss at src/inv_man_intake/run.py:547. An in-memory run on origin/main with a two-tier deck emitted only one fee fact and left the other tier's standalone fact_ref pointing to a missing variable_id.\n\n### Further finding of the same reading\n\n- **high**: Fee evidence with non-ASCII text gets two different evidence IDs. The standalone encoder escapes Unicode at src/inv_man_intake/emit/evidence_objects.py:74, while the embedded encoder hashes literal Unicode at src/inv_man_intake/emit/fact_file.py:459. An in-memory run on origin/main with \u201csoci\u00e9t\u00e9\u201d in the fee excerpt produced a fact whose embedded evidence_id was absent from run.json's evidence_refs.\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Inv-Man-Intake#1274](https://github.com/stranske/Inv-Man-Intake/issues/1274)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Reproduce the finding in `src/inv_man_intake/emit/evidence_objects.py:126`, `src/inv_man_intake/run.py` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/emit/evidence_objects.py:126`, `src/inv_man_intake/run.py`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `src/inv_man_intake/emit/evidence_objects.py:74`, `src/inv_man_intake/emit/fact_file.py` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/emit/evidence_objects.py:74`, `src/inv_man_intake/emit/fact_file.py`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:1b3139bd5a30af6be380286af1c9a884c4d6299544ad32ac7693af9f6b0e0540 -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1274 at head `a6cd8d8eaa484b228d999f8bb9ea2250492a133e` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): A valid management-fee tier is silently dropped when its excerpt exceeds 2,000 characters. The standalone emitter truncates the excerpt at src/inv_man_intake/emit/evidence_objects.py:126, but the fee join compares it with the full snippet and skips the fact on a miss at src/inv_man_intake/run.py:547. An in-memory run on origin/main with a two-tier deck emitted only one fee fact and left the other tier's standalone fact_ref pointing to a missing variable_id.\n\n### Further finding of the same reading\n\n- **high**: Fee evidence with non-ASCII text gets two different evidence IDs. The standalone encoder escapes Unicode at src/inv_man_intake/emit/evidence_objects.py:74, while the embedded encoder hashes literal Unicode at src/inv_man_intake/emit/fact_file.py:459. An in-memory run on origin/main with \u201csoci\u00e9t\u00e9\u201d in the fee excerpt produced a fact whose embedded evidence_id was absent from run.json's evidence_refs.\n\n1 further finding from the same reading was omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Inv-Man-Intake#1274 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [ ] Reproduce the finding in `src/inv_man_intake/emit/evidence_objects.py:126`, `src/inv_man_intake/run.py` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/emit/evidence_objects.py:126`, `src/inv_man_intake/run.py`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `src/inv_man_intake/emit/evidence_objects.py:74`, `src/inv_man_intake/emit/fact_file.py` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/emit/evidence_objects.py:74`, `src/inv_man_intake/emit/fact_file.py`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Claude.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1285 -->\n> **Source:** Issue #1285\n\nCloses #1285\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACvmrJWg",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAAC_QxhFg",
+          "name": "agents:tried-cursor",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 1292,
+      "title": "Claude bootstrap for #1285",
+      "updatedAt": "2027-01-02T00:15:02Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1292"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1284 -->\n\n### Source Issue #1284: Preserve both management-fee tiers in the packet profile summary\n\nBase: main\nHead: codex/issue-1284\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1284\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nWith the pinned Doc-Lineage dependency, per-document extraction preserves both fee rates and their pages: 1.75% during the commitment period and 1.25% thereafter. The packet summary keeps only the first value per key. The flat PDF control has one rate throughout. Durable step provenance is covered by #1265.\n\n<!-- orchestrator:lane-brief -->\nThis change depends on, or must be followed by, work in Doc-Lineage. Before you change code, write a short 'Cross-repo order' section in the PR body: which repo lands first, the exact version, commit or artifact the other side pins or consumes, and what the other repo must change after this merges (cross_repo_lane.py's barrier rule: source sealed before canary, canary green before the rest). Change only this repository; never open branches, issues or PRs elsewhere. If the other side is not ready, say what is missing instead of working around it.\n<!-- /orchestrator:lane-brief -->\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [#1265](https://github.com/stranske/Inv-Man-Intake/issues/1265)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Update `ManagerProfile` in `packet.py` to expose ordered fee steps with rates, labels, and attributable pages when available.\n- [ ] Implement schedule collection in `packet.py` using shared management-fee helpers, per-document step identities, and page evidence.\n- [ ] Add packet summary tests in `tests/test_packet_pipeline.py` for consumer access to ordered steps and flat-rate compatibility using the split-page PDF, flat control, and pinned Doc-Lineage dependency.\n\n#### Acceptance criteria\n- [ ] The split-page packet summary test in `tests/test_packet_pipeline.py` verifies that the profile returns 1.75% during the commitment period, then 1.25% thereafter, with distinct evidence pages.\n- [ ] The flat PDF control test in `tests/test_packet_pipeline.py` verifies that the profile returns its original single rate, and the per-document and durable field provenance checks pass.\n- [ ] The recorded regression run fails with first-value-only collection and passes with the fix restored.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\nWith the pinned Doc-Lineage dependency, per-document extraction preserves both fee rates and their pages: 1.75% during the commitment period and 1.25% thereafter. The packet summary keeps only the first value per key. The flat PDF control has one rate throughout. Durable step provenance is covered by #1265.\n\n<!-- orchestrator:lane-brief -->\nThis change depends on, or must be followed by, work in Doc-Lineage. Before you change code, write a short 'Cross-repo order' section in the PR body: which repo lands first, the exact version, commit or artifact the other side pins or consumes, and what the other repo must change after this merges (cross_repo_lane.py's barrier rule: source sealed before canary, canary green before the rest). Change only this repository; never open branches, issues or PRs elsewhere. If the other side is not ready, say what is missing instead of working around it.\n<!-- /orchestrator:lane-brief -->\n\n## Scope\n\nThe management-fee term in the unified `ManagerProfile` in `packet.py` and how packet consumers read the complete schedule.\n\n## Non-Goals\n\nDo not change single-rate scalar semantics, per-document evidence, or the step identities used by headless and SQLite paths.\n\n## Tasks\n\n- [ ] Update `ManagerProfile` in `packet.py` to expose ordered fee steps with rates, labels, and attributable pages when available.\n- [ ] Implement schedule collection in `packet.py` using shared management-fee helpers, per-document step identities, and page evidence.\n- [ ] Add packet summary tests in `tests/test_packet_pipeline.py` for consumer access to ordered steps and flat-rate compatibility using the split-page PDF, flat control, and pinned Doc-Lineage dependency.\n\n## Acceptance Criteria\n\n- [ ] The split-page packet summary test in `tests/test_packet_pipeline.py` verifies that the profile returns 1.75% during the commitment period, then 1.25% thereafter, with distinct evidence pages.\n- [ ] The flat PDF control test in `tests/test_packet_pipeline.py` verifies that the profile returns its original single rate, and the per-document and durable field provenance checks pass.\n- [ ] The recorded regression run fails with first-value-only collection and passes with the fix restored.\n\n## Implementation Notes\n\n`src/inv_man_intake/packet.py:55`, `src/inv_man_intake/packet.py:132`, `src/inv_man_intake/packet.py:249`, `src/inv_man_intake/extraction/management_fee_identity.py:12`, `tests/test_packet_pipeline.py:21`, `tests/emit/test_real_document_run.py:188`, `tests/emit/test_real_document_run.py:287`\n\n<!-- repo-review-item: stranske/Inv-Man-Intake#52f1cb0b4d54 -->\n\n<details>\n<summary>Original Issue</summary>\n\n```text\n## Why\n\nWith the pinned Doc-Lineage dependency, a two-page packet fixture produces fee fields of 1.75% during the commitment period and 1.25% thereafter. Both fields and pages survive per-document extraction. The top-level packet terms show just 1.75% because summary collection keeps the first value per key. A flat PDF control shows one fee throughout. Durable step provenance is already covered by #1265.\n\n## Scope\n\nThe management-fee term exposed by the unified `ManagerProfile` in `packet.py` and the contract for displaying a complete schedule to packet consumers.\n\n## Non-Goals\n\nKeep the existing single-rate scalar meaning, original per-document evidence, and the step identities already used by headless and SQLite paths.\n\n## Tasks\n\n- [ ] Represent known stepped management fees in the unified packet profile in step order, carrying each rate, label and attributable page when available.\n- [ ] Cover the packet-facing summary with the split-page PDF and a flat control using the pinned Doc-Lineage dependency.\n- [ ] Build the schedule from per-document step identities and page evidence using the shared management-fee helpers.\n- [ ] Keep the current flat-rate summary field compatible and exercise how a packet profile consumer reads ordered steps.\n\n## Acceptance Criteria\n\n- [ ] Ingesting the split-page fixture exposes both ordered rates and their distinct evidence locations in the packet-facing profile.\n- [ ] The flat input produces its original single rate, and the per-document and durable field provenance checks continue to pass.\n- [ ] Restore first-value-only schedule collection to show that the new packet regression fails, then restore the fix and record the passing run.\n\n## Implementation Notes\n\n- `src/inv_man_intake/packet.py:55`\n- `src/inv_man_intake/packet.py:132`\n- `src/inv_man_intake/packet.py:249`\n- `src/inv_man_intake/extraction/management_fee_identity.py:12`\n- `tests/test_packet_pipeline.py:21`\n- `tests/emit/test_real_document_run.py:188`\n- `tests/emit/test_real_document_run.py:287`\n\n<!-- repo-review-item: stranske/Inv-Man-Intake#52f1cb0b4d54 -->\n```\n</details>\n\n<!-- issue-pr-context:formatted-body:v1 {\"sha256\":\"3e5b63bfcc9c409b7c2b28a56376e321fbd29428fdda969ec023818a775a83ac\",\"workflows\":[\"agents-auto-pilot\",\"agents-issue-optimizer\",\"agents-63-issue-intake\",\"issue_formatter\",\"issue_optimizer\"]} -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1284 -->\n> **Source:** Issue #1284\n\nCloses #1284\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEEA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        }
+      ],
+      "number": 1290,
+      "title": "Codex bootstrap for #1284",
+      "updatedAt": "2027-01-01T23:54:00Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1290"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1282 -->\n\n### Source Issue #1282: Adversarial review follow-up: stranske/Inv-Man-Intake#1195 @ ef3695b\n\nBase: main\nHead: codex/issue-1282\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1282\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1195 at head `ef3695bd294d90489b49a495219cae95e60205c7` and returned BLOCKED (reviewer: claude). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.0): src/inv_man_intake/data/migrations/sql/0001_core_firm_fund_document.up.sql:32: In durable mode, an operator cannot ingest the same December report once for its monthly return and once for its annual return when both packages carry the same version date. The durable registry enforces `UNIQUE (fund_id, file_hash, version_date)`, and `_persist_accepted_bundle` inserts a new document row per package without handling that conflict. Before this change a report held only one readable return; now it holds two, and one bundle may not request both, so a second package is the only route. Fix: let one bundle entry request both frequencies, or reuse the existing document row when fund, hash and version date match.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Inv-Man-Intake#1195](https://github.com/stranske/Inv-Man-Intake/issues/1195)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `src/inv_man_intake/data/migrations/sql/0001_core_firm_fund_document.up.sql:32` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/data/migrations/sql/0001_core_firm_fund_document.up.sql:32`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [x] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:5a1269421caabc51702472a62dab556a8e6d23619d87a45b5af53546a9e38738 -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1195 at head `ef3695bd294d90489b49a495219cae95e60205c7` and returned BLOCKED (reviewer: claude). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.0): src/inv_man_intake/data/migrations/sql/0001_core_firm_fund_document.up.sql:32: In durable mode, an operator cannot ingest the same December report once for its monthly return and once for its annual return when both packages carry the same version date. The durable registry enforces `UNIQUE (fund_id, file_hash, version_date)`, and `_persist_accepted_bundle` inserts a new document row per package without handling that conflict. Before this change a report held only one readable return; now it holds two, and one bundle may not request both, so a second package is the only route. Fix: let one bundle entry request both frequencies, or reuse the existing document row when fund, hash and version date match.\n\n## Scope\n\nOnly the finding above, in the code stranske/Inv-Man-Intake#1195 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] Reproduce the finding in `src/inv_man_intake/data/migrations/sql/0001_core_firm_fund_document.up.sql:32` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `src/inv_man_intake/data/migrations/sql/0001_core_firm_fund_document.up.sql:32`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1282 -->\n> **Source:** Issue #1282\n\nCloses #1282\n\n<!-- pr-preamble:end -->\n\n<!-- closer-continuation:start -->\n## Continuation: upgrade of registries that already hold orphans\n\n**What blocked the previous attempt:** no check was failing; two review threads were still open while every task box was ticked, the Cursor runs stopped on \"out of usage\", and the last Codex run produced no output.\n\n- The upgrade to migration 0004 compares foreign key violations before and after the rebuild, inside one write transaction. Violations that were already there stay and no longer block the upgrade. A new one rolls the upgrade back, and the error names the child table and row.\n- The migration contract and its test now say that separate packages can register the same file version, and they list migration 0004. These two files were outside the recovery note's file list, but the remaining tasks name them.\n- The ingest test again asserts `fact[\"as_reported_value\"] == reported`. The expected values never changed: 0.06 monthly and 17.85 annual, in both ingest orders.\n\n**Tests run locally (Python 3.13)**\n\n- `python -m pytest -q --no-cov tests/data/test_migration_core_schema.py tests/data/test_migration_documentation.py`: 18 passed\n- `python -m pytest -q --no-cov tests/emit/test_real_document_annual_returns_run.py::test_durable_ingest_reads_both_return_frequencies_from_the_same_report`: 2 passed\n- `ruff check .`, `black --check --line-length 100` on the changed files, `mypy src`: clean\n\n**Deliberate breaks, each in a scratch copy**\n\n| Break | Result |\n|---|---|\n| Ignore the violations that existed before the rebuild | 2 failed: the existing-orphan and rollback tests |\n| Compare only the number of violations | 1 failed: the rollback test |\n| Do not keep row IDs in the copy | 2 failed: the existing-orphan and rollback tests |\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n<!-- closer-continuation:end -->\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEEA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        }
+      ],
+      "number": 1289,
+      "title": "Codex bootstrap for #1282",
+      "updatedAt": "2027-01-02T00:22:28Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1289"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1280 -->\n\n### Source Issue #1280: Adversarial review follow-up: stranske/Inv-Man-Intake#1204 @ 2a96b7b\n\nBase: main\nHead: codex/issue-1280\n\nSource: https://github.com/stranske/Inv-Man-Intake/issues/1280\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1204 at head `2a96b7bc50b8e2c8c9da24a73de547bf1db185ee` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): src/inv_man_intake/v1_smoke.py:1904 always takes the workbook\u2019s latest 12 months and ignores the deck\u2019s stated period end. An in-memory PDF/XLSX probe with a deck claiming 18.2% for 2024, workbook returns compounding to 7.02% for 2024, and 18.16% for 2025 produced escalate=false and a risk-adjusted score component of 1.0. Changing the deck to the correct 2024 figure triggered review and blocked scoring.\n\n### Further finding of the same reading\n\n- **high**: src/inv_man_intake/v1_smoke.py:1882 returns without escalation when there are fewer than 12 monthly rows, even when the workbook reader loaded a same-year annual return. A workbook with three monthly rows and a 7.0% annual row left an 18.4% deck claim eligible for scoring without annual-return review.\n\n3 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Inv-Man-Intake#1204](https://github.com/stranske/Inv-Man-Intake/issues/1204)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `src/inv_man_intake/v1_smoke.py:1904` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/v1_smoke.py:1904`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/inv_man_intake/v1_smoke.py:1882` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/v1_smoke.py:1882`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:03cfaa5553b5f2ee50b21a640e90b777262197a7b767025109650fc1e122a307 -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Inv-Man-Intake#1204 at head `2a96b7bc50b8e2c8c9da24a73de547bf1db185ee` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): src/inv_man_intake/v1_smoke.py:1904 always takes the workbook\u2019s latest 12 months and ignores the deck\u2019s stated period end. An in-memory PDF/XLSX probe with a deck claiming 18.2% for 2024, workbook returns compounding to 7.02% for 2024, and 18.16% for 2025 produced escalate=false and a risk-adjusted score component of 1.0. Changing the deck to the correct 2024 figure triggered review and blocked scoring.\n\n### Further finding of the same reading\n\n- **high**: src/inv_man_intake/v1_smoke.py:1882 returns without escalation when there are fewer than 12 monthly rows, even when the workbook reader loaded a same-year annual return. A workbook with three monthly rows and a 7.0% annual row left an 18.4% deck claim eligible for scoring without annual-return review.\n\n3 further findings from the same reading were omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Inv-Man-Intake#1204 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] Reproduce the finding in `src/inv_man_intake/v1_smoke.py:1904` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/v1_smoke.py:1904`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/inv_man_intake/v1_smoke.py:1882` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/inv_man_intake/v1_smoke.py:1882`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1280 -->\n> **Source:** Issue #1280\n\nCloses #1280\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEEA",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEVw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxEtQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDORbgIAs8AAAACZuxFPA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        }
+      ],
+      "number": 1286,
+      "title": "Codex bootstrap for #1280",
+      "updatedAt": "2027-01-02T00:24:49Z",
+      "url": "https://github.com/stranske/Inv-Man-Intake/pull/1286"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T00:24:51Z",
+      "databaseId": 53222594187,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53222594187"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T00:24:44Z",
+      "databaseId": 53222581488,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53222581488"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T00:24:41Z",
+      "databaseId": 53222576538,
+      "name": "Gate Fork Status Publisher",
+      "status": "queued",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53222576538"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T00:24:21Z",
+      "databaseId": 53222541027,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53222541027"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T00:24:12Z",
+      "databaseId": 53222524488,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Inv-Man-Intake/actions/runs/53222524488"
+    }
+  ]
+}

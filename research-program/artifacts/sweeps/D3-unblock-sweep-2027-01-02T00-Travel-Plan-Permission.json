@@ -1,0 +1,356 @@
+{
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACJpbOPQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACiIj0hw",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 1925,
+      "title": "Adversarial passed-review follow-up: stranske/Travel-Plan-Permission#1826 @ ca1bf12",
+      "updatedAt": "2027-01-01T22:11:34Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/1925"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACUd8gDw",
+          "name": "follow-up",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAADMe4zLw",
+          "name": "priority:medium",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 1923,
+      "title": "Finish PR #1922: chore(deps): refresh dependency lockfile",
+      "updatedAt": "2027-01-01T19:10:43Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/1923"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACUHugBQ",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACg4B0IA",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly repo review",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACiIj0hw",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACvmq9ZA",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        }
+      ],
+      "number": 1910,
+      "title": "Capture validation snapshots for committed portal manager decisions when configured",
+      "updatedAt": "2027-01-01T17:26:25Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/1910"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACg4B0IA",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly repo review",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACg4YVEw",
+          "name": "agents:auto-pilot-pause",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACiIj0hw",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACvmq9ZA",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        }
+      ],
+      "number": 1908,
+      "title": "Honor approved advance-booking exceptions in the offline HTML policy report",
+      "updatedAt": "2027-01-01T15:01:50Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/1908"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACUpcMwQ",
+          "name": "auto-merge-audit",
+          "description": "Records automated documentation merges",
+          "color": "0E8A16"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACrdsZwA",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1494,
+      "title": "Auto-merge audit log",
+      "updatedAt": "2026-11-18T06:14:28Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/1494"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACrdsZwA",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1238,
+      "title": "LangSmith fleet coverage \u2014 agent-automation",
+      "updatedAt": "2026-08-19T03:33:38Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/1238"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACrdsZwA",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1203,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-01T21:30:55Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/1203"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACrdsZwA",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 977,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:13:09Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/issues/977"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1925 -->\n\n### Source Issue #1925: Adversarial passed-review follow-up: stranske/Travel-Plan-Permission#1826 @ ca1bf12\n\nBase: main\nHead: codex/issue-1925\n\nSource: https://github.com/stranske/Travel-Plan-Permission/issues/1925\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Travel-Plan-Permission#1826 at head `ca1bf1283753f3462150e34920cc8306ae1c994e`. The review passed, and beside the verdict it names the following (reviewer: gemini). The code it names is still on main. It is a claim to verify, not a confirmed defect.\n\n- **medium** (confidence 0.9): src/travel_plan_permission/portal_receipt_store.py:466-470 and :310-317 only attach PortalExecutionBinding when draft.owner is not None, so every ordinary draft created via the unauthenticated browser form (POST /portal/draft), browser handoff (POST /portal/handoff/draft), or TPP_AUTH_MODE=static-token stores portal_binding=None and silently drops its manager approval/rejection decision after 64-draft LRU eviction (planner readback reverts from approved/rejected to status='draft' with empty approval_history); additionally, :164-171 (preserve_bound_submission) omits portal_resubmission on the prior.portal_binding branch, permanently 409-locking a live CHANGES_REQUESTED draft if edited and resubmitted after a failed record_portal_submission, and :92-115 (portal_proposal_version_for_draft) checks shared_with_other_draft only against non-evicted drafts without checking prior.request.payload['draft_id'], allowing a pre-upgrade draft to hijack and 404-lock an evicted sibling's shared portal-v1 execution.\n\n<!-- orchestrator:lane-brief -->\nScope check (Orchestrator triage)\nThe triage role, reading this issue against the open backlog, judged it `needs_scope`: The approval-loss and resubmission cases are actionable, but the legacy draft finding ends mid-sentence. Recover its full expected binding behavior before treating all three changes as one repair.\nSettle that point before you change code. Say in the PR body how you read it and why, keep the change inside the issue's Tasks, and if the issue cannot be done as written, say what is missing in the PR body instead of guessing.\n<!-- /orchestrator:lane-brief -->\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Travel-Plan-Permission#1826](https://github.com/stranske/Travel-Plan-Permission/issues/1826)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] List every separate fault the finding names in `src/travel_plan_permission/portal_receipt_store.py`, one box for each, in the pull request.\n- [x] Each of them in `src/travel_plan_permission/portal_receipt_store.py`: repaired, with a test of its own that fails before the repair; or shown not to be a defect, with the code or the test that proves it.\n\n#### Acceptance criteria\n- [ ] Every fault on the list has one or the other, and its tests pass with `python -m pytest` or `node --test`. A repair of only some of them does not close this issue.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel-passed:fcb5f2f83aa816b8aaf832acb3f7033773e33936a7cdc22d2229fe8feb199742 -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Travel-Plan-Permission#1826 at head `ca1bf1283753f3462150e34920cc8306ae1c994e`. The review passed, and beside the verdict it names the following (reviewer: gemini). The code it names is still on main. It is a claim to verify, not a confirmed defect.\n\n- **medium** (confidence 0.9): src/travel_plan_permission/portal_receipt_store.py:466-470 and :310-317 only attach PortalExecutionBinding when draft.owner is not None, so every ordinary draft created via the unauthenticated browser form (POST /portal/draft), browser handoff (POST /portal/handoff/draft), or TPP_AUTH_MODE=static-token stores portal_binding=None and silently drops its manager approval/rejection decision after 64-draft LRU eviction (planner readback reverts from approved/rejected to status='draft' with empty approval_history); additionally, :164-171 (preserve_bound_submission) omits portal_resubmission on the prior.portal_binding branch, permanently 409-locking a live CHANGES_REQUESTED draft if edited and resubmitted after a failed record_portal_submission, and :92-115 (portal_proposal_version_for_draft) checks shared_with_other_draft only against non-evicted drafts without checking prior.request.payload['draft_id'], allowing a pre-upgrade draft to hijack and 404-lock an evicted sibling's shared portal-v1 execution.\n\n<!-- orchestrator:lane-brief -->\nScope check (Orchestrator triage)\nThe triage role, reading this issue against the open backlog, judged it `needs_scope`: The approval-loss and resubmission cases are actionable, but the legacy draft finding ends mid-sentence. Recover its full expected binding behavior before treating all three changes as one repair.\nSettle that point before you change code. Say in the PR body how you read it and why, keep the change inside the issue's Tasks, and if the issue cannot be done as written, say what is missing in the PR body instead of guessing.\n<!-- /orchestrator:lane-brief -->\n\n## Scope\n\nOnly the finding above, in the code stranske/Travel-Plan-Permission#1826 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] List every separate fault the finding names in `src/travel_plan_permission/portal_receipt_store.py`, one box for each, in the pull request.\n- [x] Each of them in `src/travel_plan_permission/portal_receipt_store.py`: repaired, with a test of its own that fails before the repair; or shown not to be a defect, with the code or the test that proves it.\n\n## Acceptance criteria\n\n- [ ] Every fault on the list has one or the other, and its tests pass with `python -m pytest` or `node --test`. A repair of only some of them does not close this issue.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1925 -->\n> **Source:** Issue #1925\n\nCloses #1925\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACJpbOPQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTEHk7w",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTEHmLw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACZZhOiQ",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 1926,
+      "title": "Codex bootstrap for #1925",
+      "updatedAt": "2027-01-02T00:15:38Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/pull/1926"
+    },
+    {
+      "body": "## Dependency Refresh\n\nThis PR updates the dependency lockfile generated by `uv pip compile`.\n\n### Changes\n- Regenerated `requirements.lock` with all extras (dev, ocr, orchestration, postgres)\n- Verified that `scripts/check_local_env_freshness.py` is available for local `.venv` drift checks\n\n### Compile Command\n```bash\nuv pip compile --upgrade pyproject.toml --extra dev --extra ocr --extra orchestration --extra postgres --universal -o requirements.lock\n```\n\n### Local Environment Follow-Up\nAfter pulling this PR locally, run:\n\n```bash\npython scripts/check_local_env_freshness.py --check\n```\n\nIf it reports stale packages, refresh the local virtualenv from the\nupdated lock file:\n\n```bash\nuv pip install --python .venv/bin/python -r requirements.lock\n```\n\n### Verification\n- [ ] CI passes\n- [ ] `python scripts/check_local_env_freshness.py --check` passes locally after environment refresh\n- [ ] No breaking changes in dependencies\n\n---\n*This PR was automatically created by the Dependency Refresh workflow.*\n\n### Closer verification on `296e647`\n\n- Python CI 3.13\u20133.15 and Gate failed. The Python 3.13 log shows all eight PP4 and PP8 cases returned HTTP 405 with `Allow: GET, HEAD`. The route contract expects `Allow: GET`.\n- `.venv/bin/python -m pytest -q tests/python/test_product_contract.py -k test_product_contract_read_routes_reject_mutating_requests` exited 127 with `no such file or directory: .venv/bin/python`.\n- `uv pip install --python .venv/bin/python -r requirements.lock` exited 2 with `No virtual environment or system Python installation found for path .venv/bin/python`.\n- `.venv/bin/python scripts/check_local_env_freshness.py --check` exited 127 with `no such file or directory: .venv/bin/python`.\n- Deliberate-break comparison remains pending. The current CI failure establishes the failing baseline. The one-writer rule assigns the FastAPI 0.169.0 candidate and lockfile compilation to `maint-auto-update-pypi-versions.yml`.\n\nCloses #1923\n<!-- closer-core/v1 orphan-tracked-by=stranske/Travel-Plan-Permission#1923 -->\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1923 -->\n> **Source:** Issue #1923\n\nCloses #1923\n\n<!-- pr-preamble:end -->\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nPR #1922 (chore(deps): refresh dependency lockfile) is still wanted: closer-core judged its changes worth keeping, but it did not reach a mergeable head, and it named no issue, so no lane drove it. The six other updates are worth retaining because the observed failures are confined to PP4 and PP8, and the reduced head must independently pass the targeted cases, freshness check, and Gate.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Travel-Plan-Permission#1922](https://github.com/stranske/Travel-Plan-Permission/issues/1922)\n- [#1922](https://github.com/stranske/Travel-Plan-Permission/issues/1922)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [ ] Run the PP4 and PP8 contract cases in `tests/python/test_product_contract.py` with the six retained updates in `requirements.lock`.\n- [ ] Install the reduced lock with `uv pip install --python .venv/bin/python -r requirements.lock`, then run `.venv/bin/python scripts/check_local_env_freshness.py --check`.\n- [ ] Run the Python 3.13\u20133.15 matrix and `Gate` on the exact reduced head of `maint/dependency-refresh`.\n\n#### Acceptance criteria\n- [ ] `gh run list --branch maint/dependency-refresh --repo stranske/Travel-Plan-Permission` shows a `success` conclusion for the latest required CI run, and GitHub reports PR #1922 as mergeable.\n- [ ] `.venv/bin/python -m pytest -q tests/python/test_product_contract.py -k test_product_contract_read_routes_reject_mutating_requests` exits with status 0, with both PP4 and PP8 passing and all six retained updates present in `requirements.lock`.\n- [ ] After installing the reduced lock, `.venv/bin/python scripts/check_local_env_freshness.py --check` exits with status 0.\n- [ ] Every Python 3.13\u20133.15 matrix job and `Gate` conclude with `success` for the exact reduced PR head.\n\n**Head SHA:** 296e647562050cccfa83a1dfce767a6a672d3e50\n**Latest Runs:** \u274c failure \u2014 Gate\n**Required:** gate: \u274c failure\n\n| Workflow / Job | Result | Logs |\n|----------------|--------|------|\n| Agents Gate Followups | \u2705 success | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086763412) |\n| Autofix | \u2705 success | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086763294) |\n| Claude Code Review (Opt-in) | \u23ed\ufe0f skipped | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086762700) |\n| Create New PR from Verification | \u23ed\ufe0f skipped | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086763045) |\n| Cross-Repo Smoke | \u23ed\ufe0f skipped | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086145331) |\n| Gate | \u274c failure | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086145254) |\n| Health 45 Agents Guard | \u2705 success | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086762964) |\n| Interop self-check | \u2705 success | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086144930) |\n| Portal PostgreSQL Integration | \u2705 success | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086144922) |\n| PR 46 Dependency Repair Contract | \u23ed\ufe0f skipped | Last completed result; current run in PR checks |\n| Verifier PR #1922 head=296e647562050cccfa83a1dfce767a6a672d3e50 mode=label | \u23ed\ufe0f skipped | [View run](https://github.com/stranske/Travel-Plan-Permission/actions/runs/53086763323) |\n<!-- auto-status-summary:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACThBMHw",
+          "name": "automated",
+          "description": "Automated sync from Workflows",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTyIWkw",
+          "name": "dependencies",
+          "description": "",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACW3R9DA",
+          "name": "autofix:escalated",
+          "description": "",
+          "color": "ededed"
+        }
+      ],
+      "number": 1922,
+      "title": "chore(deps): refresh dependency lockfile",
+      "updatedAt": "2027-01-01T19:13:12Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/pull/1922"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1910 -->\n\n### Source Issue #1910: Capture validation snapshots for committed portal manager decisions when configured\n\nBase: main\nHead: cursor/issue-1910\n\nSource: https://github.com/stranske/Travel-Plan-Permission/issues/1910\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n`docs/audit-trail.md:5-11,25-29` says a `ValidationSnapshotStore` records each approval decision, but `apply_review_action` (`src/travel_plan_permission/review_workflow.py:141-175`) passes no `snapshot_store`. Portal decisions retain a status event without the inputs or rule results needed for recheck. Direct capture in `models.py:536-548` writes before commit and computes missing results without waivers, so an approved advance-booking exception can recheck as a blocking `ADV-001`.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [#1918](https://github.com/stranske/Travel-Plan-Permission/issues/1918)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Update `docs/audit-trail.md` with the opt-in `SNAPSHOT_DIR` setting, disabled default, and failed-publication recovery.\n- [x] Implement capture of decision inputs, policy version, and effective validation results in `apply_manager_review_action` (`src/travel_plan_permission/http_service.py:918-973`) so they commit with the review. Update `validation_snapshot_for_manager_review` in `src/travel_plan_permission/snapshots.py` to use a copy or defer changes to `review.trip_plan.validation_results` until commit succeeds.\n- [x] Implement idempotent publication through `ValidationSnapshotStore.append` (`src/travel_plan_permission/snapshots.py:215-229`), retaining failed writes in persisted state for retry.\n- [x] Update result derivation in `src/travel_plan_permission/models.py:536-548` and `ValidationSnapshotStore.recheck` to use `apply_exception_waivers`.\n- [x] Add approve, reject, and `request_changes` tests in `tests/python/test_http_service.py` that read entries with `load_trip_snapshots`.\n- [x] Add separate portal-state commit and snapshot-write failure tests in `tests/python/test_http_service.py`; reopen the store and assert that a failed commit leaves the review plan\u2019s `validation_results` unchanged.\n- [x] Add fixed-date recheck cases for approved and pending advance-booking exceptions in `tests/python/test_snapshots.py`.\n- [x] Add a test in `tests/python/test_snapshots.py` that builds a `ValidationSnapshot` from `tests/fixtures/validation_snapshots/exception_history_trip_plan.json` with `snapshot_from_plan` and appends it through `ValidationSnapshotStore.append`.\n- [ ] Update no-argument `ValidationSnapshotStore()` callers found by `grep` to pass `base_path` where they do not use `SNAPSHOT_DIR`; retain the `ValueError` when neither is set.\n- [ ] Fix PR #1918 review findings on its existing head branch. List threads with GraphQL `pullRequest.reviewThreads` (`isResolved: false`, `isOutdated: false`), address each in code or reply with rationale, and resolve it.\n- [x] Run all checks listed in Acceptance Criteria, including `pytest tests/python/test_snapshots.py tests/python/test_http_service.py tests/python/test_portal_receipt_api.py -m 'not slow' -q`, against the PR #1918 changes, then commit and push to the same head branch.\n- [x] Finish the remaining work: Continue the existing branch of PR #1918 in stranske/Travel-Plan-Permission; do not open a new PR or rewrite finished work. 1) List the threads with: gh api graphql -f query='query { repository(owner:\"stranske\", name:\"Travel-Plan-Permission\") { pullRequest(number:1918) { reviewThreads(first:100) { nodes { id isResolved isOutdated path line comments(first:20) { nodes { databaseId body } } } } } } }'. 2) For each thread with isResolved=false and isOutdated=false (merge_guard counted 5), check the claim against current code. If valid, fix it and add a regression test in tests/python/test_snapshots.py or tests/python/test_http_service.py; if not, reply with a specific rationale citing file and line. Post replies with gh api repos/stranske/Travel-Plan-Permission/pulls/1918/comments/<databaseId>/replies -f body='...'. After the fix is pushed or the rationale is posted, resolve the thread with the GraphQL mutation resolveReviewThread(input:{threadId:\"<id>\"}). If the token cannot resolve threads, say so in a PR comment and list the thread ids. 3) In src/travel_plan_permission/snapshots.py flush_pending_validation_snapshots, log a warning with the trip_id and exception when snapshot_store.append fails, keep the entry pending, and test it with caplog. 4) In the same file, inspect how PolicyValidator.validate_plan defaults reference_date. If it uses today's date, make validation_snapshot_for_manager_review pass review.updated_at.date(), and make recheck defaul\n- [ ] All seven unresolved, non-outdated PR #1918 review threads are resolved with a code fix or a reply with rationale.\n- [ ] The remaining criteria are confirmed by named tests, and the listed black, ruff and pytest commands pass.\n- [x] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: Opt-in SNAPSHOT_DIR resolution and the ValueError when ValidationSnapshotStore has no base_path or SNAPSHOT_DIR (snapshots.py); Manager-decision snapshot capture with rollback in PlannerProposalStore.apply_manager_review_action (http_service.py); The durable pending_validation_snapshots queue with flush on open and after each decision (http_service.py, persistence/serialization.py, snapshots.py); Idempotent, exclusive-create publication in ValidationSnapshotStore.append; Waiver-aware capture and recheck, including TripPlan.record_approval_decision (snapshots.py, models.py); The exception-history fixture, the tests in test_snapshots.py and test_http_service.py, and the docs/audit-trail.md update; Before merge: read each of the five active PR #1918 review threads, fix the code or reply with a rationale, then resolve it. If a thread asks for the logging or recheck-date change in the follow-up, make that change here and drop it from the follow-up.. Remove everything else that is unfinished or broken. The capture, rollback and recovery code reads as finished and correct, so the branch should be kept and merged once its five open review threads are each fixed or answered.\n- [ ] Finish the remaining work: What keeps it from merging: checks failure, merge state behind. The last judge of this PR said: The capture, rollback and recovery code reads as finished and correct, so the branch should be kept and merged once its five open review threads are each fixed or answered.\n- [ ] Clear what keeps this pull request from merging: checks failure, merge state behind. If the branch still holds work that is unfinished or broken, take that out and keep the finished part\n- [ ] For every open review remark: fix it in the code, push, reply with the commit, then resolve it. Never resolve a remark without a pushed fix. If a remark is wrong, reply why and leave it open\n- [ ] If the branch is behind main or conflicts with it, merge main into it (never rebase) and keep both sides' changes\n- [ ] Make every check of this pull request green on the new head\n- [ ] Finish the remaining work: What keeps it from merging: checks failure, merge state behind. The last judge of this PR said: The capture, rollback and recovery code reads as finished and correct, so the branch should be kept and merged once its five open review threads are each fixed or answered. An earlier agent already tried and did not clear it: look at this branch's last commits first.\n\n#### Acceptance criteria\n- [ ] With capture enabled, approve, reject, and `request_changes` each produce one verifiable entry with the expected decision, inputs, policy version, and results.\n- [ ] A failed review commit leaves no snapshot or transition and does not change the review plan\u2019s `validation_results`. A failed snapshot write after commit yields exactly one chain entry after restart and retry, with no duplicate decision or event.\n- [ ] With `SNAPSHOT_DIR` unset, the same decisions preserve current audit behavior and create no snapshot files.\n- [ ] An approved exception leaves `ADV-001` visible and non-blocking in capture and recheck, with no reported change; a pending exception remains blocking.\n- [ ] The exception-history fixture test verifies that the compact JSON written by `ValidationSnapshotStore.append` is at most 10240 bytes.\n- [ ] No `ValidationSnapshotStore()` caller depends on the removed `cwd/snapshots` default; construction without `base_path` or `SNAPSHOT_DIR` raises `ValueError`.\n- [ ] All seven unresolved, non-outdated PR #1918 review threads are resolved with a code fix or a reply with rationale.\n- [ ] `black --check --line-length 100 --exclude '(\\.workflows-lib|node_modules)' .`, `ruff check tests/python/test_http_service.py tests/python/test_snapshots.py`, and `pytest tests/python/test_snapshots.py tests/python/test_http_service.py tests/python/test_portal_receipt_api.py -m 'not slow' -q` pass.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\n`docs/audit-trail.md:5-11,25-29` says validation snapshots record each approval decision when a `ValidationSnapshotStore` is provided. The portal cannot provide one: `apply_review_action` (`src/travel_plan_permission/review_workflow.py:141-175`) passes no `snapshot_store`, so manager decisions keep a status event without the inputs or rule results needed for a recheck. Direct capture in `models.py:536-548` appends immediately, before a portal commit, and computes missing results without exception waivers; an approved advance-booking exception then rechecks as a blocking `ADV-001`.\n\n## Scope\n\n- `http_service.py`: opt-in capture for portal manager decisions when `SNAPSHOT_DIR` is explicitly set; unchanged when unset.\n- `http_service.py` and `snapshots.py`: publish only committed decisions, idempotently, with failed publication retained for retry.\n- `models.py` and `snapshots.py`: apply the same waiver adjustment to captured and rechecked results.\n\n## Non-Goals\n\n- Do not raise the 10 KB snapshot limit.\n- Do not change the SQLite audit-event format.\n- Do not add signatures or external anchoring.\n- Do not backfill snapshots for past decisions.\n\n## Tasks\n\n- [ ] Document the opt-in `SNAPSHOT_DIR` service setting, disabled default and failed-publication recovery in `docs/audit-trail.md`.\n- [ ] Capture decision inputs, policy version and effective validation results inside `apply_manager_review_action` (`src/travel_plan_permission/http_service.py:918-973`) so they commit with the review.\n- [ ] Publish committed snapshots through `ValidationSnapshotStore.append` (`src/travel_plan_permission/snapshots.py:215-229`) idempotently, keeping failed writes pending in persisted state.\n- [ ] Apply `apply_exception_waivers` when deriving results in `src/travel_plan_permission/models.py:536-548` and in `ValidationSnapshotStore.recheck`, with a fixed evaluation date in tests.\n- [ ] Add HTTP tests in `tests/python/test_http_service.py` for approve, reject and request_changes that read entries with `load_trip_snapshots`.\n- [ ] Inject state-persistence and snapshot-write failures separately in `tests/python/test_http_service.py`, then reopen the store.\n- [ ] Add approved and pending advance-booking exception recheck cases to `tests/python/test_snapshots.py`.\n\n## Acceptance Criteria\n\n- [ ] With capture enabled, approve, reject and request_changes each produce one verifiable entry with the correct decision, policy version and results, and an exception-history fixture fits the 10 KB cap.\n- [x] A failed review commit leaves no snapshot and no transition; a failed file write after commit yields exactly one chain entry after restart and retry, with no duplicate decision or event.\n- [x] With `SNAPSHOT_DIR` unset, the same decisions keep current audit behavior and create no snapshot files.\n- [x] An approved exception leaves `ADV-001` visible and non-blocking in capture and recheck with no reported change; a pending one stays blocking.\n- [x] The snapshot, HTTP, and portal receipt suites pass together under `pytest tests/python/test_snapshots.py tests/python/test_http_service.py tests/python/test_portal_receipt_api.py`.\n\n## Implementation Notes\n\n- `src/travel_plan_permission/review_workflow.py:141-175` - decision application.\n- `src/travel_plan_permission/models.py:497-548` - existing capture.\n- `src/travel_plan_permission/snapshots.py:139-229` - store, chain and append.\n- `src/travel_plan_permission/http_service.py:871-973` - manager review persistence.\n- `src/travel_plan_permission/http_service.py:1204-1231` - audit outbox commit.\n- `src/travel_plan_permission/exception_waivers.py:16-58` - waiver helper.\n- `src/travel_plan_permission/policy_api.py:1237,1543` - service waiver calls.\n- `tests/python/test_snapshots.py:44-75,134-157`, `tests/python/test_audit.py:1040-1077`.\n- `tests/python/test_policy_api.py:559-613`, `tests/fixtures/planner_integration/proposal_submission.json`.\n- `docs/audit-trail.md`, `docs/exception-policy.md`.\n\n<!-- repo-review-item: stranske/Travel-Plan-Permission#90b74ab5bbcb -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Cursor.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1910 -->\n> **Source:** Issue #1910\n\nCloses #1910\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTEHk7w",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTEHmLw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACZZhORg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACZZhOiQ",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACvmq9ZA",
+          "name": "agent:cursor",
+          "description": "Assign to Cursor agent (cursor-agent CLI)",
+          "color": "00b8d9"
+        }
+      ],
+      "number": 1918,
+      "title": "Cursor bootstrap for #1910",
+      "updatedAt": "2027-01-01T23:33:29Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/pull/1918"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:1908 -->\n\n### Source Issue #1908: Honor approved advance-booking exceptions in the offline HTML policy report\n\nBase: main\nHead: cursor/issue-1908\n\nSource: https://github.com/stranske/Travel-Plan-Permission/issues/1908\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n`docs/local-first-delivery.md` and `docs/exception-policy.md:17-31` say an approved `advance_booking` exception waives `ADV-001`. For a trip booked three days ahead, `check_trip_plan` and `get_policy_snapshot` returned `pass`, but the offline report used raw validator results and printed `BLOCKED` and `ADV-001 FAILED`.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [#1916](https://github.com/stranske/Travel-Plan-Permission/issues/1916)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Add a short-notice internal-plan test in `tests/python/test_local_first_delivery.py` using `tests/fixtures/planner_integration/proposal_submission.json`; compare the report with `check_trip_plan` and `get_policy_snapshot` for a pending exception.\n- [ ] Update that test to cover `ExceptionRequest.approve`, including the CLI and HTML verdicts and the `ADV-001` waiver row.\n- [x] Update `evaluate_plan` in `scripts/render_policy_report.py:44-55` to call `apply_exception_waivers` on the validation results.\n- [x] Add rejected-exception and missing-fare-evidence controls to `tests/python/test_local_first_delivery.py`.\n- [x] Fix `PROPOSAL_FIXTURE` in `tests/python/test_local_first_delivery.py` if the tests fixture is missing: use `ROOT / \"src\" / \"travel_plan_permission\" / \"fixtures\" / \"planner_integration\" / \"proposal_submission.json\"` or copy the fixture to the tests path, whichever matches existing references found by `grep -rn proposal_submission.json`.\n- [ ] Update the PR branch to remove `agents/cursor-1908.md`.\n- [x] Test with `pytest tests/python/test_local_first_delivery.py tests/python/test_policy_api.py`; fix failures attributable to the new tests or `scripts/render_policy_report.py` in those files.\n- [x] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: Import and call apply_exception_waivers in evaluate_plan in scripts/render_policy_report.py; Repoint PROPOSAL_FIXTURE to tests/fixtures/planner_integration/proposal_submission.json; Regression tests for approved, pending, rejected and missing-fare-evidence cases, plus the shared-helper call test, in tests/python/test_local_first_delivery.py. Remove everything else that is unfinished or broken. The waiver change and its tests look complete and correct in the diff, and the known blockers are a stray bootstrap file and one unresolved review thread.\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge state behind, merge refused: 1 active non-outdated review thread(s) remain. The merge check said: 1 active non-outdated review thread(s) remain The last judge of this PR said: The waiver change and its tests look complete and correct in the diff, and the known blockers are a stray bootstrap file and one unresolved review thread.\n- [ ] Clear what keeps this pull request from merging: checks success, merge state behind, merge refused: 1 active non-outdated review thread(s) remain. If the branch still holds work that is unfinished or broken, take that out and keep the finished part\n- [ ] For every open review remark: fix it in the code, push, reply with the commit, then resolve it. Never resolve a remark without a pushed fix. If a remark is wrong, reply why and leave it open\n- [ ] If the branch is behind main or conflicts with it, merge main into it (never rebase) and keep both sides' changes\n- [ ] Make every check of this pull request green on the new head\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 1 active non-outdated review thread(s) remain. The merge check said: 1 active non-outdated review thread(s) remain The last judge of this PR said: The waiver change and its tests look complete and correct in the diff, and the known blockers are a stray bootstrap file and one unresolved review thread. An earlier agent already tried and did not clear it: look at this branch's last commits first.\n- [ ] Clear what keeps this pull request from merging: checks success, merge refused: 1 active non-outdated review thread(s) remain. If the branch still holds work that is unfinished or broken, take that out and keep the finished part\n\n#### Acceptance criteria\n- [ ] When approved `ADV-001` is the only violation, the CLI and HTML show `COMPLIANT` and the `ADV-001` row shows the waiver reason with a non-failed outcome.\n- [x] Pending and rejected exceptions remain `BLOCKED`.\n- [x] Removing fare evidence from the approved case still blocks both the report and `check_trip_plan`.\n- [x] `rg -n \"apply_exception_waivers\" scripts/render_policy_report.py` shows the import and call.\n- [ ] `PROPOSAL_FIXTURE` resolves to an existing file, and `agents/cursor-1908.md` is absent.\n- [ ] `pytest tests/python/test_local_first_delivery.py tests/python/test_policy_api.py` exits 0.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\n`docs/local-first-delivery.md` (Parity with hosted portal drafts) and `docs/exception-policy.md:17-31` say an approved `advance_booking` exception releases `ADV-001`. `check_trip_plan` and `get_policy_snapshot` apply `apply_exception_waivers` (`src/travel_plan_permission/policy_api.py:1233-1241,1538-1549`), but `scripts/render_policy_report.py:44-55` returns raw validator results. With a three-day-notice trip and an approved exception, both planner checks returned `pass` while the offline report printed `BLOCKED` and `ADV-001 FAILED`. Users without a hosted service get the opposite verdict.\n\n## Scope\n\n- `scripts/render_policy_report.py`: apply the shared waiver in `evaluate_plan`, so the CLI verdict, HTML verdict and rule rows all use it.\n- `scripts/render_policy_report.py`: keep the waived violation and its reason visible as non-blocking.\n- `tests/python/test_local_first_delivery.py`: add parity tests.\n\n## Non-Goals\n\n- Do not grant or edit exception approvals offline.\n- Do not weaken `fare_evidence`, `BUD-001`, `fare_comparison` or other unrelated rules.\n- Do not require a service connection.\n- Do not change the waiver mapping in `exception_waivers.py`.\n\n## Tasks\n\n- [x] Add a short-notice internal-plan test in `tests/python/test_local_first_delivery.py` built from `tests/fixtures/planner_integration/proposal_submission.json`, comparing the report with `check_trip_plan` and `get_policy_snapshot` for a pending exception.\n- [x] Extend that `tests/python/test_local_first_delivery.py` case with `ExceptionRequest.approve` and assert the CLI output and HTML say `COMPLIANT`.\n- [x] Call `apply_exception_waivers` (`src/travel_plan_permission/exception_waivers.py:16-58`) on the validation results in `evaluate_plan` (`scripts/render_policy_report.py:44-55`).\n- [x] Assert in `tests/python/test_local_first_delivery.py` that the `ADV-001` row shows the waiver message and a non-failed outcome.\n- [x] Add rejected-exception and missing-fare-evidence controls to `tests/python/test_local_first_delivery.py`.\n\n## Acceptance Criteria\n\n- [x] A local delivery regression test shows `COMPLIANT` in CLI output and HTML when approved `ADV-001` is the only violation, with a visible non-blocking waiver explanation.\n- [x] Pending and rejected exceptions remain `BLOCKED`.\n- [x] Removing fare evidence from the approved case still blocks both the report and `check_trip_plan`.\n- [x] `rg -n \"apply_exception_waivers\" scripts/render_policy_report.py` shows the shared helper is used.\n- [ ] The local report and shared policy API suites pass together under `pytest tests/python/test_local_first_delivery.py tests/python/test_policy_api.py`.\n\n## Implementation Notes\n\n- `scripts/render_policy_report.py:44-73` - evaluation and verdict.\n- `scripts/render_policy_report.py:118-128,184-190` - HTML and CLI output.\n- `src/travel_plan_permission/exception_waivers.py:10-58` - shared helper.\n- `src/travel_plan_permission/policy_api.py:1233-1241,1538-1549` - service call sites.\n- `tests/python/test_local_first_delivery.py:134-161,255-342` - parity tests.\n- `tests/python/test_policy_api.py:549-613` - waiver cases.\n- `tests/fixtures/planner_integration/proposal_submission.json` - input.\n- `docs/local-first-delivery.md`, `docs/exception-policy.md` - stated behavior.\n\n<!-- repo-review-item: stranske/Travel-Plan-Permission#183094c71efa -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Cursor.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:1908 -->\n> **Source:** Issue #1908\n\nCloses #1908\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTEHk7w",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTEHmLw",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACTENvMQ",
+          "name": "autofix:patch",
+          "description": "Autofix patch available",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACZZhORg",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOPrFQ5c8AAAACZZhOiQ",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 1916,
+      "title": "Cursor bootstrap for #1908",
+      "updatedAt": "2027-01-01T23:35:56Z",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/pull/1916"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T00:23:49Z",
+      "databaseId": 53222484986,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/53222484986"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T00:19:03Z",
+      "databaseId": 53221957533,
+      "name": "Auto-merge documentation PRs",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/53221957533"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T00:18:43Z",
+      "databaseId": 53221923702,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/53221923702"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T00:13:34Z",
+      "databaseId": 53221359263,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/53221359263"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T00:12:08Z",
+      "databaseId": 53221204946,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Travel-Plan-Permission/actions/runs/53221204946"
+    }
+  ]
+}

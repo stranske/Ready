@@ -1,0 +1,258 @@
+{
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzRQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KA2g",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 2725,
+      "title": "Adversarial review follow-up: stranske/Portable-Alpha-Extension-Model#2695 @ 2c426d5",
+      "updatedAt": "2027-01-01T20:22:17Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2725"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzRQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KA2g",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 2724,
+      "title": "Adversarial review follow-up: stranske/Portable-Alpha-Extension-Model#2675 @ 84482b7",
+      "updatedAt": "2027-01-01T21:34:07Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2724"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KBCg",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAAClStq2w",
+          "name": "priority:low",
+          "description": "Low-priority weekly repo-review work",
+          "color": "0e8a16"
+        }
+      ],
+      "number": 2720,
+      "title": "Results page reports every Explain Results failure as a missing .[llm] install",
+      "updatedAt": "2026-12-31T17:24:17Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2720"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACg4KBCg",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAAClStq2w",
+          "name": "priority:low",
+          "description": "Low-priority weekly repo-review work",
+          "color": "0e8a16"
+        }
+      ],
+      "number": 2718,
+      "title": "Preserve unavailable metric deltas through fleet serialization for withheld Results",
+      "updatedAt": "2026-12-31T17:24:13Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2718"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACrdsv3g",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1958,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-01T20:58:03Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/1958"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACrdsv3g",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 1707,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:12:44Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/issues/1707"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2725 -->\n\n### Source Issue #2725: Adversarial review follow-up: stranske/Portable-Alpha-Extension-Model#2695 @ 2c426d5\n\nBase: main\nHead: codex/issue-2725\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2725\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Portable-Alpha-Extension-Model#2695 at head `2c426d57a6d6035db0660de8aedc03bfdd246995` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): pa_core/llm/compare_runs.py:389 matches raw sweep values within a numeric tolerance even when the model interprets them as materially different inputs. The share normalizer converts 2.0 to 0.02 and leaves 1.9999999999 unchanged (pa_core/share_utils.py:23). In two real SweepRunner runs, compare_runs paired those theta_extpa points, returned success, and compared tracking error of 1.103% against 1.922%. The matching parameter point was absent from the prior run.\n\n### Further finding of the same reading\n\n- **high**: pa_core/llm/compare_runs.py:434 ignores the effective CLI sweep mode stored in cli_args.mode. With a YAML config declaring returns and a CLI override of --mode alpha_shares, comparing a real alpha-shares sweep to itself was withheld because the matcher demanded return and volatility columns that the sweep never produces.\n\n3 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Portable-Alpha-Extension-Model#2695](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2695)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23` against current main (a failing test, or a cited code path).\n- [x] Fix it in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `pa_core/llm/compare_runs.py:434` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `pa_core/llm/compare_runs.py:434`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:665f3ae7af23efa94bbe96dacab54350224f68c39ede6e29b14de270fadc386e -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Portable-Alpha-Extension-Model#2695 at head `2c426d57a6d6035db0660de8aedc03bfdd246995` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): pa_core/llm/compare_runs.py:389 matches raw sweep values within a numeric tolerance even when the model interprets them as materially different inputs. The share normalizer converts 2.0 to 0.02 and leaves 1.9999999999 unchanged (pa_core/share_utils.py:23). In two real SweepRunner runs, compare_runs paired those theta_extpa points, returned success, and compared tracking error of 1.103% against 1.922%. The matching parameter point was absent from the prior run.\n\n### Further finding of the same reading\n\n- **high**: pa_core/llm/compare_runs.py:434 ignores the effective CLI sweep mode stored in cli_args.mode. With a YAML config declaring returns and a CLI override of --mode alpha_shares, comparing a real alpha-shares sweep to itself was withheld because the matcher demanded return and volatility columns that the sweep never produces.\n\n3 further findings from the same reading were omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Portable-Alpha-Extension-Model#2695 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] Reproduce the finding in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23` against current main (a failing test, or a cited code path).\n- [x] Fix it in `pa_core/llm/compare_runs.py:389`, `pa_core/share_utils.py:23`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `pa_core/llm/compare_runs.py:434` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `pa_core/llm/compare_runs.py:434`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2725 -->\n> **Source:** Issue #2725\n\nCloses #2725\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzRQ",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACZZhVKw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 2727,
+      "title": "Codex bootstrap for #2725",
+      "updatedAt": "2027-01-02T00:07:04Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2727"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:related-issue:2724 -->\n\n### Source Issue #2724: Adversarial review follow-up: stranske/Portable-Alpha-Extension-Model#2675 @ 84482b7\n\nBase: main\nHead: codex/issue-2724\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2724\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Portable-Alpha-Extension-Model#2675 at head `84482b7cf8197263a748b85616efed8777417bd6` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): scripts/check_lock_minimum_release_age.py:296\u2013323 still accepts a PR-supplied uv.lock timestamp when PyPI times out, returns an HTTP error, or supplies no usable timestamp. A matching requirements.lock pin is deduplicated at lines 229\u2013231, so the 72-hour check can pass without independent verification. A read-only replay of #2659 with PyPI unavailable passed all 147 changed pins once their lockfile timestamps were old enough. The existing dual-lockfile regression only verifies rejection when PyPI returns a young timestamp.\n\n### Further finding of the same reading\n\n- **medium**: scripts/check_lock_minimum_release_age.py:265\u2013276 and :309\u2013311 replace the locked artifact's timestamp with the earliest upload for the entire PyPI version. An older distribution can now make Gate accept a newly uploaded locked artifact that the previous checker would have rejected. A replay with mocked earlier PyPI timestamps confirmed this change in behavior.\n\n2 further findings from the same reading were omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Portable-Alpha-Extension-Model#2675](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2675)\n- [#2659](https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2659)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `scripts/check_lock_minimum_release_age.py:296` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/check_lock_minimum_release_age.py:296`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `scripts/check_lock_minimum_release_age.py:265` against current main (a failing test, or a cited code path).\n- [x] Fix it in `scripts/check_lock_minimum_release_age.py:265`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:597090bc4899030e99d26033332afed1c75b3297247ab1eab977b697c0d9292b -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Portable-Alpha-Extension-Model#2675 at head `84482b7cf8197263a748b85616efed8777417bd6` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.99): scripts/check_lock_minimum_release_age.py:296\u2013323 still accepts a PR-supplied uv.lock timestamp when PyPI times out, returns an HTTP error, or supplies no usable timestamp. A matching requirements.lock pin is deduplicated at lines 229\u2013231, so the 72-hour check can pass without independent verification. A read-only replay of #2659 with PyPI unavailable passed all 147 changed pins once their lockfile timestamps were old enough. The existing dual-lockfile regression only verifies rejection when PyPI returns a young timestamp.\n\n### Further finding of the same reading\n\n- **medium**: scripts/check_lock_minimum_release_age.py:265\u2013276 and :309\u2013311 replace the locked artifact's timestamp with the earliest upload for the entire PyPI version. An older distribution can now make Gate accept a newly uploaded locked artifact that the previous checker would have rejected. A replay with mocked earlier PyPI timestamps confirmed this change in behavior.\n\n2 further findings from the same reading were omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Portable-Alpha-Extension-Model#2675 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [ ] Reproduce the finding in `scripts/check_lock_minimum_release_age.py:296` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `scripts/check_lock_minimum_release_age.py:296`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [ ] Reproduce the further finding in `scripts/check_lock_minimum_release_age.py:265` against current main (a failing test, or a cited code path).\n- [ ] Fix it in `scripts/check_lock_minimum_release_age.py:265`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:related-issue:2724 -->\n> **Source:** Issue #2724\n\nRelated to #2724\n\n<!-- pr-preamble:end -->\n\nRefs #2724\n\n## Scope of this refresh\n\n- Require a usable PyPI release timestamp for every changed pin. Keep the six fail-closed regression cases.\n- Enforce the newer `uv.lock` upload timestamp when present. Keep the 71-hour rejection and 72-hour acceptance cases for `uv.lock` alone and for matching pins in both lockfiles.\n\nIssue #2724 stays open for the Wizard follow-up. The [previous Python 3.14 Gate run](https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53181853550/job/164687583356) reported four zero-connection assertion failures in `tests/test_wizard_config_chat_flow.py`. That module and its fixtures are outside this diff. [Gate passed on the refreshed head `e46a31fd`](https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53201863292), including Python 3.14 and 3.15.\n\n## Local verification on 2027-01-01\n\nThe focused module passed with 82 tests and 2 subtests. Ruff lint and format checks and mypy passed on both changed files. Gate disables its separate Black-format job.\n\n```sh\n/opt/anaconda3/bin/python3 -m ruff check --output-format github --extend-exclude .workflows-lib scripts/check_lock_minimum_release_age.py tests/test_lock_minimum_release_age.py\n/opt/anaconda3/bin/python3 -m ruff format --check scripts/check_lock_minimum_release_age.py tests/test_lock_minimum_release_age.py\n/opt/anaconda3/bin/python3 -m mypy --config-file pyproject.toml --exclude .workflows-lib scripts/check_lock_minimum_release_age.py tests/test_lock_minimum_release_age.py\n/opt/anaconda3/bin/python3 -m pytest -q tests/test_lock_minimum_release_age.py\n```\n\nDeliberate break in an isolated copy using the checker from `main` at `26bef613` and the PR's tests:\n\n```sh\n/opt/anaconda3/bin/python3 -m pytest -q tests/test_lock_minimum_release_age.py -k 'matching_pins_require_pypi_timestamp or older_pypi_distribution_cannot_shorten_locked_artifact_wait'\n```\n\nEight cases failed because the checker exited zero where rejection was required. Those were the six unusable PyPI timestamp cases and the two 71-hour cases. Both 72-hour boundary cases passed. All ten passed with the PR's checker in the focused run above.\n",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACZZhVKw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAAC9dE2mQ",
+          "name": "agent:muse",
+          "description": "Assign to Muse agent (muse CLI)",
+          "color": "f66a0a"
+        }
+      ],
+      "number": 2726,
+      "title": "Codex bootstrap for #2724",
+      "updatedAt": "2027-01-02T00:22:26Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2726"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:2665 -->\n\n### Source Issue #2665: [P2] Stress Lab constraint sidebar ignores session sleeve_max_* from Scenario Wizard\n\nBase: main\nHead: cursor/issue-2665\n\nSource: https://github.com/stranske/Portable-Alpha-Extension-Model/issues/2665\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nAfter a Scenario Wizard run, Stress Lab reads the in-session config via `current_scenario_config` (`dashboard/pages/6_Stress_Lab.py:72-74`, `dashboard/utils.py:95-98`) and seeds simulation counts, horizon, capital, `theta_extpa`, and `active_share` from `session_cfg`, but **constraint breach limits** stay hard-coded at sidebar defaults (`max_te=0.02`, `max_breach=0.5`, `max_cvar=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151`). Wizard step 5 persists `sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`, and `sleeve_max_shortfall` on `ModelConfig` (`dashboard/pages/3_Scenario_Wizard.py:1310-1350`, `pa_core/config.py:506-521`). This is a **current break**: an analyst who tightens breach tolerances in Scenario Wizard still sees Stress Lab breach tables evaluated against `0.02` / `0.5` / `0.05` unless they re-enter all three limits manually.\n\n#### Tasks\n- [x] In `dashboard/pages/6_Stress_Lab.py:147-151` (`main`), seed the `st.sidebar.number_input` `value=` defaults for `max_te`, `max_breach`, and `max_cvar` from `session_cfg.sleeve_max_te`, `session_cfg.sleeve_max_breach`, and `session_cfg.sleeve_max_cvar` when `session_cfg` is set and the attribute is not `None`, falling back to `0.02`, `0.5`, and `0.05` (mirroring wizard defaults at `dashboard/pages/3_Scenario_Wizard.py:1310-1338`).\n- [x] In `dashboard/pages/6_Stress_Lab.py` (`main`), keep both `build_constraint_report` call sites (`base_constraints` and `stress_constraints`) wired to `max_te=float(max_te)`, `max_breach=float(max_breach)`, and `max_cvar=float(max_cvar)` so displayed breach tables and `build_stress_workbook` reflect the seeded (or user-adjusted) session limits.\n- [x] In `tests/test_stress_lab.py`, add `test_stress_lab_seeds_constraint_limits_from_session_config` building a `ModelConfig` with distinct `sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` (plus a `None` or `0.0` check), driving Stress Lab `main()` with a recording Streamlit stub, and asserting both the `value=` passed to `st.sidebar.number_input` and the `max_te`, `max_breach`, `max_cvar` kwargs passed to `build_constraint_report` match the session config.\n\n#### Acceptance criteria\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` -> the named test passes, verifying `ModelConfig.sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` seed the Stress Lab sidebar `number_input` defaults and propagate to `build_constraint_report` (while `None` falls back to `0.02`, `0.5`, and `0.05` and `0.0` is preserved).\n- [ ] Deliberate-break gate: temporarily restore hard-coded `value=0.02`, `value=0.5`, and `value=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151` -> `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` fails -> revert the break and re-run to confirm pass.\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py` -> all tests in `tests/test_stress_lab.py` pass, including `test_stress_lab_main_parses_uploaded_csv_and_shows_constraint_deltas` with its minimal `_SessionCfg` double.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\nAfter a Scenario Wizard run, Stress Lab reads the in-session config via `current_scenario_config` (`dashboard/pages/6_Stress_Lab.py:72-74`, `dashboard/utils.py:95-98`) and seeds simulation counts, horizon, capital, `theta_extpa`, and `active_share` from `session_cfg`, but **constraint breach limits** stay hard-coded at sidebar defaults (`max_te=0.02`, `max_breach=0.5`, `max_cvar=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151`). Wizard step 5 persists `sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`, and `sleeve_max_shortfall` on `ModelConfig` (`dashboard/pages/3_Scenario_Wizard.py:1310-1350`, `pa_core/config.py:506-521`). This is a **current break**: an analyst who tightens breach tolerances in Scenario Wizard still sees Stress Lab breach tables evaluated against `0.02` / `0.5` / `0.05` unless they re-enter all three limits manually.\n\n## Scope\n\nSeed the three Stress Lab sidebar constraint inputs (`max_te`, `max_breach`, `max_cvar`) in `dashboard/pages/6_Stress_Lab.py` from `session_cfg` (`sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`), ensure those values flow into `build_constraint_report`, and add regression test coverage in `tests/test_stress_lab.py`.\n\n## Non-Goals\n\n- Do not change Monte Carlo simulation math in `pa_core/`.\n- Do not rework Scenario Wizard constraint UI or persistence in `dashboard/pages/3_Scenario_Wizard.py`.\n- Do not add `sleeve_max_shortfall` support to `pa_core/reporting/constraints.py` (`build_constraint_report`) or add a fourth sidebar limit input in `dashboard/pages/6_Stress_Lab.py`.\n- Scaffold-only or partial completion does NOT count as done: seeding only a subset of `max_te` / `max_breach` / `max_cvar`, omitting `None` / `0.0` handling (or breaking `_SessionCfg` in `tests/test_stress_lab.py`), or adding a test that fails to assert both the seeded `st.sidebar.number_input` `value` arguments and the `build_constraint_report` keyword arguments leaves this issue incomplete.\n\n## Tasks\n\n- [ ] In `dashboard/pages/6_Stress_Lab.py:147-151` (`main`), seed the `st.sidebar.number_input` `value=` defaults for `max_te`, `max_breach`, and `max_cvar` from `session_cfg.sleeve_max_te`, `session_cfg.sleeve_max_breach`, and `session_cfg.sleeve_max_cvar` when `session_cfg` is set and the attribute is not `None`, falling back to `0.02`, `0.5`, and `0.05` (mirroring wizard defaults at `dashboard/pages/3_Scenario_Wizard.py:1310-1338`).\n- [ ] In `dashboard/pages/6_Stress_Lab.py` (`main`), keep both `build_constraint_report` call sites (`base_constraints` and `stress_constraints`) wired to `max_te=float(max_te)`, `max_breach=float(max_breach)`, and `max_cvar=float(max_cvar)` so displayed breach tables and `build_stress_workbook` reflect the seeded (or user-adjusted) session limits.\n- [ ] In `tests/test_stress_lab.py`, add `test_stress_lab_seeds_constraint_limits_from_session_config` building a `ModelConfig` with distinct `sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` (plus a `None` or `0.0` check), driving Stress Lab `main()` with a recording Streamlit stub, and asserting both the `value=` passed to `st.sidebar.number_input` and the `max_te`, `max_breach`, `max_cvar` kwargs passed to `build_constraint_report` match the session config.\n\n## Acceptance Criteria\n\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` -> the named test passes, verifying `ModelConfig.sleeve_max_te`, `sleeve_max_breach`, and `sleeve_max_cvar` seed the Stress Lab sidebar `number_input` defaults and propagate to `build_constraint_report` (while `None` falls back to `0.02`, `0.5`, and `0.05` and `0.0` is preserved).\n- [ ] Deliberate-break gate: temporarily restore hard-coded `value=0.02`, `value=0.5`, and `value=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151` -> `python -m pytest -q tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` fails -> revert the break and re-run to confirm pass.\n- [ ] Run `python -m pytest -q tests/test_stress_lab.py` -> all tests in `tests/test_stress_lab.py` pass, including `test_stress_lab_main_parses_uploaded_csv_and_shows_constraint_deltas` with its minimal `_SessionCfg` double.\n\n## Implementation Notes\n\n- Use `getattr(session_cfg, \"sleeve_max_...\", None)` when `session_cfg is not None` and check `is None` (not truthiness `or`) so both `0.0` (valid per `tests/test_wizard_config_wiring.py:523`) and minimal test doubles like `_SessionCfg` in `tests/test_stress_lab.py:424-429` (which omit `sleeve_max_*`) work without `AttributeError`.\n- `_StressLabStreamlit.number_input` in `tests/test_stress_lab.py:293-294` currently returns `value` without recording `(label, value)`; record sidebar `number_input` calls in the new test's stub so seeded defaults are asserted directly.\n- `build_constraint_report` in `pa_core/reporting/constraints.py:38-46` already accepts `max_te`, `max_breach`, and `max_cvar` (and does not accept `sleeve_max_shortfall`).\n\n<details><summary>Original Issue</summary>\n\n~~~~text\n## Why (verified evidence)\n\nAfter a Scenario Wizard run, Stress Lab reads the in-session config via `current_scenario_config` (`dashboard/pages/6_Stress_Lab.py:72-74`, `dashboard/utils.py:95-98`) and seeds capital and simulation counts from it, but **constraint breach limits** stay hard-coded at sidebar defaults (`max_te=0.02`, `max_breach=0.5`, `max_cvar=0.05` at `dashboard/pages/6_Stress_Lab.py:147-151`). Wizard step 5 persists `sleeve_max_te`, `sleeve_max_breach`, `sleeve_max_cvar`, and `sleeve_max_shortfall` on the `ModelConfig` (`dashboard/pages/3_Scenario_Wizard.py:1310-1350`), so an analyst who tightens breach tolerance in the wizard still sees Stress Lab breach tables evaluated against generic defaults unless they re-enter limits manually.\n\n## Tasks\n\n- [ ] `dashboard/pages/6_Stress_Lab.py:147-151`: seed sidebar `max_te`, `max_breach`, and `max_cvar` from `session_cfg.sleeve_max_*` when `session_cfg` is set (mirror wizard defaults at `dashboard/pages/3_Scenario_Wizard.py:1310-1338`).\n- [ ] Pass the selected limits into the constraint report builder call site in Stress Lab `main()` (same module) so displayed breach tables match session config.\n\n## Acceptance Criteria\n\n- Named test: `tests/test_stress_lab.py::test_stress_lab_seeds_constraint_limits_from_session_config` builds a `ModelConfig` with distinct `sleeve_max_te` / `sleeve_max_breach` / `sleeve_max_cvar`, drives Stress Lab `main()` with that session config stubbed, and asserts sidebar seed values match the session config.\n- Deliberate-break \u2192 revert: hard-code sidebar defaults again \u2192 named test FAILS \u2192 revert.\n\n## Non-Goals\n\n- Do not change Monte Carlo simulation math in `pa_core/`.\n- Do not rework wizard constraint UX.\n\n_Surfaced by Track D audit 2026-12-25; verified by line reads on tip 5297463._\n~~~~\n</details>\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Cursor.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:2665 -->\n> **Source:** Issue #2665\n\nCloses #2665\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO15QxM8AAAACJmdzaA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACTnrPqA",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACZZhVKw",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO15QxM8AAAACvmrWRQ",
+          "name": "agent:gemini",
+          "description": "Assign to Gemini agent (gemini CLI)",
+          "color": "1a73e8"
+        }
+      ],
+      "number": 2667,
+      "title": "Cursor bootstrap for #2665",
+      "updatedAt": "2027-01-01T23:35:46Z",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/pull/2667"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T00:22:29Z",
+      "databaseId": 53222340095,
+      "name": "Agents PR Event Hub",
+      "status": "pending",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53222340095"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T00:22:29Z",
+      "databaseId": 53222339835,
+      "name": "Agents User Review",
+      "status": "completed",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53222339835"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T00:21:39Z",
+      "databaseId": 53222249106,
+      "name": "Autofix",
+      "status": "queued",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53222249106"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T00:21:39Z",
+      "databaseId": 53222248817,
+      "name": "Gate Fork Status Publisher",
+      "status": "pending",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53222248817"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T00:21:39Z",
+      "databaseId": 53222249128,
+      "name": "keepalive-gate/v1 run=53219701969 attempt=1 pr=2727",
+      "status": "queued",
+      "url": "https://github.com/stranske/Portable-Alpha-Extension-Model/actions/runs/53222249128"
+    }
+  ]
+}

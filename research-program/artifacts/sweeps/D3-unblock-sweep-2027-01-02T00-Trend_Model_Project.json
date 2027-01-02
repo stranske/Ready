@@ -1,0 +1,208 @@
+{
+  "issues": [
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO0LrSc8AAAACJq9TDg",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACg4KGqw",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        }
+      ],
+      "number": 6471,
+      "title": "Adversarial review follow-up: stranske/Trend_Model_Project#6404 @ 10b6e1d",
+      "updatedAt": "2027-01-01T20:51:52Z",
+      "url": "https://github.com/stranske/Trend_Model_Project/issues/6471"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO0LrSc8AAAACJq9TDg",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACUHugxQ",
+          "name": "agents:formatted",
+          "description": "Issue has been formatted to AGENT_ISSUE_TEMPLATE",
+          "color": "1D76DB"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACg4KGqw",
+          "name": "priority:normal",
+          "description": "Normal-priority weekly repo-review work",
+          "color": "fbca04"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACg4KG7w",
+          "name": "repo-review-approved",
+          "description": "Approved by weekly design-vs-implementation repo review",
+          "color": "5319e7"
+        }
+      ],
+      "number": 6464,
+      "title": "Executive summary gives two different Sharpe ratios for the same out-of-sample portfolio",
+      "updatedAt": "2027-01-01T18:29:57Z",
+      "url": "https://github.com/stranske/Trend_Model_Project/issues/6464"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO0LrSc8AAAACrdy4HQ",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 5558,
+      "title": "Dependency Dashboard",
+      "updatedAt": "2027-01-01T20:39:17Z",
+      "url": "https://github.com/stranske/Trend_Model_Project/issues/5558"
+    },
+    {
+      "labels": [
+        {
+          "id": "LA_kwDOO0LrSc8AAAACrdy4HQ",
+          "name": "tracker:durable",
+          "description": "Permanently-open tracker; excluded from open-issue backlog counts",
+          "color": "c5def5"
+        }
+      ],
+      "number": 5192,
+      "title": "Agent metrics weekly summary",
+      "updatedAt": "2026-12-28T06:27:20Z",
+      "url": "https://github.com/stranske/Trend_Model_Project/issues/5192"
+    }
+  ],
+  "prs": [
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:6471 -->\n\n### Source Issue #6471: Adversarial review follow-up: stranske/Trend_Model_Project#6404 @ 10b6e1d\n\nBase: main\nHead: codex/issue-6471\n\nSource: https://github.com/stranske/Trend_Model_Project/issues/6471\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\nThe adversarial review panel judged merged PR stranske/Trend_Model_Project#6404 at head `10b6e1d9069aa3ae5983d32052845dec9a51e2a4` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.98): src/data/contracts.py:222 silently accepts incomplete monthly data. With freq='ME', January 31, March 31 and May 31 pass validation because pandas infers 2ME and the equivalence check compares rule codes without their multipliers. This predates the PR and still bypasses its missing-month diagnostic. I reproduced it at both the reviewed commit and origin/main using pandas 2.3.3. A separate CLI import briefly created a Matplotlib cache outside the worktree. The process removed it on exit.\n\n### Further finding of the same reading\n\n- **medium**: src/data/contracts.py:165 excludes 2ME from the calendar-month fix. With observations on January 31, March 29, July 31 and September 30, the fallback at src/data/contracts.py:179 reports April as missing even though the missing two-month observation is in May. Reproduced at both revisions.\n\n1 further finding from the same reading was omitted from this issue.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [stranske/Trend_Model_Project#6404](https://github.com/stranske/Trend_Model_Project/issues/6404)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Reproduce the finding in `src/data/contracts.py:222` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/data/contracts.py:222`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/data/contracts.py:165` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/data/contracts.py:165`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n#### Acceptance criteria\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n<!-- adversarial-panel:sha256:12c8e59870fc9eb29f80e305cb15f4cb4886d695edf3c69e9cfb6fd482161160 -->\n## Why\n\nThe adversarial review panel judged merged PR stranske/Trend_Model_Project#6404 at head `10b6e1d9069aa3ae5983d32052845dec9a51e2a4` and returned BLOCKED (reviewer: codex). The merge was not held: the panel is advisory. Its finding is a claim to verify, not a confirmed defect.\n\n- **high** (confidence 0.98): src/data/contracts.py:222 silently accepts incomplete monthly data. With freq='ME', January 31, March 31 and May 31 pass validation because pandas infers 2ME and the equivalence check compares rule codes without their multipliers. This predates the PR and still bypasses its missing-month diagnostic. I reproduced it at both the reviewed commit and origin/main using pandas 2.3.3. A separate CLI import briefly created a Matplotlib cache outside the worktree. The process removed it on exit.\n\n### Further finding of the same reading\n\n- **medium**: src/data/contracts.py:165 excludes 2ME from the calendar-month fix. With observations on January 31, March 29, July 31 and September 30, the fallback at src/data/contracts.py:179 reports April as missing even though the missing two-month observation is in May. Reproduced at both revisions.\n\n1 further finding from the same reading was omitted from this issue.\n\n## Scope\n\nOnly the findings above, in the code stranske/Trend_Model_Project#6404 merged.\n\n## Non-Goals\n\n- Re-reviewing the rest of the PR.\n- Unrelated refactors.\n\n## Tasks\n\n- [x] Reproduce the finding in `src/data/contracts.py:222` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/data/contracts.py:222`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n- [x] Reproduce the further finding in `src/data/contracts.py:165` against current main (a failing test, or a cited code path).\n- [x] Fix it in `src/data/contracts.py:165`, with a regression test that fails before the fix; or, if it does not reproduce or is intended, write the evidence as a comment on this issue.\n\n## Acceptance criteria\n\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the finding is not a defect.\n- [ ] Either a regression test in this change, run with `python -m pytest` or `node --test`, fails on the code before the fix and passes with it, or a comment on this issue cites the code or the test that shows the further finding is not a defect.\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6471 -->\n> **Source:** Issue #6471\n\nCloses #6471\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO0LrSc8AAAACJq9TDg",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACK12ddA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACNrolsQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACTpVtHg",
+          "name": "autofix:patch",
+          "description": "Autofix patch available",
+          "color": "ededed"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACZZhWTA",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 6472,
+      "title": "Codex bootstrap for #6471",
+      "updatedAt": "2027-01-02T00:14:22Z",
+      "url": "https://github.com/stranske/Trend_Model_Project/pull/6472"
+    },
+    {
+      "body": "### Keepalive: OFF\n<!-- meta:issue:6464 -->\n\n### Source Issue #6464: Executive summary gives two different Sharpe ratios for the same out-of-sample portfolio\n\nBase: main\nHead: codex/issue-6464\n\nSource: https://github.com/stranske/Trend_Model_Project/issues/6464\n\n<!-- auto-status-summary:start -->\n## Automated Status Summary\n#### Scope\n`docs/PRODUCT_CONTRACT.md:5-16` promises reliable portfolio metrics. The executive summary prints the engine Sharpe from `out_user_stats` (`src/trend/reporting/unified.py:313-315`) and a second Sharpe from `_build_backtest` (`:236-238`, printed at `:326-338`), calculated as annualised mean divided by population standard deviation without a risk-free series. The multi-period demo reports -0.04 and 0.29 for the same 48 months without explaining the difference.\n\n<!-- Updated WORKFLOW_OUTPUTS.md context:start -->\n## Context for Agent\n\n### Related Issues/PRs\n- [#6469](https://github.com/stranske/Trend_Model_Project/issues/6469)\n<!-- Updated WORKFLOW_OUTPUTS.md context:end -->\n\n#### Tasks\n- [x] Fix headline Sharpe and volatility in `src/trend/reporting/unified.py:326-338` using `out_user_stats`, passing the run\u2019s risk-free series into `_build_backtest`, or labelling each figure\u2019s basis. Align `metrics[\"sharpe_ratio\"]` at `:236-247` and replace stale references to removed `volatility`, `annualised_mean`, and `sharpe` locals in `_build_backtest` (`:214-255`) with `out_stats['vol']` or `out_stats['sharpe']`, as applicable.\n- [x] Update the narrative at `src/trend/reporting/unified.py:670-695` to match the engine figure or label its basis, keeping it consistent with the `out_user_stats` reader at `src/trend_analysis/reporting/narrative.py:399-408`. Replace `driving a Sharpe` with `with a Sharpe ratio of` in `src/` and update matching assertions in `tests/`.\n- [x] Add `test_report_uses_engine_sharpe_and_volatility` with a non-zero risk-free series in `tests/test_unified_report.py` and update expectations in `tests/test_trend_reporting_unified_helpers.py`.\n- [ ] Fix the code identified by the two unresolved PR #6469 review threads. Fetch `reviewThreads` with `gh api graphql`, filter for `isResolved=false`, then reply to and resolve each thread after fixing it.\n- [ ] Update the repository by removing `agents/codex-6464.md`.\n- [ ] Update the PR #6469 body with the before-and-after executive-summary bullets from `trend report -c config/demo.yml`; use `git stash` to capture the baseline.\n- [x] Test `tests/test_unified_report.py::test_report_uses_engine_sharpe_and_volatility` with `python -m pytest` and `-q` before and after reverting a temporary restoration of `annualised_mean / volatility` in the executive-summary bullet. Push the final changes to the existing PR #6469 branch; do not create a new branch.\n- [x] Finish the remaining work: Continue the existing branch of PR #6469 in stranske/Trend_Model_Project. Keep the current work and do not open a new PR. 1. List the review threads with: gh api graphql -f query='{repository(owner:\"stranske\",name:\"Trend_Model_Project\"){pullRequest(number:6469){reviewThreads(first:50){nodes{id isResolved isOutdated path line comments(first:20){nodes{author{login} body url}}}}}}}'. The judge could not read the remaining unresolved thread, so read it in full and check its claim against the current head. If it is valid, make the smallest fix in the file it names (likely src/trend/reporting/unified.py, src/trend_analysis/reporting/narrative.py, src/trend_analysis/reporting/portfolio_series.py or their tests) and add a regression assertion. If it is already fixed or wrong, change no code. Reply in the thread with the fixing commit, or with the file, line and test that answer it, then resolve it with the GraphQL mutation resolveReviewThread(input:{threadId:\"<id>\"}). Re-run the query and confirm that no thread is unresolved. 2. Run `test ! -e agents/codex-6464.md`. If the file exists, delete it and commit the deletion. 3. Mutation check. With a clean tree, edit `_build_backtest` in src/trend/reporting/unified.py so that, after the loop that copies `out_stats` into `metrics`, `metrics[\"sharpe_ratio\"]` is overwritten with the old calculation: annualised_mean = float(filled.mean() * periods); volatility = float(filled.std(ddof=0) * math.sqrt(periods)); sharpe\n- [ ] Both review threads on PR #6469 are resolved, and `agents/codex-6464.md` is absent.\n- [ ] PR #6469 contains the before-and-after summary bullets from `trend report -c config/demo.yml`.\n- [ ] `test_report_uses_engine_sharpe_and_volatility` fails with the old formula restored and passes after reverting it.\n- [ ] The three focused test files pass.\n- [x] Finish the remaining work: Reduce this PR to its finished part so that part can merge. Keep exactly: Engine-sourced Sharpe and volatility in `_build_backtest` and the HTML narrative in src/trend/reporting/unified.py, including the `_stats_to_dict` handling of mappings and slotted objects; `select_primary_portfolio_with_stats` and `_select_portfolio_series` in src/trend_analysis/reporting/portfolio_series.py; Matching series and statistics selection in `extract_narrative_metrics` and `_coerce_stats` in src/trend_analysis/reporting/narrative.py; The regression tests in tests/test_unified_report.py, tests/test_trend_reporting_unified_helpers.py and tests/test_narrative_pipeline.py. Remove everything else that is unfinished or broken. The Sharpe fix and its regression tests look complete and correct on reading, so they should be kept and merged once the remaining thread is answered, rather than rebuilt from main.\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 1 active non-outdated review thread(s) remain. The merge check said: 1 active non-outdated review thread(s) remain The last judge of this PR said: The Sharpe fix and its regression tests look complete and correct on reading, so they should be kept and merged once the remaining thread is answered, rather than rebuilt from main.\n- [ ] Clear what keeps this pull request from merging: checks success, merge refused: 1 active non-outdated review thread(s) remain. If the branch still holds work that is unfinished or broken, take that out and keep the finished part\n- [ ] For every open review remark: fix it in the code, push, reply with the commit, then resolve it. Never resolve a remark without a pushed fix. If a remark is wrong, reply why and leave it open\n- [ ] If the branch is behind main or conflicts with it, merge main into it (never rebase) and keep both sides' changes\n- [ ] Make every check of this pull request green on the new head\n- [ ] Finish the remaining work: What keeps it from merging: checks success, merge refused: 1 active non-outdated review thread(s) remain. The merge check said: 1 active non-outdated review thread(s) remain The last judge of this PR said: The Sharpe fix and its regression tests look complete and correct on reading, so they should be kept and merged once the remaining thread is answered, rather than rebuilt from main. An earlier agent already tried and did not clear it: look at this branch's last commits first.\n\n#### Acceptance criteria\n- [ ] With a non-zero risk-free series, every unlabelled Sharpe in the executive summary and narrative equals `out_user_stats.sharpe`.\n- [ ] `trend report -c config/demo.yml` prints no unexplained Sharpe discrepancies, and PR #6469 contains the before-and-after summary bullets.\n- [ ] `test_report_uses_engine_sharpe_and_volatility` fails with `annualised_mean / volatility` restored in the executive-summary bullet and passes after reverting it, with no trial edit left in the tree.\n- [ ] `python -m pytest tests/test_unified_report.py tests/test_trend_reporting_unified_helpers.py tests/test_narrative_pipeline.py -q` passes.\n- [ ] Both review threads on PR #6469 are resolved, and `agents/codex-6464.md` is absent.\n\n<!-- auto-status-summary:end -->\n\n<details>\n\n<summary>Full Issue Text</summary>\n\n\n\n## Why\n\n`docs/PRODUCT_CONTRACT.md:5-16` promises portfolio metrics an analyst can rely on. This is a current break: the executive summary prints the engine's Sharpe from `out_user_stats` (`src/trend/reporting/unified.py:313-315`) and then a second one computed in `_build_backtest` (`:236-238`) as annualised mean over population standard deviation with no risk-free series, printed at `:326-338`. On the multi-period demo, over the same 48 months, the two bullets read Sharpe -0.04 and Sharpe 0.29 with nothing saying they are defined differently.\n\n## Scope\n\n- Headline Sharpe and volatility in the summary and narrative come from one definition (engine statistics with the run's risk-free series), or each figure states its basis.\n- Add a consistency test with a non-zero risk-free series.\n\n## Non-Goals\n\n- Do not change the engine's Sharpe formula.\n- Do not change rolling-Sharpe charts beyond labelling.\n- Do not change the Streamlit Results page Sharpe; the audit issue covers it.\n- Deleting one bullet without making the remaining narrative figures consistent does not complete this.\n\n## Tasks\n\n- [ ] In `src/trend/reporting/unified.py:326-338`, source headline Sharpe and volatility from `out_user_stats` (or pass the run's risk-free series into `_build_backtest`), or label each figure's basis.\n- [ ] Align `metrics[\"sharpe_ratio\"]` at `src/trend/reporting/unified.py:236-247` with that choice.\n- [ ] Check the narrative block at `src/trend/reporting/unified.py:670-695` prints the same figure or a labelled one.\n- [ ] Check `src/trend_analysis/reporting/narrative.py:399-408`, which reads `out_user_stats`, stays consistent.\n- [ ] Add the assertion to `tests/test_unified_report.py` and update expectations in `tests/test_trend_reporting_unified_helpers.py`.\n\n## Acceptance Criteria\n\n- [ ] With a non-zero risk-free series, every unlabelled Sharpe in the executive summary and narrative is identical and equals `out_user_stats.sharpe`.\n- [ ] `trend report` on `config/demo.yml` no longer prints two unexplained Sharpe values; attach the two summary bullets before and after to the PR.\n- [ ] Deliberate break: restore the local `annualised_mean / volatility` value in the bullet; the new test in `tests/test_unified_report.py` fails; revert and it passes.\n- [ ] `python -m pytest tests/test_unified_report.py tests/test_trend_reporting_unified_helpers.py` passes.\n\n## Implementation Notes\n\n- `src/trend/reporting/unified.py`\n- `src/trend_analysis/reporting/narrative.py`\n- `src/trend_analysis/api.py` (`risk_free_out_sample` combined at line 303)\n- `config/demo.yml`\n- `tests/test_unified_report.py`\n- `tests/test_trend_reporting_unified_helpers.py`\n- `docs/PRODUCT_CONTRACT.md`\n- `README.md`\n\n<!-- repo-review-item: stranske/Trend_Model_Project#e88c44f5b5f5 -->\n\n\n\n</details>\n\n\u2014\nPR created automatically to engage Codex.\n\n<!-- pr-preamble:start -->\n<!-- meta:issue:6464 -->\n> **Source:** Issue #6464\n\nCloses #6464\n\n<!-- pr-preamble:end -->",
+      "isDraft": false,
+      "labels": [
+        {
+          "id": "LA_kwDOO0LrSc8AAAACJq9TDg",
+          "name": "agent:codex",
+          "description": "Assign to Codex agent",
+          "color": "0e8a16"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACK12ddA",
+          "name": "autofix",
+          "description": "Let bots format/lint automatically",
+          "color": "0366d6"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACNrolsQ",
+          "name": "agents:keepalive",
+          "description": "Enable keepalive monitoring on PR",
+          "color": "1d76db"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACZZhWDA",
+          "name": "agent:claude",
+          "description": "Assign to Claude agent",
+          "color": "5319e7"
+        },
+        {
+          "id": "LA_kwDOO0LrSc8AAAACZZhWTA",
+          "name": "agent:auto",
+          "description": "Let the system choose an agent (policy-driven)",
+          "color": "ededed"
+        }
+      ],
+      "number": 6469,
+      "title": "Codex bootstrap for #6464",
+      "updatedAt": "2027-01-01T23:33:49Z",
+      "url": "https://github.com/stranske/Trend_Model_Project/pull/6469"
+    }
+  ],
+  "runs": [
+    {
+      "conclusion": "",
+      "createdAt": "2027-01-02T00:18:08Z",
+      "databaseId": 53221863283,
+      "name": "Agents PR Health",
+      "status": "queued",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/53221863283"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T00:17:23Z",
+      "databaseId": 53221780745,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/53221780745"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T00:15:51Z",
+      "databaseId": 53221610973,
+      "name": "Gate Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/53221610973"
+    },
+    {
+      "conclusion": "skipped",
+      "createdAt": "2027-01-02T00:14:27Z",
+      "databaseId": 53221453545,
+      "name": "Keepalive Loop Reporter",
+      "status": "completed",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/53221453545"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2027-01-02T00:09:13Z",
+      "databaseId": 53220879258,
+      "name": "Agents Guard Fork Status Publisher",
+      "status": "completed",
+      "url": "https://github.com/stranske/Trend_Model_Project/actions/runs/53220879258"
+    }
+  ]
+}
