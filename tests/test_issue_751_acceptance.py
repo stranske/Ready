@@ -44,6 +44,19 @@ def test_round_13_sync_delivery_gate_still_unmet() -> None:
     )
 
 
+def test_keepalive_substitution_detected_with_same_evidence_in_both_inputs() -> None:
+    assert keepalive_ci_substitutes_for_sync_gate(
+        ROUND_13_KEEPALIVE_CHECKS,
+        ROUND_13_KEEPALIVE_CHECKS,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+    )
+    assert not keepalive_ci_substitutes_for_sync_gate(
+        (*ROUND_13_KEEPALIVE_CHECKS, GREEN_SYNC_CHECK),
+        ROUND_13_KEEPALIVE_CHECKS,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+    )
+
+
 def test_issue_751_not_met_when_only_keepalive_pr_is_green() -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
