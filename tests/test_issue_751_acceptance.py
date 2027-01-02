@@ -65,6 +65,27 @@ def test_issue_751_rejects_keepalive_checks_supplied_as_sync_delivery_checks() -
 
 
 @pytest.mark.parametrize(
+    ("check_pr", "expected"),
+    [(KEEPALIVE_EVIDENCE_PR, False), (SYNC_DELIVERY_PR, True)],
+    ids=["keepalive-pr", "sync-delivery-pr"],
+)
+def test_issue_751_distinguishes_identical_ci_results_from_prs_on_the_same_head(
+    check_pr: int, expected: bool
+) -> None:
+    check = replace(GREEN_SYNC_CHECK, pr_number=check_pr)
+    assert (
+        issue_751_operational_acceptance_met(
+            sync_delivery_checks=(check,),
+            sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+            keepalive_checks=(replace(GREEN_SYNC_CHECK, pr_number=KEEPALIVE_EVIDENCE_PR),),
+            sync_core_comments=SYNC_COMMENTS,
+            pin_regression_tests_passed=True,
+        )
+        is expected
+    )
+
+
+@pytest.mark.parametrize(
     "unbound_check",
     [
         replace(GREEN_SYNC_CHECK, pr_number=KEEPALIVE_EVIDENCE_PR),
