@@ -1,4 +1,4 @@
-# Research Program 2026-09 — STATUS (generated 2027-01-02T02:18:35Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-02T02:33:52Z)
 
 Units: 641 — done 616, failed 19, queued 2, superseded 4
 Paused: False   Phase stops: []
@@ -655,7 +655,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — route — router picked codex from ['codex', 'cursor']
 - 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — claimed by driver (agent codex)
 - 2027-01-01T16:35:55Z — D-audit-Workflows--2027-01-01T16-11-32Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
 - 2027-01-01T18:08:03Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
@@ -667,6 +666,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — route — router picked codex from ['codex', 'cursor']
 - 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — claimed by driver (agent codex)
 - 2027-01-02T00:28:20Z — D3-unblock-sweep-2027-01-02T00 — done — codex produced 689 words at artifacts/sweeps/D3-unblock-sweep-2027-01-02T00.md in 179s
+- 2027-01-02T02:20:36Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 
