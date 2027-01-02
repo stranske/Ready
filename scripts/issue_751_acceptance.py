@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import re
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from pathlib import Path
 
 SYNC_DELIVERY_PR = 746
+SYNC_CORE_TRACKER_ISSUE = 747
 KEEPALIVE_EVIDENCE_PR = 756
 NAMED_PYTHON_CI_CHECK = "Python CI / python 3.13"
 SYNC_CORE_MARKER = "<!-- sync-core/v1"
@@ -77,14 +78,15 @@ def issue_751_operational_acceptance_met(
     *,
     sync_delivery_checks: Iterable[PrCheckSummary],
     sync_delivery_head_sha: str,
-    sync_core_comments: Iterable[str],
+    sync_core_comments: Mapping[int, Iterable[str]],
     pin_regression_tests_passed: bool,
     keepalive_checks: Iterable[PrCheckSummary] | None = None,
 ) -> bool:
     """Return whether issue #751 named operational acceptance is satisfied.
 
     Pin regression on ``main`` (merged #756) does not substitute for sync PR #746 gate
-    success or a sync-core classification comment on #746/#747.
+    success or a sync-core classification comment on #746/#747. Comments are
+    grouped by the PR or issue number they were read from.
     """
     sync_checks = tuple(sync_delivery_checks)
     if keepalive_checks is not None and keepalive_ci_substitutes_for_sync_gate(
@@ -95,7 +97,10 @@ def issue_751_operational_acceptance_met(
         return False
     if not sync_delivery_python_ci_success(sync_checks, head_sha=sync_delivery_head_sha):
         return False
-    return has_sync_core_classification_comment(sync_core_comments)
+    return any(
+        has_sync_core_classification_comment(sync_core_comments.get(number, ()))
+        for number in (SYNC_DELIVERY_PR, SYNC_CORE_TRACKER_ISSUE)
+    )
 
 
 def acceptance_evidence_documents_incomplete_sync_gate(

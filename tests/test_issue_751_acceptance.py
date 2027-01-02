@@ -13,6 +13,7 @@ from scripts.issue_751_acceptance import (
     ROUND_13_SYNC_DELIVERY_CHECKS,
     ROUND_13_SYNC_DELIVERY_HEAD_SHA,
     SYNC_CORE_MARKER,
+    SYNC_CORE_TRACKER_ISSUE,
     SYNC_DELIVERY_PR,
     PrCheckSummary,
     acceptance_evidence_documents_incomplete_sync_gate,
@@ -25,6 +26,8 @@ from scripts.issue_751_acceptance import (
 GREEN_SYNC_CHECK = PrCheckSummary(
     NAMED_PYTHON_CI_CHECK, "success", SYNC_DELIVERY_PR, ROUND_13_SYNC_DELIVERY_HEAD_SHA
 )
+SYNC_CLASSIFICATION = f"{SYNC_CORE_MARKER} classification: ok -->"
+SYNC_COMMENTS = {SYNC_DELIVERY_PR: (SYNC_CLASSIFICATION,)}
 
 
 def test_round_13_sync_delivery_gate_still_unmet() -> None:
@@ -46,7 +49,7 @@ def test_issue_751_not_met_when_only_keepalive_pr_is_green() -> None:
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
-        sync_core_comments=(),
+        sync_core_comments={},
         pin_regression_tests_passed=True,
     )
 
@@ -56,7 +59,7 @@ def test_issue_751_rejects_keepalive_checks_supplied_as_sync_delivery_checks() -
         sync_delivery_checks=ROUND_13_KEEPALIVE_CHECKS,
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
-        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
     )
 
@@ -76,7 +79,7 @@ def test_issue_751_rejects_checks_without_matching_provenance(
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=(unbound_check,),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
     )
 
@@ -96,7 +99,7 @@ def test_issue_751_uses_current_sync_check_among_same_named_runs(
             sync_delivery_checks=(keepalive_check, stale_sync_check, current_sync_check),
             sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
             keepalive_checks=(keepalive_check,),
-            sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+            sync_core_comments=SYNC_COMMENTS,
             pin_regression_tests_passed=True,
         )
         is expected
@@ -112,7 +115,7 @@ def test_issue_751_requires_a_full_resolved_sync_head(unresolved_head: str) -> N
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=(replace(GREEN_SYNC_CHECK, head_sha=unresolved_head),),
         sync_delivery_head_sha=unresolved_head,
-        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
     )
 
@@ -121,8 +124,27 @@ def test_issue_751_met_requires_sync_gate_and_sync_core_comment() -> None:
     assert issue_751_operational_acceptance_met(
         sync_delivery_checks=(*ROUND_13_SYNC_DELIVERY_CHECKS, GREEN_SYNC_CHECK),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(f"{SYNC_CORE_MARKER} ok",),
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
+    )
+
+
+@pytest.mark.parametrize(
+    ("issue_number", "expected"),
+    [(SYNC_DELIVERY_PR, True), (SYNC_CORE_TRACKER_ISSUE, True), (KEEPALIVE_EVIDENCE_PR, False)],
+    ids=["sync-pr", "tracker-issue", "keepalive-pr"],
+)
+def test_issue_751_requires_classification_on_sync_pr_or_tracker(
+    issue_number: int, expected: bool
+) -> None:
+    assert (
+        issue_751_operational_acceptance_met(
+            sync_delivery_checks=(GREEN_SYNC_CHECK,),
+            sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+            sync_core_comments={issue_number: (SYNC_CLASSIFICATION,)},
+            pin_regression_tests_passed=True,
+        )
+        is expected
     )
 
 
@@ -146,7 +168,7 @@ def test_naive_keepalive_only_policy_would_prematurely_close_issue_751() -> None
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
-        sync_core_comments=(),
+        sync_core_comments={},
         pin_regression_tests_passed=True,
     )
 
@@ -165,7 +187,7 @@ def test_pin_conflict_sync_core_comment_does_not_satisfy_a3() -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=(GREEN_SYNC_CHECK,),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(bad,),
+        sync_core_comments={SYNC_DELIVERY_PR: (bad,)},
         pin_regression_tests_passed=True,
     )
 
@@ -178,13 +200,13 @@ def test_assertionerror_version_mismatch_sync_core_comment_does_not_satisfy_a3()
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=(GREEN_SYNC_CHECK,),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(bad,),
+        sync_core_comments={SYNC_DELIVERY_PR: (bad,)},
         pin_regression_tests_passed=True,
     )
     assert issue_751_operational_acceptance_met(
         sync_delivery_checks=(GREEN_SYNC_CHECK,),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(good,),
+        sync_core_comments={SYNC_DELIVERY_PR: (good,)},
         pin_regression_tests_passed=True,
     )
 
@@ -197,7 +219,7 @@ def test_sync_delivery_checks_generator_not_consumed_twice() -> None:
         sync_delivery_checks=sync_checks(),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=(),
-        sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
     )
 
@@ -206,7 +228,7 @@ def test_failed_pin_regression_rejects_even_with_green_sync_pr() -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=(GREEN_SYNC_CHECK,),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(f"{SYNC_CORE_MARKER} ok",),
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=False,
     )
 
@@ -215,7 +237,7 @@ def test_missing_sync_core_comment_rejects_even_with_green_sync_pr() -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=(GREEN_SYNC_CHECK,),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(),
+        sync_core_comments={},
         pin_regression_tests_passed=True,
     )
 
@@ -224,7 +246,7 @@ def test_failed_sync_ci_rejects_without_keepalive_substitute() -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        sync_core_comments=(f"{SYNC_CORE_MARKER} ok",),
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
     )
 
@@ -237,6 +259,6 @@ def test_pin_regression_alone_does_not_close_issue_751(pin_ok: bool) -> None:
         sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
-        sync_core_comments=(),
+        sync_core_comments={},
         pin_regression_tests_passed=pin_ok,
     )
