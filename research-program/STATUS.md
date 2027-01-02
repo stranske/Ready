@@ -1,6 +1,6 @@
-# Research Program 2026-09 — STATUS (generated 2027-01-02T08:19:32Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-02T08:37:20Z)
 
-Units: 641 — done 616, failed 19, queued 2, superseded 4
+Units: 642 — claimed 1, done 616, failed 19, queued 2, superseded 4
 Paused: False   Phase stops: []
 Capacity (Orchestrator): codex=shed claude=shed cursor=shed gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
@@ -373,6 +373,7 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 | D3-unblock-sweep-2026-12-31T22 | D | D | done | cursor | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2027-01-01T16 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-2027-01-02T00 | D | D | done | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
+| D3-unblock-sweep-2027-01-02T08 | D | D | claimed | codex | driver | Unblock sweep: frozen issues, stalled agent PRs, red default branches |  |
 | D3-unblock-sweep-pass2-20260913T2023 | D | D | done | cursor | driver | Unblock sweep pass 2: the seven repos the budgeted first pass deferred |  |
 | D-audit-Counter_Risk--2026-09-07T04-47-32Z | D | D | done | codex | driver | Audit stranske/Counter_Risk and file issues (supply 2 <= 2) |  |
 | D-audit-Counter_Risk--2026-09-08T17-11-36Z | D | D | done | codex | codex | Audit stranske/Counter_Risk and file issues (supply 1 <= 2) |  |
@@ -655,9 +656,6 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 
 ## Last checkpoints
 
-- 2027-01-01T16:32:20Z — D-audit-Workflows--2027-01-01T16-11-32Z — claimed by driver (agent codex)
-- 2027-01-01T16:35:55Z — D-audit-Workflows--2027-01-01T16-11-32Z — fail — offload to codex exited 70; agent reported OFFLOAD_INCOMPLETE
-- 2027-01-01T18:08:03Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 - 2027-01-01T18:23:16Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 - 2027-01-01T18:38:27Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
 - 2027-01-01T18:53:31Z — mirror — deferred — Ready#840 exact-head sync review; publication resumes by 2027-01-01T19:55:49+00:00; local work continues
@@ -667,6 +665,9 @@ Owner inbox: https://github.com/stranske/Ready/issues/553
 - 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — claimed by driver (agent codex)
 - 2027-01-02T00:28:20Z — D3-unblock-sweep-2027-01-02T00 — done — codex produced 689 words at artifacts/sweeps/D3-unblock-sweep-2027-01-02T00.md in 179s
 - 2027-01-02T02:20:36Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
+- 2027-01-02T08:34:57Z — unblock — enqueued D3-unblock-sweep-2027-01-02T08
+- 2027-01-02T08:37:20Z — D3-unblock-sweep-2027-01-02T08 — route — router picked codex from ['codex', 'cursor']
+- 2027-01-02T08:37:20Z — D3-unblock-sweep-2027-01-02T08 — claimed by driver (agent codex)
 
 ## Proposed program changes (FYI; never applied automatically; expire after 14 days) — 3 live, 0 expired
 

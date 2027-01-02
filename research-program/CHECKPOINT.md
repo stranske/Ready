@@ -6547,3 +6547,6 @@ remote: - Required status check "Gate / gate" is
 ## 2027-01-02T00:22:46Z — D3-unblock-sweep-2027-01-02T00 — claimed by driver (agent codex)
 ## 2027-01-02T00:28:20Z — D3-unblock-sweep-2027-01-02T00 — done — codex produced 689 words at artifacts/sweeps/D3-unblock-sweep-2027-01-02T00.md in 179s
 ## 2027-01-02T02:20:36Z — mirror — FAILED — CalledProcessError; pending commits retained for next tick
+## 2027-01-02T08:34:57Z — unblock — enqueued D3-unblock-sweep-2027-01-02T08
+## 2027-01-02T08:37:20Z — D3-unblock-sweep-2027-01-02T08 — route — router picked codex from ['codex', 'cursor']
+## 2027-01-02T08:37:20Z — D3-unblock-sweep-2027-01-02T08 — claimed by driver (agent codex)
