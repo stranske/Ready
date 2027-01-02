@@ -85,18 +85,26 @@ def test_issue_751_rejects_checks_without_matching_provenance(
 
 
 @pytest.mark.parametrize(
-    ("current_conclusion", "expected"), [("skipped", False), ("success", True)]
+    ("current_conclusion", "unrelated_conclusion", "expected"),
+    [("skipped", "success", False), ("success", "failure", True)],
+    ids=["unrelated-success-cannot-pass", "unrelated-failure-cannot-block"],
 )
+@pytest.mark.parametrize("current_first", [False, True], ids=["current-last", "current-first"])
 def test_issue_751_uses_current_sync_check_among_same_named_runs(
-    current_conclusion: str, expected: bool
+    current_conclusion: str, unrelated_conclusion: str, expected: bool, current_first: bool
 ) -> None:
-    keepalive_check = replace(GREEN_SYNC_CHECK, pr_number=KEEPALIVE_EVIDENCE_PR)
-    stale_sync_check = replace(GREEN_SYNC_CHECK, head_sha="b" * 40)
+    keepalive_check = replace(
+        GREEN_SYNC_CHECK, pr_number=KEEPALIVE_EVIDENCE_PR, conclusion=unrelated_conclusion
+    )
+    stale_sync_check = replace(GREEN_SYNC_CHECK, head_sha="b" * 40, conclusion=unrelated_conclusion)
     current_sync_check = replace(GREEN_SYNC_CHECK, conclusion=current_conclusion)
+    checks = (keepalive_check, stale_sync_check, current_sync_check)
+    if current_first:
+        checks = checks[::-1]
 
     assert (
         issue_751_operational_acceptance_met(
-            sync_delivery_checks=(keepalive_check, stale_sync_check, current_sync_check),
+            sync_delivery_checks=checks,
             sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
             keepalive_checks=(keepalive_check,),
             sync_core_comments=SYNC_COMMENTS,
