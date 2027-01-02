@@ -132,6 +132,45 @@ PACKAGE_TEXT_UNITS = {
     "{http://purl.oclc.org/ooxml/drawingml/main}p",
 }
 
+WORD_NAMESPACES = (WORD_NS, "{http://purl.oclc.org/ooxml/wordprocessingml/main}")
+DRAWING_NAMESPACES = (
+    "{http://schemas.openxmlformats.org/drawingml/2006/main}",
+    "{http://purl.oclc.org/ooxml/drawingml/main}",
+)
+MATH_NAMESPACES = (
+    "{http://schemas.openxmlformats.org/officeDocument/2006/math}",
+    "{http://purl.oclc.org/ooxml/officeDocument/math}",
+)
+DOCX_PARAGRAPHS = {namespace + "p" for namespace in WORD_NAMESPACES + DRAWING_NAMESPACES}
+# Word also allows equations directly in the body, outside any paragraph.
+DOCX_EQUATIONS = {
+    namespace + name for namespace in MATH_NAMESPACES for name in ("oMathPara", "oMath")
+}
+DOCX_TEXT = {
+    namespace + name for namespace in WORD_NAMESPACES for name in ("t", "instrText", "delText")
+} | {namespace + "t" for namespace in DRAWING_NAMESPACES + MATH_NAMESPACES}
+DOCX_SEPARATORS = {
+    **{namespace + name: "\t" for namespace in WORD_NAMESPACES for name in ("tab", "ptab")},
+    **{namespace + name: "\n" for namespace in WORD_NAMESPACES for name in ("br", "cr")},
+    **{namespace + "br": "\n" for namespace in DRAWING_NAMESPACES},
+}
+# Tab stop definitions reuse the w:tab element name but display nothing.
+DOCX_TAB_STOPS = {namespace + "tabs" for namespace in WORD_NAMESPACES}
+# Children of these equation structures are laid out on different lines or in
+# different cells. Other structures, including scripts, read as adjacent text.
+MATH_STACKED = {
+    namespace + name
+    for namespace in MATH_NAMESPACES
+    for name in ("oMathPara", "f", "eqArr", "mr", "limLow", "limUpp")
+}
+# Linear and skewed fractions are displayed with a slash instead of stacked.
+MATH_SLASHED_FRACTIONS = {"lin", "skw"}
+# Accepting tracked changes drops the first set; rejecting them drops the second.
+DOCX_REVISIONS = tuple(
+    frozenset(namespace + name for namespace in WORD_NAMESPACES for name in names)
+    for names in (("del", "moveFrom"), ("ins", "moveTo"))
+)
+
 
 class _PackageTreeBuilder(ET.TreeBuilder):
     def doctype(self, name, pubid, system):
@@ -163,10 +202,74 @@ def package_xml_text(document: ET.Element):
     yield "".join(buffer)
 
 
-def package_text_lines(
-    content: bytes, *, docx: bool = False, raw_lines: list[bytes] | None = None
+def is_slashed_fraction(node: ET.Element) -> bool:
+    return any(
+        kind.get(namespace + "val") in MATH_SLASHED_FRACTIONS
+        for namespace in MATH_NAMESPACES
+        if node.tag == namespace + "f"
+        for kind in node.iterfind(f"{namespace}fPr/{namespace}type")
+    )
+
+
+def docx_paragraph_lines(
+    document: ET.Element, skipped: frozenset[str] = frozenset()
 ) -> list[bytes]:
-    """Scan bounded top-level members without extracting or disclosing their text."""
+    """Join each paragraph's runs and equations, keeping displayed tabs and breaks.
+
+    A text box can contain paragraphs inside another paragraph. Visit each run
+    once and assign it to its nearest paragraph, avoiding cross-paragraph joins
+    and repeated descendant scans. Elements named in ``skipped`` are left out
+    with their contents, to read one side of the tracked changes.
+    """
+    lines: list[bytes] = []
+    paragraphs: list[list[str]] = []
+    # A string entry is a separator to emit between equation parts.
+    pending: list[tuple[ET.Element | str, bool]] = [(document, False)]
+    while pending:
+        node, closing = pending.pop()
+        if isinstance(node, str):
+            if paragraphs:
+                paragraphs[-1].append(node)
+            continue
+        if closing:
+            text = "".join(paragraphs.pop())
+            if text.strip():
+                lines.append(text.encode("utf-8"))
+            continue
+        if node.tag in DOCX_TAB_STOPS or node.tag in skipped:
+            continue
+        if node.tag in DOCX_PARAGRAPHS or (not paragraphs and node.tag in DOCX_EQUATIONS):
+            paragraphs.append([])
+            pending.append((node, True))
+        elif paragraphs and node.tag in DOCX_TEXT:
+            paragraphs[-1].append(node.text or "")
+        elif paragraphs and node.tag in DOCX_SEPARATORS:
+            paragraphs[-1].append(DOCX_SEPARATORS[node.tag])
+        slashed = is_slashed_fraction(node)
+        stacked = node.tag in MATH_STACKED and not slashed
+        if stacked:
+            pending.append(("\n", False))
+        for child in reversed(node):
+            pending.append((child, False))
+            if stacked:
+                pending.append(("\n", False))
+            elif slashed and child.tag.endswith("}den"):
+                pending.append(("/", False))
+    return lines
+
+
+def package_text_lines(
+    content: bytes,
+    *,
+    docx: bool = False,
+    raw_lines: list[bytes] | None = None,
+    revision_layers: list[list[bytes]] | None = None,
+) -> list[bytes]:
+    """Scan bounded top-level members without extracting or disclosing their text.
+
+    The result includes every tracked change. ``revision_layers`` receives the
+    text with the changes accepted or rejected, for members that have any.
+    """
     if len(content) > DOCX_MAX_TOTAL_BYTES:
         raise ValueError("DOCX limit")
     lines: list[bytes] = []
@@ -231,35 +334,11 @@ def package_text_lines(
                 for attribute in element.attrib.values():
                     if attribute:
                         lines.append(attribute.encode("utf-8"))
-            # Join visible runs in both WordprocessingML and DrawingML dialects.
-            for namespace in (
-                WORD_NS,
-                "{http://purl.oclc.org/ooxml/wordprocessingml/main}",
-                "{http://schemas.openxmlformats.org/drawingml/2006/main}",
-                "{http://purl.oclc.org/ooxml/drawingml/main}",
-            ):
-                # A text box can contain paragraphs inside another paragraph.
-                # Visit each run once and assign it to its nearest paragraph,
-                # avoiding cross-paragraph joins and repeated descendant scans.
-                paragraphs: list[list[str]] = []
-                pending = [(document, False)]
-                while pending:
-                    node, closing = pending.pop()
-                    if closing:
-                        text = "".join(paragraphs.pop())
-                        if text:
-                            lines.append(text.encode("utf-8"))
-                        continue
-                    if node.tag == namespace + "p":
-                        paragraphs.append([])
-                        pending.append((node, True))
-                    elif (
-                        node.tag
-                        in (namespace + "t", namespace + "instrText", namespace + "delText")
-                        and paragraphs
-                    ):
-                        paragraphs[-1].append(node.text or "")
-                    pending.extend((child, False) for child in reversed(node))
+            lines.extend(docx_paragraph_lines(document))
+            if revision_layers is not None:
+                for skipped in DOCX_REVISIONS:
+                    if any(element.tag in skipped for element in document.iter()):
+                        revision_layers.append(docx_paragraph_lines(document, skipped))
     return lines
 
 
@@ -320,8 +399,12 @@ def scan(root: Path, allowlist: Path | None = None) -> int:
                 if path.suffix.lower() in PACKAGE_SUFFIXES:
                     try:
                         member_lines: list[bytes] = []
+                        revision_layers: list[list[bytes]] = []
                         visible_lines = package_text_lines(
-                            content, docx=path.suffix.lower() == ".docx", raw_lines=member_lines
+                            content,
+                            docx=path.suffix.lower() == ".docx",
+                            raw_lines=member_lines,
+                            revision_layers=revision_layers,
                         )
                     except (
                         OSError,
@@ -341,7 +424,12 @@ def scan(root: Path, allowlist: Path | None = None) -> int:
                     # exposed marker repeatedly across representations. Counts are
                     # conservative maxima, rather than an inventory of unique secrets.
                     layer_counts = []
-                    for layer in (content.splitlines(), member_lines, visible_lines):
+                    for layer in (
+                        content.splitlines(),
+                        member_lines,
+                        visible_lines,
+                        *revision_layers,
+                    ):
                         hits_for_layer: Counter[str] = Counter()
                         for line in layer:
                             hits_by_rule, _ = line_hits(line, structured=False)
