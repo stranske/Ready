@@ -1,8 +1,8 @@
-# Research Program 2026-09 — STATUS (generated 2027-01-02T14:29:22Z)
+# Research Program 2026-09 — STATUS (generated 2027-01-02T14:46:21Z)
 
 Units: 642 — done 617, failed 19, queued 2, superseded 4
 Paused: False   Phase stops: []
-Capacity (Orchestrator): codex=shed claude=shed cursor=shed gemini=shed vibe=shed muse=shed
+Capacity (Orchestrator): codex=warn claude=shed cursor=shed gemini=shed vibe=shed muse=shed
 Orchestrator evidence (30d): offload runs 0, bound to a research round 0, scored 0 (PASS 0, FAIL 0, infra 0) — no offload runs
 Worker write boundary: on — each unit writes only unitdirs/<unit>/, its output directory, artifacts/proposals/, its own clone's working tree (not .git) and temp
 Forward reviews: finished 2, passed 0; top ideas: working 2, in flight 0 (filed 0, being checked 0), dropped 1; next: none due
