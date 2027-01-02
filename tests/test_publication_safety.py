@@ -1984,6 +1984,9 @@ def assert_docx_body_credentials(root, body, hits, *, word=W_TRANSITIONAL, math=
         # An equation in a drawing nested in a paragraph counts once.
         "<w:p><w:r><a:p><m:oMath>{}{}</m:oMath></a:p></w:r></w:p>",
         "<w:p><m:oMath><m:f><m:num>{}{}</m:num><m:den><m:r><m:t>2</m:t></m:r></m:den></m:f></m:oMath></w:p>",
+        # A script is read together with its base.
+        "<w:p><m:oMath><m:sSub><m:e>{}</m:e><m:sub>{}</m:sub></m:sSub></m:oMath></w:p>",
+        "<w:p><m:oMath><m:sSup><m:e>{}</m:e><m:sup>{}</m:sup></m:sSup></m:oMath></w:p>",
     ],
 )
 def test_docx_equation_runs_are_scanned(tmp_path, template, word, math):
@@ -1991,6 +1994,7 @@ def test_docx_equation_runs_are_scanned(tmp_path, template, word, math):
     assert_docx_body_credentials(tmp_path, body, 1, word=word, math=math)
 
 
+@pytest.mark.parametrize(("word", "math"), [(W_TRANSITIONAL, M_TRANSITIONAL), (W_STRICT, M_STRICT)])
 @pytest.mark.parametrize(
     "template",
     [
@@ -2000,11 +2004,14 @@ def test_docx_equation_runs_are_scanned(tmp_path, template, word, math):
         "<w:p><m:oMath><m:m><m:mr><m:e>{}</m:e><m:e>{}</m:e></m:mr></m:m></m:oMath></w:p>",
         "<w:p><m:oMathPara><m:oMath>{}</m:oMath><m:oMath>{}</m:oMath></m:oMathPara></w:p>",
         "<m:oMath>{}</m:oMath><m:oMath>{}</m:oMath>",
+        # A limit is displayed on its own line below or above its base.
+        "<w:p><m:oMath><m:limLow><m:e>{}</m:e><m:lim>{}</m:lim></m:limLow></m:oMath></w:p>",
+        "<w:p><m:oMath><m:limUpp><m:e>{}</m:e><m:lim>{}</m:lim></m:limUpp></m:oMath></w:p>",
     ],
 )
-def test_docx_stacked_equation_parts_are_not_joined(tmp_path, template):
+def test_docx_stacked_equation_parts_are_not_joined(tmp_path, template, word, math):
     body = template.format("<m:r><m:t>gh</m:t></m:r>", "<m:r><m:t>p_SYNTHETIC</m:t></m:r>")
-    assert_docx_body_credentials(tmp_path, body, 0)
+    assert_docx_body_credentials(tmp_path, body, 0, word=word, math=math)
 
 
 @pytest.mark.parametrize("word", [W_TRANSITIONAL, W_STRICT])
