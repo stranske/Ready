@@ -82,6 +82,28 @@ def test_issue_751_rejects_checks_without_matching_provenance(
 
 
 @pytest.mark.parametrize(
+    ("current_conclusion", "expected"), [("skipped", False), ("success", True)]
+)
+def test_issue_751_uses_current_sync_check_among_same_named_runs(
+    current_conclusion: str, expected: bool
+) -> None:
+    keepalive_check = replace(GREEN_SYNC_CHECK, pr_number=KEEPALIVE_EVIDENCE_PR)
+    stale_sync_check = replace(GREEN_SYNC_CHECK, head_sha="b" * 40)
+    current_sync_check = replace(GREEN_SYNC_CHECK, conclusion=current_conclusion)
+
+    assert (
+        issue_751_operational_acceptance_met(
+            sync_delivery_checks=(keepalive_check, stale_sync_check, current_sync_check),
+            sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+            keepalive_checks=(keepalive_check,),
+            sync_core_comments=(f"{SYNC_CORE_MARKER} classification: ok",),
+            pin_regression_tests_passed=True,
+        )
+        is expected
+    )
+
+
+@pytest.mark.parametrize(
     "unresolved_head",
     [ROUND_13_SYNC_DELIVERY_HEAD_SHA[:7], "x" * 40],
     ids=["abbreviated-sha", "non-hex-sha"],
