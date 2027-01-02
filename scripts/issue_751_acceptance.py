@@ -30,17 +30,20 @@ def _normalize_conclusion(value: str) -> str:
 
 
 def sync_delivery_python_ci_success(checks: Iterable[PrCheckSummary], *, head_sha: str) -> bool:
-    """Check the named job against the independently resolved head of PR #746."""
+    """Require unambiguous success for the named job on the resolved head of PR #746."""
     if not head_sha or re.fullmatch(r"[0-9a-fA-F]{40}", head_sha) is None:
         return False
+    found = False
     for check in checks:
         if (
             check.pr_number == SYNC_DELIVERY_PR
             and check.head_sha == head_sha
             and check.name == NAMED_PYTHON_CI_CHECK
         ):
-            return _normalize_conclusion(check.conclusion) == "success"
-    return False
+            if _normalize_conclusion(check.conclusion) != "success":
+                return False
+            found = True
+    return found
 
 
 def has_sync_core_classification_comment(comments: Iterable[str]) -> bool:

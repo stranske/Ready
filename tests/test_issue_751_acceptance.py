@@ -107,6 +107,28 @@ def test_issue_751_uses_current_sync_check_among_same_named_runs(
 
 
 @pytest.mark.parametrize(
+    ("first_conclusion", "second_conclusion", "expected"),
+    [("success", "skipped", False), ("skipped", "success", False), ("success", "success", True)],
+    ids=["success-first", "skipped-first", "repeated-success"],
+)
+def test_issue_751_rejects_conflicting_sync_checks_on_the_same_head(
+    first_conclusion: str, second_conclusion: str, expected: bool
+) -> None:
+    assert (
+        issue_751_operational_acceptance_met(
+            sync_delivery_checks=(
+                replace(GREEN_SYNC_CHECK, conclusion=first_conclusion),
+                replace(GREEN_SYNC_CHECK, conclusion=second_conclusion),
+            ),
+            sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+            sync_core_comments=SYNC_COMMENTS,
+            pin_regression_tests_passed=True,
+        )
+        is expected
+    )
+
+
+@pytest.mark.parametrize(
     "unresolved_head",
     [ROUND_13_SYNC_DELIVERY_HEAD_SHA[:7], "x" * 40],
     ids=["abbreviated-sha", "non-hex-sha"],
@@ -180,9 +202,7 @@ def test_sync_core_marker_detection() -> None:
 
 
 def test_pin_conflict_sync_core_comment_does_not_satisfy_a3() -> None:
-    bad = (
-        "<!-- sync-core/v1 round=3 classification: pin-conflict, " "3.15 vs 3.14 AssertionError -->"
-    )
+    bad = "<!-- sync-core/v1 round=3 classification: pin-conflict, 3.15 vs 3.14 AssertionError -->"
     assert not has_sync_core_classification_comment((bad,))
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=(GREEN_SYNC_CHECK,),
