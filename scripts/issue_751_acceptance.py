@@ -131,6 +131,9 @@ ROUND_13_SYNC_DELIVERY_CHECKS = (
     PrCheckSummary(
         "generated delivery seal", "fail", SYNC_DELIVERY_PR, ROUND_13_SYNC_DELIVERY_HEAD_SHA
     ),
+    PrCheckSummary(
+        NAMED_PYTHON_CI_CHECK, "skipped", SYNC_DELIVERY_PR, ROUND_13_SYNC_DELIVERY_HEAD_SHA
+    ),
 )
 
 # The recorded keepalive result gives the run and PR number without the head SHA.

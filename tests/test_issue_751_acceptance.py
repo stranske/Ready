@@ -222,7 +222,7 @@ def test_issue_751_requires_a_full_resolved_sync_head(unresolved_head: str) -> N
 
 def test_issue_751_met_requires_sync_gate_and_sync_core_comment() -> None:
     assert issue_751_operational_acceptance_met(
-        sync_delivery_checks=(*ROUND_13_SYNC_DELIVERY_CHECKS, GREEN_SYNC_CHECK),
+        sync_delivery_checks=(GREEN_SYNC_CHECK,),
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
@@ -252,23 +252,30 @@ def test_acceptance_evidence_records_746_fail_and_756_non_substitute() -> None:
     assert acceptance_evidence_documents_incomplete_sync_gate()
 
 
-def test_naive_keepalive_only_policy_would_prematurely_close_issue_751() -> None:
-    """Deliberate-break target: ignoring sync PR #746 and trusting keepalive #756 CI alone."""
-
-    def naive_acceptance_only_keepalive(
-        keepalive_checks: tuple[PrCheckSummary, ...],
-    ) -> bool:
-        return any(
-            check.name == NAMED_PYTHON_CI_CHECK and check.conclusion == "success"
-            for check in keepalive_checks
-        )
-
-    assert naive_acceptance_only_keepalive(ROUND_13_KEEPALIVE_CHECKS)
+def test_issue_751_rejects_recorded_keepalive_success_before_skipped_sync_ci() -> None:
+    # Supply valid classification and pin evidence so only the sync CI result decides.
+    mixed_checks = (*ROUND_13_KEEPALIVE_CHECKS, *ROUND_13_SYNC_DELIVERY_CHECKS)
     assert not issue_751_operational_acceptance_met(
-        sync_delivery_checks=ROUND_13_SYNC_DELIVERY_CHECKS,
+        sync_delivery_checks=mixed_checks,
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
         keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
-        sync_core_comments={},
+        sync_core_comments=SYNC_COMMENTS,
+        pin_regression_tests_passed=True,
+    )
+
+    rerun_checks = tuple(
+        (
+            GREEN_SYNC_CHECK
+            if check.pr_number == SYNC_DELIVERY_PR and check.name == NAMED_PYTHON_CI_CHECK
+            else check
+        )
+        for check in mixed_checks
+    )
+    assert issue_751_operational_acceptance_met(
+        sync_delivery_checks=rerun_checks,
+        sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
+        keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
+        sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
     )
 
