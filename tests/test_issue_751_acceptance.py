@@ -54,11 +54,18 @@ def test_issue_751_not_met_when_only_keepalive_pr_is_green() -> None:
     )
 
 
-def test_issue_751_rejects_keepalive_checks_supplied_as_sync_delivery_checks() -> None:
+@pytest.mark.parametrize(
+    "keepalive_checks",
+    [None, ROUND_13_KEEPALIVE_CHECKS],
+    ids=["without-separate-keepalive-evidence", "same-checks-in-both-inputs"],
+)
+def test_issue_751_rejects_keepalive_checks_supplied_as_sync_delivery_checks(
+    keepalive_checks: tuple[PrCheckSummary, ...] | None,
+) -> None:
     assert not issue_751_operational_acceptance_met(
         sync_delivery_checks=ROUND_13_KEEPALIVE_CHECKS,
         sync_delivery_head_sha=ROUND_13_SYNC_DELIVERY_HEAD_SHA,
-        keepalive_checks=ROUND_13_KEEPALIVE_CHECKS,
+        keepalive_checks=keepalive_checks,
         sync_core_comments=SYNC_COMMENTS,
         pin_regression_tests_passed=True,
     )
